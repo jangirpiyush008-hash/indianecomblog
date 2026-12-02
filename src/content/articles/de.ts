@@ -1742,6 +1742,62 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus Microsoft, Tom's Hardware und TechRepublic, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-weihnachtspakete-fristen-2026",
+    slug: "weihnachtspakete-fristen-2026-dhl-deutsche-post",
+    title: "Pakete zu Weihnachten 2026: Bis wann Sie bei DHL und Post abgeben sollten",
+    seoTitle: "Weihnachtspakete 2026: Fristen bei DHL und Deutscher Post",
+    subtitle: "Für Pakete innerhalb Deutschlands ist der 21. Dezember der letzte empfohlene Termin.",
+    excerpt:
+      "Damit Geschenke bis Heiligabend ankommen: DHL-Pakete im Inland bis 21. Dezember 2026, Express und Einschreiben bis 22. Dezember. Fristen und Tipps.",
+    category: "shopping",
+    tags: ["DHL", "Weihnachten", "Pakete", "Versand"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Ein Paket aus Karton wird übergeben",
+    keyTakeaways: [
+      "Pakete innerhalb Deutschlands: letzter empfohlener Abgabetermin für Privatkunden ist Montag, 21. Dezember 2026.",
+      "DHL Express (national) und Einschreiben: bis Dienstag, 22. Dezember.",
+      "Für Sendungen ins Ausland gelten deutlich frühere Fristen je nach Zielland.",
+      "Die Termine sind Empfehlungen, keine Garantie.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Geben Sie Pakete innerhalb Deutschlands spätestens am 21. Dezember ab – besser ein, zwei Tage früher. Für Inseln und entlegene Gebiete empfiehlt DHL, noch früher zu versenden." },
+      { type: "h2", id: "fristen", text: "Die Fristen" },
+      {
+        type: "table",
+        head: ["Sendung", "Abgabe bis"],
+        rows: [
+          ["DHL Paket (national, Privatkunden)", "Mo, 21. Dezember 2026"],
+          ["DHL Express (national)", "Di, 22. Dezember 2026"],
+          ["Einschreiben", "Di, 22. Dezember 2026"],
+          ["Ausland", "Früher, je nach Land – siehe dhl.de"],
+        ],
+      },
+      { type: "h2", id: "tipps", text: "Tipps" },
+      {
+        type: "ul",
+        items: [
+          "Packstationen und Abgabe vor der letzten Leerung nutzen.",
+          "Paketmarke online kaufen spart Zeit in der Filiale.",
+          "Sendungsnummer aufheben – bei Verlust brauchen Sie sie.",
+          "Für Inseln und entlegene Gebiete 2–3 Tage früher abgeben.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Bis wann muss ich ein DHL-Paket für Weihnachten 2026 abgeben?", answer: "Innerhalb Deutschlands bis Montag, 21. Dezember 2026." },
+      { question: "Und mit DHL Express?", answer: "National bis Dienstag, 22. Dezember." },
+      { question: "Gelten für Auslandspakete andere Fristen?", answer: "Ja, deutlich frühere – je nach Zielland." },
+      { question: "Sind die Fristen garantiert?", answer: "Nein, es sind Empfehlungen." },
+    ],
+    sources: [
+      { name: "mobiflip — Deutsche Post und DHL: Alle Versandfristen für Weihnachten 2026", url: "https://www.mobiflip.de/deutsche-post-und-dhl-alle-versandfristen-fuer-weihnachten-2026/" },
+      { name: "TECHBOOK — DHL-Weihnachtspost: Fristen 2026", url: "https://www.techbook.de/shop-pay/dhl-weihnachtspost-fristen-2026" },
+      { name: "Deutsche Post — Weihnachtspost", url: "https://www.deutschepost.de/weihnachtspost" },
+    ],
+    methodology: "Zusammengestellt aus mobiflip, TECHBOOK und Deutscher Post, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

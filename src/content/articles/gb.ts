@@ -1787,6 +1787,118 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from TechRadar, Mishcon de Reya and Newcastle University, checked 2 December 2026.",
   },
+  {
+    id: "gb-section-75-credit-card-protection",
+    slug: "section-75-credit-card-protection-how-to-claim",
+    title: "Section 75: how paying by credit card protects purchases from £100 to £30,000",
+    seoTitle: "Section 75 Credit Card Protection: How to Make a Claim",
+    subtitle: "If a seller goes bust or won't put things right, your card provider can be equally liable.",
+    excerpt:
+      "Section 75 makes your credit card provider jointly liable for purchases over £100 and up to £30,000. What's covered, deposits, chargeback and how to claim.",
+    category: "shopping",
+    tags: ["Section 75", "Credit Cards", "Consumer Rights", "Chargeback"],
+    publishedAt: "2026-12-02T09:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person holding a credit card while typing on a laptop",
+    keyTakeaways: [
+      "Section 75 of the Consumer Credit Act covers single items costing over £100 and up to £30,000 paid for (even partly) by credit card.",
+      "Paying just the deposit on a credit card still covers the full purchase.",
+      "It doesn't apply to debit cards, charge cards or cash withdrawn on a credit card.",
+      "For smaller sums or debit cards, ask your bank for a chargeback instead.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if something you bought by credit card is faulty, not as described, or never arrives — and the seller won't help — write to your card provider saying you're making a claim under Section 75 of the Consumer Credit Act." },
+      { type: "h2", id: "covered", text: "What's covered" },
+      {
+        type: "table",
+        head: ["", "Section 75", "Chargeback"],
+        rows: [
+          ["Cards", "Credit cards only", "Credit, debit and charge cards"],
+          ["Amount", "Item over £100 up to £30,000", "Any amount"],
+          ["Legal right?", "Yes", "No — a card scheme process"],
+          ["Time limit", "Usually 6 years (5 in Scotland)", "Set by the card scheme — ask your bank"],
+        ],
+      },
+      { type: "h2", id: "claim", text: "How to claim" },
+      {
+        type: "ol",
+        items: [
+          "Try to sort it with the seller first and keep a record.",
+          "Write to your card provider (or use its online form) citing Section 75.",
+          "Include receipts, statements and correspondence.",
+          "If refused, complain formally, then go to the Financial Ombudsman Service.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What does Section 75 cover?", answer: "Credit card purchases of a single item costing over £100 and up to £30,000." },
+      { question: "Does Section 75 cover debit cards?", answer: "No. For debit cards, use chargeback." },
+      { question: "Is a deposit on my credit card enough?", answer: "Yes. Paying part of the price by credit card still gives cover for the full amount." },
+      { question: "What if my card provider refuses?", answer: "Make a formal complaint, then take it to the Financial Ombudsman Service." },
+    ],
+    sources: [
+      { name: "Which? — Section 75 of the Consumer Credit Act", url: "https://www.which.co.uk/consumer-rights/regulation/section-75-of-the-consumer-credit-act-aRZIu0r3DBKi" },
+      { name: "Lloyds Bank — Section 75: your rights when paying by credit card", url: "https://www.lloydsbank.com/credit-cards/help-and-guidance/section75.asp" },
+      { name: "Experian — Section 75 credit card purchase protection", url: "https://www.experian.co.uk/consumer/credit-cards/guides/section-75-protection.html" },
+    ],
+    methodology: "Compiled from Which?, Lloyds Bank and Experian, checked 2 December 2026.",
+  },
+  {
+    id: "gb-second-hand-buying-rights",
+    slug: "buying-second-hand-rights-private-seller-vs-trader",
+    title: "Buying second-hand on Vinted, eBay or Marketplace: your rights explained",
+    seoTitle: "Buying Second-Hand: Your Rights With Private Sellers",
+    subtitle: "Buying from a business gives you far stronger rights than buying from a private seller. Here's how to tell the difference.",
+    excerpt:
+      "Buying used from a private seller? The item only has to be as described. Buy from a trader and you get full Consumer Rights Act protection. What to check.",
+    category: "shopping",
+    tags: ["Second-Hand", "Consumer Rights", "Vinted", "eBay"],
+    publishedAt: "2026-12-02T10:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1555529669-e69e7aa0ba9a?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Hands browsing clothes on a rail",
+    keyTakeaways: [
+      "From a private seller, the item must be as described — but sellers don't have to point out faults.",
+      "From a trader, second-hand goods must be of satisfactory quality, fit for purpose and as described, allowing for age and wear.",
+      "Online platforms must show whether you're buying from a business or a private individual.",
+      "Some traders pose as private sellers — that's not allowed, and you may still have full rights.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: check the listing to see whether the seller is a business. If it's a private seller, ask questions in writing and keep the messages — your main protection is that the item must match its description. Use the platform's buyer protection and pay through the platform." },
+      { type: "h2", id: "compare", text: "Private seller vs trader" },
+      {
+        type: "table",
+        head: ["", "Private seller", "Trader (business)"],
+        rows: [
+          ["Must be as described", "Yes", "Yes"],
+          ["Satisfactory quality", "No", "Yes (allowing for age and wear)"],
+          ["Faults", "Needn't disclose (but can't mislead)", "Faults pointed out before sale aren't covered"],
+          ["Repair, replace or refund", "Not automatically", "Yes, under the Consumer Rights Act"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Never pay outside the platform — you'll lose buyer protection.",
+          "Ask for extra photos and the item's age or faults in writing.",
+          "A seller listing lots of identical items may really be a business.",
+          "Used cars bought privately are covered by different rules.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What rights do I have buying from a private seller?", answer: "The item must be as described; the seller doesn't have to tell you about faults but must not mislead you." },
+      { question: "Do I get a refund on second-hand goods from a shop?", answer: "If they're faulty or not as described, yes — the Consumer Rights Act applies, allowing for age and wear." },
+      { question: "How do I know if an eBay seller is a business?", answer: "Platforms must show whether the seller is a business or a private individual." },
+      { question: "What if a trader pretends to be a private seller?", answer: "That's not allowed; report it to Trading Standards via Citizens Advice, as you may have full consumer rights." },
+    ],
+    sources: [
+      { name: "Which? — What are my rights when buying second-hand goods?", url: "https://www.which.co.uk/consumer-rights/advice/what-are-my-rights-when-buying-second-hand-goods-apeuz1f3nYUK" },
+      { name: "Saga — Your rights when buying second-hand goods", url: "https://www.saga.co.uk/magazine/money/spending/consumer-rights/what-are-your-rights-when-buying-second-hand-goods" },
+      { name: "Bromley Council Trading Standards — Buying second-hand goods", url: "https://www.bromley.gov.uk/leaflet/122489/16/759/d" },
+    ],
+    methodology: "Compiled from Which?, Saga and Bromley Council Trading Standards, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

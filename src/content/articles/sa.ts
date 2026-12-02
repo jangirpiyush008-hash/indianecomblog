@@ -1743,6 +1743,62 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from KSA Expats, Gulf News and Bayut, checked 2 December 2026. Use only the official Nafath app.",
   },
+  {
+    id: "sa-bnpl-rules-tabby-tamara",
+    slug: "buy-now-pay-later-rules-saudi-tabby-tamara",
+    title: "Buy now, pay later in Saudi Arabia: SAMA's rules and what Tabby and Tamara users should know",
+    seoTitle: "BNPL in Saudi Arabia: SAMA Rules, Limits and Fees",
+    subtitle: "Providers must be licensed by SAMA, and total BNPL financing per person is capped at SAR 10,000.",
+    excerpt:
+      "SAMA regulates buy now, pay later in Saudi Arabia: licensed providers, a SAR 10,000 cap per person and limits on fees. What it means for Tabby and Tamara users.",
+    category: "shopping",
+    tags: ["Buy Now Pay Later", "SAMA", "Tabby", "Tamara"],
+    publishedAt: "2026-12-02T10:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person holding a credit card while typing on a laptop",
+    keyTakeaways: [
+      "Buy now, pay later (BNPL) companies in Saudi Arabia must be licensed and follow the Saudi Central Bank's (SAMA) rules.",
+      "The rules bar providers from charging customers fees, except late fines or collection fees allowed under SAMA's collection rules.",
+      "SAMA raised the maximum total BNPL financing per person from SAR 5,000 to SAR 10,000 (circular dated 24 December 2025).",
+      "Tabby and Tamara say they don't charge late fees — check your own plan's terms.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: use only SAMA-licensed BNPL apps, keep your total plans under control, and pay on time. Missed payments can lead to collection charges and make future borrowing harder." },
+      { type: "h2", id: "rules", text: "Key rules" },
+      {
+        type: "table",
+        head: ["Rule", "What it means"],
+        rows: [
+          ["Licensing", "Providers must be authorised by SAMA"],
+          ["Customer fees", "Not allowed, except permitted late or collection charges"],
+          ["Financing cap", "SAR 10,000 in total per person"],
+          ["Consumer protection", "Rules on disclosure, advertising and due diligence"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Using BNPL wisely" },
+      {
+        type: "ul",
+        items: [
+          "Check the provider is on SAMA's list of licensed companies.",
+          "Track all instalments in one place and set reminders.",
+          "Read the plan terms for any late or collection charges.",
+          "Avoid using BNPL for everyday spending you can't cover.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is buy now, pay later regulated in Saudi Arabia?", answer: "Yes. SAMA issued rules for BNPL companies, which must be licensed." },
+      { question: "What's the BNPL limit in Saudi Arabia?", answer: "SAR 10,000 in total per person, after SAMA raised the cap from SAR 5,000." },
+      { question: "Do Tabby and Tamara charge late fees?", answer: "Both say they don't charge late fees, but check your plan's terms." },
+      { question: "What happens if I miss a payment?", answer: "Collection charges allowed under SAMA rules may apply, and it can make future borrowing harder." },
+    ],
+    sources: [
+      { name: "Saudi Gazette — SAMA rules for BNPL companies", url: "https://www.saudigazette.com.sa/article/638778" },
+      { name: "Argaam — BNPL limit hike to SAR 10,000", url: "https://www.argaam.com/en/article/articledetail/id/1929545" },
+      { name: "The National — Saudi Arabia introduces rules to regulate BNPL", url: "https://www.thenationalnews.com/business/money/2023/12/17/saudi-arabia-introduces-rules-to-regulate-buy-now-pay-later-sector/" },
+    ],
+    methodology: "Compiled from Saudi Gazette, Argaam and The National, checked 2 December 2026. Provider fee claims are the companies' own statements.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

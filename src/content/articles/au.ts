@@ -1786,6 +1786,117 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the ACMA, checked 2 December 2026.",
   },
+  {
+    id: "au-bnpl-credit-licence-rules",
+    slug: "buy-now-pay-later-rules-australia-credit-licence",
+    title: "Buy now, pay later is now regulated credit: what changed for Afterpay and Zip users",
+    seoTitle: "Buy Now Pay Later Rules in Australia: What Changed",
+    subtitle: "Since 10 June 2025, BNPL providers need an Australian credit licence and must follow the National Credit Code.",
+    excerpt:
+      "Since June 2025, BNPL providers like Afterpay and Zip need a credit licence and must check affordability. What that means for you and how to complain.",
+    category: "shopping",
+    tags: ["Buy Now Pay Later", "Afterpay", "Credit", "ASIC"],
+    publishedAt: "2026-12-02T09:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person holding a credit card while typing on a laptop",
+    keyTakeaways: [
+      "From 10 June 2025, buy now, pay later (BNPL) contracts became regulated credit under the National Credit Code.",
+      "Providers must hold an Australian credit licence.",
+      "That brings checks on whether credit is suitable for you, and access to external dispute resolution.",
+      "Missed payments can still mean late fees and can affect your credit report.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: BNPL is now treated as credit. Providers have to check that limits suit your situation, and if something goes wrong you can complain to the provider and then to the Australian Financial Complaints Authority (AFCA)." },
+      { type: "h2", id: "changes", text: "What changed" },
+      {
+        type: "table",
+        head: ["", "Before June 2025", "Since 10 June 2025"],
+        rows: [
+          ["Credit licence", "Not required", "Required"],
+          ["National Credit Code", "Mostly didn't apply", "Applies (with some low-cost tailoring)"],
+          ["Suitability checks", "Limited", "Required"],
+          ["External dispute resolution", "Not required", "Available"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Using BNPL wisely" },
+      {
+        type: "ul",
+        items: [
+          "Add up all your BNPL plans — several small ones add up fast.",
+          "Set reminders before each instalment to avoid late fees.",
+          "If you're struggling, contact the provider early about hardship options.",
+          "Free help is available from the National Debt Helpline (1800 007 007).",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is buy now, pay later regulated in Australia?", answer: "Yes. Since 10 June 2025 it's regulated credit, and providers need a credit licence." },
+      { question: "Will BNPL check my finances?", answer: "Providers must assess whether the credit is suitable for you." },
+      { question: "How do I complain about a BNPL provider?", answer: "Complain to the provider first, then to AFCA if it isn't resolved." },
+      { question: "Can BNPL affect my credit score?", answer: "Yes, BNPL is credit and missed payments can appear on your credit report." },
+    ],
+    sources: [
+      { name: "ASIC — Buy now pay later: credit contracts and credit licensing", url: "https://www.asic.gov.au/regulatory-resources/credit/buy-now-pay-later-credit-contracts-credit-licensing" },
+      { name: "ASIC — New regulatory guidance to support BNPL reforms", url: "https://www.asic.gov.au/about-asic/news-centre/find-a-media-release/2025-releases/25-069mr-asic-releases-new-regulatory-guidance-to-support-buy-now-pay-later-industry-reforms" },
+      { name: "RMIT — Consumers covered by new BNPL regulations", url: "https://www.rmit.edu.au/news/media-releases-and-expert-comments/2025/jun/bnpl-regulations" },
+    ],
+    methodology: "Compiled from ASIC and RMIT, checked 2 December 2026.",
+  },
+  {
+    id: "au-supermarket-price-gouging-ban",
+    slug: "supermarket-excessive-pricing-ban-what-shoppers-should-know",
+    title: "Supermarket price gouging is now illegal: what shoppers should know",
+    seoTitle: "Supermarket Price Gouging Ban: What Shoppers Should Know",
+    subtitle: "Since 1 July 2026, large supermarkets can be penalised for excessive grocery pricing. Unit pricing rules are being strengthened too.",
+    excerpt:
+      "Since 1 July 2026, excessive pricing by large supermarkets is banned under the Food and Grocery Code. How it works, unit pricing changes and how to report it.",
+    category: "shopping",
+    tags: ["Supermarkets", "Groceries", "ACCC", "Prices"],
+    publishedAt: "2026-12-02T10:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Red sale tags scattered on a dark background",
+    keyTakeaways: [
+      "A ban on excessive grocery pricing by large supermarkets took effect on 1 July 2026 under the Food and Grocery Code.",
+      "The government has also proposed strengthening the Unit Pricing Code to tackle shrinkflation and make unit prices easier to read.",
+      "Those unit pricing changes were still being worked through in 2026 — check for updates.",
+      "Using unit prices is still the quickest way to compare value, especially when pack sizes shrink.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: big supermarkets can now face penalties for excessive pricing. For your weekly shop, compare the unit price (price per 100g or per litre) rather than the shelf price, and report suspected misleading pricing to the ACCC." },
+      { type: "h2", id: "changes", text: "What's changed and what's coming" },
+      {
+        type: "table",
+        head: ["Measure", "Status"],
+        rows: [
+          ["Ban on excessive pricing (large supermarkets)", "In force since 1 July 2026"],
+          ["Stronger Unit Pricing Code", "Proposed; consultation in 2026"],
+          ["Shrinkflation notices", "Proposed for large retailers"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Shopping tips" },
+      {
+        type: "ul",
+        items: [
+          "Compare unit prices across brands and pack sizes.",
+          "Watch for smaller packs at the same price (shrinkflation).",
+          "Check whether 'specials' are actually lower than the usual price.",
+          "Report misleading prices to the ACCC.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is supermarket price gouging illegal in Australia?", answer: "Yes. Since 1 July 2026, excessive pricing by large supermarkets is banned under the Food and Grocery Code." },
+      { question: "Is the Unit Pricing Code changing?", answer: "The government has proposed strengthening it; check Treasury and the ACCC for the final rules." },
+      { question: "What is shrinkflation?", answer: "When a product shrinks in size but the price stays the same or rises." },
+      { question: "Where do I report misleading supermarket prices?", answer: "To the ACCC." },
+    ],
+    sources: [
+      { name: "Treasury Ministers — Price gouging by large supermarkets illegal from 1 July 2026", url: "https://ministers.treasury.gov.au/ministers/andrew-leigh-2025/media-releases/price-gouging-large-supermarkets-illegal-1-july-2026" },
+      { name: "CHOICE — CHOICE welcomes new supermarket excessive pricing ban", url: "https://www.choice.com.au/about-us/media/media-releases/2026/june/choice-welcomes-new-supermarket-excessive-pricing-ban-as-consumers-feel-the-pinch" },
+      { name: "Prime Minister of Australia — Cracking down on shrinkflation", url: "https://www.pm.gov.au/media/cracking-down-shrinkflation-help-australians-save-time-and-money" },
+    ],
+    methodology: "Compiled from Treasury Ministers, CHOICE and the Prime Minister's office, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);

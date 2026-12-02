@@ -1696,6 +1696,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from u.ae, ICP and Gulf News, checked 2 December 2026.",
   },
+  {
+    id: "ae-buying-gold-dubai-tips",
+    slug: "buying-gold-dubai-making-charges-vat-tips",
+    title: "Buying gold in Dubai: making charges, VAT and what to ask before you pay",
+    seoTitle: "Buying Gold in Dubai: Making Charges, VAT and Tips",
+    subtitle: "Ask for the gold rate, making charge and VAT separately — and know which part you can negotiate.",
+    excerpt:
+      "Buying gold jewellery in Dubai? Ask for the gold rate, making charges and 5% VAT separately, negotiate making charges, and check hallmarks. Tourist VAT tips.",
+    category: "shopping",
+    tags: ["Gold", "Dubai", "Jewellery", "VAT"],
+    publishedAt: "2026-12-02T10:00:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A gift box tied with a gold ribbon",
+    keyTakeaways: [
+      "The price of gold jewellery is the gold value (by weight and purity) plus a making charge, plus 5% VAT.",
+      "Making charges are the part you can most often negotiate, especially in the Gold Souk.",
+      "Investment-grade bars and coins are generally treated differently for VAT than jewellery.",
+      "Tourists can claim back part of the VAT through the tourist refund scheme at participating stores.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: check the day's gold rate before you shop, ask the jeweller for a written breakdown of gold value, making charge and VAT, and negotiate the making charge. Keep the invoice — you'll need it to resell, exchange or claim a VAT refund." },
+      { type: "h2", id: "price", text: "How the price is made up" },
+      {
+        type: "table",
+        head: ["Part", "What it is", "Negotiable?"],
+        rows: [
+          ["Gold value", "Weight × day's rate for the karat", "No"],
+          ["Making charge", "Craftsmanship and design", "Often"],
+          ["VAT", "5% on jewellery", "No (tourists can reclaim part)"],
+        ],
+      },
+      { type: "h2", id: "ask", text: "What to ask before paying" },
+      {
+        type: "ul",
+        items: [
+          "What karat is it, and is it hallmarked?",
+          "What's the exact weight in grams?",
+          "What's the making charge — per gram or a flat amount?",
+          "What's the buy-back or exchange policy?",
+          "Is the store registered for the tourist VAT refund (if you're visiting)?",
+        ],
+      },
+      { type: "h2", id: "resell", text: "Thinking of reselling?" },
+      { type: "p", text: "When you sell or exchange jewellery, you usually get the gold value only — not the making charge. Plain designs with low making charges hold their value best." },
+    ],
+    faq: [
+      { question: "Is there VAT on gold in Dubai?", answer: "Yes, 5% VAT applies to gold jewellery; investment-grade bars and coins are treated differently." },
+      { question: "Can I negotiate the price of gold in Dubai?", answer: "The gold value isn't negotiable, but making charges often are." },
+      { question: "Can tourists get VAT back on gold?", answer: "Yes, on eligible purchases from stores in the tourist VAT refund scheme." },
+      { question: "Do I get the making charge back if I sell?", answer: "Usually not — buyers typically pay the gold value only." },
+    ],
+    sources: [
+      { name: "Gulf News — Do's and don'ts when buying gold from Dubai", url: "https://gulfnews.com/business/retail/uae-tourist-guide-what-are-the-dos-and-donts-when-buying-gold-from-dubai-1.500165136" },
+      { name: "Gulf News — How making charges affect your profits when selling", url: "https://gulfnews.com/business/retail/buying-gold-in-the-uae-how-making-charges-affect-your-profits-when-selling-1.500694154" },
+      { name: "Gulf News — What hallmarking rules mean for shoppers", url: "https://gulfnews.com/business/retail/buying-gold-in-the-uae-heres-what-hallmarking-rules-mean-for-shoppers-1.500210288" },
+    ],
+    methodology: "Compiled from Gulf News, checked 2 December 2026. Gold rates change daily.",
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);

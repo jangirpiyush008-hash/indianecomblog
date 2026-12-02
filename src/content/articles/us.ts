@@ -1860,6 +1860,122 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Microsoft and Tom's Hardware, checked 2 December 2026.",
   },
+  {
+    id: "us-holiday-shipping-deadlines-2026",
+    slug: "holiday-shipping-deadlines-2026-usps-fedex-ups",
+    title: "Holiday shipping deadlines 2026: when to send gifts with USPS, FedEx and UPS",
+    seoTitle: "Holiday Shipping Deadlines 2026: USPS, FedEx and UPS",
+    subtitle: "USPS Ground Advantage needs to go out by December 17 to arrive before Christmas. Here's the full cut-off list.",
+    excerpt:
+      "Last days to ship for Christmas 2026: USPS Ground Advantage Dec. 17, Priority Mail Express Dec. 19, FedEx Ground Economy Dec. 15. Full list and tips.",
+    category: "shopping",
+    tags: ["Holiday Shipping", "USPS", "FedEx", "UPS"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A cardboard parcel being handed over",
+    keyTakeaways: [
+      "USPS recommends shipping by Dec. 17 for Ground Advantage and Dec. 19 for Priority Mail Express.",
+      "FedEx Ground Economy should go by Dec. 15; FedEx overnight services run until Dec. 23.",
+      "UPS publishes its own last days to ship on ups.com — check your exact service.",
+      "All three carriers are closed on Christmas Day. These are recommended dates, not guarantees.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: send anything going by ground service by mid-December. If you miss that, pay for an express service — and leave a day or two of buffer, because the final week is when delays hit." },
+      { type: "h2", id: "dates", text: "Recommended last days to ship (domestic, for Dec. 24–25 delivery)" },
+      {
+        type: "table",
+        head: ["Carrier and service", "Ship by"],
+        rows: [
+          ["FedEx Ground Economy", "Dec. 15"],
+          ["USPS Ground Advantage", "Dec. 17"],
+          ["USPS Priority Mail Express", "Dec. 19"],
+          ["FedEx overnight services", "Dec. 23"],
+          ["FedEx SameDay", "Dec. 24"],
+          ["UPS", "Check ups.com for your service"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Military and international mail have earlier deadlines — check the carrier's site.",
+          "Buy online with in-store pickup if you've missed the shipping window.",
+          "Use package tracking and ask for delivery to a locker or pickup point if porch theft is a worry.",
+          "Keep receipts and tracking numbers in case you need to claim for a lost parcel.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What's the last day to ship USPS for Christmas 2026?", answer: "Dec. 17 for Ground Advantage and Dec. 19 for Priority Mail Express, per USPS's recommended dates." },
+      { question: "What's the FedEx holiday deadline?", answer: "Dec. 15 for FedEx Ground Economy; overnight services run until Dec. 23." },
+      { question: "Are carriers open on Christmas Day?", answer: "No. USPS, UPS and FedEx are all closed on Dec. 25." },
+      { question: "Are these dates guaranteed?", answer: "No. They're recommendations, so ship earlier if you can." },
+    ],
+    sources: [
+      { name: "CBS News — 2026 holiday shipping deadlines for USPS, FedEx, UPS", url: "https://www.cbsnews.com/chicago/news/2026-holiday-shipping-deadlines-usps-fedex-ups" },
+      { name: "Stacker — When to ship gifts in 2026", url: "https://stacker.com/stories/shopping/when-ship-gifts-2026-usps-ups-and-fedex-holiday-shipping-deadlines" },
+      { name: "Value Added Resource — USPS, FedEx publish 2026 holiday shipping deadlines", url: "https://www.valueaddedresource.net/2026-holiday-shipping-deadlines/" },
+    ],
+    methodology: "Compiled from CBS News, Stacker and Value Added Resource, checked 2 December 2026. Confirm dates on carrier websites.",
+  },
+  {
+    id: "us-dispute-credit-card-charge-fcba",
+    slug: "dispute-credit-card-charge-fair-credit-billing-act",
+    title: "How to dispute a credit card charge: your 60-day rights under federal law",
+    seoTitle: "How to Dispute a Credit Card Charge: 60-Day FCBA Rights",
+    subtitle: "Charged twice, never received the item, or billed the wrong amount? The Fair Credit Billing Act gives you a process.",
+    excerpt:
+      "Under the Fair Credit Billing Act, write to your card issuer within 60 days to dispute a billing error. What counts, how to write, and what happens next.",
+    category: "shopping",
+    tags: ["Credit Cards", "Chargeback", "Consumer Rights", "Disputes"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A customer paying with a phone at a shop counter",
+    keyTakeaways: [
+      "The Fair Credit Billing Act (FCBA) covers billing errors such as wrong amounts, duplicate charges and items not delivered as agreed.",
+      "Your written dispute must reach the issuer within 60 days after the first statement showing the error was sent.",
+      "Send it to the 'billing inquiries' address, not the payment address.",
+      "The issuer must acknowledge within 30 days and resolve it within two billing cycles (no more than 90 days).",
+    ],
+    body: [
+      { type: "p", text: "Short answer: first contact the merchant. If that fails, dispute the charge with your card issuer — by phone or app to start, then in writing within 60 days to keep your full legal protections. You can withhold the disputed amount while it's investigated." },
+      { type: "h2", id: "steps", text: "Step by step" },
+      {
+        type: "ol",
+        items: [
+          "Gather receipts, order confirmations, tracking and messages with the seller.",
+          "Contact the merchant and ask for a refund or fix.",
+          "Start a dispute with your issuer (online or by phone).",
+          "Follow up in writing to the billing-inquiries address within 60 days.",
+          "Pay the undisputed part of your bill as normal.",
+        ],
+      },
+      { type: "h2", id: "timeline", text: "What happens next" },
+      {
+        type: "table",
+        head: ["Step", "Deadline"],
+        rows: [
+          ["Your written notice", "Within 60 days of the statement"],
+          ["Issuer acknowledges", "Within 30 days"],
+          ["Issuer resolves", "Within two billing cycles (max 90 days)"],
+        ],
+      },
+      { type: "h2", id: "fraud", text: "Fraud is different" },
+      { type: "p", text: "Unauthorized charges on a stolen card have separate rules. Report them to your issuer immediately, whatever the date." },
+    ],
+    faq: [
+      { question: "How long do I have to dispute a credit card charge?", answer: "Under the FCBA, your written notice must arrive within 60 days after the statement with the error was sent." },
+      { question: "Can I stop paying the disputed amount?", answer: "Yes, you can withhold the disputed amount while it's investigated, but pay the rest of your bill." },
+      { question: "Where do I send the dispute letter?", answer: "To the billing-inquiries address on your statement, not the payment address." },
+      { question: "How long does the issuer have?", answer: "Two billing cycles, and no more than 90 days." },
+    ],
+    sources: [
+      { name: "Bankrate — How to dispute a credit card purchase", url: "https://www.bankrate.com/credit-cards/advice/disputing-a-credit-card-purchase" },
+      { name: "NerdWallet — How long do you have to dispute a credit card charge?", url: "https://www.nerdwallet.com/article/credit-cards/how-long-do-you-have-to-dispute-a-credit-card-charge" },
+      { name: "Cornell Law School — Fair Credit Billing Act (FCBA)", url: "https://www.law.cornell.edu/wex/fair_credit_billing_act_%28fcba%29" },
+    ],
+    methodology: "Compiled from Bankrate, NerdWallet and Cornell Law School, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("us", drafts);

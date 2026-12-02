@@ -1734,6 +1734,60 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après l'Arcep, la DGE et Selectra, vérifiée le 2 décembre 2026. Les dates par commune peuvent évoluer.",
   },
+  {
+    id: "fr-taxe-petits-colis-shein-temu",
+    slug: "taxe-petits-colis-shein-temu-droits-douane-3-euros",
+    title: "Commandes sur Shein, Temu ou AliExpress : ce que vous payez désormais en droits de douane",
+    seoTitle: "Petits colis hors UE : droits de douane de 3 € par article",
+    subtitle: "Depuis le 1er juillet 2026, un droit de douane européen de 3 € par catégorie d'article s'applique aux colis de moins de 150 €.",
+    excerpt:
+      "Depuis juillet 2026, les petits colis hors UE paient 3 € de droits de douane par catégorie d'article. La taxe française de 2 € est abrogée. Ce qui change.",
+    category: "shopping",
+    tags: ["Douane", "Shein", "Temu", "Achats en ligne"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un porte-conteneurs à quai sous des grues portuaires",
+    keyTakeaways: [
+      "Depuis le 1er juillet 2026, un droit de douane européen de 3 € par catégorie d'article s'applique aux colis importés de 150 € ou moins.",
+      "Il est dû par catégorie d'article, pas par colis : 3 t-shirts et une paire de chaussures = 2 catégories = 6 €.",
+      "La taxe française de 2 € sur les petits colis (1er mars–30 juin 2026) a été abrogée.",
+      "Une redevance européenne de frais de traitement est prévue à partir du 1er novembre 2026 ; vérifiez son montant.",
+    ],
+    body: [
+      { type: "p", text: "En bref : vos commandes hors UE coûtent un peu plus cher qu'avant. Regroupez les articles d'une même catégorie et vérifiez le prix final, taxes comprises, avant de payer." },
+      { type: "h2", id: "calendrier", text: "Ce qui a changé en 2026" },
+      {
+        type: "table",
+        head: ["Période", "Règle"],
+        rows: [
+          ["1er mars – 30 juin 2026", "Taxe française de 2 € sur les petits colis"],
+          ["Depuis le 1er juillet 2026", "Droit de douane UE de 3 € par catégorie d'article (colis ≤ 150 €) ; taxe française abrogée"],
+          ["À partir du 1er novembre 2026", "Redevance UE pour frais de traitement (montant à vérifier)"],
+        ],
+      },
+      { type: "h2", id: "conseils", text: "Conseils" },
+      {
+        type: "ul",
+        items: [
+          "La TVA reste due sur ces achats, en plus des droits de douane.",
+          "Comparez avec des vendeurs européens : pas de droits de douane.",
+          "Méfiez-vous des SMS de « frais de douane à payer » : souvent des arnaques.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Combien coûtent les droits de douane sur un petit colis ?", answer: "3 € par catégorie d'article pour les colis de 150 € ou moins, depuis le 1er juillet 2026." },
+      { question: "La taxe de 2 € existe-t-elle encore ?", answer: "Non, la taxe française a été abrogée le 1er juillet 2026." },
+      { question: "C'est par colis ou par article ?", answer: "Par catégorie d'article : plusieurs articles identiques comptent une seule fois." },
+      { question: "Y a-t-il d'autres frais ?", answer: "Une redevance européenne de frais de traitement est prévue depuis le 1er novembre 2026 ; vérifiez le montant sur douane.gouv.fr." },
+    ],
+    sources: [
+      { name: "Douane.gouv.fr — Petits colis : ce qui change pour vos achats en ligne", url: "https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne" },
+      { name: "Info.gouv.fr — Taxe sur les petits colis : ce qui change", url: "https://www.info.gouv.fr/actualite/taxe-sur-les-petits-colis-ce-qui-change" },
+      { name: "Bercy Infos — Tout savoir sur la taxe sur les petits colis", url: "https://www.economie.gouv.fr/particuliers/tout-savoir-sur-la-taxe-sur-les-petits-colis" },
+    ],
+    methodology: "Synthèse d'après la Douane, info.gouv.fr et Bercy Infos, vérifiée le 2 décembre 2026.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

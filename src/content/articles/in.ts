@@ -2072,6 +2072,62 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Moneylife, Telangana Today and Kerala Police, checked 2 December 2026.",
   },
+  {
+    id: "in-consumer-complaint-nch-1915",
+    slug: "consumer-complaint-online-shopping-1915-e-jagriti",
+    title: "Problem with an online order? How to complain on 1915 and file a consumer case",
+    seoTitle: "Consumer Complaint India: 1915 Helpline and e-Jagriti",
+    subtitle: "Start with the National Consumer Helpline. If that doesn't work, file a case with the Consumer Commission online.",
+    excerpt:
+      "Refund refused or wrong product delivered? Complain on the National Consumer Helpline (1915), then file online with the Consumer Commission if needed.",
+    category: "shopping",
+    tags: ["Consumer Rights", "1915 Helpline", "E-commerce", "Refunds"],
+    publishedAt: "2026-12-02T10:00:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A shopper talking to a staff member at a store counter",
+    keyTakeaways: [
+      "The National Consumer Helpline (NCH) takes complaints on 1915 or 1800-11-4000, and online at consumerhelpline.gov.in.",
+      "NCH is free pre-litigation help: it takes your grievance to the company to try to resolve it.",
+      "If that fails, you can file a case with the Consumer Commission online through e-Jagriti (which replaced e-Daakhil).",
+      "E-commerce platforms and sellers are covered by the Consumer Protection Act 2019 and the E-Commerce Rules 2020.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: first complain to the seller or app and keep the ticket number. If there's no fix, register a grievance with the National Consumer Helpline on 1915 or online. If you still don't get a refund or replacement, file a consumer complaint online — generally within two years." },
+      { type: "h2", id: "steps", text: "Step by step" },
+      {
+        type: "ol",
+        items: [
+          "Complain to the platform or seller and save the complaint number and screenshots.",
+          "Call 1915 / 1800-11-4000 or register on consumerhelpline.gov.in (also on the NCH app).",
+          "If unresolved, file online with the District Consumer Commission through e-Jagriti.",
+          "Attach invoices, order details, chats and the NCH docket number.",
+        ],
+      },
+      { type: "h2", id: "keep", text: "Keep this evidence" },
+      {
+        type: "table",
+        head: ["Evidence", "Why it matters"],
+        rows: [
+          ["Invoice and order ID", "Proves the purchase"],
+          ["Photos or unboxing video", "Shows damage or wrong item"],
+          ["Chats and emails", "Shows you tried to resolve it"],
+          ["NCH docket number", "Shows you used the helpline first"],
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is the consumer helpline number in India?", answer: "1915, or the toll-free 1800-11-4000." },
+      { question: "Is the National Consumer Helpline free?", answer: "Yes. It's a free pre-litigation service." },
+      { question: "Can I file a consumer case online?", answer: "Yes, with the Consumer Commission through the e-Jagriti portal." },
+      { question: "Is there a time limit?", answer: "Generally two years from when the problem arose." },
+    ],
+    sources: [
+      { name: "National Consumer Helpline — About this portal", url: "https://consumerhelpline.gov.in/public/about" },
+      { name: "PIB — Consumer grievance redressal and e-Daakhil (Government of India)", url: "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/mar/doc2025314520301.pdf" },
+      { name: "Vikaspedia — National Consumer Helpline", url: "https://en.vikaspedia.in/viewcontent/social-welfare/social-awareness/consumer-education/national-consumer-helpline?lgn=en" },
+    ],
+    methodology: "Compiled from the National Consumer Helpline, PIB and Vikaspedia, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);

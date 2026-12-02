@@ -1832,6 +1832,61 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir de Gazeta do Povo, Agência Gov e Catraca Livre, conferido em 2 de dezembro de 2026.",
   },
+  {
+    id: "br-fim-taxa-das-blusinhas",
+    slug: "fim-taxa-das-blusinhas-compras-internacionais-ate-50-dolares",
+    title: "Fim da 'taxa das blusinhas': quanto você paga agora em compras internacionais",
+    seoTitle: "Fim da Taxa das Blusinhas: Quanto Pagar em Compras de Fora",
+    subtitle: "O imposto federal de 20% em compras de até US$ 50 foi zerado, mas o ICMS estadual continua.",
+    excerpt:
+      "Compras de até US$ 50 em plataformas do Remessa Conforme não pagam mais o imposto federal de 20%, mas o ICMS segue. Veja o que muda e como calcular.",
+    category: "shopping",
+    tags: ["Taxa das Blusinhas", "Remessa Conforme", "Compras Internacionais", "ICMS"],
+    publishedAt: "2026-12-02T10:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1578575437130-527eed3abbec?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Navio porta-contêineres atracado sob guindastes",
+    keyTakeaways: [
+      "A Medida Provisória 1.357/2026 zerou o Imposto de Importação para compras de até US$ 50 em plataformas do Remessa Conforme.",
+      "Em setembro de 2026, a lei que encerra a 'taxa das blusinhas' foi sancionada.",
+      "O ICMS estadual continua: 17% no Remessa Conforme na maioria dos estados (pode chegar a 20%).",
+      "Fora do Remessa Conforme, ou acima de US$ 50, o imposto federal continua em 60%.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: em compras de até US$ 50 em lojas do Remessa Conforme, você paga só o ICMS do seu estado. Acima de US$ 50, o Imposto de Importação de 60% continua, com desconto fixo de US$ 30." },
+      { type: "h2", id: "regras", text: "Como ficou" },
+      {
+        type: "table",
+        head: ["Compra", "Imposto federal", "ICMS"],
+        rows: [
+          ["Até US$ 50, no Remessa Conforme", "0%", "Sim (17% na maioria dos estados)"],
+          ["Acima de US$ 50, no Remessa Conforme", "60%, com desconto de US$ 30", "Sim"],
+          ["Fora do Remessa Conforme", "60%", "Sim"],
+        ],
+      },
+      { type: "h2", id: "dicas", text: "Dicas" },
+      {
+        type: "ul",
+        items: [
+          "Confira se a loja participa do Remessa Conforme antes de comprar.",
+          "Veja o preço final com impostos no checkout.",
+          "Desconfie de mensagens cobrando 'taxa de liberação' fora do site dos Correios ou da loja.",
+          "A reforma tributária pode trazer mudanças a partir de 2027 — acompanhe.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "A taxa das blusinhas acabou?", answer: "Sim, o imposto federal de 20% em compras de até US$ 50 no Remessa Conforme foi zerado." },
+      { question: "Ainda pago ICMS?", answer: "Sim. O ICMS estadual continua sendo cobrado." },
+      { question: "E compras acima de US$ 50?", answer: "Continuam com Imposto de Importação de 60%, com desconto de US$ 30." },
+      { question: "Vale para qualquer site?", answer: "Não. A isenção vale só para plataformas do Remessa Conforme." },
+    ],
+    sources: [
+      { name: "InfoMoney — Fim da 'taxa das blusinhas': veja o que muda", url: "https://www.infomoney.com.br/minhas-financas/fim-da-taxa-das-blusinhas-veja-o-que-muda-nas-compras-internacionais/" },
+      { name: "Forbes Brasil — Taxa das blusinhas: veja como ficam as compras internacionais", url: "https://forbes.com.br/geral/2026/09/taxa-das-blusinhas-veja-como-ficam-as-compras-internacionais/" },
+      { name: "Diário de Pernambuco — Taxa das blusinhas chega ao fim, mas ICMS continua", url: "https://www.diariodepernambuco.com.br/economia/2026/05/11714254-taxa-das-blusinhas-chega-ao-fim-mas-icms-nos-estados-continua-entenda.html" },
+    ],
+    methodology: "Reunido a partir de InfoMoney, Forbes Brasil e Diário de Pernambuco, conferido em 2 de dezembro de 2026.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);

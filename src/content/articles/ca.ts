@@ -1740,6 +1740,120 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the CRTC, Telus and the Canadian Telecommunications Association, checked 2 December 2026. Confirm your carrier's date directly.",
   },
+  {
+    id: "ca-personal-exemptions-returning",
+    slug: "duty-free-limits-returning-to-canada-200-800",
+    title: "Shopping in the U.S.? Canada's duty-free limits when you come home",
+    seoTitle: "Duty-Free Limits Returning to Canada: $200 and $800 Rules",
+    subtitle: "Same-day trips get no exemption. After 24 hours it's $200; after 48 hours, $800.",
+    excerpt:
+      "Canada's personal exemptions: nothing for same-day trips, CA$200 after 24 hours, CA$800 after 48 hours. How to declare and what happens if you go over.",
+    category: "shopping",
+    tags: ["Cross-Border Shopping", "CBSA", "Duty-Free", "Travel"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Red and black shopping bags",
+    keyTakeaways: [
+      "Personal exemptions don't apply to same-day cross-border shoppers.",
+      "After 24 hours away you can bring back up to CA$200 — but go over and you pay on the whole amount.",
+      "After 48 hours (or 7 days) the limit is CA$800, and you only pay on the amount above it.",
+      "Alcohol and tobacco aren't included in the 24-hour exemption.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: declare everything you bought. On a day trip, duty and taxes may apply to all of it. Stay at least 48 hours and you can bring back up to CA$800 duty- and tax-free." },
+      { type: "h2", id: "limits", text: "The limits" },
+      {
+        type: "table",
+        head: ["Time away", "Exemption", "If you go over"],
+        rows: [
+          ["Less than 24 hours", "None", "Duty and taxes apply"],
+          ["24 hours or more", "CA$200 (no alcohol or tobacco)", "Pay on the full amount"],
+          ["48 hours or more", "CA$800", "Pay only on the amount above $800"],
+          ["7 days or more", "CA$800", "Some goods can follow by mail or courier"],
+        ],
+      },
+      { type: "h2", id: "rules", text: "Rules to know" },
+      {
+        type: "ul",
+        items: [
+          "Goods must be for personal or household use.",
+          "You can't combine exemptions with another traveller.",
+          "Keep receipts handy and use the CBSA Duty and Taxes Estimator.",
+          "Making a false declaration can lead to seizure of goods.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How much can I bring back from the U.S. duty-free?", answer: "CA$200 after 24 hours away, CA$800 after 48 hours." },
+      { question: "Is there an exemption for same-day trips?", answer: "No. Personal exemptions don't apply to same-day cross-border shoppers." },
+      { question: "What if I go over $200 on a 24-hour trip?", answer: "You can't claim the exemption, and duty and taxes apply to the whole amount." },
+      { question: "Can I include alcohol?", answer: "Only in the 48-hour and 7-day exemptions, within set limits." },
+    ],
+    sources: [
+      { name: "CBSA — I Declare: a guide for residents returning to Canada", url: "https://www.cbsa-asfc.gc.ca/travel-voyage/declare-eng.html" },
+      { name: "Travel.gc.ca — What you can bring home to Canada", url: "https://travel.gc.ca/returning/customs/what-you-can-bring-home-to-canada" },
+      { name: "CBSA — Personal exemptions for residents returning to Canada (D2-3-1)", url: "https://www.cbsa-asfc.gc.ca/publications/dm-md/d2/d2-3-1-eng.html" },
+    ],
+    methodology: "Compiled from the CBSA and travel.gc.ca, checked 2 December 2026.",
+  },
+  {
+    id: "ca-quebec-good-working-order-warranty",
+    slug: "quebec-good-working-order-warranty-appliances",
+    title: "Quebec's new 'good working order' warranty: what it means for appliances and electronics",
+    seoTitle: "Quebec Good Working Order Warranty: What Buyers Get",
+    subtitle: "Since October 5, 2026, new appliances, TVs, computers and phones sold in Quebec come with a legal warranty of good working order.",
+    excerpt:
+      "Since Oct. 5, 2026, Quebec law gives a legal warranty of good working order on new appliances, TVs, computers and phones. What's covered and how to use it.",
+    category: "shopping",
+    tags: ["Quebec", "Warranty", "Consumer Rights", "Appliances"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "An OPEN sign hanging in a shop window",
+    keyTakeaways: [
+      "Quebec's Bill 29, a law against planned obsolescence, created a legal warranty of good working order for certain new goods.",
+      "That warranty came into force on October 5, 2026.",
+      "Covered goods include certain household appliances, televisions, computers, cellphones, game consoles, air conditioners and heat pumps.",
+      "The warranty's length is set by regulation for each category, and it transfers to later owners.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you buy a covered product new in Quebec and it stops working normally within the period set by regulation, the merchant or manufacturer must repair it at no cost to you. You don't need to buy an extended warranty to get this protection." },
+      { type: "h2", id: "covered", text: "What's covered" },
+      {
+        type: "table",
+        head: ["Category", "Examples"],
+        rows: [
+          ["Household appliances", "Certain fridges, washers, dryers, stoves"],
+          ["Electronics", "Televisions, game consoles"],
+          ["Computing", "Computers, tablets, cellphones"],
+          ["Climate", "Air conditioners, heat pumps"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How to use it" },
+      {
+        type: "ol",
+        items: [
+          "Keep your receipt or proof of the purchase date.",
+          "Contact the merchant or manufacturer and describe the problem.",
+          "Ask for repair under the legal warranty of good working order.",
+          "If refused, contact Quebec's Office de la protection du consommateur.",
+        ],
+      },
+      { type: "h2", id: "extended", text: "Do you still need an extended warranty?" },
+      { type: "p", text: "Merchants must explain the legal warranties before selling you a paid extended warranty. Check whether the extended plan actually adds anything beyond the legal cover." },
+    ],
+    faq: [
+      { question: "When did Quebec's good working order warranty start?", answer: "On October 5, 2026." },
+      { question: "Which products are covered?", answer: "Certain new appliances, TVs, computers, cellphones, game consoles, air conditioners and heat pumps." },
+      { question: "How long does the warranty last?", answer: "It depends on the product category, as set by regulation." },
+      { question: "Does it pass to a second owner?", answer: "Yes. Later buyers are covered until the period from the original sale ends." },
+    ],
+    sources: [
+      { name: "Osler — Raising the bar: Bill 29's next phase of warranty standards in Quebec", url: "https://www.osler.com/en/insights/updates/raising-the-bar-bill-29-next-phase-warranty-standards-quebec/" },
+      { name: "McCarthy Tétrault — Draft Bill 29 regulations on warranty durations", url: "https://www.mccarthy.ca/en/insights/publications/publication-of-draft-bill-29-regulations-setting-out-prescribed-durations-of-warranties-for-specific-categories-of-goods" },
+      { name: "BLG — New rules on planned obsolescence and product durability", url: "https://www.blg.com/en/insights/2023/10/what-you-need-to-know-about-the-new-rules-on-planned-obsolescence-and-product-durability" },
+    ],
+    methodology: "Compiled from Osler, McCarthy Tétrault and BLG, checked 2 December 2026. Check the Office de la protection du consommateur for warranty durations.",
+  },
 ];
 
 export const articles = buildArticles("ca", drafts);
