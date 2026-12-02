@@ -14,7 +14,7 @@ import type { Product } from "@/types/content";
  * `assertFullEarnKaroUrl` below rejects them at build time.
  */
 
-const VERIFIED = "2026-11-25T10:00:00+05:30";
+const VERIFIED = "2026-12-02T16:00:00+05:30";
 
 const ek = (store: number, shareId: string, url: string) =>
   `https://trackingv3.linkredirect.in/visitretailer/${store}?id=2680365&shareid=${shareId}&dl=${encodeURIComponent(url)}`;
@@ -52,7 +52,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Wireless Earbuds",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_50445a70-f39a-4c0f-a517-5ed995744445.png?v=1793087077",
-    price: 2199,
+    price: 2099,
     originalPrice: 5990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -70,7 +70,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     brand: "boAt",
     category: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/463.png?v=1792407306",
-    price: 1499,
+    price: 1399,
     originalPrice: 4990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -89,7 +89,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Wireless Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame2147234603.png?v=1793962138",
-    price: 1499,
+    price: 1599,
     originalPrice: 2490,
     merchant: "boat",
     merchantName: "boAt store",
@@ -108,7 +108,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Wireless Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame1597880962.png?v=1783059568",
-    price: 5079,
+    price: 4999,
     originalPrice: 9990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -145,8 +145,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     brand: "Noise",
     category: "Smartwatches",
     image: "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
-    price: 5999,
-    originalPrice: 8999,
+    price: 4999,
+    originalPrice: 7999,
     merchant: "noise",
     merchantName: "Noise store",
     sourceUrl: "https://www.gonoise.com/products/noise-colorfit-ultra-4-smartwatch",
@@ -164,7 +164,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Smartwatches",
     image:
       "https://cdn.shopify.com/s/files/1/0997/6284/files/Artboard1copy_result_6385a067-75b4-4e6f-b193-6867ec8a7423.webp?v=1793962088",
-    price: 1299,
+    price: 4999,
     originalPrice: 5999,
     merchant: "noise",
     merchantName: "Noise store",

@@ -26,31 +26,32 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Earbuds", "ANC", "boAt", "Buying Guide", "Under 2500"],
     publishedAt: "2026-11-25T11:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_50445a70-f39a-4c0f-a517-5ed995744445.png?v=1793087077",
     heroImageAlt: "boAt Airdopes Prime 702 ANC earbuds and charging case",
     featured: true,
     trending: true,
     keyTakeaways: [
-      "Cheapest ANC pick: boAt Airdopes Plus Spark ANC at ₹1,499 (up to 35dB ANC, up to 55 hours).",
-      "Strongest ANC claim: boAt Airdopes Prime 702 ANC at ₹2,199 (up to 48dB hybrid ANC).",
+      "Cheapest ANC pick: boAt Airdopes Plus Spark ANC at ₹1,399 (up to 35dB ANC, up to 55 hours).",
+      "Strongest ANC claim: boAt Airdopes Prime 702 ANC at ₹2,099 (up to 48dB hybrid ANC).",
       "Middle option: boAt Airdopes 423 ANC at ₹1,599 (35dB ANC, Bluetooth 6.0, 4 mics).",
-      "All prices are from boAt's own store on 25 November 2026. They change often — check before you buy.",
+      "All prices are from boAt's own store on 2 December 2026. They change often — check before you buy.",
     ],
     body: [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
       {
         type: "p",
-        text: "If you want noise cancellation for the least money, the Airdopes Plus Spark ANC is the pick at ₹1,499. If the main reason you want ANC is a noisy commute, spend ₹700 more on the Airdopes Prime 702 ANC, which is the only one here that boAt rates up to 48dB with hybrid ANC.",
+        text: "If you want noise cancellation for the least money, the Airdopes Plus Spark ANC is the pick at ₹1,399. If the main reason you want ANC is a noisy commute, spend ₹700 more on the Airdopes Prime 702 ANC, which is the only one here that boAt rates up to 48dB with hybrid ANC.",
       },
       { type: "products", slugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-423-anc", "boat-airdopes-prime-702-anc"] },
       { type: "h2", id: "comparison", text: "Side-by-side comparison" },
       {
         type: "table",
-        caption: "Manufacturer-stated specs and boAt store prices, 25 November 2026",
+        caption: "Manufacturer-stated specs and boAt store prices, 2 December 2026",
         head: ["", "Airdopes Plus Spark ANC", "Airdopes 423 ANC", "Airdopes Prime 702 ANC"],
         rows: [
-          ["Price", "₹1,499", "₹1,599", "₹2,199"],
+          ["Price", "₹1,399", "₹1,599", "₹2,099"],
           ["MRP", "₹4,990", "₹4,599", "₹5,990"],
           ["ANC (claimed)", "Up to 35dB", "35dB", "Up to 48dB hybrid"],
           ["Battery (claimed, with case)", "Up to 55h", "Up to 50h", "Up to 50h"],
@@ -81,10 +82,10 @@ const drafts: Draft[] = [
       {
         type: "ul",
         items: [
-          "Students and first-time ANC buyers: Airdopes Plus Spark ANC (₹1,499).",
+          "Students and first-time ANC buyers: Airdopes Plus Spark ANC (₹1,399).",
           "If you take a lot of calls: Airdopes 423 ANC (₹1,599) or Plus Spark ANC — both list four mics.",
-          "Daily metro, bus or flight commuters: Airdopes Prime 702 ANC (₹2,199) for the highest ANC claim.",
-          "If you want over-ear headphones with long battery instead: boAt Rockerz 430 Gen 2 (₹1,499) — note it has no ANC.",
+          "Daily metro, bus or flight commuters: Airdopes Prime 702 ANC (₹2,099) for the highest ANC claim.",
+          "If you want over-ear headphones with long battery instead: boAt Rockerz 430 Gen 2 (₹1,599) — note it has no ANC.",
         ],
       },
       { type: "products", slugs: ["boat-rockerz-430-gen-2"] },
@@ -92,7 +93,7 @@ const drafts: Draft[] = [
     faq: [
       {
         question: "Which is the cheapest ANC earbud from boAt right now?",
-        answer: "On 25 November 2026, the boAt Airdopes Plus Spark ANC was ₹1,499 on boAt's own store, the lowest price among its ANC earbuds we checked.",
+        answer: "On 2 December 2026, the boAt Airdopes Plus Spark ANC was ₹1,399 on boAt's own store, the lowest price among its ANC earbuds we checked.",
       },
       {
         question: "Is 48dB ANC better than 35dB ANC?",
@@ -100,7 +101,7 @@ const drafts: Draft[] = [
       },
       {
         question: "Do these prices include discounts?",
-        answer: "Yes. The prices shown are the selling prices on boAt's store on 25 November 2026, below the listed MRP. Prices change frequently.",
+        answer: "Yes. The prices shown are the selling prices on boAt's store on 2 December 2026, below the listed MRP. Prices change frequently.",
       },
     ],
     sources: [
@@ -110,7 +111,7 @@ const drafts: Draft[] = [
       { name: "boAt — Rockerz 430 Gen 2 product page", url: "https://www.boat-lifestyle.com/products/boat-rockerz-430-gen-2" },
     ],
     methodology:
-      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store on 25 November 2026. We have not measured ANC or battery life ourselves.",
+      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store on 2 December 2026. We have not measured ANC or battery life ourselves.",
     productSlugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-423-anc", "boat-airdopes-prime-702-anc"],
   },
   {
@@ -118,12 +119,13 @@ const drafts: Draft[] = [
     slug: "amoled-smartwatch-under-6000-boat-vs-noise",
     title: "AMOLED smartwatch on a budget: boAt Ultima Vogue 2 vs Noise ColorFit Ultra 4",
     seoTitle: "boAt Ultima Vogue 2 vs Noise ColorFit Ultra 4",
-    subtitle: "Both have a 1.96-inch AMOLED screen. One costs ₹2,799, the other ₹5,999. Here's what the extra money buys, according to the brands.",
+    subtitle: "Both have a 1.96-inch AMOLED screen. One costs ₹2,799, the other ₹4,999. Here's what the extra money buys, according to the brands.",
     excerpt:
       "The boAt Ultima Vogue 2 and Noise ColorFit Ultra 4 both list a 1.96-inch AMOLED display. We compare what each brand promises — brightness, battery, health tracking and build — against today's prices.",
     category: "technology",
     tags: ["Smartwatch", "AMOLED", "boAt", "Noise", "Comparison"],
     publishedAt: "2026-11-25T10:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage:
       "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
     heroImageAlt: "Noise ColorFit Ultra 4 smartwatch in black",
@@ -131,23 +133,23 @@ const drafts: Draft[] = [
     keyTakeaways: [
       'Both watches list a 1.96" AMOLED display.',
       "boAt Ultima Vogue 2: ₹2,799 — metal build, Bluetooth calling, Type-C charging.",
-      "Noise ColorFit Ultra 4: ₹5,999 — 600-nit AMOLED with always-on display, up to 7 days battery, functional crown and AI features.",
+      "Noise ColorFit Ultra 4: ₹4,999 — 600-nit AMOLED with always-on display, up to 7 days battery, functional crown and AI features.",
       "Pick the boAt for value; pick the Noise if outdoor brightness and the extra software features matter to you.",
     ],
     body: [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
       {
         type: "p",
-        text: "If you mostly want an AMOLED screen, notifications and calling on your wrist, the boAt Ultima Vogue 2 at ₹2,799 covers it for less than half the price of the Noise. The Noise ColorFit Ultra 4 at ₹5,999 is for buyers who want a brighter (600-nit) always-on display, a functional crown and Noise's AI features.",
+        text: "If you mostly want an AMOLED screen, notifications and calling on your wrist, the boAt Ultima Vogue 2 at ₹2,799 covers it for ₹2,200 less than the Noise. The Noise ColorFit Ultra 4 at ₹4,999 is for buyers who want a brighter (600-nit) always-on display, a functional crown and Noise's AI features.",
       },
       { type: "products", slugs: ["boat-ultima-vogue-2", "noise-colorfit-ultra-4"] },
       { type: "h2", id: "comparison", text: "Spec comparison" },
       {
         type: "table",
-        caption: "Manufacturer-stated specs; prices from each brand's own store on 25 November 2026",
+        caption: "Manufacturer-stated specs; prices from each brand's own store on 2 December 2026",
         head: ["", "boAt Ultima Vogue 2", "Noise ColorFit Ultra 4"],
         rows: [
-          ["Price", "₹2,799", "₹5,999"],
+          ["Price", "₹2,799", "₹4,999"],
           ["MRP", "₹7,999", "₹8,999"],
           ["Display", '1.96" AMOLED', '1.96" AMOLED, 600 nits peak'],
           ["Always-on display", "Not stated", "Yes"],
@@ -176,14 +178,14 @@ const drafts: Draft[] = [
           "First smartwatch, tight budget: boAt Ultima Vogue 2.",
           "You want the watch to stay visible without a wrist flick: Noise ColorFit Ultra 4 (always-on display).",
           "Battery life matters and you want a stated figure: Noise ColorFit Ultra 4 (up to 7 days, per Noise).",
-          "Under ₹1,500: Noise sells the ColorFit Kore (₹1,299) and ColorFit Pulse Air (₹1,399), but its product pages did not list full specs when we checked, so we can't compare them fairly yet.",
+          "Under ₹1,500: Noise sells the ColorFit Pulse Air (₹1,399), but its product page did not list full specs when we checked, so we can't compare it fairly yet.",
         ],
       },
     ],
     faq: [
       {
         question: "Which is cheaper, boAt Ultima Vogue 2 or Noise ColorFit Ultra 4?",
-        answer: "On 25 November 2026 the boAt Ultima Vogue 2 was ₹2,799 on boAt's store and the Noise ColorFit Ultra 4 was ₹5,999 on Noise's store.",
+        answer: "On 2 December 2026 the boAt Ultima Vogue 2 was ₹2,799 on boAt's store and the Noise ColorFit Ultra 4 was ₹4,999 on Noise's store.",
       },
       {
         question: "Do both have AMOLED displays?",
@@ -195,7 +197,7 @@ const drafts: Draft[] = [
       { name: "Noise — ColorFit Ultra 4 product page", url: "https://www.gonoise.com/products/noise-colorfit-ultra-4-smartwatch" },
     ],
     methodology:
-      "Specification comparison based on each manufacturer's product page, with prices read from the brands' own online stores on 25 November 2026. We have not tested these watches hands-on.",
+      "Specification comparison based on each manufacturer's product page, with prices read from the brands' own online stores on 2 December 2026. We have not tested these watches hands-on.",
     productSlugs: ["boat-ultima-vogue-2", "noise-colorfit-ultra-4"],
   },
 
@@ -296,14 +298,15 @@ const drafts: Draft[] = [
   {
     id: "a-free-ai-offers-india-status",
     slug: "free-chatgpt-gemini-perplexity-offers-india-status",
-    title: "Free ChatGPT Go, Gemini Pro and Perplexity Pro in India: what's still running (November 2026)",
+    title: "Free ChatGPT Go, Gemini Pro and Perplexity Pro in India: what's still running (December 2026)",
     seoTitle: "Free ChatGPT Go, Gemini & Perplexity Pro Offers in India",
     subtitle: "The free AI years handed out in 2025 are ending. Here's what has closed, what renews at a price, and how to avoid a surprise charge.",
     excerpt:
-      "OpenAI's free ChatGPT Go year and Airtel's Perplexity Pro offer have closed to new sign-ups, and early claimants are reaching renewal. Here's the status, and how to cancel before you're billed.",
+      "ChatGPT Go, Airtel's Perplexity Pro and Jio's Google AI Pro offers are all closed to new sign-ups. Here's the status, and how to cancel before you're billed.",
     category: "ai-tools",
     tags: ["ChatGPT Go", "Gemini", "Perplexity", "Jio", "Airtel"],
     publishedAt: "2026-11-25T08:30:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: unsplash("1677442136019-21780ecad995"),
     heroImageAlt: "Abstract illustration of artificial intelligence",
     featured: true,
@@ -311,7 +314,7 @@ const drafts: Draft[] = [
     keyTakeaways: [
       "ChatGPT Go free year: closed to new users on 21 January 2026, per OpenAI's release notes. It renews at ₹399/month unless you cancel.",
       "Perplexity Pro via Airtel: promotion ended 16 January 2026, per Perplexity's help centre. 12-month claims from mid-2025 are expiring.",
-      "Google AI Pro (Gemini) via Jio: reports disagree on whether new sign-ups are still open — check the MyJio app.",
+      "Google AI Pro (Gemini) via Jio: closed to new claims after the window ended on 29 October 2026. Existing users keep it for up to 18 months with an eligible recharge.",
       "Set a reminder a few days before your free year ends and cancel in the app store or account settings if you don't want to pay.",
     ],
     body: [
@@ -323,12 +326,12 @@ const drafts: Draft[] = [
       { type: "h2", id: "status", text: "Status of each offer" },
       {
         type: "table",
-        caption: "Compiled 25 November 2026 from official help pages and news reports",
+        caption: "Updated 2 December 2026 from official help pages and news reports",
         head: ["Offer", "New sign-ups", "What happens at the end"],
         rows: [
           ["ChatGPT Go (OpenAI)", "Closed 21 Jan 2026", "Renews at ₹399/month unless cancelled"],
           ["Perplexity Pro (via Airtel)", "Closed 16 Jan 2026", "Free year ends; check your Perplexity billing settings"],
-          ["Google AI Pro / Gemini (via Jio)", "Reports conflict", "Check the MyJio app for your plan's end date"],
+          ["Google AI Pro / Gemini (via Jio)", "Closed after 29 Oct 2026", "Up to 18 months for existing users on an eligible recharge"],
         ],
       },
       { type: "h2", id: "avoid-charges", text: "How to avoid an unexpected charge" },
@@ -358,7 +361,7 @@ const drafts: Draft[] = [
       },
       {
         question: "Is Gemini Pro still free with Jio?",
-        answer: "Published reports conflict on whether new Jio sign-ups are still accepted. Check the MyJio app, which shows the current offer and your plan's end date.",
+        answer: "No new claims. Jio closed the offer after the redemption window ended on 29 October 2026 and says it is no longer available on new recharges or plan upgrades. People who already claimed it keep access for up to 18 months with an eligible recharge.",
       },
     ],
     sources: [
@@ -366,9 +369,11 @@ const drafts: Draft[] = [
       { name: "Perplexity Help Center", url: "https://www.perplexity.ai/help-center" },
       { name: "Dataquest India — Free AI tools in India 2026", url: "https://www.dqindia.com/data-and-ai/free-ai-tools-in-india-are-gemini-chatgpt-perplexity-really-free-in-2026-10965188" },
       { name: "Croma Unboxed — Jio's Gemini vs Airtel's Perplexity vs ChatGPT Go", url: "https://www.croma.com/unboxed/jio-vs-airtel-vs-chatgpt-go" },
+      { name: "Beebom — Jio discontinues free Google AI Pro for new users", url: "https://gadgets.beebom.com/news/jio-discontinues-free-google-ai-pro-subscription-for-new-users" },
+      { name: "Analytics Insight — Jio ends free Google AI Pro claims", url: "https://www.analyticsinsight.net/news/jio-ends-free-google-ai-pro-claims-what-current-users-should-know" },
     ],
     methodology:
-      "Compiled from the providers' official help pages and news coverage on 25 November 2026. Offer terms change; confirm in your own account.",
+      "Compiled from the providers' official help pages and news coverage, updated 2 December 2026. Offer terms change; confirm in your own account.",
   },
 
   // ─────────────────────────────────────────────────────────── MONEY
@@ -622,24 +627,24 @@ const drafts: Draft[] = [
 
   // ─────────────────────────────────────────────────────────── ENTERTAINMENT
   {
-    id: "a-ott-releases-nov-25-2026",
-    slug: "ott-releases-this-week-november-25-2026",
-    title: "New on OTT this week (25–27 November 2026): Drishyam, Blade Runner 2099 and more",
-    seoTitle: "OTT Releases This Week in India (25–27 Nov 2026)",
-    subtitle: "What's arriving on Netflix, Prime Video, JioHotstar, SonyLIV and Sun NXT this week.",
+    id: "a-ott-releases-dec-4-2026",
+    slug: "ott-releases-this-week-december-4-2026",
+    title: "New on OTT this week (30 November–4 December 2026): Panchayat 5, Suriya's Scene and more",
+    seoTitle: "OTT Releases This Week in India (30 Nov–4 Dec 2026)",
+    subtitle: "What's arriving on Prime Video, Netflix, JioHotstar, SonyLIV and ZEE5 this week.",
     excerpt:
-      "Ajay Devgn's Drishyam film lands on Netflix, Prime Video drops Blade Runner 2099, JioHotstar has Dhai Chaal, and SonyLIV brings Hanuman Ansh. Here's the week at a glance.",
+      "Panchayat Season 5 lands on Prime Video, Suriya's Tamil thriller Scene arrives on Netflix, and Kannada film Cult is on JioHotstar. Here's the week at a glance.",
     category: "entertainment",
     tags: ["OTT", "Netflix", "Prime Video", "JioHotstar", "SonyLIV"],
-    publishedAt: "2026-11-25T13:00:00+05:30",
+    publishedAt: "2026-12-02T13:00:00+05:30",
     heroImage: unsplash("1522869635100-9f4c5e86aa37"),
     heroImageAlt: "Hand holding a TV remote in front of a streaming app",
     trending: true,
     keyTakeaways: [
-      "Netflix: Drishyam: The Conclusion (Hindi film, Ajay Devgn) from 27 November, after its 2 October theatrical release.",
-      "Prime Video: Blade Runner 2099 (limited series) from 25 November.",
-      "JioHotstar: Dhai Chaal (Hindi drama) from 27 November.",
-      "SonyLIV: Hanuman Ansh from 27 November.",
+      "Prime Video: Panchayat Season 5 (Hindi) from 3 December — the biggest Hindi release of the week.",
+      "Netflix: Scene, the Tamil crime-comedy thriller with Suriya and Nazriya Nazim, from 4 December, also in Hindi.",
+      "JioHotstar: Kannada film Cult, now streaming in Kannada and Hindi.",
+      "SonyLIV: Telugu film Summer Holidays from 4 December, with a Hindi dub.",
     ],
     body: [
       { type: "h2", id: "this-week", text: "This week's releases" },
@@ -648,17 +653,21 @@ const drafts: Draft[] = [
         caption: "Dates as announced; platforms sometimes shift release times",
         head: ["Title", "Platform", "Date", "Type"],
         rows: [
-          ["Blade Runner 2099", "Prime Video", "25 Nov", "Series (English)"],
-          ["Drishyam: The Conclusion", "Netflix", "27 Nov", "Film (Hindi)"],
-          ["Dhai Chaal", "JioHotstar", "27 Nov", "Drama (Hindi)"],
-          ["Hanuman Ansh", "SonyLIV", "27 Nov", "Film"],
-          ["Enemy of the Smuggler", "Sun NXT", "27 Nov", "Film (Tamil, Telugu)"],
+          ["Cult", "JioHotstar", "30 Nov", "Film (Kannada, Hindi)"],
+          ["Melbourne Mates", "Netflix, ETV Win", "30 Nov", "Series (Telugu, dubbed)"],
+          ["World War II: Behind Enemy Lines", "Netflix", "2 Dec", "Documentary (English, Hindi)"],
+          ["Panchayat Season 5", "Prime Video", "3 Dec", "Series (Hindi)"],
+          ["Scene", "Netflix", "4 Dec", "Film (Tamil, dubbed in Hindi)"],
+          ["Itllu Arjuna", "Prime Video", "4 Dec", "Film (Telugu)"],
+          ["Summer Holidays", "SonyLIV", "4 Dec", "Film (Telugu, dubbed)"],
+          ["O Saathi Re", "Netflix", "4 Dec", "Series (Hindi)"],
+          ["Mission: Impossible – The Final Reckoning", "Netflix", "4 Dec", "Film (English)"],
         ],
       },
       { type: "h2", id: "pick-of-the-week", text: "If you watch one thing" },
       {
         type: "p",
-        text: "Drishyam: The Conclusion is the obvious pick for Hindi viewers who followed the earlier films and missed it in theatres. For English drama, Blade Runner 2099 is a limited series set decades after the films, starring Michelle Yeoh and Hunter Schafer.",
+        text: "Panchayat Season 5 is the pick for Hindi viewers — the show returns to Phulera with Abhishek, Pradhan Ji and the gang. For a thriller, Suriya's Scene on Netflix is the week's big South Indian release, directed by Jithu Madhavan.",
       },
       {
         type: "callout",
@@ -668,20 +677,24 @@ const drafts: Draft[] = [
     ],
     faq: [
       {
-        question: "When is Drishyam: The Conclusion on Netflix?",
-        answer: "Reports list 27 November 2026 for its Netflix release, after the film's theatrical release on 2 October 2026.",
+        question: "When is Panchayat Season 5 releasing?",
+        answer: "Panchayat Season 5 is listed to stream on Prime Video from 3 December 2026, in Hindi.",
       },
       {
-        question: "Where can I watch Blade Runner 2099?",
-        answer: "Blade Runner 2099 streams on Prime Video, with a release listed for 25 November 2026.",
+        question: "Where can I watch Suriya's Scene?",
+        answer: "Scene streams on Netflix from 4 December 2026 in Tamil, Telugu, Kannada, Malayalam and Hindi.",
+      },
+      {
+        question: "What's new on JioHotstar this week?",
+        answer: "The Kannada film Cult is streaming in Kannada and Hindi from 30 November 2026.",
       },
     ],
     sources: [
-      { name: "IWMBuzz — OTT releases this week, 25–28 November 2026", url: "https://www.iwmbuzz.com/digital/editorial-digital/ott-releases-this-week-november-25-28-2026-hindi-south-english-titles-to-watch-across-netflix-jiohotstar-more/2026/11/25" },
-      { name: "Pune Pulse — 12 new OTT releases, 25–27 November", url: "https://mypunepulse.com/ott-releases-this-week-from-ajay-devgns-drishyam-3-to-hanuman-ansh-and-spider-man-check-12-new-releases-from-november-25-to-27/" },
-      { name: "Vi — OTT releases this week", url: "https://www.myvi.in/blog/ott-releases-this-week" },
+      { name: "OTT Release — OTT releases this week: from Scene to Panchayat 5", url: "https://www.ottrelease.com/news/ott-releases-this-week-from-scene-to-panchayat-5-heres-whats-landing-on-streaming.html" },
+      { name: "IIFA — 10 South Indian OTT releases this week", url: "https://www.iifa.com/news/south-cinema/10-south-indian-ott-releases-this-week-suriya-and-nazriya-nazim-s-scene-to-aniesh-and-anaswara-rajan-s-itllu-arjuna/" },
+      { name: "Telangana Today — New OTT releases this week", url: "https://telanganatoday.com/new-releases-on-ott-platforms-in-december" },
     ],
-    methodology: "Compiled from platform announcements as reported by entertainment outlets on 25 November 2026.",
+    methodology: "Compiled from platform announcements as reported by entertainment outlets on 2 December 2026.",
   },
 
   // ─────────────────────────────────────────────────────────── TRAVEL
@@ -696,13 +709,14 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["DigiYatra", "Airports", "Flying", "Aadhaar"],
     publishedAt: "2026-11-24T09:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: unsplash("1436491865332-7a61a109cc05"),
     heroImageAlt: "Aircraft wing above the clouds",
     keyTakeaways: [
       "DigiYatra is a facial-recognition boarding system run by the DigiYatra Foundation under the Ministry of Civil Aviation.",
       "It's voluntary: you can always use your ID and boarding pass at the regular counters.",
       "You register once in the DigiYatra app using Aadhaar, then add each boarding pass.",
-      "Airport coverage keeps expanding — check the app for the current list before relying on it.",
+      "It works at about 38 airports (as of mid-2026), and the government plans to add 27 more by 2027 — check the app for the current list.",
     ],
     body: [
       { type: "h2", id: "what-it-is", text: "What DigiYatra is" },
@@ -743,10 +757,11 @@ const drafts: Draft[] = [
       },
       {
         question: "Which airports have DigiYatra?",
-        answer: "The list keeps growing. Check the DigiYatra app for the current airports before relying on it.",
+        answer: "About 38 as of mid-2026, with 27 more planned by 2027. Check the DigiYatra app for the current list before relying on it.",
       },
     ],
     sources: [
+      { name: "Business Today — DigiYatra to be extended to 27 more airports by 2027", url: "https://www.businesstoday.in/india/story/seamless-journeys-digi-yatra-to-be-extended-to-27-more-airports-by-2027-534106-2026-05-30" },
       { name: "Ministry of Civil Aviation — DigiYatra policy (PDF)", url: "https://civilaviation.gov.in/sites/default/files/2023-07/Digi Yatra Policy (DIGI YATRA).pdf" },
       { name: "Ministry of Civil Aviation", url: "https://www.civilaviation.gov.in/node/6041" },
       { name: "Business Standard — DigiYatra to expand to more airports", url: "https://www.business-standard.com/industry/aviation/digi-yatra-to-expand-to-15-more-airports-this-fiscal-125060901173_1.html" },
@@ -756,18 +771,19 @@ const drafts: Draft[] = [
   {
     id: "in-fastag-annual-pass",
     slug: "fastag-annual-pass-how-it-works",
-    title: "FASTag Annual Pass: ₹3,000 for 200 toll trips — who it suits and how to activate it",
-    seoTitle: "FASTag Annual Pass: ₹3,000 for 200 Trips, How to Activate",
+    title: "FASTag Annual Pass: ₹3,075 for 200 toll trips — who it suits and how to activate it",
+    seoTitle: "FASTag Annual Pass: ₹3,075 for 200 Trips, How to Activate",
     subtitle: "A prepaid pass for private cars on national highways. It's great value for frequent highway drivers — and pointless for some others.",
     excerpt:
-      "The FASTag Annual Pass costs ₹3,000 and covers 200 toll crossings or one year on NHAI national highways and expressways. How it works, where it doesn't apply, and how to activate it on Rajmargyatra.",
+      "The FASTag Annual Pass costs ₹3,075 and covers 200 toll crossings or one year on NHAI national highways and expressways. How it works, where it doesn't apply, and how to activate it on Rajmargyatra.",
     category: "travel",
     tags: ["FASTag", "NHAI", "Highways", "Toll"],
     publishedAt: "2026-11-27T14:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A driver's hands on the steering wheel at dusk",
     keyTakeaways: [
-      "Price at launch (15 August 2025): ₹3,000, for private cars, jeeps and vans.",
+      "Price: ₹3,075 since 1 April 2026 (it launched at ₹3,000 on 15 August 2025), for private cars, jeeps and vans.",
       "Valid for 200 toll crossings or one year from activation, whichever comes first.",
       "Works only at NHAI-run national highway and national expressway plazas — not on state-run roads such as Mumbai–Pune or Samruddhi.",
       "Activate only via the Rajmargyatra app or the NHAI website; it usually reflects within 2 hours.",
@@ -782,7 +798,7 @@ const drafts: Draft[] = [
       {
         type: "ul",
         items: [
-          "At ₹3,000 for 200 crossings, each trip costs ₹15 — far less than most car toll rates on national highways.",
+          "At ₹3,075 for 200 crossings, each trip costs about ₹15 — far less than most car toll rates on national highways.",
           "It suits people who regularly drive on NHAI highways, for commuting or frequent intercity trips.",
           "It doesn't help if most of your tolls are on state highways or state-run expressways, where the pass isn't valid.",
           "Commercial vehicles are not eligible.",
@@ -801,15 +817,16 @@ const drafts: Draft[] = [
       { type: "callout", title: "Beware of fake pass sellers", text: "Buy only through Rajmargyatra or NHAI. Websites and social media ads offering the pass are a common scam route." },
     ],
     faq: [
-      { question: "How much is the FASTag Annual Pass?", answer: "₹3,000 at launch, for 200 toll crossings or one year, whichever comes first." },
+      { question: "How much is the FASTag Annual Pass?", answer: "₹3,075 for FY 2026-27 (since 1 April 2026), for 200 toll crossings or one year, whichever comes first. It launched at ₹3,000." },
       { question: "Is the FASTag Annual Pass valid on all expressways?", answer: "No. It works only at NHAI national highway and expressway plazas, not on state-run expressways." },
     ],
     sources: [
+      { name: "NHAI — Press release on revised Annual Pass fee (15 March 2026)", url: "https://nhai.gov.in/nhai/sites/default/files/2026-03/NHAI_Press_Release-EN_15-03-2026.pdf" },
       { name: "NHAI — FASTag Annual Pass FAQs", url: "https://nhai.gov.in/nhai/sites/default/files/mix_file/FAQ_20_jun_25_Hindi.pdf" },
       { name: "Vikaspedia — FASTag Annual Pass user guide and FAQs", url: "https://en.vikaspedia.in/viewcontent/e-governance/digital-payment/fastag-annual-pass-user-guide-and-faqs?lgn=en" },
       { name: "Business Today — FASTag annual pass goes live", url: "https://www.businesstoday.in/personal-finance/news/story/fastag-annual-pass-goes-live-rs3000-gets-you-200-toll-free-nh-trips-heres-how-it-works-489618-2025-08-15" },
     ],
-    methodology: "Compiled from NHAI's FAQ, Vikaspedia and Business Today, checked 27 November 2026. Check the Rajmargyatra app for the current price before buying.",
+    methodology: "Compiled from NHAI's FAQ, Vikaspedia and Business Today, checked 2 December 2026. Check the Rajmargyatra app for the current price before buying.",
   },
   {
     id: "in-income-tax-act-2025",
@@ -1033,12 +1050,14 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["Tatkal", "IRCTC", "Indian Railways", "Aadhaar"],
     publishedAt: "2026-11-27T18:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1566552881560-0be862a7c445?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Historic Victorian Gothic building on a rain-washed Mumbai street",
     keyTakeaways: [
       "Online Tatkal booking on the IRCTC website and app is limited to Aadhaar-authenticated users (from 1 July 2025).",
       "An Aadhaar-based OTP is needed to complete Tatkal bookings, including at PRS counters and through agents (from 15 July 2025).",
       "Authorised agents can't book Tatkal in the first 30 minutes of the window (10:00–10:30 for AC, 11:00–11:30 for non-AC).",
+      "Since 1 December 2025, Tatkal tickets booked at reservation counters also need an OTP sent to the passenger's mobile number.",
       "Link and verify Aadhaar on your IRCTC profile well before you need a ticket.",
     ],
     body: [
@@ -1068,11 +1087,12 @@ const drafts: Draft[] = [
       { question: "Can agents book Tatkal tickets in the first 30 minutes?", answer: "No. Authorised agents are blocked for the first 30 minutes of each Tatkal window." },
     ],
     sources: [
+      { name: "Deccan Herald — OTP verification mandatory for Tatkal booking from 1 December", url: "https://www.deccanherald.com/india/indian-railways-makes-otp-verification-mandatory-for-tatkal-ticket-booking-from-december-1-3815797" },
       { name: "News on AIR — Aadhaar authentication mandatory for online Tatkal booking", url: "https://www.newsonair.gov.in/aadhaar-authentication-made-mandatory-for-online-tatkal-ticket-booking-from-july-15" },
       { name: "Business Standard — Aadhaar verification mandatory for IRCTC Tatkal bookings", url: "https://www.business-standard.com/india-news/aadhaar-verification-mandatory-irctc-tatkal-bookings-july-2025-125061101001_1.html" },
       { name: "Deccan Herald — All you need to know about the new Tatkal rules", url: "https://www.deccanherald.com/india/explained-all-you-need-to-know-about-the-new-rules-for-tatkal-ticket-booking-3582881" },
     ],
-    methodology: "Compiled from All India Radio and news reports on the Railway Board circular, checked 27 November 2026.",
+    methodology: "Compiled from All India Radio and news reports on the Railway Board circular, checked 2 December 2026.",
   },
   {
     id: "in-ai-content-labelling-rules",
@@ -1195,12 +1215,13 @@ const drafts: Draft[] = [
     category: "ai-tools",
     tags: ["Google", "AI Search", "Indian Languages", "Gemini"],
     publishedAt: "2026-11-27T18:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "The letters AI in a digital illustration",
     keyTakeaways: [
       "AI Mode is a separate tab in Google Search that answers long, complex questions with an AI-written reply and links to sources.",
       "Hindi arrived on 8 September 2025; Google later added Bengali, Kannada, Malayalam, Marathi, Tamil, Telugu and Urdu.",
-      "Search Live, launched in India in October 2025, lets you talk to Search and point your phone camera at something.",
+      "Search Live, launched in India in October 2025, lets you talk to Search and point your camera at something; in March 2026 it expanded to more languages, including Gujarati and Odia.",
       "It's optional: normal Google results still sit in the 'All' tab, and AI answers can be wrong — check the linked sources.",
     ],
     body: [
@@ -1246,11 +1267,12 @@ const drafts: Draft[] = [
       { question: "Are AI Mode answers always correct?", answer: "No. Google says AI responses can contain mistakes, so check the linked sources before relying on them." },
     ],
     sources: [
+      { name: "Google India blog — Search Live comes to more Indian languages", url: "https://blog.google/intl/en-in/products/explore-communicate/search-live-comes-to-more-indian-languages/" },
       { name: "Google India Blog — AI Mode now available in Hindi", url: "https://blog.google/intl/en-in/products/google-search-ai-mode-now-available-in-hindi/" },
       { name: "Google India Blog — New languages in AI Mode & Search Live debuts", url: "https://blog.google/intl/en-in/products/supercharging-search-for-india-new-languages-in-ai-mode-search-live-debuts/" },
       { name: "TechCrunch — Google's Search Live comes to India, AI Mode gets more languages", url: "https://techcrunch.com/2025/10/08/googles-search-live-comes-to-india-ai-mode-gets-more-languages" },
     ],
-    methodology: "Compiled from Google's India blog posts and TechCrunch, checked 27 November 2026. Menu labels may vary by app version.",
+    methodology: "Compiled from Google's India blog posts and TechCrunch, checked 2 December 2026. Menu labels may vary by app version.",
   },
   {
     id: "in-soar-free-ai-courses",
@@ -1324,6 +1346,7 @@ const drafts: Draft[] = [
     category: "lifestyle",
     tags: ["Air Pollution", "Health", "Delhi", "Winter"],
     publishedAt: "2026-11-27T19:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Smoke from industrial chimneys darkening the sky",
     keyTakeaways: [
@@ -1331,6 +1354,7 @@ const drafts: Draft[] = [
       "Only a well-fitted N95 or N99 mask filters fine particles; cloth, paper masks and handkerchiefs don't.",
       "Doctors advise moving exercise indoors and skipping early-morning and late-evening walks on bad days.",
       "A HEPA purifier sized for the room helps indoors; avoid ozone-generating purifiers.",
+      "In Delhi-NCR, GRAP curbs follow the AQI: Stage 1 at 201–300, Stage 2 at 301–400, Stage 3 at 401–450 and Stage 4 above 450.",
     ],
     body: [
       { type: "p", text: "Short answer: check the AQI before you step out. Above 200, limit time outdoors and wear a snug N95 if you must go out; above 300, move exercise indoors and keep windows shut during peak hours. Children, older people, pregnant women and anyone with asthma or heart disease should be most careful." },
@@ -1377,11 +1401,12 @@ const drafts: Draft[] = [
       { question: "Where can I check the AQI?", answer: "On CPCB's national AQI dashboard or the SAMEER app." },
     ],
     sources: [
+      { name: "Business Today — GRAP Stage I imposed across Delhi-NCR (October 2026)", url: "https://www.businesstoday.in/india/story/grap-stage-i-imposed-across-delhi-ncr-as-delhi-aqi-rises-to-244-and-air-quality-slips-into-poor-category-562838-2026-10-21" },
       { name: "NCDC, Ministry of Health — Air pollution and health advisory", url: "https://ncdc.mohfw.gov.in/uploads/pdf/air2.pdf" },
       { name: "Business Standard — AIIMS issues health advisory on Delhi air pollution", url: "https://www.business-standard.com/health/delhi-s-annual-battle-with-air-pollution-aiims-issues-health-advisory-125110600823_1.html" },
       { name: "National Herald — Doctors advise N95 masks, indoor exercise", url: "https://www.nationalheraldindia.com/environment/doctors-advise-n95-masks-indoor-exercise-as-delhi-battles-high-pollution" },
     ],
-    methodology: "Compiled from Health Ministry (NCDC) advisories and medical advice reported in national media, checked 27 November 2026. Not a substitute for medical advice.",
+    methodology: "Compiled from Health Ministry (NCDC) advisories and medical advice reported in national media, checked 2 December 2026. Not a substitute for medical advice.",
   },
   {
     id: "in-pm-surya-ghar-rooftop-solar",
@@ -1394,6 +1419,7 @@ const drafts: Draft[] = [
     category: "lifestyle",
     tags: ["Solar", "Electricity", "Home", "Government Schemes"],
     publishedAt: "2026-11-28T10:00:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Rows of solar panels under a cloudy sky",
     keyTakeaways: [
@@ -1401,6 +1427,7 @@ const drafts: Draft[] = [
       "That's about ₹30,000 for 1 kW, ₹60,000 for 2 kW and ₹78,000 for 3 kW or more (the cap).",
       "Apply on pmsuryaghar.gov.in through your electricity distribution company (DISCOM).",
       "The subsidy is paid after installation, net metering and inspection; some states add their own subsidy.",
+      "The scheme crossed 50 lakh homes in August 2026, and concessional loans are available through banks.",
     ],
     body: [
       { type: "p", text: "Short answer: register on pmsuryaghar.gov.in with your electricity consumer number, get DISCOM approval, have a registered vendor install the panels, complete net metering and inspection, then submit your bank details. The central subsidy lands in your account after commissioning." },
@@ -1445,11 +1472,12 @@ const drafts: Draft[] = [
       { question: "Can I get a state subsidy too?", answer: "Some states add their own subsidy on top of the central amount. Check with your DISCOM." },
     ],
     sources: [
+      { name: "Deccan Herald — PM Surya Ghar crosses 50 lakh households", url: "https://www.deccanherald.com/india/pm-surya-ghar-scheme-crosses-50-lakh-household-milestone-in-rooftop-solar-drive-4098827" },
       { name: "india.gov.in — PM Surya Ghar Muft Bijli Yojana", url: "https://www.india.gov.in/spotlight/pm-surya-ghar-muft-bijli-yojana" },
       { name: "myScheme — PM Surya Ghar eligibility", url: "https://myscheme.gov.in/schemes/pmsgmb" },
       { name: "Delhi Solar Portal — Central subsidy", url: "https://solar.delhi.gov.in/page/central-subsidy" },
     ],
-    methodology: "Compiled from government scheme pages, checked 28 November 2026. Check pmsuryaghar.gov.in for current amounts.",
+    methodology: "Compiled from government scheme pages, checked 2 December 2026. Check pmsuryaghar.gov.in for current amounts.",
   },
   {
     id: "in-abha-health-account",
@@ -1592,10 +1620,11 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["IPL", "Cricket", "IPL Auction", "Sports"],
     publishedAt: "2026-11-28T10:30:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A red cricket ball resting on grass",
     keyTakeaways: [
-      "The IPL 2027 mini-auction is reported for 16 December 2026 at ITC Grand Goa.",
+      "The IPL 2027 mini-auction is confirmed for 16 December 2026 at ITC Grand Goa; the final player list is due about a week before.",
       "Together the 10 teams have ₹297.95 crore and 66 slots, including 25 for overseas players.",
       "Lucknow Super Giants have the largest remaining purse (₹47.45 crore); Gujarat Titans the smallest (₹8.75 crore).",
       "Retentions closed in mid-November; Gujarat kept the biggest squad, with 22 players.",
@@ -1626,17 +1655,18 @@ const drafts: Draft[] = [
       { type: "callout", title: "Date clash", text: "The auction date overlaps with an India ODI against Sri Lanka in Bengaluru, so expect split coverage." },
     ],
     faq: [
-      { question: "When is the IPL 2027 auction?", answer: "It's reported for 16 December 2026 in Goa." },
+      { question: "When is the IPL 2027 auction?", answer: "It's on 16 December 2026 at ITC Grand Goa, with a team briefing on 15 December." },
       { question: "Which team has the biggest purse?", answer: "Lucknow Super Giants, with ₹47.45 crore." },
       { question: "How many players can be bought?", answer: "66 slots in total, including 25 for overseas players." },
       { question: "Is it a mega or mini auction?", answer: "A mini-auction." },
     ],
     sources: [
+      { name: "OneIndia — IPL 2027 auction date, time and venue confirmed", url: "https://www.oneindia.com/sports/cricket/ipl-2027-auction-date-time-and-venue-confirmed-goa-to-host-bidding-event-on-16-december-8262989.html" },
       { name: "Business Today — IPL 2027 mini-auction set for December 16 in Goa", url: "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-mini-auction-set-for-december-16-in-goa-all-you-need-to-know-563837-2026-10-27" },
       { name: "Outlook — IPL 2027 mini-auction, retention deadline", url: "https://www.outlookindia.com/sports/cricket/ipl-2027-mini-auction-date-venue-announced-goa-retention-deadline-report" },
       { name: "CricTracker — IPL 2027 auction to be held on December 16 in Goa", url: "https://www.crictracker.com/cricket-news/ipl-2027-auction-to-be-held-on-december-16-in-goa-7060/" },
     ],
-    methodology: "Compiled from sports media reports, checked 28 November 2026. Confirm timings with the BCCI/IPL.",
+    methodology: "Compiled from sports media reports, checked 2 December 2026. Confirm timings with the BCCI/IPL.",
   },
   {
     id: "in-border-gavaskar-trophy-2027",
@@ -1702,10 +1732,11 @@ const drafts: Draft[] = [
     seoTitle: "WPL 2027: Dates, Auction Results and Venues",
     subtitle: "The fifth season runs 14 January to 7 February 2027. RCB are defending champions.",
     excerpt:
-      "WPL 2027 runs 14 January–7 February. The auction was held in Kochi on 28 October; Mumbai and Vadodara are the likely venues. Squad rules and how to watch.",
+      "WPL 2027 runs 14 January–7 February. The auction was held in Kochi on 28 October; Vadodara and Mumbai host the matches. Squad rules and how to watch.",
     category: "entertainment",
     tags: ["WPL", "Women's Cricket", "Cricket", "Sports"],
     publishedAt: "2026-11-29T10:30:00+05:30",
+    updatedAt: "2026-12-02T16:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A packed stadium under floodlights",
     keyTakeaways: [
@@ -1726,7 +1757,8 @@ const drafts: Draft[] = [
           ["Squad size", "Up to 18, max 6 overseas"],
           ["Salary cap", "₹15 crore"],
           ["Defending champions", "Royal Challengers Bengaluru"],
-          ["Likely venues", "Brabourne Stadium (Mumbai), Kotambi Stadium (Vadodara)"],
+          ["Venues", "Vadodara and Mumbai (Brabourne Stadium), 11 matches each"],
+          ["Opening match", "Royal Challengers Bengaluru vs Mumbai Indians"],
         ],
       },
       { type: "h2", id: "watch", text: "How to follow" },
@@ -1746,11 +1778,12 @@ const drafts: Draft[] = [
       { question: "How many overseas players can a WPL team have?", answer: "Up to six in a squad of 18." },
     ],
     sources: [
+      { name: "Deccan Chronicle — Vadodara, Mumbai to host WPL 2027", url: "https://www.deccanchronicle.com/sports/vadodara-mumbai-to-host-wpl-2027-from-january-14-to-february-7-2001711" },
       { name: "Gulf News — Women's Premier League to be held from January 14 to February 7", url: "https://gulfnews.com/sport/cricket/ipl/womens-premier-league-to-be-held-from-january-14-to-february-7-1.500676848" },
       { name: "Khel Now — WPL 2027 schedule, dates, venues", url: "https://khelnow.com/cricket/wpl-2027-schedule-dates-venues-more-202609" },
       { name: "The Print — WPL 2027 to be staged from January 14 to February 7", url: "https://theprint.in/sport/wpl-2027-to-be-staged-from-january-14-to-february-7/3044557/" },
     ],
-    methodology: "Compiled from BCCI announcements reported by PTI and sports media, checked 29 November 2026.",
+    methodology: "Compiled from BCCI announcements reported by PTI and sports media, checked 2 December 2026.",
   },
   {
     id: "in-gold-huid-bis-care",

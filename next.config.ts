@@ -28,6 +28,7 @@ const nextConfig: NextConfig = {
       { source: "/tag/:tag", destination: "/in/tag/:tag", permanent: true },
       { source: "/feed.xml", destination: "/in/feed.xml", permanent: true },
       // Duplicate Lifestyle articles merged into the existing article on the same topic (Nov 2026).
+      { source: "/in/entertainment/ott-releases-this-week-november-25-2026", destination: "/in/entertainment/ott-releases-this-week-december-4-2026", permanent: true },
       { source: "/in/lifestyle/ayushman-vay-vandana-card-70-plus-how-to-apply", destination: "/in/money/ayushman-vay-vandana-card-70-plus", permanent: true },
       { source: "/us/lifestyle/medicare-open-enrollment-ends-december-7-what-to-check", destination: "/us/money/medicare-open-enrollment-2027-part-d-premiums", permanent: true },
       { source: "/ca/lifestyle/canadian-dental-care-plan-eligibility-co-payment", destination: "/ca/money/canadian-dental-care-plan-eligibility", permanent: true },
