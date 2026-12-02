@@ -1899,6 +1899,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Which?, Saga and Bromley Council Trading Standards, checked 2 December 2026.",
   },
+  {
+    id: "gb-ofcom-price-rises-pounds-pence",
+    slug: "mid-contract-price-rises-pounds-and-pence-ofcom-rules",
+    title: "Mobile and broadband price rises: why your contract must now show them in pounds and pence",
+    seoTitle: "Mid-Contract Price Rises: Ofcom's Pounds-and-Pence Rule",
+    subtitle: "Since 17 January 2025, new phone, broadband and pay-TV contracts can't use inflation-linked or percentage price rises.",
+    excerpt:
+      "Ofcom banned inflation-linked and percentage mid-contract price rises for new contracts from 17 January 2025. Rises must be shown in pounds and pence upfront.",
+    category: "technology",
+    tags: ["Ofcom", "Broadband", "Mobile", "Price Rises"],
+    publishedAt: "2026-12-02T10:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person using a smartphone in front of a laptop",
+    keyTakeaways: [
+      "Since 17 January 2025, new mobile, broadband and pay-TV contracts can't include price rises linked to inflation or set as a percentage.",
+      "Any planned rise must be set out upfront in pounds and pence.",
+      "Providers must show it clearly at the point of sale.",
+      "Contracts signed before the rule may still have older-style terms — check yours.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: before you sign or re-contract, look for the price-rise line in the summary — it must say exactly how many pounds and pence your bill will go up and when. Use that figure to compare deals on the total cost." },
+      { type: "h2", id: "rules", text: "What the rule means" },
+      {
+        type: "table",
+        head: ["", "Before 17 Jan 2025", "New contracts since"],
+        rows: [
+          ["CPI + 3.9% style rises", "Common", "Banned"],
+          ["Percentage rises", "Allowed", "Banned"],
+          ["Fixed £ rise set out upfront", "Rare", "Required if any rise"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Work out the full-contract cost including the planned rise.",
+          "Out of contract? Ask your provider for a better deal or switch.",
+          "Check Ofcom's guidance if you're unsure whether your contract is covered.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can my mobile provider raise prices by inflation?", answer: "Not in new contracts since 17 January 2025; rises must be set out in pounds and pence." },
+      { question: "Does it apply to broadband and TV?", answer: "Yes, it covers mobile, broadband and pay-TV contracts." },
+      { question: "What about my older contract?", answer: "Contracts signed before the rule may still have earlier terms; check your contract and Ofcom's guidance." },
+      { question: "Where will I see the price rise?", answer: "In the contract information given at the point of sale." },
+    ],
+    sources: [
+      { name: "Ofcom — Ofcom bans mid-contract price rises linked to inflation", url: "https://www.ofcom.org.uk/phones-and-broadband/bills-and-charges/ofcom-bans-mid-contract-price-rises-linked-to-inflation" },
+      { name: "Ofcom — Telecoms price rises: what are your rights?", url: "https://www.ofcom.org.uk/phones-and-broadband/saving-money/telecoms-price-rises-what-are-your-rights" },
+      { name: "Which? — Ofcom confirms ban on unpredictable mid-contract price rises", url: "https://www.which.co.uk/news/article/regulator-proposes-ban-on-unpredictable-broadband-and-mobile-mid-contract-price-rises-a4hvp0J2IWua" },
+    ],
+    methodology: "Compiled from Ofcom and Which?, checked 2 December 2026.",
+  },
+  {
+    id: "gb-psti-smart-device-security-law",
+    slug: "smart-device-security-law-default-passwords-ban",
+    title: "Smart device security law: no more default passwords, and how long updates last",
+    seoTitle: "UK Smart Device Law: Default Passwords Banned",
+    subtitle: "Since 29 April 2024, smart devices sold in the UK must not have easy default passwords and must say how long they'll get security updates.",
+    excerpt:
+      "Under the UK's PSTI law, smart devices can't ship with universal default passwords and must state their security update period. What to check before you buy.",
+    category: "technology",
+    tags: ["Smart Home", "Security", "PSTI", "NCSC"],
+    publishedAt: "2026-12-02T09:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone and earbuds on a wooden table",
+    keyTakeaways: [
+      "Since 29 April 2024, consumer smart devices sold in the UK can't have universal or easily guessable default passwords.",
+      "Manufacturers must state the minimum period the device will get security updates.",
+      "They must also publish how to report security problems.",
+      "Devices bought before the law aren't covered — change their default passwords yourself.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: before buying a smart camera, doorbell, speaker or TV, look for the stated security update period. Prefer longer support, and install updates when prompted." },
+      { type: "h2", id: "rules", text: "What the law requires" },
+      {
+        type: "table",
+        head: ["Requirement", "What it means for you"],
+        rows: [
+          ["No universal default passwords", "Each device has a unique password or makes you set one"],
+          ["Stated update period", "You know how long it'll stay supported"],
+          ["Way to report issues", "Security flaws can be reported to the maker"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Securing your devices" },
+      {
+        type: "ul",
+        items: [
+          "Change any default password on older devices and their apps.",
+          "Don't ignore update prompts.",
+          "Turn on two-step verification in the device's app.",
+          "Retire devices that no longer get security updates.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Are default passwords banned on smart devices in the UK?", answer: "Universal and easily guessable default passwords are banned for devices sold since 29 April 2024." },
+      { question: "How do I know how long my device gets updates?", answer: "Manufacturers must publish a minimum security update period." },
+      { question: "Does the law cover devices I already own?", answer: "No. It applies to devices sold from the start date onwards." },
+      { question: "Which devices are covered?", answer: "Consumer smart devices that connect to the internet or a home network, with some exceptions." },
+    ],
+    sources: [
+      { name: "GOV.UK — Regulations: consumer connectable product security", url: "https://www.gov.uk/guidance/regulations-consumer-connectable-product-security" },
+      { name: "GOV.UK — New laws to protect consumers from cyber criminals come into force", url: "https://www.gov.uk/government/news/new-laws-to-protect-consumers-from-cyber-criminals-come-into-force-in-the-uk" },
+      { name: "Which? — New security laws for smart devices", url: "https://www.which.co.uk/news/article/new-security-laws-for-smart-devices-aGJO50M7C3jo" },
+    ],
+    methodology: "Compiled from GOV.UK and Which?, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

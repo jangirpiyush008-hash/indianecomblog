@@ -1976,6 +1976,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Bankrate, NerdWallet and Cornell Law School, checked 2 December 2026.",
   },
+  {
+    id: "us-passkeys-how-to-set-up",
+    slug: "passkeys-how-to-set-up-google-apple-microsoft",
+    title: "Passkeys: how to set them up on Google, Apple and Microsoft accounts",
+    seoTitle: "How to Set Up Passkeys on Google, Apple and Microsoft",
+    subtitle: "Passkeys replace passwords with your phone's face or fingerprint unlock — and phishing sites can't steal them.",
+    excerpt:
+      "Passkeys let you sign in with your face, fingerprint or device PIN instead of a password. How to set them up for Google, Apple and Microsoft, and keep a backup.",
+    category: "technology",
+    tags: ["Passkeys", "Passwords", "Security", "Accounts"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person using a smartphone in front of a laptop",
+    keyTakeaways: [
+      "A passkey is a sign-in key stored on your device and unlocked with your face, fingerprint or PIN.",
+      "Passkeys can't be phished like passwords because they only work on the real website or app.",
+      "Google, Apple and Microsoft all support passkeys and sync them through their password managers.",
+      "Keep a backup sign-in method in case you lose your phone.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: start with your most important accounts — email, Apple or Google, and banking if supported. Create a passkey in each account's security settings, then sign in once to test it." },
+      { type: "h2", id: "setup", text: "Where to set them up" },
+      {
+        type: "table",
+        head: ["Account", "Where to go", "Stored in"],
+        rows: [
+          ["Google", "Google Account → Security → Passkeys and security keys", "Google Password Manager"],
+          ["Apple", "Apple Account passkeys sync automatically on recent iOS; manage in Passwords", "iCloud Keychain"],
+          ["Microsoft", "Microsoft Account → Security → Manage how I sign in → Use a passkey", "Windows Hello or Microsoft Password Manager"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Make sure your passkeys sync to a second device, or add a hardware security key as a backup.",
+          "Keep your account recovery details (phone and email) up to date.",
+          "Passkeys don't replace device security — use a strong phone PIN.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is a passkey?", answer: "A sign-in key stored on your device and unlocked with your face, fingerprint or PIN, instead of a password." },
+      { question: "Are passkeys safer than passwords?", answer: "Yes. They can't be reused or phished on fake sites." },
+      { question: "What if I lose my phone?", answer: "Synced passkeys are available on your other devices; otherwise use your account recovery options." },
+      { question: "Do all websites support passkeys?", answer: "Not yet, but Google, Apple, Microsoft and many big services do." },
+    ],
+    sources: [
+      { name: "Malwarebytes — Passkeys explained", url: "https://www.malwarebytes.com/cybersecurity/basics/passkey" },
+      { name: "Computerworld — Passkeys: how they work and how to use them", url: "https://www.computerworld.com/article/4009132/passkeys-how-they-work-how-to-use-them.html" },
+      { name: "Popular Science — Set up a Google passkey", url: "https://www.popsci.com/diy/google-passkey-setup/" },
+    ],
+    methodology: "Compiled from Malwarebytes, Computerworld and Popular Science, checked 2 December 2026. Menu names can change between software versions.",
+  },
+  {
+    id: "us-cyber-trust-mark",
+    slug: "cyber-trust-mark-smart-device-label-what-to-know",
+    title: "The U.S. Cyber Trust Mark: the security label coming to smart home devices",
+    seoTitle: "U.S. Cyber Trust Mark: What the Smart Device Label Means",
+    subtitle: "The FCC's voluntary label for smart devices isn't on shelves yet. Here's what it will tell you and how to shop safely now.",
+    excerpt:
+      "The FCC's Cyber Trust Mark will flag smart devices that meet security standards. Where the program stands, what the label shows, and how to shop safely now.",
+    category: "technology",
+    tags: ["Cyber Trust Mark", "FCC", "Smart Home", "Security"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone and earbuds on a wooden table",
+    keyTakeaways: [
+      "The U.S. Cyber Trust Mark is a voluntary FCC label for smart devices that meet set cybersecurity standards.",
+      "The FCC chose ioXt Alliance as lead administrator in April 2026 after the previous one withdrew.",
+      "In October 2026 the FCC sought comment on the label's design, including a QR code linking to product details.",
+      "An FCC commissioner has said labeled products could reach shoppers within about a year.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: you won't find the Cyber Trust Mark on most shelves yet. Until it arrives, check that a smart device gets security updates, lets you change default passwords and comes from a brand that publishes how long it supports the product." },
+      { type: "h2", id: "status", text: "Where the program stands" },
+      {
+        type: "table",
+        head: ["Date", "Step"],
+        rows: [
+          ["June 2025", "Program paused after concerns about the original lead administrator"],
+          ["April 13, 2026", "FCC selects ioXt Alliance as lead administrator"],
+          ["October 27, 2026", "FCC seeks comment on label design, renewals and monitoring"],
+        ],
+      },
+      { type: "h2", id: "now", text: "Choosing a safer device today" },
+      {
+        type: "ul",
+        items: [
+          "Look for a stated security update period.",
+          "Change any default password and turn on automatic updates.",
+          "Use two-factor sign-in on the companion app.",
+          "Put smart devices on a guest Wi-Fi network if your router supports it.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is the Cyber Trust Mark?", answer: "A voluntary FCC label showing a smart device meets set cybersecurity standards." },
+      { question: "Can I buy Cyber Trust Mark products now?", answer: "Not widely yet; the FCC is still finalizing program details." },
+      { question: "What will the label include?", answer: "Under the proposal, the mark plus a QR code linking to product security information." },
+      { question: "Is the program mandatory?", answer: "No. It's voluntary for manufacturers." },
+    ],
+    sources: [
+      { name: "Cooley — FCC advances U.S. Cyber Trust Mark program", url: "https://www.cooley.com/news/insight/2026/2026-11-10-fcc-advances-us-cyber-trust-mark-program" },
+      { name: "Nextgov — FCC commissioner hopes Cyber Trust Mark products reach shoppers within a year", url: "https://www.nextgov.com/cybersecurity/2026/10/fcc-commissioner-hopes-cyber-trust-mark-products-reach-shoppers-within-year/416878/" },
+      { name: "Broadband Breakfast — FCC picks ioXt Alliance to head Cyber Trust Mark program", url: "https://broadbandbreakfast.com/fcc-picks-ioxt-alliance-to-head-cyber-trust-mark-program/" },
+    ],
+    methodology: "Compiled from Cooley, Nextgov and Broadband Breakfast, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("us", drafts);

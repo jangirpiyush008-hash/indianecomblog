@@ -1799,6 +1799,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Saudi Gazette, Argaam and The National, checked 2 December 2026. Provider fee claims are the companies' own statements.",
   },
+  {
+    id: "sa-tawakkalna-app-guide",
+    slug: "tawakkalna-app-digital-id-services-guide",
+    title: "Tawakkalna app: your digital ID and more than 1,000 government services",
+    seoTitle: "Tawakkalna App Guide: Digital ID and Services",
+    subtitle: "Saudi Arabia's national super app holds your digital ID, licences and permits — here's how to get the most from it.",
+    excerpt:
+      "Tawakkalna holds your digital ID, driving licence and vehicle cards and links to over 1,000 government services. How to register, key features and tips.",
+    category: "technology",
+    tags: ["Tawakkalna", "Digital ID", "SDAIA", "Government Apps"],
+    publishedAt: "2026-12-02T10:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone showing app icons on a white desk",
+    keyTakeaways: [
+      "Tawakkalna is Saudi Arabia's national app, run by SDAIA, for citizens, residents and visitors.",
+      "It holds your digital ID, driving licence, vehicle cards and permits such as Hajj and Umrah permits.",
+      "It connects to over 1,000 government services; 40 more were added in July 2026.",
+      "It's different from the older 'Tawakkalna Services' app — download the right one.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: download Tawakkalna from your phone's official app store (published by the Saudi Data & Artificial Intelligence Authority), register with your ID and mobile number, enter the activation code and set a PIN." },
+      { type: "h2", id: "features", text: "What you can do" },
+      {
+        type: "table",
+        head: ["Feature", "Examples"],
+        rows: [
+          ["Digital documents", "National ID or Iqama, driving licence, vehicle registration"],
+          ["Permits", "Hajj and Umrah permits"],
+          ["Services", "Municipal, health, transport and justice services"],
+          ["Family", "View dependants' documents"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Check the publisher name before installing to avoid fake apps.",
+          "Keep your mobile number up to date in Absher.",
+          "Never share your activation code or PIN.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is Tawakkalna?", answer: "Saudi Arabia's national app for digital ID and government services, run by SDAIA." },
+      { question: "Can residents use Tawakkalna?", answer: "Yes, citizens, residents and visitors can use it." },
+      { question: "Can I use my digital ID instead of my card?", answer: "The app shows your digital ID; acceptance depends on the service, so carry your card when required." },
+      { question: "Is it the same as Tawakkalna Services?", answer: "No, that's a separate, older app." },
+    ],
+    sources: [
+      { name: "Arab News — Tawakkalna app expands daily digital services for more than 36 million users", url: "https://www.arabnews.pk/saudi-arabia/tawakkalna-app-expands-daily-digital-services-for-more-than-36-million-users-3003000" },
+      { name: "Zawya — 40 new services added to Tawakkalna app in July", url: "https://www.zawya.com/en/business/saudi-40-new-services-added-to-tawakkalna-app-in-july-to-facilitate-access-to-government-services-422427" },
+      { name: "Wego — Tawakkalna app guide 2026", url: "https://blog.wego.com/tawakkalna-app-saudi-arabia/" },
+    ],
+    methodology: "Compiled from Arab News, Zawya and Wego, checked 2 December 2026.",
+  },
+  {
+    id: "sa-cst-check-numbers-spam",
+    slug: "check-numbers-registered-under-my-id-cst-spam-report",
+    title: "Check which phone numbers are registered under your ID — and report spam",
+    seoTitle: "Check Numbers Under Your ID in Saudi Arabia (CST)",
+    subtitle: "The Communications, Space and Technology Commission offers free services to see your registered numbers and report spam.",
+    excerpt:
+      "Use CST's free 'Inquire about my numbers' service to see SIMs registered to your ID, report unknown numbers, and file spam call and message reports.",
+    category: "technology",
+    tags: ["CST", "SIM Cards", "Spam", "Scams"],
+    publishedAt: "2026-12-02T09:30:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone home screen full of apps",
+    keyTakeaways: [
+      "CST's 'Inquire about my numbers' service shows phone and data SIMs registered to your national ID or Iqama — free and instant.",
+      "If you find numbers you didn't register, report them through CST's complaints system.",
+      "CST's 'Spam Reports' service lets you report spam calls and messages; processing can take up to 30 business days.",
+      "Scammers use SIMs registered in other people's names, so check regularly.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: check your registered numbers on cst.gov.sa every few months. Cancel any you don't recognise through the operator and report them to CST." },
+      { type: "h2", id: "services", text: "CST services" },
+      {
+        type: "table",
+        head: ["Service", "What it does", "Cost"],
+        rows: [
+          ["Inquire about my numbers", "Lists numbers and data SIMs on your ID", "Free"],
+          ["Spam Reports", "Report spam calls and messages", "Free"],
+          ["Complaints", "Report numbers registered without your consent", "Free"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Use only the official cst.gov.sa site or app.",
+          "Don't give your ID number or verification codes to callers.",
+          "Ask your operator to cancel numbers you don't use.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How do I check numbers registered under my ID in Saudi Arabia?", answer: "Use CST's 'Inquire about my numbers' service on cst.gov.sa." },
+      { question: "Is the service free?", answer: "Yes, and results are immediate." },
+      { question: "How do I report spam calls?", answer: "Through CST's Spam Reports service." },
+      { question: "What if a number I don't own is on my ID?", answer: "Report it via CST's complaints system and ask the operator to cancel it." },
+    ],
+    sources: [
+      { name: "CST — Inquire about my numbers", url: "https://www.cst.gov.sa/en/services/nquire-about-my-numbers" },
+      { name: "CST — Spam Reports", url: "https://www.cst.gov.sa/en/services/Spam-Reports" },
+      { name: "CST — Free messages to find out SIM cards registered under subscribers' names", url: "https://www.cst.gov.sa/en/media-center/news/CITC-Free-Messages-to-Know-the-Number-of-SIM-Cards-Registered-Under-Subscribers-Names" },
+    ],
+    methodology: "Compiled from the Communications, Space and Technology Commission, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

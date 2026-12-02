@@ -1798,6 +1798,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus mobiflip, TECHBOOK und Deutscher Post, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-passkeys-einrichten",
+    slug: "passkeys-einrichten-google-apple-microsoft",
+    title: "Passkeys einrichten: So loggen Sie sich ohne Passwort ein",
+    seoTitle: "Passkeys einrichten: Google, Apple und Microsoft",
+    subtitle: "Passkeys gelten als sicherer als Passwörter, weil Phishing-Seiten sie nicht abgreifen können.",
+    excerpt:
+      "Mit Passkeys melden Sie sich per Fingerabdruck, Gesicht oder Geräte-PIN an statt mit Passwort. So richten Sie sie bei Google, Apple und Microsoft ein.",
+    category: "technology",
+    tags: ["Passkeys", "Passwörter", "IT-Sicherheit", "Phishing"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Eine Person nutzt ein Smartphone vor einem Laptop",
+    keyTakeaways: [
+      "Ein Passkey ist ein digitaler Schlüssel auf Ihrem Gerät, entsperrt per Fingerabdruck, Gesicht oder PIN.",
+      "Laut Berichten empfiehlt das BSI Passkeys als Alternative zu Passwörtern.",
+      "Google, Apple und Microsoft unterstützen Passkeys und synchronisieren sie über ihre Passwortmanager.",
+      "Stellen Sie sicher, dass Ihre Passkeys auch auf einem zweiten Gerät verfügbar sind.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Richten Sie zuerst für Ihr wichtigstes Konto – meist das E-Mail-Konto – einen Passkey ein. Danach überall dort, wo Dienste die Option anbieten." },
+      { type: "h2", id: "einrichten", text: "So richten Sie Passkeys ein" },
+      {
+        type: "table",
+        head: ["Konto", "Wo"],
+        rows: [
+          ["Google", "g.co/passkeys aufrufen → „Passkey erstellen“"],
+          ["Apple", "Ab iOS 17 automatisch mit dem Apple-Account; Sync über iCloud-Schlüsselbund"],
+          ["Microsoft", "account.microsoft.com → Sicherheit → Anmeldeoptionen"],
+        ],
+      },
+      { type: "h2", id: "tipps", text: "Tipps" },
+      {
+        type: "ul",
+        items: [
+          "Passkeys auf mindestens zwei Geräten verfügbar halten oder einen FIDO2-Sicherheitsschlüssel als Backup nutzen.",
+          "Wiederherstellungsdaten (Telefonnummer, E-Mail) aktuell halten.",
+          "Geräte-PIN sicher wählen – sie schützt Ihre Passkeys.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Was ist ein Passkey?", answer: "Ein digitaler Anmeldeschlüssel auf Ihrem Gerät, entsperrt per Biometrie oder PIN." },
+      { question: "Sind Passkeys sicherer als Passwörter?", answer: "Ja, sie lassen sich nicht auf Phishing-Seiten eingeben oder wiederverwenden." },
+      { question: "Was passiert, wenn ich mein Handy verliere?", answer: "Synchronisierte Passkeys sind auf Ihren anderen Geräten verfügbar; sonst hilft die Kontowiederherstellung." },
+      { question: "Kosten Passkeys etwas?", answer: "Nein." },
+    ],
+    sources: [
+      { name: "Stiftung Warentest — Passkeys: Die moderne Alternative zu Passwörtern", url: "https://www.test.de/Passkeys-Die-moderne-Alternative-zu-Passwoertern-6334300-0/" },
+      { name: "Verbraucherzentrale — Passkeys als Alternative zu Passwörtern", url: "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/passkeys-als-alternative-zu-passwoertern-94842" },
+      { name: "ÖKO-TEST — Passwörter adieu: Passkeys sollen Cybersicherheit erhöhen", url: "https://www.oekotest.de/freizeit-technik/Passwoerter-adieu-Passkeys-sollen-Cybersicherheit-erhoehen_14942_1.html" },
+    ],
+    methodology: "Zusammengestellt aus Stiftung Warentest, Verbraucherzentrale und ÖKO-TEST, Stand 2. Dezember 2026.",
+  },
+  {
+    id: "de-online-ausweis-pin-ruecksetzbrief",
+    slug: "online-ausweis-pin-vergessen-ruecksetzbrief-bestellen",
+    title: "Online-Ausweis: PIN vergessen? So bestellen Sie den PIN-Rücksetzbrief",
+    seoTitle: "Online-Ausweis: PIN-Rücksetzbrief bestellen",
+    subtitle: "Den kostenlosen Rücksetzbrief können Sie wieder online bestellen – wichtig auch für die neue Ausweis-App ab 2027.",
+    excerpt:
+      "PIN des Online-Ausweises vergessen? Den PIN-Rücksetzbrief gibt es kostenlos online. Was Sie brauchen, wie die Zustellung läuft und warum es sich jetzt lohnt.",
+    category: "technology",
+    tags: ["Online-Ausweis", "AusweisApp", "eID", "Personalausweis"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Ein Smartphone und Ohrhörer auf einem Holztisch",
+    keyTakeaways: [
+      "Die PIN-Rücksetzung für Personalausweis oder eID-Karte kann online beantragt werden und ist kostenlos.",
+      "Sie brauchen einen gültigen Ausweis, eine deutsche Meldeadresse und ein NFC-fähiges Smartphone mit AusweisApp.",
+      "Der Brief kommt per Postident – persönlich an der Haustür oder in der Filiale gegen Ausweis.",
+      "Laut Berichten soll ab Januar 2027 die Ausweis-App d-you starten, für die Sie die PIN brauchen.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Bestellen Sie den PIN-Rücksetzbrief auf der offiziellen Bestellseite, nehmen Sie ihn per Postident entgegen und setzen Sie mit der AusweisApp eine neue sechsstellige PIN." },
+      { type: "h2", id: "ablauf", text: "So läuft es ab" },
+      {
+        type: "ol",
+        items: [
+          "AusweisApp auf einem NFC-fähigen Smartphone installieren.",
+          "Rücksetzbrief online bestellen (pin-ruecksetzbrief-bestellen.de).",
+          "Brief per Postident entgegennehmen.",
+          "QR-Code im Brief scannen und neue PIN festlegen.",
+        ],
+      },
+      { type: "h2", id: "nutzen", text: "Wofür Sie den Online-Ausweis brauchen" },
+      {
+        type: "table",
+        head: ["Anwendung", "Beispiele"],
+        rows: [
+          ["Behörden", "Anträge online stellen, Führungszeugnis, Rentenkonto"],
+          ["Banken und Versicherungen", "Konto eröffnen, Identität bestätigen"],
+          ["Künftig", "Ausweis auf dem Smartphone (geplant ab 2027)"],
+        ],
+      },
+    ],
+    faq: [
+      { question: "Was kostet der PIN-Rücksetzbrief?", answer: "Er ist kostenlos." },
+      { question: "Was brauche ich für die Bestellung?", answer: "Gültigen Ausweis, deutsche Meldeadresse, NFC-Smartphone mit AusweisApp." },
+      { question: "Wie wird der Brief zugestellt?", answer: "Per Postident – persönlich an der Haustür oder in einer Postfiliale gegen Ausweis." },
+      { question: "Brauche ich die PIN für die neue Ausweis-App?", answer: "Ja, laut Berichten wird die PIN zur Einrichtung benötigt." },
+    ],
+    sources: [
+      { name: "Landeshauptstadt München — Online-Ausweis: Neue PIN kostenlos per Post", url: "https://stadt.muenchen.de/news/online-ausweis.html" },
+      { name: "Berliner Zeitung — Ausweis aufs Smartphone ab 2027", url: "https://www.berliner-zeitung.de/article/10480666" },
+      { name: "ÖKO-TEST — E-ID: So funktioniert der Perso als Online-Ausweis", url: "https://www.oekotest.de/freizeit-technik/E-ID-So-funktioniert-der-Perso-als-Online-Ausweis-_12805_1.html" },
+    ],
+    methodology: "Zusammengestellt aus Landeshauptstadt München, Berliner Zeitung und ÖKO-TEST, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

@@ -1754,6 +1754,171 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Gulf News, checked 2 December 2026. Gold rates change daily.",
   },
+  {
+    id: "ae-dubainow-app-guide",
+    slug: "dubainow-app-pay-bills-fines-guide",
+    title: "DubaiNow app: pay DEWA bills, traffic fines and more in one place",
+    seoTitle: "DubaiNow App Guide: Pay Bills, Fines and Salik",
+    subtitle: "Dubai's official government app brings utilities, driving, Salik and Nol top-ups into one login with UAE Pass.",
+    excerpt:
+      "DubaiNow lets you pay DEWA, du and Etisalat bills, traffic fines and parking, top up Salik and Nol, and renew vehicle registration. How to use it safely.",
+    category: "technology",
+    tags: ["DubaiNow", "Dubai", "Government Apps", "Bills"],
+    publishedAt: "2026-12-02T10:00:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone home screen full of apps",
+    keyTakeaways: [
+      "DubaiNow is the official Dubai government app for everyday services.",
+      "You can pay DEWA, Etisalat, du and other bills, and top up Salik and Nol.",
+      "Driving services include paying fines and parking and renewing vehicle registration and licences.",
+      "Sign in with UAE Pass, and check fine status after paying.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: download DubaiNow from the official app stores, log in with UAE Pass and add your Emirates ID, vehicles and utility accounts. Then you can pay most recurring bills and fines from one place." },
+      { type: "h2", id: "services", text: "Popular services" },
+      {
+        type: "table",
+        head: ["Category", "Examples"],
+        rows: [
+          ["Bills", "DEWA, Etisalat, du, Empower, Dubai Municipality"],
+          ["Top-ups", "Salik, Nol"],
+          ["Driving", "Traffic fines, parking, vehicle registration and licence renewal"],
+          ["Housing", "DEWA consumption and invoices"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Keep the payment receipt and check the fine shows as cleared afterwards.",
+          "Turn on notifications for bill reminders.",
+          "Never pay fines through links in SMS — open the app directly.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is DubaiNow?", answer: "The official Dubai government app for paying bills, fines and other city services." },
+      { question: "Can I pay traffic fines on DubaiNow?", answer: "Yes, along with parking, Salik and vehicle services." },
+      { question: "How do I log in?", answer: "With UAE Pass." },
+      { question: "Can I pay DEWA bills on DubaiNow?", answer: "Yes, and view consumption and invoices." },
+    ],
+    sources: [
+      { name: "App Store — DubaiNow", url: "https://apps.apple.com/ae/app/dubainow/id619712783" },
+      { name: "Gulf News — How to use UAE Pass for government services", url: "https://gulfnews.com/living-in-uae/ask-us/how-to-use-uae-pass-to-access-5000-government-and-private-services-in-the-uae-1.500168233" },
+      { name: "UAE Government (u.ae) — The UAE Pass app", url: "https://u.ae/en/about-the-uae/digital-uae/digital-transformation/platforms-and-apps/the-uae-pass-app" },
+    ],
+    methodology: "Compiled from the DubaiNow App Store listing, Gulf News and u.ae, checked 2 December 2026.",
+  },
+  {
+    id: "ae-internet-calling-apps-rules",
+    slug: "internet-calling-apps-uae-whatsapp-calls-botim",
+    title: "Can you make WhatsApp calls in the UAE? Internet calling apps explained",
+    seoTitle: "WhatsApp Calls in the UAE: Which Calling Apps Work",
+    subtitle: "WhatsApp voice and video calls are still blocked on UAE networks. Licensed apps like Botim work with a paid plan.",
+    excerpt:
+      "WhatsApp calls remain blocked in the UAE, though chat works. Which calling apps are licensed, what Botim plans involve, and why VPN workarounds are risky.",
+    category: "technology",
+    tags: ["WhatsApp", "VoIP", "Botim", "UAE Telecom"],
+    publishedAt: "2026-12-02T09:30:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Streams of green code on a dark screen",
+    keyTakeaways: [
+      "WhatsApp voice and video calls remain blocked on UAE networks; messages and media work.",
+      "Internet calling is limited to apps licensed under the telecom regulator, TDRA.",
+      "Botim is the most commonly used licensed app; calling needs a plan from a local operator.",
+      "Using a VPN to get around restrictions can break UAE law — don't risk it.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: use WhatsApp for chat, and a licensed calling app or a normal international call plan for voice and video. Ask your operator (e&, du) for their internet calling bundles." },
+      { type: "h2", id: "apps", text: "What works" },
+      {
+        type: "table",
+        head: ["App", "Calls in the UAE"],
+        rows: [
+          ["WhatsApp", "Messages yes; voice and video calls blocked"],
+          ["Botim", "Yes, with a subscription through a local operator"],
+          ["Zoom, Microsoft Teams", "Reported to work for meetings"],
+          ["FaceTime", "Check current status on your device and network"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Compare operator internet calling bundles with standard international minutes.",
+          "Visitors: check which apps work before relying on them for family calls.",
+          "Rules can change — follow official TDRA announcements.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Are WhatsApp calls allowed in the UAE?", answer: "No. Voice and video calls remain blocked, though messaging works." },
+      { question: "Which calling apps work in the UAE?", answer: "Licensed apps such as Botim, used with an operator plan." },
+      { question: "Can I use a VPN for WhatsApp calls?", answer: "Using a VPN to get around restrictions can break UAE law, so it isn't recommended." },
+      { question: "Is Botim free?", answer: "The app is free to download, but calling requires a paid plan through a local operator." },
+    ],
+    sources: [
+      { name: "Gulf News — All the voice and video calling apps you can use in the UAE", url: "https://gulfnews.com/living-in-uae/telephone-internet/12-free-paid-voice-calling-apps-in-the-uae-1.1662740840062" },
+      { name: "Khaleej Times — WhatsApp's new calling feature: will it work in the UAE?", url: "https://www.khaleejtimes.com/technology/whatsapp-launches-new-calling-feature-will-it-work-in-uae" },
+      { name: "Arabian Business — Dubai WhatsApp calls: everything you need to know", url: "https://arabianbusiness.com/industries/technology/dubai-whatsapp-calls-everything-you-need-to-know" },
+    ],
+    methodology: "Compiled from Gulf News, Khaleej Times and Arabian Business, checked 2 December 2026.",
+  },
+  {
+    id: "ae-renew-emirates-id-online",
+    slug: "renew-emirates-id-online-icp-app-steps",
+    title: "How to renew your Emirates ID online with the UAEICP app",
+    seoTitle: "Renew Emirates ID Online: UAEICP App Steps",
+    subtitle: "Apply on the ICP website or app with UAE Pass, upload documents and pay online. You may still need biometrics.",
+    excerpt:
+      "Renew your Emirates ID online through the ICP website or UAEICP app: sign in with UAE Pass, upload documents, pay and track. Fees, timing and biometrics.",
+    category: "technology",
+    tags: ["Emirates ID", "ICP", "UAE Pass", "Government Services"],
+    publishedAt: "2026-12-02T09:00:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Colourful lines of code on a screen",
+    keyTakeaways: [
+      "Emirates ID renewals are handled by the Federal Authority for Identity, Citizenship, Customs and Port Security (ICP).",
+      "You can apply through ICP's website or the UAEICP app, signing in with UAE Pass.",
+      "Residents usually renew alongside their residence visa; some people still need to give biometrics at a centre.",
+      "Fees depend on validity and service — check the amount shown in the app before paying.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: open the UAEICP app, sign in with UAE Pass, choose Emirates ID renewal, upload any requested documents, pay and keep the application number. Apply well before expiry to avoid fines." },
+      { type: "h2", id: "steps", text: "Step by step" },
+      {
+        type: "ol",
+        items: [
+          "Download the official UAEICP app or go to ICP's smart services website.",
+          "Sign in with UAE Pass.",
+          "Choose renewal, check your details and upload documents.",
+          "Pay the fees shown and save the receipt.",
+          "Attend biometrics if you're asked to, then collect or receive your card.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Fees vary by validity period and urgency, and typing centres add their own charges.",
+          "Use only icp.gov.ae or the official app — avoid look-alike sites.",
+          "Keep your UAE Pass active; it's the easiest way to sign in.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can I renew my Emirates ID online?", answer: "Yes, through ICP's website or the UAEICP app." },
+      { question: "Do I need to visit a centre?", answer: "Sometimes, if biometrics are required." },
+      { question: "How much does renewal cost?", answer: "It depends on the validity period and service; the app shows the fee before you pay." },
+      { question: "When should I renew?", answer: "Before it expires — late renewal can lead to fines." },
+    ],
+    sources: [
+      { name: "UAE Government (u.ae) — Emirates ID", url: "https://u.ae/en/information-and-services/visa-and-emirates-id/emirates-id" },
+      { name: "Property Finder — Emirates ID guide", url: "https://www.propertyfinder.ae/blog/emirates-id" },
+      { name: "Wego — Emirates ID renewal UAE 2026", url: "https://blog.wego.com/emirates-id-renewal/" },
+    ],
+    methodology: "Compiled from u.ae, Property Finder and Wego, checked 2 December 2026. Fees vary; confirm in the ICP app.",
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);

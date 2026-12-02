@@ -1897,6 +1897,116 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Treasury Ministers, CHOICE and the Prime Minister's office, checked 2 December 2026.",
   },
+  {
+    id: "au-nbn-free-fibre-upgrade",
+    slug: "nbn-free-fibre-upgrade-500mbps-who-is-eligible",
+    title: "NBN free fibre upgrades: how to get 500 Mbps if you're on FTTN or FTTC",
+    seoTitle: "NBN Free Fibre Upgrade: Who's Eligible and How",
+    subtitle: "FTTN and FTTC lines top out at 100 Mbps. A free upgrade to full fibre unlocks the faster tiers.",
+    excerpt:
+      "FTTN and FTTC homes can't get NBN's 500 Mbps Home Fast tier without fibre. How the free fibre upgrade works, eligibility by address and what it costs.",
+    category: "technology",
+    tags: ["NBN", "Broadband", "Fibre", "Internet"],
+    publishedAt: "2026-12-02T10:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person using a smartphone in front of a laptop",
+    keyTakeaways: [
+      "On FTTN and FTTC connections, the fastest plan you can buy is still 100 Mbps.",
+      "To get Home Fast (500 Mbps) or faster, you need full fibre (FTTP) — the upgrade itself is free if your address is eligible.",
+      "FTTN customers usually trigger the upgrade by ordering a Home Fast or faster plan through a participating provider.",
+      "Some providers say eligible FTTC customers can upgrade on any speed plan from August 2026.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: check your address on NBN Co's or your provider's site. If it's eligible for a fibre upgrade, order the qualifying plan and NBN installs fibre to your home free. You only pay for the plan." },
+      { type: "h2", id: "how", text: "How the upgrade works" },
+      {
+        type: "table",
+        head: ["Your connection", "Max speed now", "How to get fibre"],
+        rows: [
+          ["FTTN", "100 Mbps", "Order an eligible high-speed plan (usually Home Fast or above)"],
+          ["FTTC", "100 Mbps", "Check eligibility; some providers allow any speed plan from Aug 2026"],
+          ["FTTP / HFC", "Faster tiers available", "No upgrade needed"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Before you upgrade" },
+      {
+        type: "ul",
+        items: [
+          "Eligibility is by address, not suburb.",
+          "Check whether you need to stay on the faster plan for a minimum period.",
+          "A newer Wi-Fi router may be needed to get the full speed.",
+          "Installation needs someone home and may involve a new box inside.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is the NBN fibre upgrade free?", answer: "Yes, the upgrade is free; you pay only for your internet plan." },
+      { question: "Can I get 500 Mbps on FTTN?", answer: "Not without upgrading to full fibre; FTTN is limited to 100 Mbps plans." },
+      { question: "How do I check if I'm eligible?", answer: "Use the address checker on NBN Co's or a provider's website." },
+      { question: "Do I have to sign up to a faster plan?", answer: "For FTTN, usually yes; rules differ for FTTC — ask your provider." },
+    ],
+    sources: [
+      { name: "ACCC — New high-speed NBN plans for FTTP and HFC households", url: "https://www.accc.gov.au/media-release/new-high-speed-nbn-plans-deliver-faster-internet-speeds-for-households-with-fttp-and-hfc-connections" },
+      { name: "CHOICE — NBN speed upgrades: our complete guide", url: "https://www.choice.com.au/electronics-and-technology/internet/connecting-to-the-internet/articles/nbn-speed-upgrades-our-complete-guide" },
+      { name: "Optus — NBN Fibre Upgrade", url: "https://optus.com.au/internet/nbn/fibre-upgrade" },
+    ],
+    methodology: "Compiled from the ACCC, CHOICE and Optus, checked 2 December 2026. Confirm eligibility with NBN Co.",
+  },
+  {
+    id: "au-myid-digital-id-strength",
+    slug: "myid-digital-id-set-up-standard-strong",
+    title: "myID: how to set up your Digital ID and get Strong identity strength",
+    seoTitle: "myID Digital ID: How to Set Up and Reach Strong",
+    subtitle: "Standard is enough for most myGov sign-ins; Strong is needed for some Centrelink and account-recovery tasks.",
+    excerpt:
+      "Set up myID, the government Digital ID app, and reach Standard or Strong identity strength. Which documents you need, the face check, and when you need Strong.",
+    category: "technology",
+    tags: ["myID", "Digital ID", "myGov", "ATO"],
+    publishedAt: "2026-12-02T09:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A laptop keyboard lit in purple light",
+    keyTakeaways: [
+      "myID is the Australian Government's Digital ID app, used to sign in to myGov, the ATO and other services.",
+      "You start at Basic, then verify identity documents to reach Standard.",
+      "Strong needs your documents plus a face check against your Australian passport photo (or some state licences).",
+      "Strong is needed for things like linking Centrelink to myGov or recovering a myGov account.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: download the official myID app, enter your details and verify two Australian ID documents to reach Standard. For Strong, verify your passport and take a selfie so the app can compare it with your passport photo." },
+      { type: "h2", id: "levels", text: "Identity strengths" },
+      {
+        type: "table",
+        head: ["Strength", "What you need", "Good for"],
+        rows: [
+          ["Basic", "Personal details", "Limited services"],
+          ["Standard", "Verified Australian ID documents", "Signing in to myGov and many services"],
+          ["Strong", "Documents + face check against your photo ID", "Linking Centrelink, recovering myGov, higher-risk tasks"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Your passport can be current or expired by up to three years for Strong.",
+          "Some Western Australian drivers licence holders can use their licence photo instead.",
+          "Only download myID from the official app stores — never through links in texts.",
+          "The government will never ask for your myID details by phone.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is myID?", answer: "The Australian Government's Digital ID app for signing in to government online services." },
+      { question: "How do I get a Strong myID?", answer: "Verify your ID documents and complete a face check against your Australian passport photo." },
+      { question: "Do I need Strong to use myGov?", answer: "Standard is enough to sign in; Strong is needed for some tasks like linking Centrelink." },
+      { question: "Is myID free?", answer: "Yes." },
+    ],
+    sources: [
+      { name: "myID — Set up", url: "https://www.myid.gov.au/set-up" },
+      { name: "myGov — Digital ID", url: "https://my.gov.au/en/about/help/digital-identity" },
+      { name: "ATO — Strengthen your sign-in with myID", url: "https://www.ato.gov.au/online-services/online-services-for-individuals-and-sole-traders/increase-your-online-security-with-myid/strengthen-your-sign-in-with-myid" },
+    ],
+    methodology: "Compiled from myID, myGov and the ATO, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);

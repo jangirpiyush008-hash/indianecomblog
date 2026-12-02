@@ -1887,6 +1887,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir de InfoMoney, Forbes Brasil e Diário de Pernambuco, conferido em 2 de dezembro de 2026.",
   },
+  {
+    id: "br-med-pix-devolucao-golpe",
+    slug: "pix-golpe-devolucao-med-botao-contestacao",
+    title: "Caiu num golpe do Pix? Como usar o botão de contestação e o MED para pedir o dinheiro de volta",
+    seoTitle: "Golpe do Pix: Como Pedir Devolução pelo MED",
+    subtitle: "O Mecanismo Especial de Devolução ficou mais forte e agora rastreia o dinheiro por várias contas.",
+    excerpt:
+      "Foi vítima de golpe no Pix? Use o botão de contestação no app do banco, registre boletim de ocorrência e acompanhe o MED. Prazos e o que fica de fora.",
+    category: "technology",
+    tags: ["Pix", "Golpe", "MED", "Banco Central"],
+    publishedAt: "2026-12-02T10:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Linhas de código verde numa tela escura",
+    keyTakeaways: [
+      "O botão de contestação fica no app do seu banco, no extrato ou na área Pix.",
+      "O MED 2.0 permite rastrear o dinheiro mesmo quando o golpista o espalha por várias contas.",
+      "Os bancos têm até 7 dias para analisar, e a devolução pode ocorrer em até 11 dias após a contestação.",
+      "Vale só para golpe, fraude ou coerção — não para erro de digitação ou arrependimento.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: assim que perceber o golpe, abra o app do banco, conteste o Pix e guarde o protocolo. Registre boletim de ocorrência e envie prints e comprovantes pelo app. Quanto mais rápido, maior a chance de haver saldo para bloquear." },
+      { type: "h2", id: "passos", text: "Passo a passo" },
+      {
+        type: "ol",
+        items: [
+          "No app do banco, abra o Pix no extrato e toque em 'Contestar' ou 'Solicitar devolução'.",
+          "Informe o tipo de golpe e descreva o que aconteceu.",
+          "Registre boletim de ocorrência.",
+          "Envie prints das conversas e o comprovante do Pix.",
+          "Acompanhe o protocolo no app.",
+        ],
+      },
+      { type: "h2", id: "prazos", text: "Prazos" },
+      {
+        type: "table",
+        head: ["Etapa", "Prazo"],
+        rows: [
+          ["Análise pelos bancos", "Até 7 dias"],
+          ["Devolução (se aprovada)", "Até 11 dias após a contestação"],
+          ["Contestar devolução pelo MED", "Até 80 dias"],
+        ],
+      },
+      { type: "h2", id: "fora", text: "O que não é coberto" },
+      { type: "p", text: "Desacordo comercial, arrependimento de compra e erro na chave Pix não entram no MED. Nesses casos, fale com o recebedor ou com o banco." },
+    ],
+    faq: [
+      { question: "Como pedir devolução de Pix por golpe?", answer: "Pelo botão de contestação no app do seu banco, com boletim de ocorrência e provas." },
+      { question: "Quanto tempo demora a devolução?", answer: "Os bancos têm até 7 dias para analisar; a devolução pode ocorrer em até 11 dias após a contestação." },
+      { question: "O MED devolve Pix enviado por engano?", answer: "Não. Ele é só para golpe, fraude ou coerção." },
+      { question: "Tenho garantia de receber o dinheiro?", answer: "Não. A devolução depende de haver saldo nas contas rastreadas." },
+    ],
+    sources: [
+      { name: "InfoMoney — Pix: passo a passo do novo mecanismo de devolução", url: "https://www.infomoney.com.br/minhas-financas/pix-veja-passo-a-passo-de-novo-mecanismo-de-devolucao-de-dinheiro-em-caso-de-fraude/" },
+      { name: "Contábeis — Prazo para contestar devolução pelo MED aumenta", url: "https://www.contabeis.com.br/noticias/79188/pix-prazo-para-contestar-devolucao-pelo-med-aumenta/" },
+      { name: "Nubank — Mecanismo Especial de Devolução do Pix: como funciona", url: "https://blog.nubank.com.br/mecanismo-especial-de-devolucao-pix-como-funciona-nubank" },
+    ],
+    methodology: "Reunido a partir de InfoMoney, Contábeis e Nubank, conferido em 2 de dezembro de 2026.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);

@@ -2128,6 +2128,61 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the National Consumer Helpline, PIB and Vikaspedia, checked 2 December 2026.",
   },
+  {
+    id: "in-digilocker-guide",
+    slug: "digilocker-documents-valid-how-to-use",
+    title: "DigiLocker: which documents are legally valid and how to use them",
+    seoTitle: "DigiLocker Guide: Valid Documents and How to Use Them",
+    subtitle: "'Issued documents' fetched from government sources count like originals. Scans you upload yourself don't.",
+    excerpt:
+      "DigiLocker issued documents — driving licence, RC, PAN, marksheets — are treated like originals. How to fetch them, what's not valid, and safety tips.",
+    category: "technology",
+    tags: ["DigiLocker", "Digital Documents", "Driving Licence", "Aadhaar"],
+    publishedAt: "2026-12-02T10:00:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone and earbuds on a wooden table",
+    keyTakeaways: [
+      "Documents fetched directly from issuers into DigiLocker ('issued documents') are legally recognised like the originals under the Digital Locker rules.",
+      "Scans you upload yourself are just copies and don't carry the same weight.",
+      "A digital driving licence shown in DigiLocker or mParivahan is accepted; a photo in your gallery isn't.",
+      "Acceptance still depends on the authority — some procedures need the physical document.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: sign in to DigiLocker with your Aadhaar-linked mobile number, go to 'Issued Documents' or search for your document (driving licence, vehicle RC, PAN, CBSE marksheet and more) and fetch it. Show that issued copy when asked — not a screenshot." },
+      { type: "h2", id: "types", text: "Issued vs uploaded" },
+      {
+        type: "table",
+        head: ["", "Issued documents", "Uploaded documents"],
+        rows: [
+          ["Source", "Pulled from the issuing department", "Scanned by you"],
+          ["Legal status", "Treated like originals", "Just a copy"],
+          ["Examples", "DL, RC, PAN, marksheets", "Any scan or photo"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Use only the official DigiLocker app — fake look-alike apps exist.",
+          "If a document won't fetch, check that your mobile number matches the issuer's records.",
+          "Older certificates may not be digitised; you may need the paper original.",
+          "Set an app PIN and don't share OTPs.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Are DigiLocker documents valid?", answer: "Issued documents fetched from the issuer are legally recognised like originals; uploaded scans aren't." },
+      { question: "Can I show my driving licence on DigiLocker to traffic police?", answer: "Yes, the issued digital licence in DigiLocker or mParivahan is accepted; a photo isn't." },
+      { question: "Why can't I fetch my document?", answer: "Often because your details or mobile number don't match the issuer's records." },
+      { question: "Is DigiLocker free?", answer: "Yes." },
+    ],
+    sources: [
+      { name: "NeGD — DigiLocker, the digital vault of India", url: "https://negd.gov.in/wp-content/uploads/2025/10/Charru-Malhotra-DIgilocker-the-digital-Vault-of-India.pdf" },
+      { name: "Kotak — DigiLocker 2026: meaning, benefits and how to create your account", url: "https://www.kotak.bank.in/en/stories-in-focus/accounts-deposits/savings-account/what-is-digilocker.html" },
+      { name: "PhonePe — What is DigiLocker: a complete guide", url: "https://business.phonepe.com/articles/what-is-digi-locker-a-complete-guide-to-secure-digital-document-storage" },
+    ],
+    methodology: "Compiled from NeGD, Kotak and PhonePe, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);

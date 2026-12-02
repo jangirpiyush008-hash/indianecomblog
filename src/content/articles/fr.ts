@@ -1788,6 +1788,118 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après la Douane, info.gouv.fr et Bercy Infos, vérifiée le 2 décembre 2026.",
   },
+  {
+    id: "fr-fin-2g-3g-calendrier",
+    slug: "fin-2g-3g-calendrier-operateurs-telephones-concernes",
+    title: "Fin de la 2G et de la 3G : le calendrier par opérateur et les téléphones concernés",
+    seoTitle: "Fin de la 2G et 3G : calendrier et téléphones concernés",
+    subtitle: "La 2G s'éteint fin 2026 chez tous les opérateurs, la 3G entre 2028 et 2029.",
+    excerpt:
+      "La 2G s'arrête en France d'ici mi-décembre 2026 et la 3G entre 2028 et 2029. Calendrier Orange, SFR, Bouygues et Free, et comment vérifier votre téléphone.",
+    category: "technology",
+    tags: ["2G", "3G", "Mobile", "Arcep"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une personne utilise un smartphone devant un ordinateur portable",
+    keyTakeaways: [
+      "Orange a éteint la 2G par vagues en octobre 2026 ; Free, qui utilise le réseau d'Orange, suit le même calendrier.",
+      "SFR a arrêté la 2G le 15 novembre 2026 ; Bouygues Telecom l'arrête du 1er au 15 décembre 2026.",
+      "La 3G s'arrêtera en 2028 chez Orange, fin 2028 chez SFR et fin 2029 chez Bouygues Telecom.",
+      "Un téléphone uniquement 2G ne peut plus appeler ni envoyer de SMS ; votre forfait, lui, reste valable.",
+    ],
+    body: [
+      { type: "p", text: "En bref : si votre téléphone (ou celui d'un proche) est un vieux modèle sans 4G, remplacez-le. Pensez aussi aux appareils connectés en 2G : téléalarmes, alarmes, ascenseurs, terminaux de paiement." },
+      { type: "h2", id: "calendrier", text: "Le calendrier" },
+      {
+        type: "table",
+        head: ["Opérateur", "Fin de la 2G", "Fin de la 3G"],
+        rows: [
+          ["Orange", "Octobre 2026 (par vagues)", "2028"],
+          ["Free Mobile", "Suit Orange", "Non annoncée"],
+          ["SFR", "15 novembre 2026", "Fin 2028"],
+          ["Bouygues Telecom", "1er–15 décembre 2026", "Fin 2029"],
+        ],
+      },
+      { type: "h2", id: "verifier", text: "Vérifier votre téléphone" },
+      {
+        type: "ul",
+        items: [
+          "Regardez si « 4G » ou « 5G » apparaît en haut de l'écran.",
+          "Vérifiez que la VoLTE (appels en 4G) est activée dans les réglages.",
+          "Certains téléphones 4G ont besoin d'une mise à jour pour la VoLTE.",
+          "En cas de doute, demandez à votre opérateur.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Quand la 2G s'arrête-t-elle en France ?", answer: "Entre octobre et mi-décembre 2026 selon l'opérateur." },
+      { question: "Mon téléphone va-t-il encore fonctionner ?", answer: "Oui s'il est compatible 4G avec VoLTE ; un téléphone uniquement 2G ne pourra plus appeler." },
+      { question: "Dois-je changer de forfait ?", answer: "Non, seul l'appareil ou la carte SIM limité à la 2G doit être remplacé." },
+      { question: "Quand s'arrête la 3G ?", answer: "En 2028 chez Orange, fin 2028 chez SFR, fin 2029 chez Bouygues Telecom." },
+    ],
+    sources: [
+      { name: "Arcep — Extinction des réseaux mobiles 2G et 3G", url: "https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/extinction-reseaux-mobiles-2g-3g.html" },
+      { name: "INC — Fermeture des réseaux 2G et 3G", url: "https://www.inc-conso.fr/content/fermeture-des-reseaux-2g-et-3g-partir-du-31-mars-2026" },
+      { name: "Echos du Net — Fin de la 2G chez Bouygues Telecom et SFR", url: "https://www.echosdunet.net/reseau-mobile/actualites/fin-2g-bouygues-telecom-sfr-15-novembre-2026" },
+    ],
+    methodology: "Synthèse d'après l'Arcep, l'INC et Echos du Net, vérifiée le 2 décembre 2026. Les dates peuvent varier selon les départements.",
+  },
+  {
+    id: "fr-compte-pirate-17cyber",
+    slug: "compte-pirate-que-faire-17cyber-cybermalveillance",
+    title: "Compte piraté : que faire tout de suite, avec 17Cyber et Cybermalveillance.gouv.fr",
+    seoTitle: "Compte piraté : que faire ? Les bons réflexes et 17Cyber",
+    subtitle: "17Cyber, le guichet unique pour les victimes, vous guide 24h/24 selon votre situation.",
+    excerpt:
+      "Messagerie, réseau social ou compte bancaire piraté ? Changez vos mots de passe, activez la double authentification et utilisez 17Cyber, gratuit et 24h/24.",
+    category: "technology",
+    tags: ["Piratage", "17Cyber", "Cybermalveillance", "Sécurité"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un smartphone et des écouteurs sur une table en bois",
+    keyTakeaways: [
+      "17Cyber est un service gratuit, 24h/24 et 7j/7, de la Gendarmerie, de la Police et de Cybermalveillance.gouv.fr.",
+      "Il propose un parcours adapté à votre situation, dont le piratage de compte.",
+      "Premiers réflexes : changer le mot de passe, activer la double authentification, prévenir vos contacts.",
+      "En cas d'escroquerie ou de préjudice, déposez plainte.",
+    ],
+    body: [
+      { type: "p", text: "En bref : reprenez la main sur le compte (mot de passe, double authentification), vérifiez les autres comptes qui utilisaient le même mot de passe, puis rendez-vous sur 17cyber.gouv.fr pour être guidé." },
+      { type: "h2", id: "reflexes", text: "Les réflexes" },
+      {
+        type: "ol",
+        items: [
+          "Changez le mot de passe du compte (et de tous ceux qui utilisaient le même).",
+          "Activez la double authentification.",
+          "Déconnectez les appareils et sessions inconnus.",
+          "Prévenez vos contacts pour qu'ils ignorent les messages suspects.",
+          "Si vous avez perdu de l'argent, contactez votre banque et déposez plainte.",
+        ],
+      },
+      { type: "h2", id: "aide", text: "Où trouver de l'aide" },
+      {
+        type: "table",
+        head: ["Service", "Pour quoi"],
+        rows: [
+          ["17Cyber (17cyber.gouv.fr)", "Diagnostic et conseils, 24h/24"],
+          ["Cybermalveillance.gouv.fr", "Fiches réflexes et prestataires de proximité"],
+          ["Commissariat ou gendarmerie", "Dépôt de plainte"],
+        ],
+      },
+    ],
+    faq: [
+      { question: "Que faire si mon compte est piraté ?", answer: "Changez le mot de passe, activez la double authentification et suivez le parcours 17Cyber." },
+      { question: "17Cyber est-il gratuit ?", answer: "Oui, et accessible 24h/24, 7j/7." },
+      { question: "Dois-je porter plainte ?", answer: "Oui en cas d'escroquerie ou de préjudice ; la plainte se dépose au commissariat ou à la gendarmerie." },
+      { question: "Comment éviter un nouveau piratage ?", answer: "Un mot de passe différent par site et la double authentification partout où c'est possible." },
+    ],
+    sources: [
+      { name: "Gendarmerie nationale — 17Cyber, le réflexe cyber pour tous", url: "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2026/17cyber-le-reflexe-cyber-pour-tous" },
+      { name: "Info.gouv.fr — 17Cyber, guichet unique pour les victimes de cybermalveillance", url: "https://www.info.gouv.fr/actualite/17cyber-gouv-fr-le-guichet-unique-pour-les-victimes-de-cybermalveillance" },
+      { name: "Cybermalveillance.gouv.fr — Fiche réflexe piratage de compte", url: "https://www.cybermalveillance.gouv.fr/medias/2022/12/230417_FicheReflexe_PiratageCompte.pdf" },
+    ],
+    methodology: "Synthèse d'après la Gendarmerie nationale, info.gouv.fr et Cybermalveillance.gouv.fr, vérifiée le 2 décembre 2026.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);
