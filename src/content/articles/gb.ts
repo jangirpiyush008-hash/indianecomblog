@@ -1206,6 +1206,122 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the BPI announcement and music trade press, checked 28 November 2026.",
   },
+  {
+    id: "gb-world-darts-championship-2027",
+    slug: "world-darts-championship-2026-27-dates-ally-pally",
+    title: "World Darts Championship 2026/27: dates, the new Great Hall venue and how to watch",
+    seoTitle: "World Darts Championship 2026/27: Dates and How to Watch",
+    subtitle: "11 December to 3 January at Alexandra Palace — now in the bigger Great Hall, with the final on a Sunday.",
+    excerpt:
+      "The World Darts Championship runs 11 December 2026 to 3 January 2027 at Ally Pally's Great Hall. Session times, the Christmas break, prize money and TV.",
+    category: "entertainment",
+    tags: ["Darts", "Alexandra Palace", "Sports", "Christmas"],
+    publishedAt: "2026-11-29T11:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "An excited crowd cheering at a concert",
+    keyTakeaways: [
+      "The tournament runs from 11 December 2026 to Sunday 3 January 2027.",
+      "It moves to Alexandra Palace's Great Hall for the first time, raising capacity from about 3,200 to over 5,200.",
+      "Afternoon sessions start at 12:30 and evening sessions at 19:00, with a Christmas break from 24 to 27 December.",
+      "Prize money was £5 million with £1 million for the winner in 2025/26; the PDC confirms each year's fund.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: Ally Pally is back from Friday 11 December, with the final on Sunday 3 January. It's live on Sky Sports, with no play from Christmas Eve to 27 December." },
+      { type: "h2", id: "dates", text: "Key dates" },
+      {
+        type: "table",
+        head: ["Date", "What"],
+        rows: [
+          ["Fri 11 Dec 2026", "Opening night"],
+          ["24–27 Dec", "Christmas break"],
+          ["Late Dec – early Jan", "Later rounds, quarter-finals and semi-finals"],
+          ["Sun 3 Jan 2027", "Final, in the Great Hall"],
+        ],
+      },
+      { type: "h2", id: "watch", text: "How to watch" },
+      {
+        type: "ul",
+        items: [
+          "Every session is live on Sky Sports (and NOW).",
+          "Afternoon sessions from 12:30, evening sessions from 19:00.",
+          "Highlights and clips on the PDC's channels.",
+        ],
+      },
+      { type: "h2", id: "tickets", text: "Tickets" },
+      { type: "p", text: "Tickets are sold through the official PDC and Alexandra Palace channels; the cheapest seats have been reported at around £90 and many sessions sell out. Avoid unofficial resale." },
+    ],
+    faq: [
+      { question: "When is the World Darts Championship 2026/27?", answer: "From 11 December 2026 to 3 January 2027." },
+      { question: "Where is the World Darts Championship?", answer: "Alexandra Palace in London, now in the Great Hall." },
+      { question: "Is there darts on Christmas Day?", answer: "No. There's a break from 24 to 27 December." },
+      { question: "What channel is the darts on?", answer: "Sky Sports and NOW." },
+    ],
+    sources: [
+      { name: "Alexandra Palace — World Darts Championship 2026/2027", url: "https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/" },
+      { name: "Sky Sports — 2026/27 dates confirmed, Sunday final in the Great Hall", url: "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time" },
+      { name: "LiveScore — Full schedule and key dates", url: "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/" },
+    ],
+    methodology: "Compiled from Alexandra Palace, Sky Sports and LiveScore, checked 29 November 2026.",
+  },
+  {
+    id: "gb-glastonbury-2027-tickets",
+    slug: "glastonbury-2027-tickets-balance-resale",
+    title: "Glastonbury 2027: dates, ticket price, balance deadline and resale",
+    seoTitle: "Glastonbury 2027: Tickets, Balance Deadline and Resale",
+    subtitle: "The festival returns 23–27 June 2027. Tickets sold out in October; here's what happens next.",
+    excerpt:
+      "Glastonbury 2027 runs 23–27 June. Tickets cost £408 and sold in October. Balance payments are due 1–7 April, with resale expected in April 2027.",
+    category: "entertainment",
+    tags: ["Glastonbury", "Festivals", "Music", "Tickets"],
+    publishedAt: "2026-11-29T10:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A crowd at a concert under colourful stage lights",
+    keyTakeaways: [
+      "Glastonbury returns from Wednesday 23 to Sunday 27 June 2027 after the 2026 fallow year.",
+      "A standard ticket costs £408 including the booking fee — the first time above £400.",
+      "Tickets sold in October with a £100 deposit; the £308 balance is due between 1 and 7 April 2027.",
+      "Unpaid and returned tickets go back on sale in a resale, expected in April 2027.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you got a ticket, put 1–7 April 2027 in your calendar to pay the balance. If you missed out, keep your registration active and watch for the April resale." },
+      { type: "h2", id: "timeline", text: "Timeline" },
+      {
+        type: "table",
+        head: ["Date", "What"],
+        rows: [
+          ["25 Sep 2026", "Registration closed for the main sale"],
+          ["1 Oct 2026", "Coach packages on sale"],
+          ["4 Oct 2026", "General tickets on sale"],
+          ["1–7 Apr 2027", "Balance payment window"],
+          ["April 2027", "Resale (date to be confirmed)"],
+          ["23–27 Jun 2027", "Festival"],
+        ],
+      },
+      { type: "h2", id: "resale", text: "Tips for the resale" },
+      {
+        type: "ul",
+        items: [
+          "You need a valid registration with an up-to-date photo.",
+          "Be ready a few minutes before the sale on more than one device.",
+          "Only buy from Glastonbury's official ticket agent — tickets are non-transferable and photo-checked.",
+        ],
+      },
+      { type: "h2", id: "lineup", text: "Line-up" },
+      { type: "p", text: "Headliners are usually revealed in the months before the festival. Treat rumours with caution until Glastonbury confirms them." },
+    ],
+    faq: [
+      { question: "When is Glastonbury 2027?", answer: "Wednesday 23 to Sunday 27 June 2027." },
+      { question: "How much is a Glastonbury 2027 ticket?", answer: "£408 including the booking fee, plus postage." },
+      { question: "When is the Glastonbury balance due?", answer: "Between 1 and 7 April 2027." },
+      { question: "Is there a Glastonbury resale?", answer: "Yes, returned and unpaid tickets are expected to be resold in April 2027." },
+    ],
+    sources: [
+      { name: "Glastonbury Festivals — official site", url: "https://glastonburyfestivals.co.uk/" },
+      { name: "Official Charts — Glastonbury 2027 tickets, dates and resale", url: "https://www.officialcharts.com/glastonbury-2027-tickets-how-to-buy-coach-general-sale-resale/" },
+      { name: "NME — Glastonbury 2027 ticket sale dates revealed", url: "https://www.nme.com/news/music/glastonbury-2027-ticket-sale-dates-revealed-3967684" },
+    ],
+    methodology: "Compiled from Glastonbury's official site and UK music press, checked 29 November 2026.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

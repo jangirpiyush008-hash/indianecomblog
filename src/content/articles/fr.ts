@@ -257,8 +257,8 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Pass Culture", "Jeunes", "Culture", "Cinéma"],
     publishedAt: "2026-11-27T10:00:00+01:00",
-    heroImage: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&h=1000&q=80",
-    heroImageAlt: "Des fauteuils rouges dans une salle de cinéma vide",
+    heroImage: "https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un stade éclairé au crépuscule",
     keyTakeaways: [
       "17 ans : 50 € ; 18 ans : 150 € (contre 300 € avant la réforme de 2025).",
       "Un bonus de 50 € est possible à 18 ans, sous conditions de ressources ou en situation de handicap.",
@@ -1261,6 +1261,117 @@ const drafts: Draft[] = [
       { name: "VisitScotland — Tour de France", url: "https://www.visitscotland.com/fr-fr/things-to-do/events/tour-de-france" },
     ],
     methodology: "Synthèse d'après Cycling Weekly, Tour Magazin et VisitScotland, vérifiée le 28 novembre 2026.",
+  },
+  {
+    id: "fr-cesar-2027",
+    slug: "cesar-2027-date-ceremonie-nominations",
+    title: "César 2027 : date de la cérémonie, nominations et maître de cérémonie",
+    seoTitle: "César 2027 : date, nominations et présidente",
+    subtitle: "Jeudi 25 février 2027 à l'Olympia, présidée par Léa Seydoux et animée par Vincent Dedienne.",
+    excerpt:
+      "La 52e cérémonie des César aura lieu le jeudi 25 février 2027 à l'Olympia, en direct sur Canal+. Nominations le 22 janvier, Léa Seydoux présidente.",
+    category: "entertainment",
+    tags: ["César", "Cinéma", "Cérémonies", "Canal+"],
+    publishedAt: "2026-11-29T11:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Des fauteuils rouges dans une salle de cinéma vide",
+    keyTakeaways: [
+      "La 52e cérémonie des César aura lieu le jeudi 25 février 2027 à l'Olympia, à Paris.",
+      "Léa Seydoux succède à Camille Cottin à la présidence.",
+      "Vincent Dedienne succède à Benjamin Lavernhe comme maître de cérémonie.",
+      "Les nominations seront annoncées le vendredi 22 janvier 2027.",
+    ],
+    body: [
+      { type: "p", text: "En bref : la soirée des César est fixée au jeudi 25 février 2027, en direct et en clair sur Canal+. Les nommés seront connus le 22 janvier." },
+      { type: "h2", id: "calendrier", text: "Le calendrier" },
+      {
+        type: "table",
+        head: ["Date", "Étape"],
+        rows: [
+          ["5 janvier 2027", "Ouverture du premier tour de vote"],
+          ["22 janvier 2027", "Annonce des nominations"],
+          ["1er février 2027", "Dîner des nommés"],
+          ["3 février 2027", "Ouverture du second tour"],
+          ["25 février 2027", "Cérémonie à l'Olympia"],
+        ],
+      },
+      { type: "h2", id: "regarder", text: "Comment regarder" },
+      {
+        type: "ul",
+        items: [
+          "En direct et en clair sur Canal+.",
+          "Sur myCANAL en streaming.",
+          "Un César d'honneur pour Nicole Kidman a été annoncé par certains médias.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Quand a lieu la cérémonie des César 2027 ?", answer: "Le jeudi 25 février 2027, à l'Olympia." },
+      { question: "Qui préside les César 2027 ?", answer: "Léa Seydoux." },
+      { question: "Qui présente la cérémonie ?", answer: "Vincent Dedienne, maître de cérémonie." },
+      { question: "Quand seront annoncées les nominations ?", answer: "Le vendredi 22 janvier 2027." },
+    ],
+    sources: [
+      { name: "Paris Match — Léa Seydoux présidente de la 52e cérémonie des César", url: "https://www.parismatch.be/culture/cinema/2026/10/15/lea-seydoux-sera-la-presidente-de-la-52e-ceremonie-des-cesar-3BRJQB7TTZCQPOYBAOPLJY2FJ4/" },
+      { name: "Ozap — César 2027 : le successeur de Benjamin Lavernhe", url: "https://www.ozap.com/actu/cesar-2027-on-sait-qui-succedera-a-benjamin-lavernhe-en-maitre-de-ceremonie/657203" },
+      { name: "Série News — César 2027 sur Canal+", url: "https://www.serie-news.com/tnt/canal/63160-cesar-2027-sur-canal-lea-seydoux-presidente-de-la-52e-ceremonie-01-11-2026/" },
+    ],
+    methodology: "Synthèse d'après Paris Match, Ozap et Série News, vérifiée le 29 novembre 2026.",
+  },
+  {
+    id: "fr-six-nations-2027-xv-de-france",
+    slug: "tournoi-six-nations-2027-calendrier-xv-de-france",
+    title: "Tournoi des Six Nations 2027 : le calendrier du XV de France",
+    seoTitle: "Six Nations 2027 : le calendrier du XV de France",
+    subtitle: "Les Bleus, en quête d'un triplé, ouvrent contre le pays de Galles et finissent à Dublin.",
+    excerpt:
+      "Six Nations 2027 : France–pays de Galles le 6 février au Stade de France, Crunch à Twickenham le 14 février, Irlande–France le 13 mars. Dates et diffusion.",
+    category: "entertainment",
+    tags: ["Six Nations", "Rugby", "XV de France", "Sport"],
+    publishedAt: "2026-11-29T10:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un stade plein sous les projecteurs",
+    keyTakeaways: [
+      "Le Tournoi 2027 se joue du 5 février au 13 mars 2027.",
+      "La France ouvre contre le pays de Galles le samedi 6 février au Stade de France.",
+      "Le Crunch Angleterre–France a lieu le dimanche 14 février à Twickenham.",
+      "Les Bleus terminent par Irlande–France à Dublin le samedi 13 mars.",
+    ],
+    body: [
+      { type: "p", text: "En bref : trois rendez-vous sont déjà bien calés pour les Bleus — l'ouverture contre le pays de Galles, le Crunch de la Saint-Valentin à Twickenham et la finale à Dublin. Les deux autres matchs se vérifient sur le site officiel." },
+      { type: "h2", id: "calendrier", text: "Les matchs des Bleus" },
+      {
+        type: "table",
+        head: ["Date", "Match", "Lieu"],
+        rows: [
+          ["Sam. 6 février", "France – pays de Galles", "Stade de France"],
+          ["Dim. 14 février", "Angleterre – France", "Twickenham"],
+          ["Février–mars", "Deux autres matchs (Écosse, Italie)", "Voir calendrier officiel"],
+          ["Sam. 13 mars", "Irlande – France", "Dublin"],
+        ],
+      },
+      { type: "h2", id: "diffusion", text: "Où regarder" },
+      {
+        type: "ul",
+        items: [
+          "Le Tournoi est diffusé en clair sur France Télévisions (France 2).",
+          "Les horaires de coup d'envoi sont confirmés quelques semaines avant.",
+          "Billets via la billetterie officielle de la FFR pour les matchs à domicile.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Quand commence le Tournoi des Six Nations 2027 ?", answer: "Le vendredi 5 février 2027 ; la France joue le samedi 6 février." },
+      { question: "Contre qui la France ouvre-t-elle ?", answer: "Contre le pays de Galles, au Stade de France." },
+      { question: "Quand a lieu le Crunch ?", answer: "Le dimanche 14 février 2027 à Twickenham." },
+      { question: "Sur quelle chaîne regarder le Tournoi ?", answer: "Sur France Télévisions, en clair." },
+    ],
+    sources: [
+      { name: "Radio Sports — Six Nations 2027 : calendrier", url: "https://radiosports.fr/six-nations-2027-calendrier-resultats-classement.html" },
+      { name: "IRFU — Six Nations fixtures confirmed for 2027", url: "https://www.irishrugby.ie/2026/03/09/guinness-mens-six-nations-fixtures-confirmed-for-2027" },
+      { name: "Rugby World — Six Nations 2027 fixtures announced", url: "https://www.rugbyworld.com/news/six-nations-2027-fixtures-announced-182615" },
+    ],
+    methodology: "Synthèse d'après Radio Sports, l'IRFU et Rugby World, vérifiée le 29 novembre 2026. Dates des matchs contre l'Écosse et l'Italie à confirmer sur sixnationsrugby.com.",
   },
 ];
 

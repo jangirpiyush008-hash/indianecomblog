@@ -244,8 +244,8 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Riyadh Season", "Boulevard World", "Events", "Riyadh"],
     publishedAt: "2026-11-27T10:00:00+03:00",
-    heroImage: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1600&h=1000&q=80",
-    heroImageAlt: "A crowd at a concert under colourful stage lights",
+    heroImage: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Empty red seats in a cinema",
     keyTakeaways: [
       "Riyadh Season 2026 opened on Wednesday 21 October, announced by GEA chairman Turki Alalshikh.",
       "The headline programme runs for about 10 weeks; Visit Saudi lists the wider season until 1 March 2027.",
@@ -1211,6 +1211,127 @@ const drafts: Draft[] = [
       { name: "Fact Magazine — MDLBEAST Soundstorm 2026", url: "https://www.factmagazines.com/saudi-arabia/riyadh/events/mdlbeast-soundstorm-2026-tickets" },
     ],
     methodology: "Compiled from DJ Mag, Gulf News and Fact Magazine, checked 28 November 2026.",
+  },
+  {
+    id: "sa-afc-asian-cup-2027",
+    slug: "afc-asian-cup-2027-saudi-arabia-dates-venues-groups",
+    title: "AFC Asian Cup 2027 in Saudi Arabia: dates, venues and the Green Falcons' group",
+    seoTitle: "AFC Asian Cup 2027: Dates, Venues and Saudi Arabia's Group",
+    subtitle: "24 teams, eight stadiums in Riyadh, Jeddah and Khobar, from 7 January to 5 February 2027.",
+    excerpt:
+      "Saudi Arabia hosts the AFC Asian Cup from 7 January to 5 February 2027. The opener vs Palestine, Group A, the eight venues in three cities and tickets.",
+    category: "entertainment",
+    tags: ["AFC Asian Cup", "Football", "Saudi National Team", "Sports"],
+    publishedAt: "2026-11-29T11:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A football at a player's feet on a green pitch",
+    keyTakeaways: [
+      "The tournament runs from 7 January to 5 February 2027, with 24 teams.",
+      "Matches are spread across eight stadiums in Riyadh, Jeddah and Khobar.",
+      "Saudi Arabia open against Palestine on 7 January at King Fahd Sports City Stadium (72,000 seats).",
+      "Group A: Saudi Arabia, Kuwait, Oman and Palestine. Japan were drawn with two-time defending champions Qatar.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: the Asian Cup kicks off in Riyadh on Thursday 7 January 2027 with the Green Falcons against Palestine. The final is on 5 February. Buy tickets only through the official AFC/organising committee platform." },
+      { type: "h2", id: "groups", text: "Groups we know" },
+      {
+        type: "table",
+        head: ["Group", "Teams"],
+        rows: [
+          ["A", "Saudi Arabia, Kuwait, Oman, Palestine"],
+          ["B", "Uzbekistan, Bahrain, North Korea, Jordan"],
+          ["Japan's group", "Japan, Qatar, Thailand, Indonesia"],
+        ],
+      },
+      { type: "h2", id: "venues", text: "Host cities" },
+      {
+        type: "ul",
+        items: [
+          "Riyadh — including the refurbished King Fahd Sports City Stadium.",
+          "Jeddah.",
+          "Khobar.",
+          "Eight stadiums in total; kickoff times and venues were finalised on 27 October 2026.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Going to matches" },
+      {
+        type: "ul",
+        items: [
+          "Saudi Arabia games will sell fastest — book as soon as sales open.",
+          "Visitors from many countries can use the tourist eVisa.",
+          "Plan for traffic around Riyadh stadiums on match nights; use the Riyadh Metro where it serves your venue.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When is the AFC Asian Cup 2027?", answer: "From 7 January to 5 February 2027." },
+      { question: "Who do Saudi Arabia play first?", answer: "Palestine, on 7 January 2027 at King Fahd Sports City Stadium in Riyadh." },
+      { question: "Which cities host the Asian Cup 2027?", answer: "Riyadh, Jeddah and Khobar." },
+      { question: "How many teams are in the tournament?", answer: "24." },
+    ],
+    sources: [
+      { name: "AFC — Dates for AFC Asian Cup Saudi Arabia 2027 confirmed", url: "https://www.the-afc.com/en/national/afc_asian_cup.html/news/dates-for-afc-asian-cup-saudi-arabia-2027™-recommended" },
+      { name: "Malay Mail — Asian Cup 2027 schedule finalised, kickoff times and venues", url: "https://www.malaymail.com/news/sports/2026/10/27/afc-asian-cup-2027-match-schedule-finalised-kickoff-times-and-venues-confirmed/240806" },
+      { name: "Flashscore — Hosts Saudi Arabia draw all-Arab group", url: "https://www.flashscore.com/news/soccer-asian-cup-hosts-saudi-arabia-draw-all-arab-group-as-qatar-face-japan-at-2027-asian-cup/veLp5j34/" },
+    ],
+    methodology: "Compiled from the AFC and regional sports media, checked 29 November 2026.",
+  },
+  {
+    id: "sa-dakar-2027-moved",
+    slug: "dakar-rally-2027-moved-portugal-morocco",
+    title: "Dakar Rally 2027 moves from Saudi Arabia to Portugal and Morocco",
+    seoTitle: "Dakar Rally 2027 Moves to Portugal and Morocco",
+    subtitle: "Organisers called it an exceptional, one-off move. Saudi Arabia is expected to host again for the 50th edition in 2028.",
+    excerpt:
+      "The 2027 Dakar Rally will run from Portugal to Morocco, 9–23 January, after leaving Saudi Arabia. Why it moved, the new route and plans to return in 2028.",
+    category: "entertainment",
+    tags: ["Dakar Rally", "Motorsport", "Saudi Arabia", "Sports"],
+    publishedAt: "2026-11-29T10:30:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A camper van on a desert road",
+    keyTakeaways: [
+      "In late October 2026, organiser ASO moved the 2027 Dakar out of Saudi Arabia.",
+      "The 49th Dakar now runs 9–23 January 2027 from Loulé-Faro in Portugal to Marrakech in Morocco: a prologue plus 12 stages.",
+      "ASO described the move as exceptional and one-off; reports cited security concerns linked to regional attacks.",
+      "Organisers said they intend to return to Saudi Arabia for the 50th edition in 2028.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: there's no Dakar in Saudi Arabia this January. The 2027 rally runs from southern Portugal to Marrakech, and organisers plan to bring it back to the Kingdom for its 50th edition in 2028." },
+      { type: "h2", id: "changes", text: "What changed" },
+      {
+        type: "table",
+        head: ["", "Original plan", "New plan"],
+        rows: [
+          ["Host", "Saudi Arabia", "Portugal and Morocco"],
+          ["Dates", "1–15 January 2027", "9–23 January 2027"],
+          ["Start", "King Abdullah Economic City", "Loulé-Faro, Portugal"],
+          ["Finish", "Loop in Saudi Arabia", "Marrakech, Morocco"],
+        ],
+      },
+      { type: "h2", id: "fans", text: "What it means for fans in Saudi Arabia" },
+      {
+        type: "ul",
+        items: [
+          "Older articles still describe the Saudi route — they're out of date.",
+          "Saudi-based teams and drivers are still expected to compete.",
+          "Follow the race on the official Dakar app and broadcasters' highlights.",
+        ],
+      },
+      { type: "h2", id: "2028", text: "Looking ahead to 2028" },
+      { type: "p", text: "Saudi Arabia has hosted the Dakar since 2020. ASO has said it intends to return for the 50th edition in 2028." },
+    ],
+    faq: [
+      { question: "Is the Dakar Rally 2027 in Saudi Arabia?", answer: "No. It has moved to Portugal and Morocco for 2027." },
+      { question: "When is the Dakar Rally 2027?", answer: "From 9 to 23 January 2027." },
+      { question: "Why did the Dakar leave Saudi Arabia?", answer: "Organisers called it an exceptional, one-off decision; reports linked it to regional security concerns." },
+      { question: "Will the Dakar return to Saudi Arabia?", answer: "Organisers said they intend to return for the 50th edition in 2028." },
+    ],
+    sources: [
+      { name: "Al Jazeera — Dakar Rally 2027 to be held in Portugal, Morocco", url: "https://aljazeera.com/sports/2026/10/30/dakar-rally-2027-to-be-held-in-portugal-morocco-as-saudi-hosting-revoked" },
+      { name: "Khaleej Times — Dakar Rally moved from Saudi Arabia", url: "https://www.khaleejtimes.com/world/gulf/dakar-rally-moved-from-saudi-arabi-to-portugal-morocco" },
+      { name: "RACER — Dakar Rally set for Portugal-to-Morocco route in 2027", url: "https://racer.com/2026/10/30/dakar-rally-set-for-portugal-to-morocco-route-in-2027" },
+    ],
+    methodology: "Compiled from Al Jazeera, Khaleej Times and RACER, checked 29 November 2026.",
   },
 ];
 

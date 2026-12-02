@@ -1200,6 +1200,120 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the MCG and Cricket Australia, checked 28 November 2026.",
   },
+  {
+    id: "au-australian-open-2027",
+    slug: "australian-open-2027-dates-tickets-guide",
+    title: "Australian Open 2027: dates, tickets and tips for Melbourne Park",
+    seoTitle: "Australian Open 2027: Dates, Tickets and Tips",
+    subtitle: "11 to 31 January 2027. Tickets are digital-only through Ticketmaster, and ground passes are the cheapest way in.",
+    excerpt:
+      "The Australian Open 2027 runs 11–31 January at Melbourne Park. Ticket types, Ticketmaster digital tickets, ground passes, getting there and how to watch.",
+    category: "entertainment",
+    tags: ["Australian Open", "Tennis", "Melbourne", "Sports"],
+    publishedAt: "2026-11-29T11:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1622279457486-62dcc4a431d6?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A tennis player hitting a forehand on a court",
+    keyTakeaways: [
+      "The AO 2027 runs from Monday 11 to Sunday 31 January 2027 at Melbourne Park, including the qualifying and opening week.",
+      "Tickets went on general sale on 13 August 2026 through Ticketmaster and are digital-only.",
+      "Ground passes give access to outside courts and the precinct; arena tickets are needed for Rod Laver, Margaret Court and John Cain.",
+      "Matches air free on the Nine Network and 9Now in Australia.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: book through Ticketmaster (the only official seller), log in to your My Ticketmaster account on the day, and catch the tram to the precinct. A ground pass in the first week is the best-value way to see top players on outside courts." },
+      { type: "h2", id: "tickets", text: "Ticket types" },
+      {
+        type: "table",
+        head: ["Ticket", "Gets you"],
+        rows: [
+          ["Ground pass", "Outside courts, big screens and the precinct"],
+          ["Arena reserved seat", "A seat for a session on a show court, plus ground access"],
+          ["Packages and hospitality", "Premium seats, food and drink"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Tickets are digital — screenshots won't scan; use the app.",
+          "Weekday sessions in week one are cheaper and less crowded.",
+          "Bring sunscreen, a hat and a refillable bottle; Melbourne can swing from hot to cool.",
+          "Trams stop right by the precinct; check PTV for extra AO services.",
+        ],
+      },
+      { type: "h2", id: "watch", text: "How to watch" },
+      { type: "p", text: "Nine is the AO's free-to-air broadcaster in Australia, with streaming on 9Now and Stan Sport for extended court coverage." },
+    ],
+    faq: [
+      { question: "When is the Australian Open 2027?", answer: "From 11 to 31 January 2027." },
+      { question: "Where do I buy Australian Open tickets?", answer: "Through Ticketmaster, the official ticketing partner." },
+      { question: "Are AO tickets printable?", answer: "No, they're digital-only in your My Ticketmaster account." },
+      { question: "What channel shows the Australian Open?", answer: "Nine and 9Now, with extra coverage on Stan Sport." },
+    ],
+    sources: [
+      { name: "Melbourne Park — Australian Open 2027: your ultimate guide", url: "https://www.melbournepark.com.au/news/australian-open-2027-your-ultimate-guide/" },
+      { name: "Ticketmaster — Australian Open 2027", url: "https://help.ticketmaster.com.au/hc/en-au/articles/38415340634769-Australian-Open-2027" },
+      { name: "Ticketmaster Discover — AO 2027: everything you need to know", url: "https://discover.ticketmaster.com.au/sport/australian-open-2027-everything-you-need-to-know-21849" },
+    ],
+    methodology: "Compiled from Melbourne Park and Ticketmaster, checked 29 November 2026.",
+  },
+  {
+    id: "au-bbl-2026-27",
+    slug: "bbl-2026-27-big-bash-schedule-dates",
+    title: "BBL|16: Big Bash 2026–27 dates, Chennai opener and Australia Day final",
+    seoTitle: "BBL 2026–27 Schedule: Dates, Chennai Opener and Final",
+    subtitle: "The season starts on 12 December in Chennai — the first BBL game played in India — and ends on 26 January.",
+    excerpt:
+      "The Big Bash 2026–27 opens in Chennai on 12 December and finishes with the final on Australia Day. Key dates, Christmas Eve cricket and how to watch.",
+    category: "entertainment",
+    tags: ["Big Bash League", "Cricket", "T20", "Sports"],
+    publishedAt: "2026-11-29T10:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A red cricket ball resting on grass",
+    keyTakeaways: [
+      "BBL|16 opens on 12 December 2026 with Renegades v Scorchers in Chennai — the first BBL match in India.",
+      "The league stage runs to 17 January 2027, followed by finals.",
+      "The final is on Australia Day, 26 January 2027.",
+      "Christmas Eve cricket returns, with double-headers on Boxing Day and New Year's Day.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: the Big Bash starts on Saturday 12 December in Chennai, then moves home for a summer of night cricket, with the final on Australia Day." },
+      { type: "h2", id: "dates", text: "Key dates" },
+      {
+        type: "table",
+        head: ["Date", "What"],
+        rows: [
+          ["12 Dec 2026", "Season opener: Renegades v Scorchers, Chennai"],
+          ["24 Dec 2026", "Christmas Eve cricket"],
+          ["26 Dec 2026", "Boxing Day double-header"],
+          ["1 Jan 2027", "New Year's Day double-header"],
+          ["17 Jan 2027", "End of league stage"],
+          ["26 Jan 2027", "Final (Australia Day)"],
+        ],
+      },
+      { type: "h2", id: "watch", text: "How to watch" },
+      {
+        type: "ul",
+        items: [
+          "Every match on Fox Cricket and Kayo; selected matches free on Seven and 7plus.",
+          "Check local times — the Chennai opener is an evening game in Australia.",
+          "Tickets through Cricket Australia and club sites; kids' tickets are cheap.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When does BBL 2026–27 start?", answer: "On 12 December 2026 in Chennai." },
+      { question: "When is the BBL final?", answer: "On Australia Day, 26 January 2027." },
+      { question: "Why is a BBL match in India?", answer: "The season opener is being played in Chennai — the first BBL match played in India." },
+      { question: "Where can I watch the Big Bash?", answer: "On Fox Cricket and Kayo, with selected matches free on Seven and 7plus." },
+    ],
+    sources: [
+      { name: "cricket.com.au — BBL|16 schedule announced", url: "https://www.cricket.com.au/news/4534480/bbl16-big-bash-league-season-schedule-fixture-announced-dates-chennai-christmas-eve-canberra-melbourne-sydney-perth" },
+      { name: "Flashscore — Christmas Eve and Australia Day cricket returns", url: "https://www.flashscore.com/news/bbl-schedule-2026-27-unveiled/tQMzQx0n/" },
+      { name: "MCG — BBL|16 fixture released", url: "https://www.mcg.org.au/news/2026/july/bbl16-fixture-released" },
+    ],
+    methodology: "Compiled from Cricket Australia and sports media, checked 29 November 2026.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);

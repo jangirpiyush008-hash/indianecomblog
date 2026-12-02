@@ -1290,6 +1290,122 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Emaar and UAE media, checked 28 November 2026. Timings and closures may change.",
   },
+  {
+    id: "ae-abu-dhabi-grand-prix-2026",
+    slug: "abu-dhabi-grand-prix-2026-dates-tickets-concerts",
+    title: "Abu Dhabi Grand Prix 2026: dates, tickets and the Yasalam concerts",
+    seoTitle: "Abu Dhabi Grand Prix 2026: Dates, Tickets and Concerts",
+    subtitle: "Formula 1's season finale is at Yas Marina from 3 to 6 December, with the race on Sunday.",
+    excerpt:
+      "The F1 Abu Dhabi Grand Prix 2026 runs 3–6 December at Yas Marina Circuit, race day Sunday 6 December. Tickets, after-race concerts and getting there.",
+    category: "entertainment",
+    tags: ["Formula 1", "Abu Dhabi", "Yas Island", "Sports"],
+    publishedAt: "2026-11-29T11:00:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A packed indoor arena with colourful lighting",
+    keyTakeaways: [
+      "The Abu Dhabi Grand Prix closes the 2026 F1 season at Yas Marina Circuit.",
+      "Most sources list 3–6 December 2026, with the race on Sunday 6 December around 5pm local time.",
+      "F1 confirmed in August that the race would go ahead as scheduled.",
+      "Race tickets include the Yasalam after-race concerts; named acts include Zara Larsson, Lewis Capaldi and Imagine Dragons.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: the season finale is next weekend. Buy only through the official Abu Dhabi GP site or its ticket partner, and plan your transport — Yas Island traffic is heavy on race day." },
+      { type: "h2", id: "facts", text: "Key facts" },
+      {
+        type: "table",
+        head: ["Detail", "2026"],
+        rows: [
+          ["Dates", "3–6 December (race Sunday 6 December)"],
+          ["Venue", "Yas Marina Circuit, Yas Island"],
+          ["Race start", "About 5pm local time"],
+          ["Concerts", "Yasalam after-race concerts, included with race tickets"],
+        ],
+      },
+      { type: "h2", id: "tickets", text: "Tickets" },
+      {
+        type: "ul",
+        items: [
+          "Buy on the official Abu Dhabi GP website or its authorised partner.",
+          "Grandstand tickets cost more than Abu Dhabi Hill general admission; prices vary by stand.",
+          "The finale often sells out — check availability early.",
+        ],
+      },
+      { type: "h2", id: "getting", text: "Getting there" },
+      { type: "p", text: "Use the official shuttle buses and park-and-ride from Abu Dhabi and Dubai where offered, and allow plenty of time after the race." },
+    ],
+    faq: [
+      { question: "When is the Abu Dhabi Grand Prix 2026?", answer: "3–6 December 2026, with the race on Sunday 6 December." },
+      { question: "Where is the Abu Dhabi Grand Prix?", answer: "At Yas Marina Circuit on Yas Island." },
+      { question: "Do race tickets include the concerts?", answer: "Yes, race tickets include access to the Yasalam after-race concerts." },
+      { question: "Is the 2026 race going ahead?", answer: "Yes. Formula 1 confirmed in August 2026 that it would take place as scheduled." },
+    ],
+    sources: [
+      { name: "Gulf News — Abu Dhabi to host 2026 F1 season finale at Yas Marina", url: "https://gulfnews.com/sport/abu-dhabi-to-host-2026-f1-season-finale-at-yas-marina-circuit-1.500746214" },
+      { name: "Khaleej Times — F1 confirms Abu Dhabi Grand Prix on schedule", url: "https://www.khaleejtimes.com/sports/f1/f1-abu-dhabi-grand-prix-confirmed-december-on-schedule" },
+      { name: "Visit Abu Dhabi — F1 Etihad Abu Dhabi Grand Prix", url: "https://visitabudhabi.ae/en/events/platinum-events/f1-etihad-abudhabi-grand-prix" },
+    ],
+    methodology: "Compiled from UAE media and Visit Abu Dhabi, checked 29 November 2026. One listing gives 4–7 December; confirm on the official site.",
+  },
+  {
+    id: "ae-sheikh-zayed-festival-2026-27",
+    slug: "sheikh-zayed-festival-2026-27-tickets-timings",
+    title: "Sheikh Zayed Festival 2026–27: Dh10 tickets, timings and what's on",
+    seoTitle: "Sheikh Zayed Festival 2026–27: Tickets, Timings, What's On",
+    subtitle: "Open at Al Wathba, Abu Dhabi, from 30 October 2026 to mid-March 2027, with special Eid Al Etihad nights.",
+    excerpt:
+      "Sheikh Zayed Festival 2026–27 runs at Al Wathba from 30 October to mid-March. Dh10 entry, opening hours, Eid Al Etihad fireworks and New Year's Eve tickets.",
+    category: "entertainment",
+    tags: ["Sheikh Zayed Festival", "Abu Dhabi", "Things to Do", "Family"],
+    publishedAt: "2026-11-29T10:30:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1467810563316-b5476525c0f9?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Sparklers glowing at a night-time celebration",
+    keyTakeaways: [
+      "The festival opened on 30 October 2026 and runs for about 136 days, to around 13–14 March 2027.",
+      "General entry is Dh10; People of Determination enter free.",
+      "Open from 4pm, closing at midnight on weekdays and 1am at weekends and on public holidays.",
+      "A special Eid Al Etihad programme runs 1–3 December with nightly fireworks; New Year's Eve needs a separate ticket.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: it's one of the cheapest big nights out in the UAE — Dh10 gets you in. Go early in the evening, bring cash for food stalls, and book a separate ticket if you want New Year's Eve there." },
+      { type: "h2", id: "info", text: "Tickets and hours" },
+      {
+        type: "table",
+        head: ["", "Details"],
+        rows: [
+          ["Season", "30 October 2026 – mid-March 2027"],
+          ["Entry", "Dh10 (free for People of Determination)"],
+          ["Hours", "From 4pm; midnight on weekdays, 1am weekends and holidays"],
+          ["Eid Al Etihad", "1–3 December, nightly fireworks and parades"],
+          ["New Year's Eve", "Separate NYE ticket required"],
+        ],
+      },
+      { type: "h2", id: "whats-on", text: "What's on" },
+      {
+        type: "ul",
+        items: [
+          "Heritage village and pavilions from countries around the world.",
+          "Rides, VR attractions and a floating market.",
+          "Food stalls, performances and parades.",
+          "Fireworks on special nights.",
+        ],
+      },
+      { type: "h2", id: "getting", text: "Getting there" },
+      { type: "p", text: "The festival is at Al Wathba, about 40 minutes from central Abu Dhabi. There's on-site parking; traffic builds on holiday nights." },
+    ],
+    faq: [
+      { question: "How much is a Sheikh Zayed Festival ticket?", answer: "Dh10 for general entry; People of Determination enter free." },
+      { question: "When does the Sheikh Zayed Festival close?", answer: "Around 13–14 March 2027." },
+      { question: "What time does the festival open?", answer: "4pm daily, closing at midnight on weekdays and 1am on weekends and holidays." },
+      { question: "Can I use a normal ticket on New Year's Eve?", answer: "No. New Year's Eve has separate tickets." },
+    ],
+    sources: [
+      { name: "Khaleej Times — Your guide to Abu Dhabi's Sheikh Zayed Festival", url: "https://www.khaleejtimes.com/uae/abu-dhabi-sheikh-zayed-festival-2026-2027-tickets-attractions" },
+      { name: "Emirates 24|7 — Sheikh Zayed Festival 2026 now open", url: "https://www.emirates247.com/uae/sheikh-zayed-festival-2026-now-open-aed-10-tickets-timings-and-top-attractions/7446" },
+      { name: "Khaleej Times — Eid Al Etihad 3-day fireworks at Sheikh Zayed Festival", url: "https://www.khaleejtimes.com/sheikh-zayed-festival-55-eid-al-etihad-3-day-fireworks-performances" },
+    ],
+    methodology: "Compiled from UAE media coverage, checked 29 November 2026. Check zayedfestival.ae for the latest programme.",
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);

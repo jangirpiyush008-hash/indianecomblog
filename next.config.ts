@@ -27,6 +27,11 @@ const nextConfig: NextConfig = {
       { source: "/search", destination: "/in/search", permanent: true },
       { source: "/tag/:tag", destination: "/in/tag/:tag", permanent: true },
       { source: "/feed.xml", destination: "/in/feed.xml", permanent: true },
+      // Duplicate Lifestyle articles merged into the existing article on the same topic (Nov 2026).
+      { source: "/in/lifestyle/ayushman-vay-vandana-card-70-plus-how-to-apply", destination: "/in/money/ayushman-vay-vandana-card-70-plus", permanent: true },
+      { source: "/us/lifestyle/medicare-open-enrollment-ends-december-7-what-to-check", destination: "/us/money/medicare-open-enrollment-2027-part-d-premiums", permanent: true },
+      { source: "/ca/lifestyle/canadian-dental-care-plan-eligibility-co-payment", destination: "/ca/money/canadian-dental-care-plan-eligibility", permanent: true },
+      { source: "/de/lifestyle/elektronische-patientenakte-epa-nutzen-widersprechen", destination: "/de/technologie/elektronische-patientenakte-epa-nutzen-widersprechen", permanent: true },
     ];
   },
   images: {
