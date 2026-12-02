@@ -1370,6 +1370,127 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir de Billboard Brasil, Gazeta SP e Prefeitura de São Paulo, conferido em 29 de novembro de 2026.",
   },
+  {
+    id: "br-etias-brasileiros",
+    slug: "etias-brasileiros-europa-quando-comeca-valor",
+    title: "ETIAS: a autorização de 20 euros que brasileiros vão precisar para a Europa",
+    seoTitle: "ETIAS para Brasileiros: Quando Começa e Quanto Custa",
+    subtitle: "A UE prevê o início no último trimestre de 2026, com período de transição. Ainda não dá para pedir.",
+    excerpt:
+      "O ETIAS será exigido de brasileiros no Espaço Schengen: taxa de 20 euros, validade de 3 anos e início previsto para o fim de 2026. Como vai funcionar.",
+    category: "travel",
+    tags: ["ETIAS", "Europa", "Viagem Internacional", "Passaporte"],
+    publishedAt: "2026-12-02T10:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Mapa, caderno, câmera e mochila preparados para uma viagem",
+    keyTakeaways: [
+      "O ETIAS é uma autorização prévia de viagem para quem não precisa de visto, como os brasileiros, no Espaço Schengen.",
+      "A taxa é de 20 euros; menores de 18 e maiores de 70 anos não pagam, mas precisam pedir.",
+      "A UE prevê o início no último trimestre de 2026, com a data exata anunciada meses antes.",
+      "Haverá período de transição, e o pedido ainda não está aberto.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: por enquanto, nada muda — brasileiros continuam entrando na Europa só com passaporte. Quando o ETIAS começar, o pedido será on-line, com taxa de 20 euros e validade de três anos ou até o vencimento do passaporte." },
+      { type: "h2", id: "fatos", text: "O que se sabe" },
+      {
+        type: "table",
+        head: ["", "ETIAS"],
+        rows: [
+          ["Taxa", "20 euros (isentos: menores de 18 e maiores de 70)"],
+          ["Validade", "3 anos ou até o passaporte vencer"],
+          ["Início", "Último trimestre de 2026 (data a confirmar)"],
+          ["Como pedir", "Site ou app oficial da UE"],
+          ["Pagamento", "Cartão internacional"],
+        ],
+      },
+      { type: "h2", id: "golpes", text: "Cuidado com sites falsos" },
+      {
+        type: "ul",
+        items: [
+          "Ainda não é possível pedir o ETIAS — quem cobra agora está aplicando golpe.",
+          "Quando abrir, use apenas o site ou app oficial da União Europeia.",
+          "O ETIAS não é visto: não autoriza trabalho nem estudo.",
+        ],
+      },
+      { type: "h2", id: "ees", text: "E o EES?" },
+      { type: "p", text: "O Sistema de Entrada/Saída (EES), que registra digitais e foto na fronteira, é outra coisa: acontece no desembarque. O ETIAS é pedido antes da viagem." },
+    ],
+    faq: [
+      { question: "Brasileiro precisa de ETIAS para ir à Europa?", answer: "Vai precisar quando o sistema começar a funcionar, previsto para o fim de 2026." },
+      { question: "Quanto custa o ETIAS?", answer: "20 euros; menores de 18 e maiores de 70 anos são isentos da taxa." },
+      { question: "Já posso pedir o ETIAS?", answer: "Não. O sistema ainda não está recebendo pedidos." },
+      { question: "O ETIAS é um visto?", answer: "Não. É uma autorização de viagem para quem já é isento de visto." },
+    ],
+    sources: [
+      { name: "Comissão Europeia — ETIAS", url: "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en" },
+      { name: "Panrotas — ETIAS só será lançado no último trimestre de 2026", url: "https://www.panrotas.com.br/mercado/destinos/2025/03/etias-novo-visto-europeu-so-sera-lancado-no-ultimo-trimestre-de-2026_215499.html" },
+      { name: "Estado de Minas — O que é o ETIAS e como vai afetar brasileiros", url: "https://www.em.com.br/trends/2026/02/7361375-viagem-a-europa-no-fim-de-2026-o-que-e-o-etias-e-como-ele-vai-afetar-brasileiros.html" },
+    ],
+    methodology: "Reunido a partir da Comissão Europeia, Panrotas e Estado de Minas, conferido em 2 de dezembro de 2026.",
+  },
+  {
+    id: "br-direitos-passageiro-anac",
+    slug: "voo-atrasado-cancelado-direitos-passageiro-anac",
+    title: "Voo atrasado ou cancelado: seus direitos pela ANAC",
+    seoTitle: "Voo Atrasado ou Cancelado: Seus Direitos pela ANAC",
+    subtitle: "Comunicação, alimentação, hospedagem e reembolso: o que a companhia aérea deve oferecer em cada caso.",
+    excerpt:
+      "Voo atrasado ou cancelado? Pela Resolução 400 da ANAC, você tem direito a assistência conforme a espera, reacomodação ou reembolso. Veja como pedir.",
+    category: "travel",
+    tags: ["ANAC", "Voos", "Direitos do Consumidor", "Férias"],
+    publishedAt: "2026-12-02T09:30:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Asa de avião acima das nuvens",
+    keyTakeaways: [
+      "A Resolução 400 da ANAC garante assistência material conforme o tempo de espera.",
+      "A partir de 1 hora: comunicação; 2 horas: alimentação; 4 horas: hospedagem e transporte, se houver pernoite.",
+      "Atraso de mais de 4 horas, cancelamento ou overbooking dão direito a escolher entre reacomodação, reembolso integral ou outro meio de transporte.",
+      "Se a empresa não resolver, reclame no consumidor.gov.br.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: peça a assistência no balcão ou no app assim que o atraso for anunciado e guarde todos os comprovantes. Com atraso acima de 4 horas ou cancelamento, você escolhe entre ser reacomodado, receber o reembolso integral ou seguir por outro meio." },
+      { type: "h2", id: "assistencia", text: "Assistência por tempo de espera" },
+      {
+        type: "table",
+        head: ["Tempo de espera", "O que a empresa deve oferecer"],
+        rows: [
+          ["A partir de 1 hora", "Comunicação (internet, telefone)"],
+          ["A partir de 2 horas", "Alimentação (voucher, lanche, bebida)"],
+          ["A partir de 4 horas", "Hospedagem (se houver pernoite) e transporte"],
+        ],
+      },
+      { type: "h2", id: "escolha", text: "Suas opções em atraso longo ou cancelamento" },
+      {
+        type: "ul",
+        items: [
+          "Reacomodação no próximo voo disponível ou em data à sua escolha.",
+          "Reembolso integral, inclusive da tarifa de embarque.",
+          "Execução do serviço por outro meio de transporte.",
+        ],
+      },
+      { type: "h2", id: "reclamar", text: "Como reclamar" },
+      {
+        type: "ol",
+        items: [
+          "Registre a reclamação na própria companhia e anote o protocolo.",
+          "Se não resolver, use o consumidor.gov.br.",
+          "Guarde notas de despesas para eventual pedido de indenização.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Quanto tempo de atraso dá direito a alimentação?", answer: "A partir de 2 horas de espera." },
+      { question: "Quando tenho direito a hotel?", answer: "A partir de 4 horas de espera, se houver necessidade de pernoite." },
+      { question: "Posso pedir reembolso se o voo atrasar?", answer: "Sim, se o atraso passar de 4 horas, além de casos de cancelamento ou overbooking." },
+      { question: "Onde reclamar de companhia aérea?", answer: "Na própria empresa e, se não resolver, no consumidor.gov.br." },
+    ],
+    sources: [
+      { name: "ANAC — Direitos dos passageiros", url: "https://www.gov.br/anac/pt-br/assuntos/passageiros" },
+      { name: "ANAC — Resolução nº 400/2016", url: "https://www.anac.gov.br/assuntos/legislacao/legislacao-1/resolucoes/resolucoes-2016/resolucao-no-400-13-12-2016" },
+      { name: "consumidor.gov.br", url: "https://www.consumidor.gov.br/" },
+    ],
+    methodology: "Reunido a partir das regras da ANAC (Resolução 400), conferido em 2 de dezembro de 2026.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);

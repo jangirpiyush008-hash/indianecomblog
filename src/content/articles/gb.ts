@@ -1322,6 +1322,122 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Glastonbury's official site and UK music press, checked 29 November 2026.",
   },
+  {
+    id: "gb-etias-uk-travellers",
+    slug: "etias-uk-travellers-start-date-fee",
+    title: "ETIAS for UK travellers: the €20 EU travel permit and when you'll need it",
+    seoTitle: "ETIAS for UK Travellers: €20 Fee and Start Date",
+    subtitle: "The EU says ETIAS will start in the last quarter of 2026 — with a grace period before it's enforced.",
+    excerpt:
+      "ETIAS, the EU's €20 travel permit for Britons, is due in late 2026 with a transition period. Who needs it, cost, validity and how to avoid scam sites.",
+    category: "travel",
+    tags: ["ETIAS", "Europe Travel", "Passports", "EU"],
+    publishedAt: "2026-12-02T10:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A map, notebook, camera and backpack laid out for trip planning",
+    keyTakeaways: [
+      "ETIAS is a pre-travel authorisation for visa-free visitors, including UK passport holders, to most EU and Schengen countries.",
+      "The fee is €20; under-18s and over-70s don't pay but still need one.",
+      "The EU says it will start in the last quarter of 2026; the exact date is announced months in advance.",
+      "There's a transition and grace period, so it won't be strictly enforced on day one. You can't apply yet.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: you don't need ETIAS yet. When it launches, you'll apply online or in the official app, pay €20 and get an authorisation linked to your passport, valid for three years or until the passport expires." },
+      { type: "h2", id: "facts", text: "Key facts" },
+      {
+        type: "table",
+        head: ["", "ETIAS"],
+        rows: [
+          ["Cost", "€20 (free under 18 and over 70)"],
+          ["Validity", "3 years, or until your passport expires"],
+          ["Start", "Last quarter of 2026 (date to be confirmed)"],
+          ["Countries", "Schengen area plus a few others such as Cyprus"],
+          ["Not a visa", "It's a travel authorisation for visa-free visitors"],
+        ],
+      },
+      { type: "h2", id: "ees", text: "How it fits with EES" },
+      { type: "p", text: "The Entry/Exit System (EES), which records fingerprints and a photo at the border, is separate. ETIAS is what you apply for before you travel; EES happens at the border." },
+      { type: "h2", id: "scams", text: "Avoid scam sites" },
+      {
+        type: "ul",
+        items: [
+          "Only use the official EU ETIAS website or app when it opens.",
+          "Unofficial sites charge many times the €20 fee.",
+          "No one can sell you ETIAS before the system launches.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Do I need ETIAS now?", answer: "No. The EU says it isn't operating yet and isn't taking applications." },
+      { question: "How much does ETIAS cost?", answer: "€20; under-18s and over-70s are exempt from the fee." },
+      { question: "How long does ETIAS last?", answer: "Three years, or until your passport expires." },
+      { question: "Is ETIAS a visa?", answer: "No, it's a travel authorisation for people who don't need a visa." },
+    ],
+    sources: [
+      { name: "European Commission — ETIAS", url: "https://home-affairs.ec.europa.eu/policies/schengen/smart-borders/european-travel-information-authorisation-system_en" },
+      { name: "Which? — European visa waiver no longer confirmed for 2026", url: "https://www.which.co.uk/news/article/etias-visa-waiver-europe-aUyAH7U3Hd2p" },
+      { name: "MoneySavingExpert — ETIAS guide for UK travellers", url: "https://www.moneysavingexpert.com/travel/etias-complete-guide-uk-travellers" },
+    ],
+    methodology: "Compiled from the European Commission, Which? and MoneySavingExpert, checked 2 December 2026.",
+  },
+  {
+    id: "gb-passport-fees-2026",
+    slug: "uk-passport-fees-2026-how-much",
+    title: "UK passport fees 2026: how much a new or renewed passport costs",
+    seoTitle: "UK Passport Fees 2026: Adult, Child and Fast Track Costs",
+    subtitle: "Prices rose on 8 April 2026. An adult online application is now £102.",
+    excerpt:
+      "UK passport fees rose in April 2026: £102 online for adults, £66.50 for children, £115.50 by post. Plus processing times and when to renew before travel.",
+    category: "travel",
+    tags: ["Passports", "HM Passport Office", "Travel Admin", "Fees"],
+    publishedAt: "2026-12-02T09:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "The view from a plane window at sunset",
+    keyTakeaways: [
+      "From 8 April 2026, an adult online passport application in the UK costs £102 (up from £94.50).",
+      "A child online application costs £66.50; adult postal applications £115.50.",
+      "Applying from abroad online costs £116.50 for adults.",
+      "Apply online — it's cheaper than paper — and allow up to three weeks.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: renew online on GOV.UK for £102 (adults) or £66.50 (children). Allow three weeks, longer in spring and summer, and check the expiry rules for where you're going." },
+      { type: "h2", id: "fees", text: "Standard fees from April 2026" },
+      {
+        type: "table",
+        head: ["Application", "Fee"],
+        rows: [
+          ["Adult, online (UK)", "£102"],
+          ["Child, online (UK)", "£66.50"],
+          ["Adult, paper (UK)", "£115.50"],
+          ["Adult, online (from abroad)", "£116.50"],
+        ],
+      },
+      { type: "p", text: "Fast Track and Premium services cost more; check GOV.UK for current prices." },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "For EU trips, your passport must be under 10 years old on entry and valid for 3 months after you leave.",
+          "Don't book travel until your new passport arrives.",
+          "Use only GOV.UK — third-party sites add fees.",
+        ],
+      },
+      { type: "h2", id: "eta", text: "Visiting the UK? Different fee" },
+      { type: "p", text: "The UK's Electronic Travel Authorisation (ETA) for visitors also rose from £16 to £20 in April 2026. That's for foreign visitors, not British citizens." },
+    ],
+    faq: [
+      { question: "How much is a UK passport in 2026?", answer: "£102 for an adult applying online in the UK, since 8 April 2026." },
+      { question: "How much is a child passport?", answer: "£66.50 online." },
+      { question: "How long does a passport take?", answer: "Allow up to three weeks for a standard application." },
+      { question: "Is it cheaper to apply online?", answer: "Yes. Paper applications cost £115.50 for adults." },
+    ],
+    sources: [
+      { name: "GOV.UK — Passport fees", url: "https://gov.uk/passport-fees" },
+      { name: "GOV.UK — New fees for passport applications", url: "https://www.gov.uk/government/news/new-fees-for-passport-applications" },
+      { name: "Time Out — UK passport prices go up", url: "https://www.timeout.com/uk/news/warning-for-brits-uk-passport-prices-are-about-to-go-up-032326" },
+    ],
+    methodology: "Compiled from GOV.UK and Time Out, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

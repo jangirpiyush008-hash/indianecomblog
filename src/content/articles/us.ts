@@ -1378,6 +1378,123 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from CPSC releases and fire-safety guidance citing NFPA data, checked 29 November 2026.",
   },
+  {
+    id: "us-tsa-confirmid-45-fee",
+    slug: "tsa-confirmid-45-fee-no-real-id",
+    title: "No REAL ID? How TSA's $45 ConfirmID works",
+    seoTitle: "TSA ConfirmID: The $45 Fee If You Fly Without REAL ID",
+    subtitle: "Since February 1, 2026, travelers without a REAL ID or other accepted ID can pay $45 online to try to verify their identity.",
+    excerpt:
+      "Flying without a REAL ID or passport? TSA ConfirmID costs $45, is paid online before the airport, covers 10 days and doesn't guarantee you'll get through.",
+    category: "travel",
+    tags: ["REAL ID", "TSA", "Air Travel", "Holidays"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A traveller waiting at an airport gate",
+    keyTakeaways: [
+      "TSA ConfirmID launched February 1, 2026, for travelers 18+ without a REAL ID, passport or other accepted ID.",
+      "It costs $45, paid online at tsa.gov/ConfirmID before you get to the checkpoint — airports don't take cash.",
+      "An approved verification is valid for 10 days of travel.",
+      "It's not guaranteed: if TSA can't verify you, you may be turned away.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if your driver's license doesn't have the REAL ID star and you have no passport, pay the $45 ConfirmID fee online before you leave home, bring your receipt, and arrive early — verification can take up to 30 minutes." },
+      { type: "h2", id: "how", text: "How ConfirmID works" },
+      {
+        type: "ol",
+        items: [
+          "Go to tsa.gov/ConfirmID and enter your legal name and the start date of your trip.",
+          "Pay $45 by card, PayPal or Venmo.",
+          "Bring the receipt and whatever ID you have to the checkpoint.",
+          "TSA tries to verify your identity; allow extra time.",
+          "If approved, you're covered for 10 days of travel.",
+        ],
+      },
+      { type: "h2", id: "ids", text: "IDs that avoid the fee" },
+      {
+        type: "table",
+        head: ["Accepted ID", "Notes"],
+        rows: [
+          ["REAL ID-compliant license", "Look for the star in the top corner"],
+          ["U.S. passport or passport card", "Valid, unexpired"],
+          ["Trusted traveler card", "Global Entry, NEXUS, SENTRI"],
+          ["Military ID and some others", "See TSA's full list"],
+        ],
+      },
+      { type: "h2", id: "tip", text: "Better option: get a REAL ID" },
+      { type: "p", text: "If you fly more than once a year, a REAL ID from your state DMV costs less over time than repeated $45 fees. Book a DMV appointment well before holiday travel." },
+    ],
+    faq: [
+      { question: "Can I still fly without a REAL ID?", answer: "Yes, with a passport or another accepted ID — or by paying $45 for TSA ConfirmID, which isn't guaranteed." },
+      { question: "How long is ConfirmID valid?", answer: "10 days from approval." },
+      { question: "Can I pay the $45 at the airport?", answer: "No. Pay online at tsa.gov/ConfirmID before you reach security; cash isn't accepted." },
+      { question: "Do kids need ConfirmID?", answer: "No. Children under 18 traveling with an adult don't need ID for domestic flights." },
+    ],
+    sources: [
+      { name: "NBC News — No REAL ID yet? You can still fly, but it may cost $45", url: "https://www.nbcnews.com/news/us-news/real-id-deadline-rcna256838" },
+      { name: "FOX 4 — How TSA ConfirmID works", url: "https://www.fox4news.com/news/tsa-charging-45-real-id-confirmid-how-to-pay" },
+      { name: "AFAR — Still don't have a REAL ID?", url: "https://www.afar.com/magazine/new-tsa-rule-would-result-in-a-fine-for-not-having-a-real-id" },
+    ],
+    methodology: "Compiled from national news coverage of TSA's ConfirmID launch, checked 2 December 2026. Check tsa.gov before you fly.",
+  },
+  {
+    id: "us-dot-automatic-airline-refunds",
+    slug: "flight-cancelled-delayed-refund-rights-dot",
+    title: "Flight cancelled or badly delayed? Your right to a cash refund",
+    seoTitle: "Flight Cancelled or Delayed? Your Refund Rights (DOT)",
+    subtitle: "Under the DOT's refund rule, airlines owe you money back — not just a voucher — if you don't accept rebooking.",
+    excerpt:
+      "If your flight is cancelled or delayed 3+ hours (domestic) or 6+ hours (international) and you don't fly, DOT rules say you're owed a refund. How to claim.",
+    category: "travel",
+    tags: ["Air Travel", "Refunds", "Consumer Rights", "Holidays"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Clouds seen from above at sunrise",
+    keyTakeaways: [
+      "If an airline cancels or significantly changes your flight and you don't accept the alternative, you're entitled to a refund.",
+      "A significant delay means more than 3 hours for domestic flights and more than 6 hours for international ones.",
+      "Refunds must be in cash or your original payment method unless you agree to a voucher.",
+      "You can also get bag fees back if checked bags are significantly delayed.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if your flight is cancelled or hit by a major delay and you decide not to fly, don't accept a voucher unless you want one. Ask for a refund to your card. If the airline refuses, file a complaint with the Department of Transportation." },
+      { type: "h2", id: "when", text: "When you're owed a refund" },
+      {
+        type: "table",
+        head: ["Situation", "Refund?"],
+        rows: [
+          ["Flight cancelled, you don't take the rebooking", "Yes"],
+          ["Delay of 3+ hours (domestic) / 6+ hours (international) and you don't travel", "Yes"],
+          ["Change of airport or downgrade of class", "Yes, if you don't accept"],
+          ["Checked bag significantly delayed", "Bag fee refunded"],
+          ["You cancel a non-refundable ticket yourself", "Usually no"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How to claim" },
+      {
+        type: "ol",
+        items: [
+          "Don't accept the rebooking or a voucher if you want your money back.",
+          "Ask the airline for a refund to your original payment method — online, in the app or at the desk.",
+          "Keep screenshots of the cancellation or delay notice.",
+          "If you don't get it, file a complaint at transportation.gov/airconsumer.",
+        ],
+      },
+      { type: "callout", title: "Check the latest rules", text: "Airline consumer rules can change. Check the DOT's Fly Rights pages for the version in force before you claim." },
+    ],
+    faq: [
+      { question: "Do airlines have to refund cancelled flights?", answer: "Yes, if you don't accept the rebooking or other alternative they offer." },
+      { question: "How long does a delay have to be for a refund?", answer: "More than 3 hours for domestic flights and more than 6 hours for international flights, if you choose not to travel." },
+      { question: "Can an airline give me a voucher instead?", answer: "Only if you agree. Otherwise the refund should go back to your original payment method." },
+      { question: "Where do I complain if an airline won't refund me?", answer: "To the U.S. Department of Transportation's Aviation Consumer Protection office." },
+    ],
+    sources: [
+      { name: "DOT — What airline passengers need to know about the automatic refund rule", url: "https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule" },
+      { name: "Federal Register — Refunds and other consumer protections", url: "https://www.federalregister.gov/documents/2024/04/26/2024-07177/refunds-and-other-consumer-protections" },
+      { name: "CBS News — Airline refunds for delayed flights", url: "https://www.cbsnews.com/news/airline-refunds-for-delayed-flights-dot-rule" },
+    ],
+    methodology: "Compiled from the DOT's rule and guidance and CBS News, checked 2 December 2026. Confirm current rules on transportation.gov.",
+  },
 ];
 
 export const articles = buildArticles("us", drafts);

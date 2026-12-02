@@ -1335,6 +1335,120 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus Bundesgesundheitsministerium, Pharmazeutischer Zeitung und Stiftung Warentest, Stand 29. November 2026. Kein Ersatz für ärztlichen Rat.",
   },
+  {
+    id: "de-uk-eta-deutsche",
+    slug: "eta-grossbritannien-deutsche-kosten-antrag",
+    title: "ETA für Großbritannien: Was Deutsche für die Einreise brauchen",
+    seoTitle: "ETA Großbritannien für Deutsche: Kosten und Antrag",
+    subtitle: "Ohne digitale Einreisegenehmigung lassen Airlines und Fähren Sie nicht mehr an Bord. Die Gebühr liegt jetzt bei 20 Pfund.",
+    excerpt:
+      "Für Reisen nach Großbritannien brauchen Deutsche eine ETA. Sie kostet seit April 2026 £20, gilt zwei Jahre und wird per App oder GOV.UK beantragt.",
+    category: "travel",
+    tags: ["Großbritannien", "ETA", "Einreise", "Reisen"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Flugzeugflügel über den Wolken",
+    keyTakeaways: [
+      "Deutsche brauchen für Reisen nach Großbritannien eine Electronic Travel Authorisation (ETA).",
+      "Seit April 2026 kostet sie £20 (rund 23 Euro); vorher £16.",
+      "Die ETA gilt zwei Jahre oder bis der Reisepass abläuft.",
+      "Seit Februar 2026 gilt bei Airlines und Fähren: ohne ETA keine Mitreise.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Laden Sie die offizielle App „UK ETA“ herunter oder nutzen Sie GOV.UK, scannen Sie Ihren Reisepass, machen Sie ein Foto und zahlen Sie £20. Meist kommt die Genehmigung schnell – rechnen Sie aber mit bis zu drei Werktagen." },
+      { type: "h2", id: "fakten", text: "Die wichtigsten Fakten" },
+      {
+        type: "table",
+        head: ["", "UK ETA"],
+        rows: [
+          ["Kosten", "£20 pro Person (seit April 2026)"],
+          ["Gültigkeit", "2 Jahre oder bis Passablauf"],
+          ["Antrag", "App „UK ETA“ oder GOV.UK"],
+          ["Bearbeitung", "Meist schnell, bis zu 3 Werktage"],
+          ["Kinder", "Brauchen eine eigene ETA"],
+        ],
+      },
+      { type: "h2", id: "pass", text: "Personalausweis reicht nicht" },
+      { type: "p", text: "Für die Einreise nach Großbritannien brauchen Sie einen Reisepass – der Personalausweis wird seit 2021 in der Regel nicht mehr akzeptiert. Die ETA wird mit dem Pass verknüpft, den Sie beim Antrag angeben." },
+      { type: "h2", id: "abzocke", text: "Vorsicht vor Drittanbietern" },
+      {
+        type: "ul",
+        items: [
+          "Nur die offizielle App oder GOV.UK nutzen.",
+          "Inoffizielle Seiten verlangen oft ein Vielfaches der Gebühr.",
+          "Die ETA ist kein Visum und erlaubt keine Arbeit in Großbritannien.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Brauchen Deutsche eine ETA für England?", answer: "Ja. Für Reisen nach Großbritannien ist eine ETA nötig." },
+      { question: "Was kostet die ETA?", answer: "£20 pro Person seit April 2026." },
+      { question: "Wie lange gilt die ETA?", answer: "Zwei Jahre oder bis zum Ablauf des Reisepasses." },
+      { question: "Reicht der Personalausweis für Großbritannien?", answer: "In der Regel nein — Sie brauchen einen Reisepass." },
+    ],
+    sources: [
+      { name: "ADAC — Einreise nach Großbritannien: ETA ab sofort teurer", url: "https://www.adac.de/news/einreise-grossbritannien-eta/" },
+      { name: "GOV.UK — Passport and ETA fees", url: "https://www.gov.uk/government/news/new-fees-for-passport-applications" },
+      { name: "web.de — Großbritannien stellt ETA scharf", url: "https://web.de/magazine/auto/uk-einreisegenehmigung-2522026-grossbritannien-stellt-eta-scharf-41785774" },
+    ],
+    methodology: "Zusammengestellt aus ADAC, GOV.UK und web.de, Stand 2. Dezember 2026.",
+  },
+  {
+    id: "de-fahrplanwechsel-2026",
+    slug: "fahrplanwechsel-bahn-dezember-2026-neuerungen",
+    title: "Fahrplanwechsel am 13. Dezember: Was sich bei der Bahn ändert",
+    seoTitle: "Bahn-Fahrplanwechsel Dezember 2026: Die Neuerungen",
+    subtitle: "Stabile Preise im Fernverkehr, das Familienticket dauerhaft, ein neuer ICE-Sprinter Hamburg–München.",
+    excerpt:
+      "Ab 13. Dezember 2026 gilt der neue Bahn-Fahrplan: stabile Fernverkehrspreise, dauerhaftes Familienticket, neue Sprinter und mehr Züge ins Ausland.",
+    category: "travel",
+    tags: ["Deutsche Bahn", "Fahrplan", "Bahnreisen", "Tickets"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1541427468627-a89a96e5ca1d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Ein Zug fährt durch eine herbstliche Berglandschaft",
+    keyTakeaways: [
+      "Der neue Fernverkehrsfahrplan gilt ab Sonntag, 13. Dezember 2026; Tickets sind seit 14. Oktober buchbar.",
+      "Die Einstiegspreise für Spar- und Flexpreise sowie die BahnCards bleiben stabil.",
+      "Das Familienticket wird nach einem Test dauerhaft eingeführt.",
+      "Neu: ein ICE-Sprinter Hamburg–München (dreimal täglich je Richtung) und mehr Verbindungen nach Italien, Paris und Wien.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Prüfen Sie Ihre regelmäßigen Verbindungen in der DB-App, denn Abfahrtszeiten können sich ändern. Im Fernverkehr bleiben die Einstiegspreise gleich; im Nahverkehr setzen die Verkehrsverbünde ihre Preise selbst." },
+      { type: "h2", id: "neu", text: "Die wichtigsten Neuerungen" },
+      {
+        type: "table",
+        head: ["Was", "Details"],
+        rows: [
+          ["Preise Fernverkehr", "Stabile Einstiegspreise, BahnCard-Preise unverändert"],
+          ["Familienticket", "Dauerhaft im Angebot"],
+          ["ICE-Sprinter", "Neu: Hamburg–München, Halt nur in Hannover und Nürnberg"],
+          ["Ausland", "Mehr Züge nach Italien, Paris und Wien"],
+          ["Nachtzug", "Berlin–Paris wird eingestellt"],
+        ],
+      },
+      { type: "h2", id: "tipps", text: "Tipps" },
+      {
+        type: "ul",
+        items: [
+          "Gespeicherte Verbindungen in der App neu prüfen.",
+          "Sparpreise für die Weihnachtszeit früh buchen.",
+          "Pendler: Änderungen im Nahverkehr beim eigenen Verkehrsverbund nachsehen.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Wann ist der Fahrplanwechsel 2026?", answer: "Am Sonntag, 13. Dezember 2026." },
+      { question: "Werden Bahntickets teurer?", answer: "Im Fernverkehr bleiben die Einstiegspreise und BahnCard-Preise laut DB stabil." },
+      { question: "Was ist neu im Fahrplan 2027?", answer: "Unter anderem ein ICE-Sprinter Hamburg–München, mehr Auslandsverbindungen und das dauerhafte Familienticket." },
+      { question: "Fährt der Nachtzug Berlin–Paris weiter?", answer: "Nein, die Verbindung wird eingestellt." },
+    ],
+    sources: [
+      { name: "Deutsche Bahn — Fahrplan 2027: stabile Preise, neue Sprinter, mehr europäische Verbindungen", url: "https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Fahrplan-2027-stabile-Preise-neue-Sprinter-mehr-europaeische-Verbindungen-14065322" },
+      { name: "ZDFheute — Neuer Bahn-Fahrplan: schnellere Züge und mehr Reisen in EU-Städte", url: "https://www.zdfheute.de/ratgeber/bahn-fahrplan-2027-aenderungen-100.html" },
+      { name: "ZDFheute — Bahn macht Tickets im Fernverkehr nicht teurer", url: "https://www.zdfheute.de/politik/deutschland/bahn-fernverkehr-tickets-preise-100.html" },
+    ],
+    methodology: "Zusammengestellt aus Mitteilungen der Deutschen Bahn und ZDFheute, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

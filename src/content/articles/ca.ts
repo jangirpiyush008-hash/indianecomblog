@@ -1331,6 +1331,131 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Health Canada, the Government of Ontario and Parachute, checked 29 November 2026.",
   },
+  {
+    id: "ca-us-registration-snowbirds",
+    slug: "canadians-us-registration-30-days-snowbirds",
+    title: "Staying in the U.S. 30+ days? How Canadians register with the U.S. government",
+    seoTitle: "Canadians in the U.S. 30+ Days: How to Register (Snowbirds)",
+    subtitle: "Snowbirds who drive south and stay longer than 30 days need to file a registration form online.",
+    excerpt:
+      "Canadians aged 14+ who enter the U.S. by land and stay 30+ days must register online with USCIS (Form G-325R). Who's affected, how to file and the tax-day rule.",
+    category: "travel",
+    tags: ["Snowbirds", "U.S. Travel", "Border", "Canada"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A driver's hands on the steering wheel at dusk",
+    keyTakeaways: [
+      "Since April 11, 2025, Canadians 14+ staying in the U.S. for 30 days or more must register if they didn't get an I-94 at entry.",
+      "It mainly affects people who drive across; air travellers usually get an electronic I-94 automatically.",
+      "File Form G-325R online through a myUSCIS account, then carry the proof of registration.",
+      "Separately, spending more than 182 days in the U.S. (3-year formula) can create U.S. tax obligations.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you're driving south for the winter and staying over 30 days, create a myUSCIS account, file Form G-325R before day 30, and keep the digital proof of registration with you." },
+      { type: "h2", id: "who", text: "Who needs to register" },
+      {
+        type: "table",
+        head: ["Situation", "Register?"],
+        rows: [
+          ["Flew in and got an I-94", "Generally already registered"],
+          ["Drove in, staying under 30 days", "No"],
+          ["Drove in, staying 30 days or more (14+)", "Yes"],
+          ["Children under 14", "Parents register them"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How to register" },
+      {
+        type: "ol",
+        items: [
+          "Create a USCIS online account (myUSCIS).",
+          "Complete Form G-325R.",
+          "Attend a biometrics appointment if asked.",
+          "Download and carry the proof of registration during your stay.",
+        ],
+      },
+      { type: "h2", id: "tax", text: "Don't forget the tax rule" },
+      { type: "p", text: "Snowbirds who spend too many days in the U.S. under the IRS substantial presence test may need to file Form 8840 to avoid being treated as U.S. tax residents. Talk to a cross-border tax adviser if you're close to the limit." },
+    ],
+    faq: [
+      { question: "Do Canadians need to register in the U.S.?", answer: "Canadians 14+ who stay 30 days or more and didn't receive an I-94 at entry must register." },
+      { question: "How do I register?", answer: "Online with Form G-325R through a myUSCIS account." },
+      { question: "Do I need to register if I fly?", answer: "Usually not — air travellers generally receive an I-94 automatically." },
+      { question: "Is there a penalty for not registering?", answer: "Reports say failing to register can bring fines or other penalties. Check USCIS guidance." },
+    ],
+    sources: [
+      { name: "CTV News — Canadians in U.S. for more than 30 days required to register", url: "https://ctvnews.ca/canada/article/explanations-and-reactions-as-canadians-in-us-for-more-than-30-days-are-required-to-register" },
+      { name: "Global News — Canadian travel to U.S.: registration rules explained", url: "https://globalnews.ca/news/11074444/canadians-travel-us-registration-rules-explained" },
+      { name: "CARP — New U.S. requirements for Canadian snowbirds", url: "https://www.carp.ca/2025/03/07/new-us-requirements-for-canadian-snowbirds/" },
+    ],
+    methodology: "Compiled from CTV News, Global News and CARP, checked 2 December 2026. Confirm current rules on uscis.gov.",
+  },
+  {
+    id: "ca-nexus-2026-changes",
+    slug: "nexus-card-fee-interview-changes-2026",
+    title: "NEXUS in 2026: the US$120 fee, interview deadlines and how to renew",
+    seoTitle: "NEXUS 2026: Fee, Interview Deadlines and Renewal",
+    subtitle: "The fee rose to US$120, children are free, and CBSA has changed how long you have to book an interview.",
+    excerpt:
+      "NEXUS now costs US$120 for five years (free under 18). CBSA changed interview timeframes in September 2026. How to apply, renew early and cut the wait.",
+    category: "travel",
+    tags: ["NEXUS", "Border", "Trusted Traveller", "Canada"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A traveller waiting at an airport gate",
+    keyTakeaways: [
+      "The NEXUS application fee is US$120 for a five-year membership; applicants under 18 pay nothing.",
+      "In September 2026, CBSA announced changes to the time new applicants have to book their interview.",
+      "Renew early: CBP lets members start renewing up to a year (364 days) before expiry.",
+      "Interviews use a two-step process, with part done on each side of the border.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: apply or renew through the Trusted Traveler Programs (TTP) website, pay US$120, and book your interview as soon as you're conditionally approved — the window to book is shorter than it used to be." },
+      { type: "h2", id: "facts", text: "Key facts" },
+      {
+        type: "table",
+        head: ["", "NEXUS"],
+        rows: [
+          ["Fee", "US$120 for 5 years"],
+          ["Children under 18", "Free"],
+          ["Where to apply", "Trusted Traveler Programs (TTP) website"],
+          ["Renewal", "Start up to 364 days before expiry"],
+          ["Benefits", "Faster crossings by land, air and water"],
+        ],
+      },
+      { type: "h2", id: "steps", text: "How to apply" },
+      {
+        type: "ol",
+        items: [
+          "Create a TTP account and fill in the application.",
+          "Pay the US$120 fee.",
+          "Wait for conditional approval.",
+          "Book your interview within the deadline given in your account.",
+          "Complete both steps of the interview and activate your card.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Check enrolment centres on both sides of the border for earlier slots.",
+          "Renewals are often approved without a new interview.",
+          "Use only the official TTP site — third-party services charge extra.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How much does NEXUS cost in 2026?", answer: "US$120 for a five-year membership; free for under-18s." },
+      { question: "When should I renew NEXUS?", answer: "You can start up to 364 days before your card expires." },
+      { question: "Where do I apply for NEXUS?", answer: "On the official Trusted Traveler Programs (TTP) website." },
+      { question: "Do I need an interview to renew?", answer: "Often not, but CBSA or CBP may ask for one." },
+    ],
+    sources: [
+      { name: "CBSA — Changes to NEXUS interview timeframe", url: "https://www.canada.ca/en/border-services-agency/news/2026/09/changes-to-nexus-interview-deadlines.html" },
+      { name: "CBP — Renew NEXUS", url: "https://cbp.gov/travel/trusted-traveler-programs/nexus/renew-nexus" },
+      { name: "CTV News — Changes are coming to the NEXUS application program", url: "https://www.ctvnews.ca/canada/article/changes-are-coming-to-the-nexus-application-program-heres-what-we-know/" },
+    ],
+    methodology: "Compiled from CBSA, CBP and CTV News, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("ca", drafts);

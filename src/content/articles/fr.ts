@@ -1373,6 +1373,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après Radio Sports, l'IRFU et Rugby World, vérifiée le 29 novembre 2026. Dates des matchs contre l'Écosse et l'Italie à confirmer sur sixnationsrugby.com.",
   },
+  {
+    id: "fr-eta-royaume-uni",
+    slug: "eta-royaume-uni-francais-prix-demande",
+    title: "ETA Royaume-Uni : l'autorisation obligatoire pour les Français, prix et démarches",
+    seoTitle: "ETA Royaume-Uni pour les Français : prix et démarches",
+    subtitle: "Sans ETA, pas d'embarquement pour Londres. Elle coûte désormais 20 £ et vaut deux ans.",
+    excerpt:
+      "Pour aller au Royaume-Uni, les Français doivent obtenir une ETA : 20 £ depuis avril 2026, valable deux ans, demandée via l'appli UK ETA ou gov.uk.",
+    category: "travel",
+    tags: ["Royaume-Uni", "ETA", "Voyage", "Formalités"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une aile d'avion au-dessus des nuages",
+    keyTakeaways: [
+      "Les voyageurs français doivent obtenir une autorisation de voyage électronique (ETA) avant d'aller au Royaume-Uni.",
+      "Son prix est passé de 16 £ à 20 £ (environ 23 €) en avril 2026.",
+      "Elle est valable deux ans ou jusqu'à l'expiration du passeport.",
+      "La demande se fait sur l'appli officielle UK ETA ou sur gov.uk, avec un délai moyen de 3 jours ouvrables.",
+    ],
+    body: [
+      { type: "p", text: "En bref : téléchargez l'appli officielle « UK ETA », scannez votre passeport, prenez une photo et payez 20 £. Faites-le au moins quelques jours avant le départ — Eurostar, ferries et compagnies aériennes vérifient l'ETA à l'embarquement." },
+      { type: "h2", id: "essentiel", text: "L'essentiel" },
+      {
+        type: "table",
+        head: ["", "ETA Royaume-Uni"],
+        rows: [
+          ["Prix", "20 £ par personne (depuis avril 2026)"],
+          ["Validité", "2 ans ou jusqu'à expiration du passeport"],
+          ["Demande", "Appli UK ETA ou gov.uk"],
+          ["Délai", "En moyenne 3 jours ouvrables"],
+          ["Enfants", "Une ETA par enfant"],
+        ],
+      },
+      { type: "h2", id: "passeport", text: "Le passeport est obligatoire" },
+      { type: "p", text: "La carte d'identité n'est en général plus acceptée pour entrer au Royaume-Uni : il faut un passeport valable pour toute la durée du séjour, et l'ETA y est rattachée." },
+      { type: "h2", id: "arnaques", text: "Attention aux sites intermédiaires" },
+      {
+        type: "ul",
+        items: [
+          "Passez uniquement par l'appli officielle ou gov.uk.",
+          "Certains sites privés facturent plusieurs fois le prix officiel.",
+          "Les binationaux franco-britanniques ou franco-irlandais en sont dispensés.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Faut-il une ETA pour aller à Londres ?", answer: "Oui, les voyageurs français doivent avoir une ETA avant le départ." },
+      { question: "Combien coûte l'ETA ?", answer: "20 £ par personne depuis avril 2026." },
+      { question: "Combien de temps l'ETA est-elle valable ?", answer: "Deux ans, ou jusqu'à l'expiration du passeport." },
+      { question: "Peut-on voyager avec sa carte d'identité ?", answer: "En général non : il faut un passeport." },
+    ],
+    sources: [
+      { name: "info.gouv.fr — ETA : tout savoir sur l'autorisation électronique de voyage au Royaume-Uni", url: "https://www.info.gouv.fr/actualite/eta-tout-savoir-sur-la-nouvelle-autorisation-electronique-de-voyage-au-royaume-uni" },
+      { name: "Ulysse — ETA Royaume-Uni : le prix grimpe à 20 £", url: "https://ulysse.com/news/eta-royaume-uni-prix-20-livres-avril-2026" },
+      { name: "TourMaG — ETA Royaume-Uni : guide pour les voyageurs français", url: "https://www.tourmag.com/ETA-Royaume-Uni-2026-guide-complet-pour-les-voyageurs-francais_a132234.html" },
+    ],
+    methodology: "Synthèse d'après info.gouv.fr, Ulysse et TourMaG, vérifiée le 2 décembre 2026.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

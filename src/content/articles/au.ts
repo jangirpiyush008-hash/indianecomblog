@@ -1314,6 +1314,136 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Cricket Australia and sports media, checked 29 November 2026.",
   },
+  {
+    id: "au-bali-tourist-levy",
+    slug: "bali-tourist-levy-how-to-pay-love-bali",
+    title: "Bali's tourist levy: how Australians pay the IDR 150,000 fee",
+    seoTitle: "Bali Tourist Levy: How to Pay the IDR 150,000 Fee",
+    subtitle: "Pay once per trip on the official Love Bali site before you land — and skip the arrivals queue.",
+    excerpt:
+      "Bali charges visitors IDR 150,000 (about A$15) per trip. Pay on the official Love Bali portal before you fly, keep the QR voucher and avoid copycat sites.",
+    category: "travel",
+    tags: ["Bali", "Indonesia", "Holidays", "Travel Fees"],
+    publishedAt: "2026-12-02T10:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1539635278303-d4002c07eae3?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A group of travellers with backpacks laughing together",
+    keyTakeaways: [
+      "Foreign visitors to Bali pay a levy of IDR 150,000 (roughly A$15) per person, once per trip.",
+      "Pay before you travel on the official Love Bali website or app; you get a QR voucher.",
+      "Paying on arrival is possible but means another queue.",
+      "Use only the official site (lovebali.baliprov.go.id) — copycat sites overcharge.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: a few days before your Bali trip, pay IDR 150,000 per person on the official Love Bali portal, save the QR voucher on your phone, and show it if asked on arrival." },
+      { type: "h2", id: "how", text: "How to pay" },
+      {
+        type: "ol",
+        items: [
+          "Go to the official Love Bali website or app.",
+          "Enter your passport and travel details for each traveller.",
+          "Pay IDR 150,000 per person by card.",
+          "Save the voucher (QR code) — you can resend it with your invoice and passport number.",
+        ],
+      },
+      { type: "h2", id: "facts", text: "Key facts" },
+      {
+        type: "table",
+        head: ["", "Details"],
+        rows: [
+          ["Amount", "IDR 150,000 per person (about A$15)"],
+          ["How often", "Once per trip to Bali"],
+          ["Where", "Official Love Bali portal or app"],
+          ["Exemptions", "Some visa types; apply via Love Bali at least 5 days before travel"],
+        ],
+      },
+      { type: "h2", id: "also", text: "Don't forget" },
+      {
+        type: "ul",
+        items: [
+          "The Bali levy is separate from Indonesia's visa on arrival / e-VOA.",
+          "Check Smartraveller for current advice on Indonesia.",
+          "Budget the levy for every family member unless your visa type is exempt.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How much is the Bali tourist tax?", answer: "IDR 150,000 per person, per trip — about A$15." },
+      { question: "Where do I pay the Bali levy?", answer: "On the official Love Bali website or app, ideally before you fly." },
+      { question: "Is the Bali levy the same as a visa?", answer: "No. It's separate from Indonesia's visa on arrival or e-VOA." },
+      { question: "Do children have to pay?", answer: "Children on foreign passports are generally not automatically exempt. Check Love Bali for your situation." },
+    ],
+    sources: [
+      { name: "Love Bali — FAQ (Bali provincial government)", url: "https://lovebali.baliprov.go.id/faq" },
+      { name: "The New Daily — Bali foreign tourist levy", url: "https://www.thenewdaily.com.au/travel/2024/02/12/bali-foreign-tourist-levy" },
+      { name: "What's New Indonesia — Bali tourism levy guide 2026", url: "https://whatsnewindonesia.com/bali/bali-tourism-tax-levy-guide-2026-travelers" },
+    ],
+    methodology: "Compiled from the Love Bali portal and travel media, checked 2 December 2026.",
+  },
+  {
+    id: "au-australia-travel-declaration",
+    slug: "australia-travel-declaration-digital-arrival-card",
+    title: "Australia Travel Declaration: the digital arrival card replacing the paper form",
+    seoTitle: "Australia Travel Declaration: Digital Arrival Card Explained",
+    subtitle: "Already on Qantas flights through the Qantas app, it's due to replace the paper Incoming Passenger Card nationwide.",
+    excerpt:
+      "The Australia Travel Declaration lets you do your arrival card in the Qantas app up to 72 hours before flying home. Who can use it and when it goes national.",
+    category: "travel",
+    tags: ["Arrival Card", "Border", "Qantas", "Air Travel"],
+    publishedAt: "2026-12-02T09:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Clouds seen from above at sunrise",
+    keyTakeaways: [
+      "The Australia Travel Declaration (ATD) is the digital replacement for the paper Incoming Passenger Card.",
+      "Right now it's done through the Qantas app, up to 72 hours before departure, on eligible flights.",
+      "You get a digital pass with a QR code to show on arrival.",
+      "The Australian Border Force plans to roll it out to all international airports and seaports by the end of 2027.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: flying home on an eligible Qantas flight? Fill in the Australia Travel Declaration in the Qantas app in the 72 hours before departure and you won't need the paper card. Everyone else keeps using the paper card for now." },
+      { type: "h2", id: "how", text: "How it works" },
+      {
+        type: "ol",
+        items: [
+          "Open the Qantas app and find your booking.",
+          "Complete the declaration (in English) up to 72 hours before you fly.",
+          "Receive a digital pass with a QR code by email.",
+          "Show it to officers on arrival.",
+        ],
+      },
+      { type: "h2", id: "status", text: "Where it's up to" },
+      {
+        type: "table",
+        head: ["", "Status"],
+        rows: [
+          ["Airline", "Qantas (eligible international routes)"],
+          ["Use so far", "477,000+ travellers from January to September 2026"],
+          ["National rollout", "All international airports and seaports by end-2027"],
+          ["Paper card", "Still accepted while the rollout continues"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Your declaration still has to be honest — biosecurity rules haven't changed.",
+          "Declare food, plant material and animal products.",
+          "If you're not eligible, fill in the paper card on the plane as usual.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is the Australia Travel Declaration?", answer: "A digital version of the Incoming Passenger Card, done before you fly." },
+      { question: "Can I use it on any airline?", answer: "Not yet. It's currently available through the Qantas app on eligible flights." },
+      { question: "When will the paper arrival card disappear?", answer: "The government plans a national rollout by the end of 2027; paper cards remain until then." },
+      { question: "When can I fill it in?", answer: "Up to 72 hours before departure." },
+    ],
+    sources: [
+      { name: "Australian Border Force — Australia Travel Declaration to be rolled out nationwide", url: "https://www.abf.gov.au/newsroom-subsite/Pages/Australia-Travel-Declaration-to-be-rolled-out-nationwide.aspx" },
+      { name: "Executive Traveller — All Qantas international flights moving to digital arrivals card", url: "https://www.executivetraveller.com/news/qantas-app-australian-digital-arrivals-card" },
+      { name: "ACS Information Age — Digital arrival cards to roll out nationally", url: "https://ia.acs.org.au/article/2026/australia-s-digital-arrival-cards-to-roll-out-nationally.html" },
+    ],
+    methodology: "Compiled from the Australian Border Force and travel media, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);
