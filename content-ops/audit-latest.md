@@ -1,0 +1,309 @@
+# Content audit — 2026-12-02
+
+Articles: **350** · due for a check today: **42**
+
+## Monitoring schedule (articles per class)
+
+| Class | Check every | AE | AU | BR | CA | DE | FR | GB | IN | SA | US | Total |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Sports schedules and results | 1 days | 1 | 4 | 0 | 3 | 2 | 2 | 4 | 4 | 3 | 2 | 25 |
+| Shopping deals and offers | 1 days | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | 8 |
+| OTT, movies and entertainment | 7 days | 3 | 1 | 6 | 1 | 2 | 2 | 2 | 1 | 2 | 3 | 23 |
+| Product prices and availability | 7 days | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 2 | 0 | 1 | 6 |
+| AI tools and technology | 7 days | 9 | 8 | 8 | 8 | 10 | 10 | 7 | 9 | 8 | 10 | 87 |
+| Travel advisories, visas and travel prices | 7 days | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 5 | 50 |
+| Government policies and regulations | 7 days | 7 | 4 | 5 | 7 | 3 | 4 | 6 | 4 | 7 | 2 | 49 |
+| Banking, tax and financial rates | 7 days | 5 | 5 | 5 | 5 | 5 | 5 | 4 | 5 | 5 | 5 | 49 |
+| Health guidelines | 7 days | 2 | 2 | 1 | 1 | 0 | 1 | 3 | 3 | 3 | 1 | 17 |
+| Lifestyle and seasonal content | 30 days | 2 | 4 | 4 | 3 | 7 | 5 | 2 | 2 | 2 | 5 | 36 |
+
+## Due now
+
+- `ae` **shopping-deals** — Dubai Shopping Festival 2026–27: dates and what to expect from the 32nd edition (`dubai-shopping-festival-2026-2027-dates`), last checked 2026-11-27, 4 days overdue
+- `au` **sports-events** — Rugby World Cup 2027 in Australia: dates, host cities and tickets (`rugby-world-cup-2027-dates-host-cities-tickets`), last checked 2026-11-27, 4 days overdue
+- `au` **shopping-deals** — Black Friday refunds in Australia: what the consumer guarantees really cover (`black-friday-refunds-consumer-guarantees`), last checked 2026-11-27, 4 days overdue
+- `de` **shopping-deals** — Black Friday: Widerruf, Umtausch und Streichpreise – Ihre Rechte (`black-friday-widerruf-umtausch-streichpreise`), last checked 2026-11-27, 4 days overdue
+- `fr` **shopping-deals** — Black Friday : rétractation, garantie et faux prix barrés — vos droits (`black-friday-retractation-garantie-prix-reference`), last checked 2026-11-27, 4 days overdue
+- `gb` **sports-events** — The TV licence now costs £180. Here's when you need one — and when you don't (`tv-licence-cost-do-you-need-one`), last checked 2026-11-27, 4 days overdue
+- `gb` **shopping-deals** — Black Friday refunds: your 14-day and 30-day rights explained (`black-friday-refund-rights-uk`), last checked 2026-11-27, 4 days overdue
+- `gb` **sports-events** — State pension to rise 3.9% in April 2027: what the triple lock means for you (`state-pension-increase-april-2027`), last checked 2026-11-27, 4 days overdue
+- `au` **sports-events** — Boxing Day Test 2026: Australia v New Zealand at the MCG (`boxing-day-test-2026-australia-new-zealand-mcg`), last checked 2026-11-28, 3 days overdue
+- `br` **shopping-deals** — Black Friday: direito de arrependimento, troca e defeito — o que diz o CDC (`black-friday-direito-de-arrependimento-troca`), last checked 2026-11-27, 3 days overdue
+- `ca` **sports-events** — Canada Winter Games 2027: Quebec City hosts from February 27 to March 14 (`canada-winter-games-2027-quebec-city`), last checked 2026-11-27, 3 days overdue
+- `ca` **shopping-deals** — Black Friday in Canada: fake 'regular prices' and hidden fees are illegal — here's how to spot them (`black-friday-fake-discounts-drip-pricing-canada`), last checked 2026-11-27, 3 days overdue
+- `de` **sports-events** — Handball-WM 2027 in Deutschland: Spielplan, Spielorte und Tickets (`handball-wm-2027-spielplan-spielorte-tickets`), last checked 2026-11-28, 3 days overdue
+- `fr` **sports-events** — Tour de France 2027 : Grand Départ d'Édimbourg, dates et grandes lignes du parcours (`tour-de-france-2027-parcours-grand-depart-edimbourg`), last checked 2026-11-28, 3 days overdue
+- `gb` **sports-events** — Six Nations 2027 fixtures: dates, kick-off times and the big games (`six-nations-2027-fixtures-dates-kick-off-times`), last checked 2026-11-28, 3 days overdue
+- `in` **sports-events** — Cricket World Cup 2027: dates, venues, format and India's path (`cricket-world-cup-2027-dates-venues-format`), last checked 2026-11-28, 3 days overdue
+- `sa` **sports-events** — Saudi Cup 2027: date, prize money and how to attend (`saudi-cup-2027-date-prize-money-tickets`), last checked 2026-11-28, 3 days overdue
+- `us` **sports-events** — Super Bowl LXI: date, venue and how to watch on ESPN, ABC and Disney+ (`super-bowl-2027-date-how-to-watch`), last checked 2026-11-27, 3 days overdue
+- `us` **shopping-deals** — Black Friday and holiday shopping: your rights on returns, late deliveries and disputes (`black-friday-returns-refunds-shipping-rights`), last checked 2026-11-27, 3 days overdue
+- `ae` **sports-events** — Abu Dhabi Grand Prix 2026: dates, tickets and the Yasalam concerts (`abu-dhabi-grand-prix-2026-dates-tickets-concerts`), last checked 2026-11-29, 2 days overdue
+- `au` **sports-events** — Australian Open 2027: dates, tickets and tips for Melbourne Park (`australian-open-2027-dates-tickets-guide`), last checked 2026-11-29, 2 days overdue
+- `au` **sports-events** — BBL|16: Big Bash 2026–27 dates, Chennai opener and Australia Day final (`bbl-2026-27-big-bash-schedule-dates`), last checked 2026-11-29, 2 days overdue
+- `ca` **sports-events** — World Juniors 2027 in Edmonton and Red Deer: schedule and Canada's games (`world-juniors-2027-edmonton-red-deer-schedule`), last checked 2026-11-28, 2 days overdue
+- `de` **sports-events** — Vierschanzentournee 2026/27: Termine, Neuerungen und Übertragung (`vierschanzentournee-2026-27-termine-tv`), last checked 2026-11-29, 2 days overdue
+- `fr` **sports-events** — Tournoi des Six Nations 2027 : le calendrier du XV de France (`tournoi-six-nations-2027-calendrier-xv-de-france`), last checked 2026-11-29, 2 days overdue
+- `gb` **sports-events** — World Darts Championship 2026/27: dates, the new Great Hall venue and how to watch (`world-darts-championship-2026-27-dates-ally-pally`), last checked 2026-11-29, 2 days overdue
+- `in` **sports-events** — Border-Gavaskar Trophy 2027: India vs Australia five-Test schedule and venues (`border-gavaskar-trophy-2027-india-vs-australia-schedule`), last checked 2026-11-29, 2 days overdue
+- `sa` **sports-events** — AFC Asian Cup 2027 in Saudi Arabia: dates, venues and the Green Falcons' group (`afc-asian-cup-2027-saudi-arabia-dates-venues-groups`), last checked 2026-11-29, 2 days overdue
+- `sa` **sports-events** — Dakar Rally 2027 moves from Saudi Arabia to Portugal and Morocco (`dakar-rally-2027-moved-portugal-morocco`), last checked 2026-11-29, 2 days overdue
+- `us` **sports-events** — NBA Christmas Day 2026: all five games, tip-off times and how to watch (`nba-christmas-day-2026-schedule-how-to-watch`), last checked 2026-11-28, 2 days overdue
+- `ca` **sports-events** — NHL outdoor games 2026–27: Winter Classic, Stadium Series and how to watch in Canada (`nhl-outdoor-games-2026-27-winter-classic-stadium-series`), last checked 2026-11-29, 1 days overdue
+- `in` **finance-rates** — How to get your credit report free in India — from all four bureaus (`free-credit-report-india-cibil-experian-equifax-crif`), last checked 2026-11-24, 1 days overdue
+- `in` **health** — SPF, PA++++ and 'broad spectrum': how to read a sunscreen label in India (`sunscreen-spf-pa-explained-india`), last checked 2026-11-24, 1 days overdue
+- `ae` **finance-rates** — How to check your AECB credit score in Dubai and the UAE (and what it costs) (`aecb-credit-score-uae-how-to-check`), last checked 2026-11-25, due today
+- `au` **finance-rates** — How to get your credit report free in Australia (every three months) (`free-credit-report-australia`), last checked 2026-11-25, due today
+- `br` **finance-rates** — Registrato do Banco Central: como consultar de graça seus empréstimos e dívidas (`como-consultar-registrato-banco-central`), last checked 2026-11-25, due today
+- `de` **finance-rates** — SCHUFA-Auskunft kostenlos: So beantragen Sie die Datenkopie nach Art. 15 DSGVO (`schufa-auskunft-kostenlos-datenkopie`), last checked 2026-11-25, due today
+- `fr` **finance-rates** — Fiché à la Banque de France ? Comment consulter gratuitement le FICP (`savoir-si-on-est-fiche-banque-de-france-ficp`), last checked 2026-11-25, due today
+- `gb` **finance-rates** — How to check your credit report free in the UK — from all three agencies (`check-credit-report-free-uk`), last checked 2026-11-25, due today
+- `in` **ai-tech** — How to check if a phone is genuine using its IMEI (and block it if it's stolen) (`check-phone-genuine-imei-sanchar-saathi`), last checked 2026-11-25, due today
+- `in` **finance-rates** — UPI Circle explained: let family pay from your account, with limits you control (`upi-circle-explained`), last checked 2026-11-25, due today
+- `sa` **finance-rates** — How to check your SIMAH credit report in Saudi Arabia with the MOLIM app (`simah-credit-report-molim-how-to-check`), last checked 2026-11-25, due today
+
+## Coming up (next 7 days)
+
+- 2026-12-02 · `ca` finance-rates — How to get your credit report and score free in Canada
+- 2026-12-02 · `us` finance-rates — How to check your credit report free every week — and freeze your credit for $0
+- 2026-12-03 · `ae` travel-rules — Dubai Nol card guide: which card to get for the Metro, bus and tram
+- 2026-12-03 · `ae` ai-tech — Are there SIM cards in your name you don't know about? Check with TDRA's Hesabati
+- 2026-12-03 · `au` travel-rules — How to renew your Australian passport online (and what it costs in 2026)
+- 2026-12-03 · `au` ai-tech — Stop telemarketers and report scams: Australia's Do Not Call Register and Scamwatch
+- 2026-12-03 · `br` ai-tech — Celular roubado? Como usar o Celular Seguro para bloquear tudo de uma vez
+- 2026-12-03 · `br` travel-rules — Como tirar passaporte em 2026: taxa, agendamento e prazo de entrega
+- 2026-12-03 · `ca` travel-rules — Flight delayed or cancelled in Canada? How much compensation you can claim
+- 2026-12-03 · `ca` ai-tech — Spam texts and telemarketing calls in Canada: 7726 and the National Do Not Call List
+- 2026-12-03 · `de` travel-rules — Deutschlandticket 2026: 63 € im Monat – und bis wann Sie kündigen müssen
+- 2026-12-03 · `de` ai-tech — Kündigungsbutton: So kündigen Sie Verträge online mit zwei Klicks
+- 2026-12-03 · `fr` ai-tech — Démarchage téléphonique : la fin de Bloctel et la règle du consentement préalable
+- 2026-12-03 · `fr` finance-rates — Livret A à 1,7 % : combien rapporte votre épargne réglementée
+- 2026-12-03 · `gb` travel-rules — The EU's Entry/Exit System: what UK travellers face at the border now
+- 2026-12-03 · `gb` ai-tech — Scam text or call? How to report it in the UK with 7726
+- 2026-12-03 · `in` sports-events — IPL 2027 auction: date, venue, purses and how many slots each team has
+- 2026-12-03 · `in` sports-events — WPL 2027: Women's Premier League dates, auction and what's new
+- 2026-12-03 · `sa` travel-rules — Saudi tourist eVisa: who can apply, how long it lasts, and what it covers
+- 2026-12-03 · `sa` ai-tech — Absher explained: what residents and citizens can do online
+- 2026-12-03 · `us` travel-rules — No REAL ID? What you need to fly in the US now — and the $45 TSA fee
+- 2026-12-03 · `us` ai-tech — How to cut down robocalls: the Do Not Call Registry and what it can't do
+- 2026-12-04 · `ae` policy — UAE consumer rights: returns, refunds and how to complain
+- 2026-12-04 · `ae` travel-rules — Salik tolls in Dubai: peak, off-peak and free hours explained
+- 2026-12-04 · `ae` travel-rules — Dubai parking fees: peak hours, premium zones and how much you'll pay
+- 2026-12-04 · `ae` travel-rules — Etihad Rail passenger trains: routes, fares and how to book
+- 2026-12-04 · `ae` finance-rates — UAE end-of-service gratuity: how it's calculated, with an example
+- 2026-12-04 · `ae` travel-rules — Dubai Metro Blue Line: route, stations and the September 2029 opening
+- 2026-12-04 · `ae` ai-tech — U-Ask: how to use the UAE government's AI assistant for public services
+- 2026-12-04 · `ae` ai-tech — AI is now a school subject in the UAE: what children learn, from kindergarten to Grade 12
+- 2026-12-04 · `ae` ai-tech — Deepfake calls and fake officials: how to protect yourself from AI scams in the UAE
+- 2026-12-04 · `ae` ai-tech — TAMM's AI assistant: how to get Abu Dhabi government services done by chat
+- 2026-12-04 · `ae` ai-tech — Is ChatGPT Plus free for UAE residents? What's actually true
+- 2026-12-04 · `ae` policy — UAE single-use plastic ban 2026: which items are now banned
+- 2026-12-04 · `ae` health — Premarital genetic testing in the UAE: what Emirati couples need to know
+- 2026-12-04 · `au` ai-tech — The 'Hi Mum' scam now has a voice: how to handle AI voice-clone calls
+- 2026-12-04 · `au` finance-rates — Payday Super is here: your employer now pays super with your wages
+- 2026-12-04 · `au` policy — Australia's under-16 social media rules, one year on: what parents need to know
+- 2026-12-04 · `au` finance-rates — HELP debt after the 20% cut: how repayments work now
+- 2026-12-04 · `au` finance-rates — Your tax cut from 1 July 2026: the 16% rate is now 15%, then 14% in 2027
+- 2026-12-04 · `au` ai-tech — AI companion chatbots now need age checks in Australia: what changed in March 2026
+- 2026-12-04 · `au` ai-tech — NSWEduChat: the AI tool now in NSW public schools, explained for parents
+- 2026-12-04 · `au` ai-tech — Australia's National AI Plan and new AI Safety Institute, explained
+- 2026-12-04 · `au` ai-tech — eSafety's crackdown on 'nudify' apps: how to report deepfake abuse
+- 2026-12-04 · `au` health — Can you trust your sunscreen's SPF? What the CHOICE tests and TGA found
+- 2026-12-04 · `br` entertainment-releases — Feriados 2027: calendário completo e os feriadões para planejar
+- 2026-12-04 · `br` entertainment-releases — Carnaval 2027 no Rio: datas dos desfiles, ordem das escolas e ingressos
+- 2026-12-04 · `br` finance-rates — Isenção do IR até R$ 5 mil: como funciona e quem ganha até R$ 7.350 também paga menos
+- 2026-12-04 · `br` policy — Pix Automático: como funciona o substituto do débito automático
+- 2026-12-04 · `br` ai-tech — Conta gov.br prata e ouro: como subir de nível e por que vale a pena
+- 2026-12-04 · `br` finance-rates — 13º salário 2026: datas de pagamento e como calcular
+- 2026-12-04 · `br` ai-tech — Golpe do falso parente com voz clonada por IA: como reconhecer e se proteger
+- 2026-12-04 · `br` ai-tech — Meta AI no WhatsApp: o que ela faz, dá para desativar e como limitar
+- 2026-12-04 · `br` ai-tech — Marco legal da IA (PL 2338/2023): o que prevê e em que pé está
+- 2026-12-04 · `br` ai-tech — Modo IA do Google em português: como usar (e como evitar)
+- 2026-12-04 · `br` ai-tech — ECA Digital: o que a nova lei muda para crianças, pais e apps
+- 2026-12-04 · `br` health — Farmácia Popular: todos os remédios do programa são grátis — veja como retirar
+- 2026-12-04 · `ca` ai-tech — AI voice cloning is supercharging the grandparent scam. Here's how to protect your family
+- 2026-12-04 · `ca` finance-rates — RRSP, TFSA and CPP in 2027: the new limits Canadians should know
+- 2026-12-04 · `ca` finance-rates — Canadian Dental Care Plan: who qualifies and what you'll pay
+- 2026-12-04 · `ca` finance-rates — Canada Child Benefit 2026–27: up to $8,157 per child under 6
+- 2026-12-04 · `ca` finance-rates — The lowest federal tax rate is now 14%: Canada's 2026 brackets explained
+- 2026-12-04 · `ca` ai-tech — The CRA's AI chatbot: what it can answer, and what not to type into it
+- 2026-12-04 · `ca` ai-tech — Deepfake ads of politicians and celebrities are selling fake investments in Canada
+- 2026-12-04 · `ca` ai-tech — Canada's 'AI for All' strategy: what it means for you
+- 2026-12-04 · `ca` ai-tech — How to spot AI-generated images, video and voice: Canada's checklist
+- 2026-12-04 · `ca` policy — Winter tire rules in Canada: Quebec, B.C. and the rest of the country
+- 2026-12-04 · `ca` health — Carbon monoxide in winter: alarms, symptoms and what to do
+- 2026-12-04 · `de` ai-tech — Schockanruf mit KI-Stimme: So erkennen Sie den neuen Enkeltrick
+- 2026-12-04 · `de` finance-rates — Grundfreibetrag und Kindergeld 2027: Was die geplante Einkommensteuerreform bringt
+- 2026-12-04 · `de` ai-tech — Elektronische Patientenakte: So nutzen Sie die ePA – oder widersprechen ihr
+- 2026-12-04 · `de` finance-rates — Mindestlohn steigt 2027 auf 14,60 Euro – und die Minijob-Grenze auf 633 Euro
+- 2026-12-04 · `de` finance-rates — Kfz-Steuer für Elektroautos: Befreiung bis 2035 verlängert
+- 2026-12-04 · `de` ai-tech — KI-Verordnung: Seit August 2026 müssen Deepfakes gekennzeichnet werden
+- 2026-12-04 · `de` ai-tech — Meta nutzt Ihre Beiträge für KI: So widersprechen Sie bei Facebook und Instagram
+- 2026-12-04 · `de` ai-tech — telli: der KI-Chatbot für Schulen – was Eltern und Lehrkräfte wissen sollten
+- 2026-12-04 · `de` ai-tech — Deepfake-Werbung mit Promis: So erkennen und melden Sie die Fälschungen
+- 2026-12-04 · `de` policy — Winterreifenpflicht: Warum nur noch das Alpine-Symbol zählt
+- 2026-12-04 · `fr` finance-rates — Impôt sur le revenu 2027 : les tranches revalorisées de 2,1 %
+- 2026-12-04 · `fr` ai-tech — France Identité : votre carte d'identité et votre permis sur smartphone, mode d'emploi
+- 2026-12-04 · `fr` finance-rates — Chèque énergie 2026 : vous avez jusqu'au 31 décembre pour le demander
+- 2026-12-04 · `fr` finance-rates — Prime de Noël 2026 : qui la touche, combien et quand
+- 2026-12-04 · `fr` ai-tech — Le Chat de Mistral AI : l'assistant IA français, gratuit ou Pro ?
+- 2026-12-04 · `fr` travel-rules — Carte Avantage SNCF : 49 € pour 30 % de réduction, est-ce rentable ?
+- 2026-12-04 · `fr` ai-tech — AI Act : depuis août 2026, les deepfakes doivent être signalés
+- 2026-12-04 · `fr` ai-tech — Meta entraîne son IA avec vos publications : comment vous y opposer
+- 2026-12-04 · `fr` ai-tech — MIA Seconde : l'IA de l'Éducation nationale pour réviser maths et français
+- 2026-12-04 · `fr` ai-tech — Objectif IA : la formation gratuite pour comprendre l'intelligence artificielle
+- 2026-12-04 · `fr` health — Mon soutien psy : 12 séances chez le psychologue remboursées, sans ordonnance
+- 2026-12-04 · `gb` policy — Bank holidays 2027: the full list for England, Wales, Scotland and Northern Ireland
+- 2026-12-04 · `gb` ai-tech — 'Mum, I'm in trouble': how AI voice-clone scams work and how to beat them
+- 2026-12-04 · `gb` ai-tech — Landlines go digital by January 2027: what to check — especially if you use a care alarm
+- 2026-12-04 · `gb` finance-rates — Winter Fuel Payment 2026/27: who gets it, how much, and the £35,000 rule
+- 2026-12-04 · `gb` finance-rates — Income tax thresholds are frozen until 2031: what 'fiscal drag' means for your pay
+- 2026-12-04 · `gb` ai-tech — Are AI chatbots covered by the Online Safety Act? What Ofcom says
+- 2026-12-04 · `gb` ai-tech — Decided by a computer? Your rights over automated decisions in the UK
+- 2026-12-04 · `gb` ai-tech — GOV.UK Chat: how to use the government's AI assistant in the GOV.UK app
+- 2026-12-04 · `gb` ai-tech — Free AI training for every UK adult: how the AI Skills Hub works
+- 2026-12-04 · `gb` health — The UK's junk food ad ban: what's banned on TV and online since January
+- 2026-12-04 · `in` finance-rates — The new Income-tax Act, 2025 is in force: what 'Tax Year' means for you
+- 2026-12-04 · `in` ai-tech — The new Aadhaar app: share your Aadhaar without photocopies, lock biometrics and more
+- 2026-12-04 · `in` finance-rates — Ayushman Vay Vandana card: ₹5 lakh free health cover for everyone aged 70+
+- 2026-12-04 · `in` finance-rates — PPF, SCSS, Sukanya rates for October–December 2026: unchanged again
+- 2026-12-04 · `in` ai-tech — AI-generated content must now be labelled in India: what the new IT Rules mean for you
+- 2026-12-04 · `in` ai-tech — Bhashini: the government's free AI app for translating Indian languages
+- 2026-12-04 · `in` ai-tech — SOAR: the free government AI courses for school students and teachers
+- 2026-12-04 · `sa` entertainment-releases — Riyadh Season 2026: what's on, the main zones and key dates
+- 2026-12-04 · `sa` policy — Shopping online in Saudi Arabia: your 7-day return right and other protections
+- 2026-12-04 · `sa` travel-rules — Riyadh Metro fares: the 2-hour ticket, passes and annual tickets explained
+- 2026-12-04 · `sa` travel-rules — Umrah for residents: how to book your permit on Nusuk
+- 2026-12-04 · `sa` policy — Your job contract on Qiwa: how to check, approve or reject it
+- 2026-12-04 · `sa` finance-rates — Saudi Premium Residency: the categories and who they're for
+- 2026-12-04 · `sa` ai-tech — HUMAIN Chat: Saudi Arabia's Arabic-first AI assistant, explained
+- 2026-12-04 · `sa` ai-tech — SDAIA's deepfake guidelines: how Saudi Arabia says to spot and handle fake media
+- 2026-12-04 · `sa` ai-tech — SAMAI: the free AI training for Saudi citizens, explained
+- 2026-12-04 · `sa` ai-tech — ALLaM: Saudi Arabia's Arabic AI model and where you can use it
+- 2026-12-04 · `sa` ai-tech — Google AI Mode in Arabic: how to use it in Saudi Arabia
+- 2026-12-04 · `sa` health — Sehhaty app guide: appointments, sick leave, vaccines and prescriptions
+- 2026-12-04 · `sa` health — Flu and RSV vaccines in Saudi Arabia: who should get them and how to book
+- 2026-12-04 · `us` ai-tech — A loved one calls in a panic asking for money. It might be an AI voice clone
+- 2026-12-04 · `us` finance-rates — 401(k) limit rises to $25,500 for 2027; IRA limit stays at $7,500
+- 2026-12-04 · `us` ai-tech — Stop SIM-swap fraud: turn on your carrier's free account lock
+- 2026-12-04 · `us` finance-rates — Medicare open enrollment ends December 7: why 2027 drug plan premiums are worth a second look
+- 2026-12-04 · `us` finance-rates — 2027 tax numbers: standard deduction rises to $16,600, child tax credit to $2,300
+- 2026-12-04 · `us` ai-tech — The FTC is probing AI 'companion' chatbots and kids: what parents should know
+- 2026-12-04 · `us` ai-tech — How to stop ChatGPT, Gemini and LinkedIn training AI on your data
+- 2026-12-04 · `us` ai-tech — How to set up ChatGPT parental controls for your teen
+- 2026-12-04 · `us` ai-tech — Google AI Mode: what it is, how to use it, and how to skip it
+- 2026-12-04 · `us` health — Artificial food dyes are being phased out: what changes and when
+- 2026-12-05 · `ae` health — Mandatory health insurance in the UAE: what employers and workers need to know
+- 2026-12-05 · `ae` entertainment-releases — Global Village Season 31: tickets, timings and tips for your visit
+- 2026-12-05 · `ae` entertainment-releases — Dubai New Year's Eve 2027: Burj Khalifa fireworks, Cirque du Soleil and free viewing
+- 2026-12-05 · `au` health — Bulk billing for everyone: what changed and how to find a bulk-billing GP
+- 2026-12-05 · `au` entertainment-releases — Sydney New Year's Eve 2026: fireworks times, free vantage points and transport
+- 2026-12-05 · `br` entertainment-releases — Réveillon do Rio 2027: atrações em Copacabana, palcos e queima de fogos
+- 2026-12-05 · `br` entertainment-releases — Lollapalooza Brasil 2027: datas, line-up e ingressos
+- 2026-12-05 · `ca` policy — Canada's Grocery Code of Conduct: what it does — and doesn't do — for shoppers
+- 2026-12-05 · `ca` entertainment-releases — Juno Awards 2027: Winnipeg, April 4, and Carly Rae Jepsen as host
+- 2026-12-05 · `de` entertainment-releases — Weihnachtsmärkte 2026: Termine in Nürnberg, Dresden und Köln
+- 2026-12-05 · `fr` policy — Interdiction de fumer à la plage, dans les parcs et aux arrêts de bus : ce qui a changé
+- 2026-12-05 · `fr` entertainment-releases — Fête des Lumières 2026 à Lyon : dates, horaires et conseils
+- 2026-12-05 · `gb` health — Free NHS flu jab 2026/27: who's eligible and how to book
+- 2026-12-05 · `gb` health — NHS App guide: prescriptions, GP appointments, test results and more
+- 2026-12-05 · `gb` entertainment-releases — BRIT Awards 2027: date, venue and how to watch
+- 2026-12-05 · `in` health — ABHA health account: what it is, how to create one, and is it worth it?
+- 2026-12-05 · `sa` health — New menu labels in Saudi restaurants: caffeine, salt and calorie-burn times explained
+- 2026-12-05 · `sa` entertainment-releases — Soundstorm 2026 won't go ahead: what ticket holders need to know
+- 2026-12-05 · `us` entertainment-releases — Golden Globes 2027: nominations date, host and how to watch
+- 2026-12-06 · `ae` entertainment-releases — Sheikh Zayed Festival 2026–27: Dh10 tickets, timings and what's on
+- 2026-12-06 · `br` entertainment-releases — BBB 27: data de estreia, Seleção BBB e as novidades da temporada
+- 2026-12-06 · `br` entertainment-releases — Carnaval de São Paulo 2027: datas dos desfiles no Anhembi
+- 2026-12-06 · `de` entertainment-releases — Berlinale 2027: Termine, Tickets und die neuen Publikumstage
+- 2026-12-06 · `fr` entertainment-releases — César 2027 : date de la cérémonie, nominations et maître de cérémonie
+- 2026-12-06 · `gb` entertainment-releases — Glastonbury 2027: dates, ticket price, balance deadline and resale
+- 2026-12-06 · `us` entertainment-releases — Oscars 2027: date, nominations and how to watch the 99th Academy Awards
+- 2026-12-06 · `us` entertainment-releases — Times Square New Year's Eve: how to see the ball drop (or watch from home)
+- 2026-12-09 · `ae` policy — UAE tourist VAT refund: how visitors get tax back on shopping
+- 2026-12-09 · `ae` finance-rates — UAE job loss insurance (ILOE): avoid the AED 400 fine and know what you can claim
+- 2026-12-09 · `ae` finance-rates — Dubai rent increase rules: how much your landlord can raise the rent
+- 2026-12-09 · `ae` finance-rates — Aani: send money instantly in the UAE using just a mobile number
+- 2026-12-09 · `ae` ai-tech — UAE Pass: how to register, verify your account and what you can do with it
+- 2026-12-09 · `ae` policy — Buying gold in Dubai: making charges, VAT and what to ask before you pay
+- 2026-12-09 · `ae` policy — DubaiNow app: pay DEWA bills, traffic fines and more in one place
+- 2026-12-09 · `ae` ai-tech — Can you make WhatsApp calls in the UAE? Internet calling apps explained
+- 2026-12-09 · `ae` ai-tech — How to renew your Emirates ID online with the UAEICP app
+- 2026-12-09 · `ae` policy — Ordering from overseas sites? UAE customs duty on online shopping explained
+- 2026-12-09 · `ae` policy — Buy now, pay later in the UAE: the Central Bank rules and smart use
+- 2026-12-09 · `au` travel-rules — Bali's tourist levy: how Australians pay the IDR 150,000 fee
+- 2026-12-09 · `au` travel-rules — Australia Travel Declaration: the digital arrival card replacing the paper form
+- 2026-12-09 · `au` product-prices — Breathable summer sneakers: 3 Allbirds picks with Australian prices
+- 2026-12-09 · `au` travel-rules — Japan tax-free shopping has changed: you now pay tax, then get it back
+- 2026-12-09 · `au` travel-rules — Tourist Refund Scheme: how to get GST back when you leave Australia
+- 2026-12-09 · `au` finance-rates — The 5% Deposit Scheme: buy your first home without paying LMI
+- 2026-12-09 · `au` ai-tech — Why some texts now say 'Unverified': Australia's SMS Sender ID Register
+- 2026-12-09 · `au` policy — Buy now, pay later is now regulated credit: what changed for Afterpay and Zip users
+- 2026-12-09 · `au` policy — Supermarket price gouging is now illegal: what shoppers should know
+- 2026-12-09 · `au` policy — NBN free fibre upgrades: how to get 500 Mbps if you're on FTTN or FTTC
+- 2026-12-09 · `au` ai-tech — myID: how to set up your Digital ID and get Strong identity strength
+- 2026-12-09 · `br` travel-rules — Voo atrasado ou cancelado: seus direitos pela ANAC
+- 2026-12-09 · `br` travel-rules — Seguro viagem para a Europa: por que é obrigatório e o que precisa cobrir
+- 2026-12-09 · `br` finance-rates — Pé-de-Meia: quem tem direito, valores e como receber
+- 2026-12-09 · `br` ai-tech — Nova Carteira de Identidade (CIN): como tirar de graça e até quando o RG vale
+- 2026-12-09 · `br` policy — Como reclamar no consumidor.gov.br (e quando ir ao Procon)
+- 2026-12-09 · `de` travel-rules — ETA für Großbritannien: Was Deutsche für die Einreise brauchen
+- 2026-12-09 · `de` travel-rules — Fahrplanwechsel am 13. Dezember: Was sich bei der Bahn ändert
+- 2026-12-09 · `de` travel-rules — Fluggastrechte: Was bei Verspätung jetzt gilt – und was die Reform ab 2027 ändert
+- 2026-12-09 · `de` travel-rules — Vignette Österreich 2027: nur noch digital und 108,90 Euro
+- 2026-12-09 · `de` finance-rates — Aktivrente: Bis zu 2.000 Euro im Monat steuerfrei – wer profitiert
+- 2026-12-09 · `de` ai-tech — Windows 10: Kostenlose Sicherheitsupdates jetzt bis Oktober 2027
+- 2026-12-09 · `de` ai-tech — Passkeys einrichten: So loggen Sie sich ohne Passwort ein
+- 2026-12-09 · `de` ai-tech — Online-Ausweis: PIN vergessen? So bestellen Sie den PIN-Rücksetzbrief
+- 2026-12-09 · `de` policy — Gewährleistung oder Garantie? Ihre Rechte bei defekter Ware
+- 2026-12-09 · `de` policy — Temu, Shein und Co.: Was der neue 3-Euro-Zoll für Ihre Bestellungen bedeutet
+- 2026-12-09 · `fr` travel-rules — ETA Royaume-Uni : l'autorisation obligatoire pour les Français, prix et démarches
+- 2026-12-09 · `fr` travel-rules — Vignette suisse 2027 : prix, e-vignette et validité pour les skieurs français
+- 2026-12-09 · `fr` travel-rules — Passeport : prix, timbre fiscal et délais pour l'obtenir à temps
+- 2026-12-09 · `fr` travel-rules — Vol retardé ou annulé : votre indemnisation aujourd'hui et ce que change la réforme
+- 2026-12-09 · `fr` ai-tech — Fin de l'ADSL : le calendrier de la fermeture du cuivre et ce que vous devez faire
+- 2026-12-09 · `fr` policy — Commandes sur Shein, Temu ou AliExpress : ce que vous payez désormais en droits de douane
+- 2026-12-09 · `fr` ai-tech — Fin de la 2G et de la 3G : le calendrier par opérateur et les téléphones concernés
+- 2026-12-09 · `fr` ai-tech — Compte piraté : que faire tout de suite, avec 17Cyber et Cybermalveillance.gouv.fr
+- 2026-12-09 · `fr` policy — Indice de durabilité : comment le lire avant d'acheter une télé ou un lave-linge
+- 2026-12-09 · `fr` policy — Bonus réparation : jusqu'à 60 € de remise pour faire réparer vos appareils
+- 2026-12-09 · `gb` travel-rules — ETIAS for UK travellers: the €20 EU travel permit and when you'll need it
+- 2026-12-09 · `gb` travel-rules — UK passport fees 2026: how much a new or renewed passport costs
+- 2026-12-09 · `gb` product-prices — Winter trainers for wet weather: 3 Allbirds picks with UK prices
+- 2026-12-09 · `gb` travel-rules — Going skiing? What your free GHIC covers — and why you still need ski insurance
+- 2026-12-09 · `gb` travel-rules — Airport liquids rules: which UK airports let you take 2 litres
+- 2026-12-09 · `gb` finance-rates — Cash ISA limit drops to £12,000 from April 2027: what savers should do
+- 2026-12-09 · `gb` policy — Online Safety Act age checks: why sites ask for your age and how they verify it
+- 2026-12-09 · `gb` policy — Section 75: how paying by credit card protects purchases from £100 to £30,000
+- 2026-12-09 · `gb` policy — Buying second-hand on Vinted, eBay or Marketplace: your rights explained
+- 2026-12-09 · `gb` policy — Mobile and broadband price rises: why your contract must now show them in pounds and pence
+- 2026-12-09 · `gb` policy — Smart device security law: no more default passwords, and how long updates last
+- 2026-12-09 · `in` product-prices — Best ANC earbuds under ₹2,500 in India (November 2026)
+- 2026-12-09 · `in` product-prices — AMOLED smartwatch on a budget: boAt Ultima Vogue 2 vs Noise ColorFit Ultra 4
+- 2026-12-09 · `in` ai-tech — Free ChatGPT Go, Gemini Pro and Perplexity Pro in India: what's still running (December 2026)
+- 2026-12-09 · `in` entertainment-releases — New on OTT this week (30 November–4 December 2026): Panchayat 5, Suriya's Scene and more
+- 2026-12-09 · `in` travel-rules — DigiYatra explained: how face-scan airport entry works, and what to check first
+- 2026-12-09 · `in` travel-rules — FASTag Annual Pass: ₹3,075 for 200 toll trips — who it suits and how to activate it
+- 2026-12-09 · `in` travel-rules — Booking Tatkal tickets now needs Aadhaar: the rules and how to prepare
+- 2026-12-09 · `in` ai-tech — Google AI Mode in Hindi and 7 more Indian languages: how to use it
+- 2026-12-09 · `in` health — Bad AQI days: what the levels mean, which mask works, and when a purifier helps
+- 2026-12-09 · `in` policy — Dark patterns in online shopping: the tricks CCPA has banned and how to complain
+- 2026-12-09 · `in` travel-rules — Thailand Digital Arrival Card (TDAC): what Indian travellers must file before flying
+- 2026-12-09 · `in` travel-rules — India's e-passport: what the chip does and how to get one
+- 2026-12-09 · `in` ai-tech — Lost money to an online scam? Call 1930 in the golden hour — here's exactly what to do
+- 2026-12-09 · `in` policy — Problem with an online order? How to complain on 1915 and file a consumer case
+- 2026-12-09 · `in` ai-tech — DigiLocker: which documents are legally valid and how to use them
+- 2026-12-09 · `in` policy — Buying a charger or power bank? How to check its BIS registration in seconds
+- 2026-12-09 · `in` policy — Charged more than MRP? Here's how to complain
+- 2026-12-09 · `sa` policy — How to check an online store is real in Saudi Arabia before you pay
+- 2026-12-09 · `sa` travel-rules — Haramain high-speed train: how to book Makkah–Madinah tickets
+- 2026-12-09 · `sa` travel-rules — Riyadh Air: routes, how to book and what to expect from Saudi's new airline
+- 2026-12-09 · `sa` finance-rates — Sah savings sukuk: the government-backed savings product for Saudi citizens
+- 2026-12-09 · `sa` finance-rates — End-of-service benefit in Saudi Arabia: how it's calculated, and what resigning costs you
+- 2026-12-09 · `sa` finance-rates — Sakani housing support: who's eligible and how to apply
+- 2026-12-09 · `sa` policy — Nafath app: how to activate it and approve login requests
+- 2026-12-09 · `sa` policy — Buy now, pay later in Saudi Arabia: SAMA's rules and what Tabby and Tamara users should know
+- 2026-12-09 · `sa` ai-tech — Tawakkalna app: your digital ID and more than 1,000 government services
+- 2026-12-09 · `sa` ai-tech — Check which phone numbers are registered under your ID — and report spam
+- 2026-12-09 · `sa` policy — Customs on online orders from abroad: the SAR 1,000 rule and VAT
+- 2026-12-09 · `sa` policy — Product warranty rights in Saudi Arabia: what you're entitled to
