@@ -1684,6 +1684,62 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from CATSA and CBC, checked 2 December 2026.",
   },
+  {
+    id: "ca-3g-shutdown",
+    slug: "3g-shutdown-canada-dates-check-your-phone",
+    title: "Canada's 3G shutdown: dates by carrier and how to check your phone",
+    seoTitle: "3G Shutdown in Canada: Dates by Carrier, Phones Affected",
+    subtitle: "Bell and Telus switch off 3G nationally on March 1, 2027. Phones without VoLTE will lose calls — including 9-1-1.",
+    excerpt:
+      "Bell and Telus shut down 3G nationally on March 1, 2027. Which phones stop working, how to check for VoLTE, and dates for Rogers, SaskTel and Freedom.",
+    category: "technology",
+    tags: ["3G Shutdown", "Mobile", "VoLTE", "CRTC"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone home screen full of apps",
+    keyTakeaways: [
+      "Canadian carriers are retiring 3G; Bell and Telus plan national shutdowns on March 1, 2027.",
+      "Rogers began its 3G shutdown in August 2025; SaskTel's is set for October 1, 2027.",
+      "Phones that only use 3G will lose calls, texts and data. 4G phones without VoLTE lose calls and texts.",
+      "You need a VoLTE-capable 4G LTE or 5G phone to keep making calls, including to 9-1-1.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: ask your carrier whether your phone supports VoLTE on its network. If it doesn't, replace it before your carrier's shutdown date. Don't forget older devices like medical alert pendants, alarm systems or a spare phone kept for emergencies." },
+      { type: "h2", id: "dates", text: "Shutdown dates by carrier" },
+      {
+        type: "table",
+        head: ["Carrier", "3G shutdown"],
+        rows: [
+          ["Rogers (incl. Fido)", "Began August 7, 2025"],
+          ["Bell (incl. Virgin Plus, Lucky Mobile)", "Nationwide March 1, 2027"],
+          ["Telus (incl. Koodo, Public Mobile)", "Nationwide March 1, 2027"],
+          ["SaskTel", "October 1, 2027"],
+          ["Freedom Mobile", "Region by region (e.g. Quebec and Ottawa-Gatineau, November 3, 2026)"],
+        ],
+      },
+      { type: "h2", id: "check", text: "How to check your phone" },
+      {
+        type: "ul",
+        items: [
+          "Look in your phone's mobile network settings for VoLTE or '4G calling'.",
+          "Ask your carrier — not every VoLTE phone works on every network.",
+          "Check devices that use 3G as a backup connection, like some alarms.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When is the 3G network shutting down in Canada?", answer: "It depends on the carrier; Bell and Telus plan national shutdowns on March 1, 2027." },
+      { question: "Will my phone stop working?", answer: "Phones without VoLTE will lose voice calls and texts once 3G is switched off." },
+      { question: "Can I still call 9-1-1 on an old 3G phone?", answer: "No. After the shutdown, you need a VoLTE-capable phone to call 9-1-1." },
+      { question: "What should I do?", answer: "Confirm your phone's VoLTE compatibility with your carrier and upgrade if needed." },
+    ],
+    sources: [
+      { name: "CRTC — 3G network phase-out: essential information", url: "https://crtc.gc.ca/eng/phone/mobile/3g.htm" },
+      { name: "Telus — 3G network shutdown", url: "https://www.telus.com/en/mobility/network/3g-shutdown" },
+      { name: "Canadian Telecommunications Association — FAQ: 3G/HSPA discontinuation", url: "https://canadatelecoms.ca/consumer_resource/faq-3g-hspa-network-discontinuation-in-canada/" },
+    ],
+    methodology: "Compiled from the CRTC, Telus and the Canadian Telecommunications Association, checked 2 December 2026. Confirm your carrier's date directly.",
+  },
 ];
 
 export const articles = buildArticles("ca", drafts);

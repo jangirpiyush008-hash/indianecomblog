@@ -2014,6 +2014,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from MEA statements reported by News On AIR, Business Standard and The Print, checked 2 December 2026.",
   },
+  {
+    id: "in-report-cyber-fraud-1930",
+    slug: "report-cyber-fraud-1930-cybercrime-portal",
+    title: "Lost money to an online scam? Call 1930 in the golden hour — here's exactly what to do",
+    seoTitle: "Cyber Fraud: How to Report on 1930 and cybercrime.gov.in",
+    subtitle: "Reporting fast gives police and banks the best chance to freeze the money before it's moved.",
+    excerpt:
+      "Victim of UPI or online fraud? Call the 1930 helpline or file on cybercrime.gov.in at once. What the golden hour means, what to keep ready and next steps.",
+    category: "technology",
+    tags: ["Cyber Fraud", "1930 Helpline", "UPI Scam", "Cybercrime"],
+    publishedAt: "2026-12-02T10:00:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Streams of green code on a dark screen",
+    keyTakeaways: [
+      "Call the national cybercrime helpline 1930 or file a complaint on cybercrime.gov.in as soon as you notice the fraud.",
+      "The 'golden hour' — the first few hours — gives the best chance of the money being frozen before it moves on.",
+      "Tell your bank at the same time and ask them to block your card or account and hold the transaction.",
+      "Report even if hours or days have passed — it's still worth it.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: the moment you realise you've been cheated, call 1930, then call your bank's fraud line. Keep the transaction ID, the scammer's UPI ID or account number, and screenshots ready. Afterwards, complete the complaint on cybercrime.gov.in and note the acknowledgement number." },
+      { type: "h2", id: "steps", text: "Step by step" },
+      {
+        type: "ol",
+        items: [
+          "Call 1930 and give the transaction details.",
+          "Call your bank to block your card, UPI or net banking and flag the transaction.",
+          "File on cybercrime.gov.in under 'Report Financial Fraud' (or 'Report Other Cybercrime').",
+          "Save the acknowledgement number and follow up with your local cyber police station.",
+        ],
+      },
+      { type: "h2", id: "keep", text: "Keep this ready" },
+      {
+        type: "table",
+        head: ["Detail", "Where to find it"],
+        rows: [
+          ["Transaction ID / UTR", "Your UPI app or bank SMS"],
+          ["Scammer's UPI ID, phone or account", "Chat, payment screen or call log"],
+          ["Screenshots", "Chats, websites, payment confirmations"],
+          ["Date and time", "Bank SMS or app history"],
+        ],
+      },
+      { type: "h2", id: "avoid", text: "Avoid a second scam" },
+      { type: "p", text: "Fake 'recovery agents' target victims after a fraud. Police and banks never ask you to pay a fee to get your money back. Use only 1930, cybercrime.gov.in and your bank's official channels." },
+    ],
+    faq: [
+      { question: "What is the cyber fraud helpline number in India?", answer: "1930, the national cybercrime helpline." },
+      { question: "What is the golden hour in cyber fraud?", answer: "The first few hours after the fraud, when reporting gives the best chance of freezing the money." },
+      { question: "Can I report cyber fraud online?", answer: "Yes, on the National Cybercrime Reporting Portal, cybercrime.gov.in." },
+      { question: "Is it too late to report after a day?", answer: "No. Report it anyway — it still helps investigations and possible recovery." },
+    ],
+    sources: [
+      { name: "Moneylife — Use the 'golden hour' to report a scam", url: "https://moneylife.in/article/fraud-alert-use-golden-hour-to-report-scam-and-increase-your-chances-to-get-money-back/74091.html" },
+      { name: "Telangana Today — Golden hour reporting key to preventing cybercrime losses", url: "https://telanganatoday.com/golden-hour-reporting-key-to-preventing-cybercrime-losses-cyberabad-police" },
+      { name: "Kerala Police — National Cyber Crime Reporting Helpline 1930", url: "https://ps.keralapolice.gov.in/ernakulamruralcyber-ps/notifications/National-Cyber-Crime-Reporting-Helpline-No-1930-3338" },
+    ],
+    methodology: "Compiled from Moneylife, Telangana Today and Kerala Police, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);

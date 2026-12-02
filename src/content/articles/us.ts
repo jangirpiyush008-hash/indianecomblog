@@ -1749,6 +1749,117 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the Federal Register, NerdWallet and AFAR, checked 2 December 2026.",
   },
+  {
+    id: "us-social-security-cola-2027",
+    slug: "social-security-cola-2027-medicare-part-b",
+    title: "Social Security's 2027 raise is 3.6% — and Medicare takes less of it this time",
+    seoTitle: "Social Security COLA 2027: 3.6% Raise and Medicare Part B",
+    subtitle: "The Part B premium rises to $209.40 a month, a smaller increase than the cost-of-living adjustment for the first time since 2023.",
+    excerpt:
+      "Social Security benefits rise 3.6% in January 2027. The Medicare Part B premium goes to $209.40 a month. What that means for your check and what to do now.",
+    category: "money",
+    tags: ["Social Security", "COLA", "Medicare", "Retirement"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1604594849809-dfedbc827105?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A small figure sitting on a stack of coins",
+    keyTakeaways: [
+      "The Social Security Administration set the 2027 cost-of-living adjustment (COLA) at 3.6%, announced on October 14, 2026.",
+      "The standard Medicare Part B premium rises to $209.40 a month in 2027, up $6.50 from $202.90.",
+      "The Part B deductible rises to $292.",
+      "Part B's 3.2% rise is smaller than the COLA — the first time since 2023.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you get Social Security, your monthly benefit goes up 3.6% from January 2027. If Medicare Part B is deducted from your check, $6.50 more a month comes out, so the net raise is a little smaller than 3.6%." },
+      { type: "h2", id: "numbers", text: "The 2027 numbers" },
+      {
+        type: "table",
+        head: ["", "2026", "2027"],
+        rows: [
+          ["Social Security COLA", "—", "3.6%"],
+          ["Standard Part B premium", "$202.90/month", "$209.40/month"],
+          ["Part B deductible", "$283", "$292"],
+        ],
+      },
+      { type: "h2", id: "check", text: "What to do now" },
+      {
+        type: "ul",
+        items: [
+          "Look for your COLA notice in your my Social Security account's Message Center.",
+          "Higher earners pay more for Part B (IRMAA) — check the notice if your income rose two years ago.",
+          "If your income dropped because of retirement or another life event, you can ask Social Security to reconsider IRMAA.",
+          "Review your Medicare Part D or Medicare Advantage plan costs for 2027 too.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is the Social Security COLA for 2027?", answer: "3.6%, applied to benefits from January 2027." },
+      { question: "How much is Medicare Part B in 2027?", answer: "The standard premium is $209.40 a month, with a $292 deductible." },
+      { question: "Will the Part B increase wipe out my raise?", answer: "For most people, no. Part B rises 3.2%, less than the 3.6% COLA." },
+      { question: "Where can I see my new benefit amount?", answer: "In the Message Center of your my Social Security account, or in the notice mailed to you." },
+    ],
+    sources: [
+      { name: "Honolulu Star-Advertiser (AP) — Social Security retirees get a 3.6% raise for 2027", url: "https://www.staradvertiser.com/2026/10/14/breaking-news/social-security-says-retirees-will-get-a-3-6-raise-for-2027/" },
+      { name: "Newsweek — How Medicare hike will eat into Social Security raise in 2027", url: "https://newsweek.com/how-medicare-hike-will-eat-into-social-security-raise-in-2027-12738665" },
+      { name: "401(k) Specialist — 2027 Part B increase smaller than Social Security COLA", url: "https://401kspecialistmag.com/2027-medicare-part-b-premium-increase-smaller-than-social-security-cola/" },
+    ],
+    methodology: "Compiled from AP via the Honolulu Star-Advertiser, Newsweek and 401(k) Specialist, checked 2 December 2026.",
+  },
+  {
+    id: "us-windows-10-esu-2027",
+    slug: "windows-10-security-updates-extended-2027",
+    title: "Still on Windows 10? Free security updates now run to October 2027",
+    seoTitle: "Windows 10 Security Updates Extended to October 2027",
+    subtitle: "Microsoft quietly added a second year to its consumer Extended Security Updates program. Here's how to make sure your PC is covered.",
+    excerpt:
+      "Microsoft's consumer Extended Security Updates for Windows 10 now run until October 12, 2027. How to enroll for free, who qualifies, and when to move on.",
+    category: "technology",
+    tags: ["Windows 10", "Microsoft", "Security Updates", "PC"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A laptop keyboard lit in purple light",
+    keyTakeaways: [
+      "Windows 10 support ended on October 14, 2025; only PCs in Extended Security Updates (ESU) still get security fixes.",
+      "Microsoft's consumer ESU program now runs until October 12, 2027.",
+      "If you're already enrolled, coverage continues automatically.",
+      "You can enroll free by syncing PC settings, with 1,000 Microsoft Rewards points, or for a one-time $30.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: open Settings → Windows Update on your Windows 10 PC and enroll in Extended Security Updates if you haven't. You'll keep getting critical security fixes until October 12, 2027 — use that time to plan a move to Windows 11 or a new PC." },
+      { type: "h2", id: "enroll", text: "How to enroll" },
+      {
+        type: "table",
+        head: ["Option", "Cost"],
+        rows: [
+          ["Sync PC settings with your Microsoft account", "No additional cost"],
+          ["Redeem Microsoft Rewards points", "1,000 points"],
+          ["One-time purchase", "$30 plus tax"],
+        ],
+      },
+      { type: "h2", id: "eligible", text: "Who qualifies" },
+      {
+        type: "ul",
+        items: [
+          "PCs running Windows 10 version 22H2 (Home, Pro, Pro Education or Workstations).",
+          "One license covers up to 10 devices on the same Microsoft account.",
+          "Work or school-managed PCs follow different rules — ask your IT team.",
+        ],
+      },
+      { type: "h2", id: "limits", text: "What ESU doesn't do" },
+      { type: "p", text: "ESU only delivers critical and important security fixes. There are no new features and no general Windows 10 tech support, so the program is a bridge — not a reason to stay on Windows 10 forever." },
+    ],
+    faq: [
+      { question: "When do Windows 10 security updates end now?", answer: "For consumers enrolled in ESU, on October 12, 2027." },
+      { question: "Is Windows 10 ESU free?", answer: "It can be: syncing your PC settings to a Microsoft account or redeeming 1,000 Rewards points costs nothing extra. Otherwise it's $30." },
+      { question: "Do I need to re-enroll for the extra year?", answer: "No. If you're already enrolled, coverage continues automatically." },
+      { question: "Does my PC still work without ESU?", answer: "Yes, but it no longer receives security updates, which makes it riskier to use online." },
+    ],
+    sources: [
+      { name: "Microsoft — Windows 10 Consumer Extended Security Updates", url: "https://www.microsoft.com/en-us/windows/extended-security-updates" },
+      { name: "Tom's Hardware — Microsoft extends free Windows 10 security updates to October 2027", url: "https://tomshardware.com/software/windows/microsoft-extends-free-windows-10-security-updates-for-a-second-year" },
+      { name: "Microsoft Tech Community — When to use Windows 10 Extended Security Updates", url: "https://techcommunity.microsoft.com/blog/windows-itpro-blog/when-to-use-windows-10-extended-security-updates/4102628" },
+    ],
+    methodology: "Compiled from Microsoft and Tom's Hardware, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("us", drafts);

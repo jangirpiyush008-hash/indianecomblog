@@ -1675,6 +1675,65 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après la Commission européenne, CMS et economie.gouv.fr, vérifiée le 2 décembre 2026.",
   },
+  {
+    id: "fr-fermeture-reseau-cuivre",
+    slug: "fin-adsl-fermeture-reseau-cuivre-que-faire",
+    title: "Fin de l'ADSL : le calendrier de la fermeture du cuivre et ce que vous devez faire",
+    seoTitle: "Fin de l'ADSL : calendrier du cuivre et que faire",
+    subtitle: "Plus de nouvel abonnement ADSL dans la plupart des communes depuis janvier 2026. Les coupures arrivent par vagues jusqu'en 2030.",
+    excerpt:
+      "Le réseau cuivre ferme par étapes : coupure dans environ 2 100 communes en janvier 2027, puis 2028 et 2029. Comment vérifier votre commune et passer à la fibre.",
+    category: "technology",
+    tags: ["ADSL", "Fibre", "Réseau cuivre", "Internet"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Des circuits lumineux sur un écran sombre",
+    keyTakeaways: [
+      "Depuis le 31 janvier 2026, on ne peut plus souscrire d'offre ADSL ou de téléphone fixe sur cuivre dans la majorité des communes.",
+      "La coupure technique se fait par lots : environ 2 100 communes en janvier 2027, puis environ 6 800 en 2028 et 10 500 en 2029.",
+      "Tout ce qui passe par le cuivre s'arrêtera : ADSL, ligne fixe classique, certains équipements comme les téléalarmes.",
+      "Une aide existe si votre raccordement à la fibre nécessite des travaux.",
+    ],
+    body: [
+      { type: "p", text: "En bref : vérifiez la date de fermeture de votre commune sur le site d'Orange ou de l'Arcep, testez votre éligibilité à la fibre et souscrivez une offre dès maintenant, car les délais de raccordement peuvent être longs." },
+      { type: "h2", id: "calendrier", text: "Le calendrier" },
+      {
+        type: "table",
+        head: ["Étape", "Date", "Communes concernées"],
+        rows: [
+          ["Fin de commercialisation (majorité des lignes)", "31 janvier 2026", "La plupart des communes"],
+          ["Coupure technique (lot 3)", "Janvier 2027", "Environ 2 100"],
+          ["Coupure technique", "2028", "Environ 6 800"],
+          ["Coupure technique", "2029", "Environ 10 500"],
+          ["Fin du réseau cuivre", "2030", "Toutes"],
+        ],
+      },
+      { type: "h2", id: "faire", text: "Que faire" },
+      {
+        type: "ol",
+        items: [
+          "Vérifiez la date pour votre commune (calendrier d'Orange ou de l'Arcep).",
+          "Testez votre éligibilité à la fibre chez plusieurs opérateurs.",
+          "Pas de fibre ? Regardez la 4G/5G fixe ou le satellite.",
+          "Pensez aux équipements reliés à la prise téléphonique (téléalarme, alarme, fax).",
+        ],
+      },
+      { type: "h2", id: "aide", text: "L'aide au raccordement" },
+      { type: "p", text: "Si des travaux sont nécessaires pour vous raccorder à la fibre, votre fournisseur d'accès peut vous délivrer une attestation ouvrant droit à une aide de l'État." },
+    ],
+    faq: [
+      { question: "Quand l'ADSL s'arrête-t-il chez moi ?", answer: "Cela dépend de votre commune : consultez le calendrier d'Orange ou de l'Arcep." },
+      { question: "Puis-je encore souscrire à l'ADSL ?", answer: "Non, dans la majorité des communes depuis le 31 janvier 2026." },
+      { question: "Ma ligne fixe va-t-elle s'arrêter ?", answer: "Oui, la téléphonie sur cuivre s'arrête aussi ; elle passe par la box fibre ou une autre technologie." },
+      { question: "Existe-t-il une aide pour passer à la fibre ?", answer: "Oui, si votre raccordement nécessite des travaux, sur attestation de votre opérateur." },
+    ],
+    sources: [
+      { name: "Arcep — Que va changer la fermeture du réseau cuivre ?", url: "https://www.arcep.fr/mes-demarches-et-services/consommateurs/fiches-pratiques/que-va-changer-la-fermeture-du-reseau-cuivre.html" },
+      { name: "Direction générale des Entreprises — Nouvelle étape dans la fermeture du réseau cuivre", url: "https://www.entreprises.gouv.fr/la-dge/actualites/nouvelle-etape-dans-la-fermeture-du-reseau-cuivre-le-gouvernement-accompagne-les" },
+      { name: "Selectra — ADSL coupé le 31 janvier 2027 dans 2 097 communes", url: "https://selectra.info/telecom/actualites/marche/adsl-coupe-31-janvier-2027-2097-communes" },
+    ],
+    methodology: "Synthèse d'après l'Arcep, la DGE et Selectra, vérifiée le 2 décembre 2026. Les dates par commune peuvent évoluer.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

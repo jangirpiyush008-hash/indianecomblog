@@ -1674,6 +1674,119 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Which?, Time Out and The National, checked 2 December 2026. Airport rules change — confirm with your airport.",
   },
+  {
+    id: "gb-cash-isa-limit-12000",
+    slug: "cash-isa-limit-12000-april-2027",
+    title: "Cash ISA limit drops to £12,000 from April 2027: what savers should do",
+    seoTitle: "Cash ISA Limit £12,000 From April 2027: What Changes",
+    subtitle: "The overall ISA allowance stays at £20,000, but under-65s can put only £12,000 of it in cash.",
+    excerpt:
+      "From 6 April 2027, under-65s can pay only £12,000 a year into cash ISAs; the £20,000 total allowance stays. Over-65s keep the full cash limit. What to do.",
+    category: "money",
+    tags: ["ISA", "Savings", "Tax", "Budget"],
+    publishedAt: "2026-12-02T10:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A green seedling growing out of a pile of coins",
+    keyTakeaways: [
+      "From 6 April 2027, the annual cash ISA limit falls to £12,000 for under-65s.",
+      "The overall ISA allowance stays at £20,000 — the rest can go into stocks and shares ISAs.",
+      "People aged 65 or over keep the full £20,000 cash ISA limit.",
+      "New rules stop under-65s moving stocks and shares ISA money into cash ISAs to get around the cap.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: nothing changes for the 2026/27 tax year — you can still put up to £20,000 in cash ISAs before 5 April 2027. From 6 April 2027, if you're under 65, only £12,000 a year can go into cash; any more has to be invested." },
+      { type: "h2", id: "changes", text: "What changes" },
+      {
+        type: "table",
+        head: ["", "Until 5 April 2027", "From 6 April 2027"],
+        rows: [
+          ["Overall ISA allowance", "£20,000", "£20,000"],
+          ["Cash ISA limit (under 65)", "£20,000", "£12,000"],
+          ["Cash ISA limit (65 and over)", "£20,000", "£20,000"],
+          ["Lifetime ISA limit", "£4,000", "£4,000"],
+        ],
+      },
+      { type: "h2", id: "do", text: "What to do now" },
+      {
+        type: "ul",
+        items: [
+          "If you want more than £12,000 in cash ISAs, use this tax year's full £20,000 before 5 April 2027.",
+          "Money already in a cash ISA keeps its tax-free status — the cap is on new deposits.",
+          "If you're near 65, check the GOV.UK rules on when the higher limit applies to you.",
+          "Remember the Personal Savings Allowance still covers some interest outside an ISA.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When does the £12,000 cash ISA limit start?", answer: "From 6 April 2027, the start of the 2027/28 tax year." },
+      { question: "Is the total ISA allowance being cut?", answer: "No. It stays at £20,000; only the cash part is capped for under-65s." },
+      { question: "Does the cut apply to over-65s?", answer: "No. Savers aged 65 or over keep the £20,000 cash ISA limit." },
+      { question: "Do I lose the money already in my cash ISA?", answer: "No. Existing savings stay tax-free; the cap limits new payments." },
+    ],
+    sources: [
+      { name: "GOV.UK — Cash ISA limit reduction", url: "https://www.gov.uk/government/publications/reduction-in-the-cash-individual-savings-account-isa-limit/cash-individual-savings-account-isa-limit-reduction" },
+      { name: "GOV.UK — ISA reform 2027: anti-circumvention rules factsheet", url: "https://www.gov.uk/government/publications/fiscal-events-2026-factsheets/isa-reform-2027-anti-circumvention-rules-factsheet" },
+      { name: "Which? — 'Am I old enough to avoid the new cash ISA limit?'", url: "https://www.which.co.uk/news/article/am-i-old-enough-to-avoid-the-new-cash-isa-limit-aGxAN1p0pAUj" },
+    ],
+    methodology: "Compiled from GOV.UK and Which?, checked 2 December 2026. Check GOV.UK before acting, as rules can change in a fiscal event.",
+  },
+  {
+    id: "gb-online-safety-act-age-checks",
+    slug: "online-safety-act-age-checks-what-to-know",
+    title: "Online Safety Act age checks: why sites ask for your age and how they verify it",
+    seoTitle: "Online Safety Act Age Checks: What UK Users Should Know",
+    subtitle: "From adult sites to social media, UK services now use 'highly effective' age checks. Here's what to expect and how to protect your data.",
+    excerpt:
+      "Why UK sites and apps now ask you to prove your age under the Online Safety Act, which methods are used, privacy tips, and where VPN rules stand.",
+    category: "technology",
+    tags: ["Online Safety Act", "Age Verification", "Privacy", "Ofcom"],
+    publishedAt: "2026-12-02T09:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone home screen full of social media apps",
+    keyTakeaways: [
+      "The Online Safety Act requires services that could show harmful content to children to use 'highly effective age assurance'.",
+      "It isn't just adult sites — social media, gaming and other platforms such as Reddit, Bluesky and X introduced checks for UK users.",
+      "Common methods include facial age estimation, ID document checks and bank or credit card checks.",
+      "The government says it isn't banning VPNs, but has said it will look at options to limit children's VPN use.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if a UK site or app asks you to confirm you're over 18, it's following the Online Safety Act. Choose the least intrusive method offered — facial age estimation usually doesn't require uploading ID — and only use the check built into the service, never a link sent to you by message." },
+      { type: "h2", id: "methods", text: "Common age-check methods" },
+      {
+        type: "table",
+        head: ["Method", "What you share"],
+        rows: [
+          ["Facial age estimation", "A selfie or short video, analysed for age"],
+          ["Photo ID", "Passport or driving licence plus a selfie"],
+          ["Bank or card check", "Confirmation from your bank or card that you're an adult"],
+          ["Mobile operator check", "Whether your phone contract has age restrictions"],
+        ],
+      },
+      { type: "h2", id: "privacy", text: "Protecting your privacy" },
+      {
+        type: "ul",
+        items: [
+          "Read which provider does the check and whether images are deleted afterwards.",
+          "Be wary of scam 'verify your age' messages — go to the app or site directly.",
+          "Parents: the checks don't replace device-level parental controls.",
+        ],
+      },
+      { type: "h2", id: "vpn", text: "What about VPNs?" },
+      { type: "p", text: "VPNs remain legal. Ofcom has warned that children who use one to avoid checks lose the Act's protections, and the government has said it will examine options to limit children's VPN use." },
+    ],
+    faq: [
+      { question: "Why is a website asking me to verify my age?", answer: "The Online Safety Act requires services that may show harmful content to children to check users' ages." },
+      { question: "Which age-check method is most private?", answer: "Facial age estimation usually avoids sharing ID documents, but check how the provider handles your images." },
+      { question: "Are VPNs banned in the UK?", answer: "No. The government has said it isn't introducing a general VPN ban." },
+      { question: "Does it only apply to adult sites?", answer: "No. Social media, gaming and other platforms are covered too." },
+    ],
+    sources: [
+      { name: "TechRadar — Age verification has landed in the UK", url: "https://www.techradar.com/vpn/vpn-privacy-security/age-verification-requirements-have-landed-in-the-uk-how-the-internet-will-change-and-what-about-your-privacy" },
+      { name: "Mishcon de Reya — Online Safety Act, VPNs and age verification", url: "https://www.mishcon.com/news/online-safety-act-vpns-and-age-verification-what-the-house-of-lords-debate-reveals" },
+      { name: "Newcastle University — Online Safety Act drives VPN interest", url: "https://www.ncl.ac.uk/press/articles/latest/2026/10/onlinesafetyactdrivesvpninterest/" },
+    ],
+    methodology: "Compiled from TechRadar, Mishcon de Reya and Newcastle University, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

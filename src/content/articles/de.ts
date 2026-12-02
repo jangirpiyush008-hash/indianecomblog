@@ -1627,6 +1627,121 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus ORF, oesterreich.gv.at und Salzburg24, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-aktivrente-2026",
+    slug: "aktivrente-2000-euro-steuerfrei-voraussetzungen",
+    title: "Aktivrente: Bis zu 2.000 Euro im Monat steuerfrei – wer profitiert",
+    seoTitle: "Aktivrente: 2.000 Euro steuerfrei – Voraussetzungen",
+    subtitle: "Seit 1. Januar 2026 bleibt Arbeitslohn nach der Regelaltersgrenze bis 2.000 Euro monatlich steuerfrei. Sozialabgaben fallen weiter an.",
+    excerpt:
+      "Seit 2026 können Beschäftigte nach Erreichen der Regelaltersgrenze bis zu 2.000 Euro im Monat steuerfrei verdienen. Voraussetzungen, Grenzen und Beispiele.",
+    category: "money",
+    tags: ["Aktivrente", "Rente", "Steuern", "Arbeiten im Alter"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1604594849809-dfedbc827105?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Eine kleine Figur sitzt auf einem Stapel Münzen",
+    keyTakeaways: [
+      "Die Aktivrente gilt seit 1. Januar 2026: Arbeitslohn bis 2.000 Euro im Monat bleibt steuerfrei.",
+      "Sie gilt ab dem Monat nach Erreichen der gesetzlichen Regelaltersgrenze.",
+      "Es geht um sozialversicherungspflichtige Beschäftigung – nicht um Selbstständige oder Minijobs.",
+      "Kranken- und Pflegeversicherungsbeiträge fallen weiter an; nicht genutzte Beträge verfallen.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Wer die Regelaltersgrenze erreicht hat und als Angestellter weiterarbeitet, zahlt auf die ersten 2.000 Euro Monatslohn keine Lohnsteuer. Die Steuerfreiheit wird direkt beim Lohnsteuerabzug durch den Arbeitgeber berücksichtigt." },
+      { type: "h2", id: "regeln", text: "Die Regeln im Überblick" },
+      {
+        type: "table",
+        head: ["", "Aktivrente"],
+        rows: [
+          ["Start", "1. Januar 2026"],
+          ["Steuerfrei", "Bis 2.000 Euro Arbeitslohn pro Monat"],
+          ["Ab wann", "Monat nach Erreichen der Regelaltersgrenze"],
+          ["Mehrere Jobs", "Nur für ein Dienstverhältnis (das erste)"],
+          ["Sozialabgaben", "Fallen weiter an"],
+          ["Übertrag", "Nicht genutzte Beträge verfallen"],
+        ],
+      },
+      { type: "h2", id: "beispiel", text: "Beispiel" },
+      { type: "p", text: "Verdient eine Rentnerin 2.500 Euro brutto im Monat, sind 2.000 Euro steuerfrei; nur die übrigen 500 Euro werden versteuert." },
+      { type: "h2", id: "achtung", text: "Worauf Sie achten sollten" },
+      {
+        type: "ul",
+        items: [
+          "Abfindungen sind in der Regel nicht steuerfrei.",
+          "Sonderzahlungen sind nur anteilig steuerfrei.",
+          "Wer früher in Rente geht, profitiert erst ab der Regelaltersgrenze.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Was ist die Aktivrente?", answer: "Ein Steuerfreibetrag: Arbeitslohn bis 2.000 Euro im Monat bleibt nach Erreichen der Regelaltersgrenze steuerfrei." },
+      { question: "Gilt die Aktivrente für Selbstständige?", answer: "Nein. Sie gilt für sozialversicherungspflichtige Beschäftigung." },
+      { question: "Muss ich Sozialabgaben zahlen?", answer: "Ja. Beiträge zur Kranken- und Pflegeversicherung fallen weiter an." },
+      { question: "Kann ich ungenutzte Beträge übertragen?", answer: "Nein. Nicht genutzte Freibeträge verfallen am Monatsende." },
+    ],
+    sources: [
+      { name: "Bundesregierung — Mit der Aktivrente steuerfrei hinzuverdienen", url: "https://www.bundesregierung.de/breg-de/aktuelles/aktivrente-2389334" },
+      { name: "Deutsche Rentenversicherung — Aktivrente: Steuerbonus, keine Leistung der Rentenversicherung", url: "https://www.deutsche-rentenversicherung.de/SharedDocs/FAQ/aktivrente/aktivrente_liste" },
+      { name: "Stiftung Warentest — Aktivrente: Bis zu 2.000 Euro steuerfrei verdienen", url: "https://www.test.de/Aktivrente-Bis-zu-2-000-Euro-steuerfrei-verdienen-6265744-0/" },
+    ],
+    methodology: "Zusammengestellt aus Bundesregierung, Deutscher Rentenversicherung und Stiftung Warentest, Stand 2. Dezember 2026.",
+  },
+  {
+    id: "de-windows-10-esu-2027",
+    slug: "windows-10-sicherheitsupdates-verlaengert-2027",
+    title: "Windows 10: Kostenlose Sicherheitsupdates jetzt bis Oktober 2027",
+    seoTitle: "Windows 10: Sicherheitsupdates bis Oktober 2027",
+    subtitle: "Microsoft hat das Programm für erweiterte Sicherheitsupdates (ESU) für Privatnutzer um ein Jahr verlängert.",
+    excerpt:
+      "Windows-10-Nutzer mit ESU erhalten Sicherheitsupdates nun bis 12. Oktober 2027. So melden Sie sich kostenlos an, wer berechtigt ist und was danach kommt.",
+    category: "technology",
+    tags: ["Windows 10", "Microsoft", "Sicherheit", "PC"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Programmcode auf dem Bildschirm eines Laptops",
+    keyTakeaways: [
+      "Der reguläre Support für Windows 10 endete am 14. Oktober 2025.",
+      "Das ESU-Programm für Privatnutzer läuft jetzt bis 12. Oktober 2027.",
+      "Wer bereits angemeldet ist, muss nichts tun – der Schutz verlängert sich automatisch.",
+      "Die Anmeldung ist kostenlos über die Synchronisierung mit einem Microsoft-Konto möglich.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Öffnen Sie unter Windows 10 Einstellungen → Windows Update und melden Sie sich für die erweiterten Sicherheitsupdates an. So bleibt Ihr PC bis Oktober 2027 geschützt – Zeit genug, um auf Windows 11 oder ein neues Gerät umzusteigen." },
+      { type: "h2", id: "anmelden", text: "So melden Sie sich an" },
+      {
+        type: "table",
+        head: ["Option", "Kosten"],
+        rows: [
+          ["PC-Einstellungen mit Microsoft-Konto synchronisieren", "Keine Zusatzkosten"],
+          ["Microsoft-Rewards-Punkte einlösen", "1.000 Punkte"],
+          ["Einmalkauf", "Laut Microsoft 30 US-Dollar (Preis in Euro im Shop prüfen)"],
+        ],
+      },
+      { type: "h2", id: "voraussetzungen", text: "Voraussetzungen" },
+      {
+        type: "ul",
+        items: [
+          "Windows 10 Version 22H2 (Home, Pro, Pro Education oder Workstations).",
+          "Eine Lizenz deckt bis zu 10 Geräte mit demselben Microsoft-Konto ab.",
+          "Firmen- oder Schulgeräte unterliegen anderen Regeln.",
+        ],
+      },
+      { type: "h2", id: "grenzen", text: "Was ESU nicht bietet" },
+      { type: "p", text: "ESU liefert nur kritische und wichtige Sicherheitsupdates – keine neuen Funktionen und keinen allgemeinen Support. Es ist eine Übergangslösung." },
+    ],
+    faq: [
+      { question: "Bis wann bekommt Windows 10 Sicherheitsupdates?", answer: "Mit ESU für Privatnutzer bis 12. Oktober 2027." },
+      { question: "Ist ESU kostenlos?", answer: "Ja, wenn Sie Ihre PC-Einstellungen mit einem Microsoft-Konto synchronisieren oder 1.000 Rewards-Punkte einlösen." },
+      { question: "Muss ich mich neu anmelden?", answer: "Nein. Bestehende Anmeldungen laufen automatisch weiter." },
+      { question: "Funktioniert Windows 10 ohne ESU weiter?", answer: "Ja, aber ohne Sicherheitsupdates ist die Nutzung im Internet riskanter." },
+    ],
+    sources: [
+      { name: "Microsoft — Windows 10 Consumer Extended Security Updates", url: "https://www.microsoft.com/en-us/windows/extended-security-updates" },
+      { name: "Tom's Hardware — Microsoft verlängert kostenlose Windows-10-Updates bis Oktober 2027", url: "https://tomshardware.com/software/windows/microsoft-extends-free-windows-10-security-updates-for-a-second-year" },
+      { name: "TechRepublic — Kostenlose Windows-10-Sicherheitsupdates bis 2027", url: "https://www.techrepublic.com/de/article/news-windows-10-esu-eligibility/" },
+    ],
+    methodology: "Zusammengestellt aus Microsoft, Tom's Hardware und TechRepublic, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

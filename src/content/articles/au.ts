@@ -1665,6 +1665,127 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the ATO, Sydney Airport and Brisbane Airport, checked 2 December 2026.",
   },
+  {
+    id: "au-5-percent-deposit-scheme",
+    slug: "5-percent-deposit-scheme-first-home-buyers",
+    title: "The 5% Deposit Scheme: buy your first home without paying LMI",
+    seoTitle: "5% Deposit Scheme: Eligibility, Price Caps and How to Apply",
+    subtitle: "Income caps are gone, places are unlimited and price caps are higher. Here's who can use it and how.",
+    excerpt:
+      "Australia's 5% Deposit Scheme lets first home buyers purchase with a 5% deposit and no LMI. No income caps, higher price caps — check eligibility and steps.",
+    category: "money",
+    tags: ["First Home Buyers", "Housing", "Home Loans", "LMI"],
+    publishedAt: "2026-12-02T10:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A small model house next to a set of keys",
+    keyTakeaways: [
+      "The Home Guarantee Scheme became the Australian Government 5% Deposit Scheme on 1 October 2025.",
+      "Eligible first home buyers can buy with a 5% deposit without paying lenders mortgage insurance (LMI).",
+      "Single parents and legal guardians can buy with a 2% deposit.",
+      "Income caps were removed, places are uncapped, and property price caps were raised in every stream.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you're a first home buyer with at least a 5% deposit, ask a participating lender about the 5% Deposit Scheme. The government guarantees part of your loan, so you skip LMI — often a five-figure saving." },
+      { type: "h2", id: "how", text: "How it works" },
+      {
+        type: "table",
+        head: ["", "Details"],
+        rows: [
+          ["Minimum deposit", "5% (2% for eligible single parents)"],
+          ["LMI", "Not required"],
+          ["Income cap", "None"],
+          ["Places", "Unlimited"],
+          ["Property price cap", "Depends on location — e.g. up to $1.5 million in Sydney"],
+        ],
+      },
+      { type: "h2", id: "steps", text: "How to apply" },
+      {
+        type: "ol",
+        items: [
+          "Check the price cap for your area with the official postcode tool.",
+          "Choose a participating lender or broker.",
+          "Apply for the scheme through the lender with your home loan.",
+          "Find a property under the cap and complete the purchase.",
+        ],
+      },
+      { type: "h2", id: "watch", text: "Things to weigh up" },
+      {
+        type: "ul",
+        items: [
+          "A smaller deposit means a bigger loan and more interest over time.",
+          "You must live in the property as your home.",
+          "Your lender confirms the final price cap and eligibility.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is there an income cap for the 5% Deposit Scheme?", answer: "No. Income caps were removed when the scheme was expanded." },
+      { question: "Do I pay lenders mortgage insurance?", answer: "No. The government guarantee means you don't pay LMI." },
+      { question: "What's the property price cap?", answer: "It depends on where you buy; use the official postcode tool, and your lender confirms it." },
+      { question: "Can single parents use it?", answer: "Yes, eligible single parents and legal guardians can buy with a 2% deposit." },
+    ],
+    sources: [
+      { name: "First Home Buyers (Australian Government) — 5% Deposit Scheme", url: "https://www.firsthomebuyers.gov.au/australian-government-5-percent-deposit-scheme" },
+      { name: "Housing Australia — Home Guarantee Scheme", url: "https://www.housingaustralia.gov.au/home-guarantee-scheme" },
+      { name: "Treasury — Home ownership support", url: "https://treasury.gov.au/policy-topics/housing/home-ownership-support" },
+    ],
+    methodology: "Compiled from the First Home Buyers site, Housing Australia and Treasury, checked 2 December 2026.",
+  },
+  {
+    id: "au-sms-sender-id-register",
+    slug: "sms-sender-id-register-unverified-texts",
+    title: "Why some texts now say 'Unverified': Australia's SMS Sender ID Register",
+    seoTitle: "SMS Sender ID Register: Why Texts Say 'Unverified'",
+    subtitle: "Since 1 July 2026, texts using an unregistered brand name are relabelled — making scam texts easier to spot.",
+    excerpt:
+      "Since 1 July 2026, texts from unregistered brand names show as 'Unverified' in Australia. How the SMS Sender ID Register works and what it won't catch.",
+    category: "technology",
+    tags: ["Scams", "SMS", "ACMA", "Mobile"],
+    publishedAt: "2026-12-02T09:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A smartphone showing app icons on a white desk",
+    keyTakeaways: [
+      "From 1 July 2026, organisations sending texts with a brand name (sender ID) must register it with the ACMA.",
+      "Texts using an unregistered sender ID show as 'Unverified' and are grouped in one thread.",
+      "That stops scam texts landing in the same thread as genuine messages from your bank or a government agency.",
+      "It doesn't cover texts from ordinary phone numbers or apps like WhatsApp and iMessage.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: treat any text labelled 'Unverified' with extra suspicion. But a registered name isn't a guarantee — never tap links in unexpected texts; contact the organisation through its official app or website." },
+      { type: "h2", id: "how", text: "How the register works" },
+      {
+        type: "table",
+        head: ["Text comes from", "What you see"],
+        rows: [
+          ["Registered brand name", "The brand name, as before"],
+          ["Unregistered brand name", "'Unverified', grouped in one thread"],
+          ["Ordinary mobile number", "The number — not covered by the register"],
+          ["WhatsApp, iMessage, RCS chats", "Not covered"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Staying safe" },
+      {
+        type: "ul",
+        items: [
+          "Scammers can still pretend to be a brand inside the message text.",
+          "Report scam texts to Scamwatch (scamwatch.gov.au), then delete them.",
+          "If you've shared bank details, call your bank straight away.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Why does a text say 'Unverified'?", answer: "It used a brand name that isn't on the ACMA's SMS Sender ID Register." },
+      { question: "Is every 'Unverified' text a scam?", answer: "Not always, but it's a red flag — contact the organisation directly before acting." },
+      { question: "Does the register cover WhatsApp messages?", answer: "No. It only covers SMS sent with a brand-name sender ID." },
+      { question: "When did the register start?", answer: "Mandatory use began on 1 July 2026." },
+    ],
+    sources: [
+      { name: "ACMA — How the register protects you from text message scams", url: "https://www.acma.gov.au/sms-sender-id-register" },
+      { name: "ACMA — SMS Sender ID Register goes live", url: "https://www.acma.gov.au/articles/2026-06/sms-sender-id-register-goes-live-help-protect-australians-scams" },
+      { name: "ACMA — Some text messages to look different from 1 July", url: "https://www.acma.gov.au/articles/2026-06/some-text-messages-look-different-1-july" },
+    ],
+    methodology: "Compiled from the ACMA, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);
