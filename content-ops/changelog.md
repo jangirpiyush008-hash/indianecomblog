@@ -20,3 +20,9 @@ One dated entry per change run: which articles changed, what changed, and the so
 - NEW br `salario-minimo-2027-valor-previsto-quando-comeca`: PLOA 2027 projects R$ 1.741 (+7.4%); final value by decree after November INPC. Sources: Metrópoles, Exame, Band.
 - Monitoring: Black Friday rights articles moved to the 30-day seasonal class; UK TV licence and state pension reclassified.
 - Deferred (need official announcements first): RBI policy (4 Dec), France SMIC 2027 (decree late Dec), Saudi 2027 budget.
+
+## 2026-12-02 — product refresh
+- in `best-anc-earbuds-under-2500-india`: re-checked boAt's full earbud range. New line-up: Airdopes Plus Spark ANC ₹1,399, Airdopes Prime 700 ANC ₹1,899 (new), Nirvana Zenith Pro ₹2,499 (new); dropped Airdopes 423 ANC and Prime 702 ANC. New EarnKaro links made in the EarnKaro account (shareid 4Mfoc4R, LnrfN2v), stored as full trackingv3 URLs.
+- us/gb Allbirds guides: Black Friday sale ended — prices back to full ($105–$150; £120–£125). ca prices unchanged.
+- au Allbirds guide: men's Tree Runner NZ Burnt Olive sold out in all sizes; replaced with Medium Grey (A$120, was A$200).
+- Footer: "Follow" row driven by brand.social (empty until profiles exist).

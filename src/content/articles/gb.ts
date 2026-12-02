@@ -1519,16 +1519,17 @@ const drafts: Draft[] = [
     seoTitle: "Allbirds Winter Trainers for Wet Weather: 3 UK Picks",
     subtitle: "Two water-repellent Mizzles at big discounts and one fully waterproof option, checked on Allbirds' UK store.",
     excerpt:
-      "Three Allbirds trainers for a wet British winter: two water-repellent Wool Runner Mizzles (from £48) and the waterproof Wool Cruiser (£125), UK prices checked.",
+      "Three Allbirds trainers for a wet British winter: two water-repellent Wool Runner Mizzles (£120) and the waterproof Wool Cruiser (£125), UK prices checked.",
     category: "shopping",
     tags: ["Trainers", "Winter", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00+00:00",
+    updatedAt: "2026-12-02T20:00:00+00:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
       "'Water-repellent' Mizzle trainers handle drizzle; 'Waterproof' models keep out heavier rain.",
-      "On 2 December 2026 the women's Wool Runner Mizzle was £48 (from £120) on Allbirds' UK store.",
-      "The men's Wool Runner Mizzle was £60 (from £120); the waterproof men's Wool Cruiser £125.",
+      "The Black Friday discounts have ended: the women's and men's Wool Runner Mizzle are back to £120 on Allbirds' UK store (checked 2 December 2026).",
+      "The waterproof men's Wool Cruiser is £125. Some sizes are already sold out.",
       "Prices vary by size and colour and change often.",
     ],
     body: [
@@ -1540,8 +1541,8 @@ const drafts: Draft[] = [
         type: "table",
         head: ["Model", "Weather", "Price we saw"],
         rows: [
-          ["Wool Runner Mizzle (women's)", "Drizzle", "£48 (was £120)"],
-          ["Wool Runner Mizzle (men's)", "Drizzle", "£60 (was £120)"],
+          ["Wool Runner Mizzle (women's)", "Drizzle", "£120"],
+          ["Wool Runner Mizzle (men's)", "Drizzle", "£120"],
           ["Wool Cruiser Waterproof (men's)", "Heavier rain", "£125"],
         ],
       },
@@ -1551,7 +1552,7 @@ const drafts: Draft[] = [
     faq: [
       { question: "Are Allbirds Mizzles waterproof?", answer: "No, they're water-repellent — fine for drizzle, not for standing in puddles." },
       { question: "Which Allbirds are waterproof?", answer: "Models labelled 'Waterproof', such as the Wool Cruiser Waterproof." },
-      { question: "How much were these trainers?", answer: "On 2 December 2026, from £48 to £125 on Allbirds' UK store." },
+      { question: "How much were these trainers?", answer: "On 2 December 2026, £120 to £125 on Allbirds' UK store, after the Black Friday sale ended." },
       { question: "Do you earn money from these links?", answer: "No. They're plain links to the brand's UK store." },
     ],
     sources: [

@@ -20,54 +20,57 @@ const drafts: Draft[] = [
     slug: "best-anc-earbuds-under-2500-india",
     title: "Best ANC earbuds under ₹2,500 in India (December 2026)",
     seoTitle: "Best ANC Earbuds Under ₹2,500 in India — December 2026 Prices",
-    subtitle: "Three boAt earbuds with active noise cancellation, compared on what the brand actually promises and what they cost today.",
+    subtitle: "Three boAt earbuds with active noise cancellation, from ₹1,399 to ₹2,499, compared on what the brand promises and what they cost today.",
     excerpt:
-      "boAt sells three ANC earbuds under ₹2,500 on its own store right now. Here is how the Airdopes Plus Spark ANC, Airdopes 423 ANC and Airdopes Prime 702 ANC compare on noise cancellation, battery and price.",
+      "December picks from boAt's store: Airdopes Plus Spark ANC (₹1,399), Prime 700 ANC (₹1,899) and Nirvana Zenith Pro (₹2,499), compared on ANC and battery.",
     category: "shopping",
     tags: ["Earbuds", "ANC", "boAt", "Buying Guide", "Under 2500"],
     publishedAt: "2026-11-25T11:00:00+05:30",
-    updatedAt: "2026-12-02T16:00:00+05:30",
-    heroImage:
-      "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_50445a70-f39a-4c0f-a517-5ed995744445.png?v=1793087077",
-    heroImageAlt: "boAt Airdopes Prime 702 ANC earbuds and charging case",
+    updatedAt: "2026-12-02T20:00:00+05:30",
+    heroImage: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard_3_4b082e15-f8ef-4669-b20f-672c114e1513.png",
+    heroImageAlt: "boAt Nirvana Zenith Pro earbuds and charging case",
     featured: true,
     trending: true,
     keyTakeaways: [
       "Cheapest ANC pick: boAt Airdopes Plus Spark ANC at ₹1,399 (up to 35dB ANC, up to 55 hours).",
-      "Strongest ANC claim: boAt Airdopes Prime 702 ANC at ₹2,099 (up to 48dB hybrid ANC).",
-      "Middle option: boAt Airdopes 423 ANC at ₹1,599 (35dB ANC, Bluetooth 6.0, 4 mics).",
+      "Best value: boAt Airdopes Prime 700 ANC at ₹1,899 (up to 48dB hybrid ANC, 6 mics, multipoint).",
+      "Strongest claims under ₹2,500: boAt Nirvana Zenith Pro at ₹2,499 (up to 50dB adaptive hybrid ANC, up to 80 hours).",
       "All prices are from boAt's own store on 2 December 2026. They change often — check before you buy.",
     ],
     body: [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
       {
         type: "p",
-        text: "If you want noise cancellation for the least money, the Airdopes Plus Spark ANC is the pick at ₹1,399. If the main reason you want ANC is a noisy commute, spend ₹700 more on the Airdopes Prime 702 ANC, which is the only one here that boAt rates up to 48dB with hybrid ANC.",
+        text: "For the least money, the Airdopes Plus Spark ANC is the pick at ₹1,399. For most commuters, the Airdopes Prime 700 ANC at ₹1,899 is the sweet spot: boAt rates its hybrid ANC up to 48dB and it can stay connected to two devices. If you can stretch to ₹2,499, the Nirvana Zenith Pro has the strongest ANC claim (50dB, adaptive) and the longest battery (80 hours) of any boAt earbud under ₹2,500.",
       },
-      { type: "products", slugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-423-anc", "boat-airdopes-prime-702-anc"] },
+      { type: "products", slugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-zenith-pro"] },
       { type: "h2", id: "comparison", text: "Side-by-side comparison" },
       {
         type: "table",
         caption: "Manufacturer-stated specs and boAt store prices, 2 December 2026",
-        head: ["", "Airdopes Plus Spark ANC", "Airdopes 423 ANC", "Airdopes Prime 702 ANC"],
+        head: ["", "Airdopes Plus Spark ANC", "Airdopes Prime 700 ANC", "Nirvana Zenith Pro"],
         rows: [
-          ["Price", "₹1,399", "₹1,599", "₹2,099"],
-          ["MRP", "₹4,990", "₹4,599", "₹5,990"],
-          ["ANC (claimed)", "Up to 35dB", "35dB", "Up to 48dB hybrid"],
-          ["Battery (claimed, with case)", "Up to 55h", "Up to 50h", "Up to 50h"],
-          ["Drivers", "13mm", "12mm", "—"],
-          ["Mics", "4 (Quad AI-ENx)", "4", "—"],
-          ["Bluetooth", "6.0", "6.0", "—"],
+          ["Price", "₹1,399", "₹1,899", "₹2,499"],
+          ["MRP", "₹4,990", "₹7,990", "₹14,990"],
+          ["ANC (claimed)", "Up to 35dB", "Up to 48dB hybrid", "Up to 50dB hybrid adaptive"],
+          ["Battery (claimed, with case)", "Up to 55h", "Up to 50h", "Up to 80h"],
+          ["Mics", "4 (Quad AI-ENx)", "6", "—"],
+          ["Extras", "Bluetooth 6.0", "Multipoint", "Spatial audio"],
         ],
       },
       {
         type: "p",
         text: "A dash means boAt's product page did not state the figure. We have not filled gaps with guesses.",
       },
+      { type: "h2", id: "what-changed", text: "What changed this month" },
+      {
+        type: "p",
+        text: "We re-checked boAt's whole earbud range on 2 December. The Airdopes Prime 700 ANC now gives the same 48dB rating as the Prime 702 we listed in November for ₹200 less, and the Nirvana Zenith Pro dropped to ₹2,499, bringing 50dB ANC under our budget. We've swapped both in and dropped the Airdopes 423 ANC and Prime 702 ANC.",
+      },
       { type: "h2", id: "what-anc-numbers-mean", text: "What the ANC numbers mean" },
       {
         type: "p",
-        text: "The dB figure is the brand's claim for how much background noise the earbuds can reduce at best. It is measured by the manufacturer under its own conditions, so treat it as a rough ranking rather than a guarantee. Hybrid ANC uses microphones both outside and inside the earbud, which usually handles low rumble (bus engines, AC hum, aircraft) better than feed-forward ANC alone.",
+        text: "The dB figure is the brand's claim for how much background noise the earbuds can reduce at best. It is measured by the manufacturer under its own conditions, so treat it as a rough ranking rather than a guarantee. Hybrid ANC uses microphones both outside and inside the earbud, which usually handles low rumble (bus engines, AC hum, aircraft) better than feed-forward ANC alone. Adaptive ANC adjusts the level to your surroundings.",
       },
       {
         type: "p",
@@ -76,15 +79,15 @@ const drafts: Draft[] = [
       { type: "h2", id: "battery", text: "About the battery claims" },
       {
         type: "p",
-        text: "The 50–55 hour figures are total playback including recharges from the case, usually measured with ANC off and at moderate volume. Expect noticeably less with ANC on. The earbuds themselves last a fraction of that per charge.",
+        text: "The 50–80 hour figures are total playback including recharges from the case, usually measured with ANC off and at moderate volume. Expect noticeably less with ANC on. The earbuds themselves last a fraction of that per charge.",
       },
       { type: "h2", id: "who-should-buy", text: "Which one should you buy?" },
       {
         type: "ul",
         items: [
           "Students and first-time ANC buyers: Airdopes Plus Spark ANC (₹1,399).",
-          "If you take a lot of calls: Airdopes 423 ANC (₹1,599) or Plus Spark ANC — both list four mics.",
-          "Daily metro, bus or flight commuters: Airdopes Prime 702 ANC (₹2,099) for the highest ANC claim.",
+          "Daily metro or bus commuters, and anyone switching between phone and laptop: Airdopes Prime 700 ANC (₹1,899).",
+          "Frequent flyers and long listening sessions: Nirvana Zenith Pro (₹2,499).",
           "If you want over-ear headphones with long battery instead: boAt Rockerz 430 Gen 2 (₹1,599) — note it has no ANC.",
         ],
       },
@@ -93,7 +96,11 @@ const drafts: Draft[] = [
     faq: [
       {
         question: "Which is the cheapest ANC earbud from boAt right now?",
-        answer: "On 2 December 2026, the boAt Airdopes Plus Spark ANC was ₹1,399 on boAt's own store, the lowest price among its ANC earbuds we checked.",
+        answer: "On 2 December 2026, the boAt Airdopes Plus Spark ANC was ₹1,399 on boAt's own store, the lowest price among the ANC earbuds we compared.",
+      },
+      {
+        question: "Which boAt earbuds have the best ANC under ₹2,500?",
+        answer: "The Nirvana Zenith Pro, at ₹2,499 on 2 December 2026, with up to 50dB hybrid adaptive ANC claimed by boAt.",
       },
       {
         question: "Is 48dB ANC better than 35dB ANC?",
@@ -101,18 +108,18 @@ const drafts: Draft[] = [
       },
       {
         question: "Do these prices include discounts?",
-        answer: "Yes. The prices shown are the selling prices on boAt's store on 2 December 2026, below the listed MRP. Prices change frequently.",
+        answer: "Yes. The prices shown are the selling prices on boAt's store on 2 December 2026, well below the listed MRP. Prices change frequently.",
       },
     ],
     sources: [
       { name: "boAt — Airdopes Plus Spark ANC product page", url: "https://www.boat-lifestyle.com/products/boat-airdopes-plus-spark-anc" },
-      { name: "boAt — Airdopes 423 ANC product page", url: "https://www.boat-lifestyle.com/products/boat-airdopes-423-anc" },
-      { name: "boAt — Airdopes Prime 702 ANC product page", url: "https://www.boat-lifestyle.com/products/boat-airdopes-prime-702-anc" },
+      { name: "boAt — Airdopes Prime 700 ANC product page", url: "https://www.boat-lifestyle.com/products/airdopes-prime-700-anc-wireless-earbuds" },
+      { name: "boAt — Nirvana Zenith Pro product page", url: "https://www.boat-lifestyle.com/products/nirvana-zenith-pro-wireless-earphones" },
       { name: "boAt — Rockerz 430 Gen 2 product page", url: "https://www.boat-lifestyle.com/products/boat-rockerz-430-gen-2" },
     ],
     methodology:
-      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store on 2 December 2026. We have not measured ANC or battery life ourselves.",
-    productSlugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-423-anc", "boat-airdopes-prime-702-anc"],
+      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store on 2 December 2026, after checking boAt's full earbud range. We have not measured ANC or battery life ourselves.",
+    productSlugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-zenith-pro"],
   },
   {
     id: "a-amoled-smartwatch-under-6000",

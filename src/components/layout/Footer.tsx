@@ -29,6 +29,15 @@ const legalLinks: Col = {
   ],
 };
 
+const SOCIAL_LABELS: Record<string, string> = {
+  instagram: "Instagram",
+  x: "X",
+  facebook: "Facebook",
+  linkedin: "LinkedIn",
+  youtube: "YouTube",
+  threads: "Threads",
+};
+
 export function Footer({
   discover,
   newsletterLabel = "Newsletter",
@@ -75,6 +84,21 @@ export function Footer({
             </div>
           ))}
         </div>
+
+        {Object.keys(brand.social).length > 0 && (
+          <div className="py-8 border-t border-cream/10">
+            <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-cream/60 mb-4">Follow</p>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2">
+              {Object.entries(brand.social).map(([key, url]) => (
+                <li key={key}>
+                  <a href={url} rel="me noopener" target="_blank" className="text-sm text-cream/80 hover:text-accent">
+                    {SOCIAL_LABELS[key] ?? key}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         <div className="py-8 border-t border-cream/10">
           <p className="font-mono text-[11px] uppercase tracking-[0.2em] text-cream/60 mb-4">Editions</p>

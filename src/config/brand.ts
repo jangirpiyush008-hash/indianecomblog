@@ -13,7 +13,11 @@ export const brand = {
   /** Public contact address. */
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info.trendnations@gmail.com",
   founder: "Piyush Jangir",
-  /** Add real profile URLs here once the handles are registered. */
+  /**
+   * Official profiles, as full URLs (never short links). Shown in the footer and
+   * in the Organization schema's sameAs. Add each one only once the account exists.
+   * Keys: instagram, x, facebook, linkedin, youtube, threads.
+   */
   social: {} as Record<string, string>,
   colors: {
     ink: "#0A0A0B",

@@ -1577,12 +1577,13 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Sneakers", "Winter", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00-05:00",
+    updatedAt: "2026-12-02T20:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
       "'Waterproof' keeps water out; 'water-repellent' (Allbirds' Mizzle) handles drizzle but not deep slush.",
-      "The Wool Runner NZ Waterproof was $85 (from $150) on Allbirds' US store when we checked.",
-      "The Wool Runner Mizzle was $109 and the Wool Cruiser $83.50 on the same day.",
+      "The Wool Runner NZ Waterproof is $150 on Allbirds' US store now that the Black Friday sale has ended (it was $85 during the sale).",
+      "The Wool Runner Mizzle is $125 and the Wool Cruiser $105 at full price, checked 2 December 2026.",
       "Prices change often and vary by size and colour — check the store before you buy.",
     ],
     body: [
@@ -1594,9 +1595,9 @@ const drafts: Draft[] = [
         type: "table",
         head: ["Model", "Weather", "Price we saw"],
         rows: [
-          ["Wool Runner NZ Waterproof (women's)", "Slush and rain", "$85 (was $150)"],
-          ["Wool Runner Mizzle (women's)", "Drizzle and damp", "$109 (was $125)"],
-          ["Wool Cruiser (men's)", "Dry cold", "$83.50 (was $105)"],
+          ["Wool Runner NZ Waterproof (women's)", "Slush and rain", "$150"],
+          ["Wool Runner Mizzle (women's)", "Drizzle and damp", "$125"],
+          ["Wool Cruiser (men's)", "Dry cold", "$105"],
         ],
       },
       { type: "h2", id: "how", text: "How we chose" },
@@ -1614,7 +1615,7 @@ const drafts: Draft[] = [
     faq: [
       { question: "Are Allbirds waterproof?", answer: "Only models labelled 'Waterproof' are. The Mizzle is water-repellent, which handles drizzle but not deep puddles." },
       { question: "Are Allbirds good for snow?", answer: "They're fine for city slush in waterproof versions, but they aren't insulated snow boots." },
-      { question: "How much do Allbirds winter sneakers cost?", answer: "When we checked on 2 December 2026, these picks ranged from $83.50 to $109 on Allbirds' US store." },
+      { question: "How much do Allbirds winter sneakers cost?", answer: "When we checked on 2 December 2026, these picks were $105 to $150 on Allbirds' US store at full price, after the Black Friday sale ended. Sizes are limited in some styles." },
       { question: "Do you earn money from these links?", answer: "No. These are plain links to the brand's store; if that changes, we'll say so." },
     ],
     sources: [
