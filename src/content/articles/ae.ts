@@ -1406,6 +1406,65 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from UAE media coverage, checked 29 November 2026. Check zayedfestival.ae for the latest programme.",
   },
+  {
+    id: "ae-tourist-vat-refund",
+    slug: "uae-tourist-vat-refund-how-it-works",
+    title: "UAE tourist VAT refund: how visitors get tax back on shopping",
+    seoTitle: "UAE Tourist VAT Refund: How It Works and What You Get Back",
+    subtitle: "Spend AED 250 or more at a participating shop, validate before you fly, and get most of the 5% VAT back.",
+    excerpt:
+      "Tourists can reclaim VAT on UAE shopping: minimum spend AED 250 per invoice, validate within 90 days on departure, refund of about 85% of the VAT minus a fee.",
+    category: "shopping",
+    tags: ["VAT Refund", "Tourists", "Dubai Shopping", "Tax"],
+    publishedAt: "2026-12-02T12:00:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1607082348824-0a96f2a4b9da?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Red and black shopping bags on a dark surface",
+    keyTakeaways: [
+      "The scheme is run by the Federal Tax Authority with Planet as the operator; only participating stores qualify.",
+      "The minimum spend is AED 250 (excluding VAT) per tax invoice.",
+      "Validate purchases on departure within 90 days of the invoice date.",
+      "You get back about 85% of the VAT paid, minus a small fee per tag; cash refunds are capped at AED 10,000.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: show your passport at checkout in a participating store so the purchase is tagged tax-free, then validate it at the airport (or digitally) before you leave the UAE. The refund goes to cash or your card." },
+      { type: "h2", id: "steps", text: "Step by step" },
+      {
+        type: "ol",
+        items: [
+          "Shop at a store displaying the tax-free sign and spend at least AED 250 (excl. VAT) on one invoice.",
+          "Show your passport so the shop records a tax-free transaction.",
+          "Keep receipts and the goods unused and with you.",
+          "Validate at the airport, port or digital kiosk before departure.",
+          "Choose a refund to card or cash (cash up to AED 10,000).",
+        ],
+      },
+      { type: "h2", id: "facts", text: "Key numbers" },
+      {
+        type: "table",
+        head: ["", "Rule"],
+        rows: [
+          ["Minimum spend", "AED 250 per invoice (excl. VAT)"],
+          ["Validation window", "Within 90 days of the invoice"],
+          ["Refund", "About 85% of VAT paid, minus a fee per tag"],
+          ["Cash limit", "AED 10,000"],
+        ],
+      },
+      { type: "h2", id: "who", text: "Who can claim" },
+      { type: "p", text: "Visitors who aren't UAE residents, aged 18 or over, leaving the country with the goods. Residents and crew members working on the flight can't use the scheme." },
+    ],
+    faq: [
+      { question: "Can tourists get VAT back in the UAE?", answer: "Yes, on eligible purchases from participating stores, if they validate before leaving." },
+      { question: "What's the minimum spend for a VAT refund?", answer: "AED 250, excluding VAT, per tax invoice." },
+      { question: "How much VAT do I get back?", answer: "About 85% of the VAT paid, minus a small fee per tag." },
+      { question: "Can UAE residents claim tourist VAT refunds?", answer: "No. The scheme is for visitors who aren't UAE residents." },
+    ],
+    sources: [
+      { name: "Federal Tax Authority — VAT refund for tourists", url: "https://tax.gov.ae/en/services/tourist.vat.refunds.aspx" },
+      { name: "u.ae — VAT refund for tourists", url: "https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/tax-refund-for-tourists" },
+      { name: "Gulf News — UAE VAT refund guide for tourists", url: "https://gulfnews.com/living-in-uae/ask-us/uae-vat-refund-guide-for-tourists-how-to-shop-tax-free-1.500216329" },
+    ],
+    methodology: "Compiled from the Federal Tax Authority, the UAE government portal and Gulf News, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);

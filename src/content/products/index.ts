@@ -1,13 +1,15 @@
 import type { Product } from "@/types/content";
 import type { CountryCode } from "@/config/countries";
 import { products as inProducts } from "./in";
+import { usRetail, gbRetail, caRetail, auRetail } from "./retail";
 
 /**
- * Products keyed by edition. An edition only gets products once it has an
- * approved, tested affiliate programme — no placeholders.
+ * Products keyed by edition. India uses tested affiliate links; other editions
+ * link to the brand's own store (plain retailer links) until an affiliate
+ * programme is approved. Every product is real and priced from the store — no placeholders.
  */
 export const PRODUCTS: Record<CountryCode, Product[]> = {
-  in: inProducts, us: [], gb: [], ca: [], au: [], ae: [], sa: [], de: [], fr: [], br: [],
+  in: inProducts, us: usRetail, gb: gbRetail, ca: caRetail, au: auRetail, ae: [], sa: [], de: [], fr: [], br: [],
 };
 
 for (const [code, list] of Object.entries(PRODUCTS)) {

@@ -1431,6 +1431,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après info.gouv.fr, Ulysse et TourMaG, vérifiée le 2 décembre 2026.",
   },
+  {
+    id: "fr-echanger-cadeau-noel",
+    slug: "echanger-cadeau-noel-droits",
+    title: "Échanger un cadeau de Noël : ce que la loi vous garantit (et ce qu'elle ne garantit pas)",
+    seoTitle: "Échanger un cadeau de Noël : vos droits",
+    subtitle: "En magasin, l'échange est un geste commercial. En ligne, vous avez 14 jours de rétractation. En cas de défaut, la garantie légale s'applique.",
+    excerpt:
+      "Cadeau qui ne plaît pas ? En magasin, pas de droit à l'échange ; en ligne, 14 jours de rétractation ; en cas de panne, garantie légale de conformité de 2 ans.",
+    category: "shopping",
+    tags: ["Noël", "Échange", "Droits du consommateur", "Achats"],
+    publishedAt: "2026-12-02T12:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une personne tient un colis de Noël",
+    keyTakeaways: [
+      "Pour un achat en magasin, le vendeur n'est pas obligé d'échanger ou de rembourser un article qui ne plaît pas : c'est un geste commercial.",
+      "Pour un achat à distance (internet, téléphone), l'acheteur dispose de 14 jours de rétractation à compter de la réception.",
+      "En cas de défaut, la garantie légale de conformité s'applique pendant 2 ans.",
+      "Beaucoup d'enseignes allongent leur délai d'échange pour les fêtes — vérifiez les conditions.",
+    ],
+    body: [
+      { type: "p", text: "En bref : pour un cadeau acheté en magasin, tout dépend de la politique de l'enseigne — demandez un ticket cadeau. Pour un achat en ligne, l'acheteur peut se rétracter. Si l'objet est défectueux, vous êtes protégé par la garantie légale." },
+      { type: "h2", id: "droits", text: "Vos droits en un coup d'œil" },
+      {
+        type: "table",
+        head: ["Situation", "Votre droit"],
+        rows: [
+          ["Ne plaît pas, acheté en magasin", "Geste commercial du vendeur uniquement"],
+          ["Ne plaît pas, acheté en ligne", "14 jours de rétractation"],
+          ["Défectueux", "Garantie légale de conformité (2 ans) : réparation ou remplacement"],
+          ["Bon d'achat au lieu d'un remboursement", "Possible en cas de geste commercial"],
+        ],
+      },
+      { type: "h2", id: "conseils", text: "Conseils" },
+      {
+        type: "ul",
+        items: [
+          "Demandez un ticket cadeau au moment de l'achat.",
+          "Gardez l'emballage et les étiquettes.",
+          "La rétractation appartient à l'acheteur : c'est lui qui doit la faire.",
+          "Exceptions au droit de rétractation : produits personnalisés, logiciels descellés, denrées périssables…",
+        ],
+      },
+      { type: "h2", id: "recours", text: "En cas de litige" },
+      { type: "p", text: "Contactez d'abord le service client par écrit, puis le médiateur de la consommation dont dépend le vendeur. Vous pouvez aussi signaler un problème sur SignalConso." },
+    ],
+    faq: [
+      { question: "Un magasin doit-il échanger un cadeau ?", answer: "Non, sauf défaut. L'échange d'un article qui ne plaît pas est un geste commercial." },
+      { question: "Combien de temps pour se rétracter après un achat en ligne ?", answer: "14 jours à compter de la réception du bien." },
+      { question: "Que faire si le cadeau est en panne ?", answer: "Faire jouer la garantie légale de conformité, valable 2 ans." },
+      { question: "Où signaler un problème avec un vendeur ?", answer: "Sur SignalConso, et auprès du médiateur de la consommation du vendeur." },
+    ],
+    sources: [
+      { name: "Service-Public.fr — Achat à distance : droit de rétractation", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F10485" },
+      { name: "Economie.gouv.fr — Vente à distance : votre droit de rétractation", url: "https://www.economie.gouv.fr/particuliers/mes-droits-conso/bien-consommer/vente-distance-tout-savoir-sur-votre-droit-de-retractation" },
+      { name: "Service-Public.fr — Achat en ligne : recours en cas de litige", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F10868" },
+    ],
+    methodology: "Synthèse d'après Service-Public.fr et economie.gouv.fr, vérifiée le 2 décembre 2026.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

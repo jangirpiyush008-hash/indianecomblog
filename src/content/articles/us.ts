@@ -1495,6 +1495,129 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the DOT's rule and guidance and CBS News, checked 2 December 2026. Confirm current rules on transportation.gov.",
   },
+  {
+    id: "us-gift-card-rules",
+    slug: "gift-card-rules-expiration-fees-scams",
+    title: "Gift cards: expiration dates, fees and the scams to avoid this holiday season",
+    seoTitle: "Gift Card Rules: Expiration, Fees and Scams to Avoid",
+    subtitle: "Federal law gives most gift cards at least five years before the money can expire. Here's what else to know before you buy or use one.",
+    excerpt:
+      "Under federal law, most store gift card funds can't expire for five years and inactivity fees are limited. Plus how to spot gift card scams and tampered cards.",
+    category: "shopping",
+    tags: ["Gift Cards", "Holidays", "Scams", "Consumer Rights"],
+    publishedAt: "2026-12-02T11:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Sale tags and a gift box with a 50% sign",
+    keyTakeaways: [
+      "Under the federal CARD Act, money on most retail and bank gift cards can't expire for at least five years from activation or the last load.",
+      "Inactivity fees are only allowed after 12 months without use, and only one per month — and the terms must be disclosed.",
+      "Many states go further; some ban expiration dates altogether.",
+      "Anyone asking you to pay a bill, fine or 'agency' with gift cards is running a scam.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: buy gift cards from behind the counter or online direct from the retailer, check the packaging hasn't been tampered with, keep the receipt, and never use gift cards to pay someone who contacted you out of the blue." },
+      { type: "h2", id: "rules", text: "The federal rules" },
+      {
+        type: "table",
+        head: ["Rule", "What it means"],
+        rows: [
+          ["5-year minimum", "Funds can't expire within 5 years of when the card was issued or last loaded"],
+          ["Inactivity fees", "Only after 12 months of no use, and at most one fee a month"],
+          ["Disclosure", "Fees and expiration terms must be clearly shown"],
+          ["Exclusions", "Promotional cards and reloadable bank cards have different rules"],
+        ],
+      },
+      { type: "h2", id: "scams", text: "Spot gift card scams" },
+      {
+        type: "ul",
+        items: [
+          "No real government agency, utility or tech company asks for payment in gift cards.",
+          "Check cards on the rack for scratched PIN strips or resealed packaging.",
+          "Avoid buying discounted gift cards from strangers online.",
+          "If you've been scammed, contact the card company right away and report it at ReportFraud.ftc.gov.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Smart tips" },
+      {
+        type: "ul",
+        items: [
+          "Register the card if the retailer allows it, so you can protect the balance.",
+          "Use it sooner rather than later — store closures can wipe out value.",
+          "Keep the receipt in case the card doesn't activate.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Do gift cards expire?", answer: "Under federal law, most retail gift card funds can't expire for at least five years; some states ban expiration entirely." },
+      { question: "Can a gift card charge fees?", answer: "Inactivity fees are only allowed after 12 months without use, and no more than one a month." },
+      { question: "Is it a scam if someone asks me to pay with gift cards?", answer: "Yes. Legitimate businesses and government agencies don't ask for payment in gift cards." },
+      { question: "Where do I report a gift card scam?", answer: "Contact the gift card company immediately, then report it to the FTC at ReportFraud.ftc.gov." },
+    ],
+    sources: [
+      { name: "CFPB — Giving or receiving gift cards? Know the terms", url: "https://www.consumerfinance.gov/about-us/blog/giving-or-receiving-gift-cards-know-the-terms-and-avoid-surprises/" },
+      { name: "FTC — Gift card scams", url: "https://consumer.ftc.gov/gift-card-scams" },
+      { name: "Federal Reserve — Final rules restricting gift card fees and expiration dates", url: "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20100323a.htm" },
+    ],
+    methodology: "Compiled from the CFPB, FTC and Federal Reserve, checked 2 December 2026.",
+  },
+  {
+    id: "us-winter-sneakers-allbirds",
+    slug: "waterproof-winter-sneakers-allbirds-picks",
+    title: "Waterproof or water-repellent? 3 Allbirds winter sneakers, compared",
+    seoTitle: "Allbirds Winter Sneakers: Waterproof vs Water-Repellent",
+    subtitle: "Three wool sneakers from Allbirds' US store for slush, drizzle and dry cold — with the prices we saw.",
+    excerpt:
+      "Three Allbirds winter sneakers compared: the waterproof Wool Runner NZ, water-repellent Mizzle and Wool Cruiser, with prices checked on the US store.",
+    category: "shopping",
+    tags: ["Sneakers", "Winter", "Allbirds", "Buying Guide"],
+    publishedAt: "2026-12-02T10:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A shopper carrying several shopping bags",
+    keyTakeaways: [
+      "'Waterproof' keeps water out; 'water-repellent' (Allbirds' Mizzle) handles drizzle but not deep slush.",
+      "The Wool Runner NZ Waterproof was $85 (from $150) on Allbirds' US store when we checked.",
+      "The Wool Runner Mizzle was $109 and the Wool Cruiser $83.50 on the same day.",
+      "Prices change often and vary by size and colour — check the store before you buy.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you walk through slush, pick a waterproof model. If your winter is mostly cold and damp, the water-repellent Mizzle is enough. For dry, cold city days, the Wool Cruiser is the cheapest of the three." },
+      { type: "h2", id: "picks", text: "The three picks" },
+      { type: "products", slugs: ["us-allbirds-womens-wool-runner-nz-waterproof", "us-allbirds-womens-wool-runner-mizzle", "us-allbirds-mens-wool-cruiser-natural-black"] },
+      { type: "h2", id: "compare", text: "Quick comparison" },
+      {
+        type: "table",
+        head: ["Model", "Weather", "Price we saw"],
+        rows: [
+          ["Wool Runner NZ Waterproof (women's)", "Slush and rain", "$85 (was $150)"],
+          ["Wool Runner Mizzle (women's)", "Drizzle and damp", "$109 (was $125)"],
+          ["Wool Cruiser (men's)", "Dry cold", "$83.50 (was $105)"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How we chose" },
+      { type: "p", text: "We picked one model for each kind of winter weather and checked prices on Allbirds' own US store on 2 December 2026. We haven't wear-tested these shoes; features are the brand's own descriptions. These are plain store links — we don't earn a commission on them." },
+      { type: "h2", id: "fit", text: "Before you buy" },
+      {
+        type: "ul",
+        items: [
+          "Wool sneakers aren't insulated boots — for snow and ice, choose a proper winter boot.",
+          "Check the return policy and sizing guide on the store.",
+          "Most styles come in men's and women's versions at similar prices.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Are Allbirds waterproof?", answer: "Only models labelled 'Waterproof' are. The Mizzle is water-repellent, which handles drizzle but not deep puddles." },
+      { question: "Are Allbirds good for snow?", answer: "They're fine for city slush in waterproof versions, but they aren't insulated snow boots." },
+      { question: "How much do Allbirds winter sneakers cost?", answer: "When we checked on 2 December 2026, these picks ranged from $83.50 to $109 on Allbirds' US store." },
+      { question: "Do you earn money from these links?", answer: "No. These are plain links to the brand's store; if that changes, we'll say so." },
+    ],
+    sources: [
+      { name: "Allbirds US — Wool Runner NZ Waterproof", url: "https://www.allbirds.com/products/womens-wool-runner-nz-waterproof-natural-black" },
+      { name: "Allbirds US — Wool Runner Mizzle", url: "https://www.allbirds.com/products/womens-wool-runner-mizzles-natural-black-1" },
+      { name: "Allbirds US — Wool Cruiser", url: "https://www.allbirds.com/products/mens-wool-cruiser-natural-black-white" },
+    ],
+    methodology: "Prices and product details read from Allbirds' US store on 2 December 2026 (first listed size/colour). Not wear-tested.",
+  },
 ];
 
 export const articles = buildArticles("us", drafts);

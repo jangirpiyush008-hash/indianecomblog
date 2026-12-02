@@ -1817,6 +1817,73 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the Bureau of Indian Standards and Business Today, checked 29 November 2026.",
   },
+  {
+    id: "in-dark-patterns-online-shopping",
+    slug: "dark-patterns-online-shopping-india-ccpa",
+    title: "Dark patterns in online shopping: the tricks CCPA has banned and how to complain",
+    seoTitle: "Dark Patterns in Online Shopping: CCPA Rules and Complaints",
+    subtitle: "Fake 'only 1 left' alerts, hidden charges at checkout and pre-ticked add-ons are banned under India's 2023 guidelines.",
+    excerpt:
+      "India's CCPA banned 13 dark patterns in online shopping, from false urgency to drip pricing. How to spot them during year-end sales and where to complain.",
+    category: "shopping",
+    tags: ["Online Shopping", "Consumer Rights", "CCPA", "Sales"],
+    publishedAt: "2026-12-02T12:00:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person browsing an online store on a laptop",
+    keyTakeaways: [
+      "The Central Consumer Protection Authority (CCPA) notified guidelines on 30 November 2023 banning 13 dark patterns.",
+      "They apply to sellers, advertisers and all platforms offering goods and services in India.",
+      "Banned tricks include false urgency, drip pricing, basket sneaking, confirm-shaming and forced action.",
+      "Complain on the National Consumer Helpline: call 1915 or use the NCH app or website.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if a site pressures you with a fake countdown, adds items to your cart you didn't pick, or reveals extra charges only at checkout, take screenshots and file a complaint with the National Consumer Helpline. These are banned dark patterns." },
+      { type: "h2", id: "patterns", text: "Common dark patterns to watch for" },
+      {
+        type: "table",
+        head: ["Dark pattern", "What it looks like"],
+        rows: [
+          ["False urgency", "'Only 1 left!' or fake countdown timers"],
+          ["Basket sneaking", "Insurance, donations or add-ons added to your cart automatically"],
+          ["Drip pricing", "Low price shown first, extra charges appear at checkout"],
+          ["Confirm-shaming", "'No thanks, I don't want to save money' buttons"],
+          ["Forced action", "Making you download an app or share data to buy"],
+          ["Subscription trap", "Easy to sign up, hard to cancel"],
+        ],
+      },
+      { type: "h2", id: "protect", text: "How to protect yourself" },
+      {
+        type: "ul",
+        items: [
+          "Compare the final checkout price, not the headline price.",
+          "Untick add-ons before paying.",
+          "Ignore pressure timers — check if the 'deal' is still there tomorrow.",
+          "Take screenshots before and after checkout.",
+        ],
+      },
+      { type: "h2", id: "complain", text: "How to complain" },
+      {
+        type: "ol",
+        items: [
+          "Raise it with the platform's grievance officer first.",
+          "File on the National Consumer Helpline (1915, the NCH app, or consumerhelpline.gov.in).",
+          "If unresolved, approach the consumer commission via e-Daakhil.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What are dark patterns?", answer: "Design tricks that mislead or pressure you into buying, paying more or sharing data." },
+      { question: "Are dark patterns illegal in India?", answer: "The CCPA's 2023 guidelines ban 13 specified dark patterns on platforms offering goods and services in India." },
+      { question: "What is drip pricing?", answer: "Showing a low price first and revealing extra charges later, typically at checkout." },
+      { question: "Where can I complain about a dark pattern?", answer: "On the National Consumer Helpline: 1915, the NCH app or consumerhelpline.gov.in." },
+    ],
+    sources: [
+      { name: "Vikaspedia — Guidelines for Prevention and Regulation of Dark Patterns, 2023", url: "https://en.vikaspedia.in/viewcontent/social-welfare/social-awareness/consumer-education/the-guidelines-for-prevention-and-regulation-of-dark-patterns-2023?lgn=en" },
+      { name: "Bar & Bench — CCPA steps in to curb dark patterns", url: "https://www.barandbench.com/law-firms/view-point/ccpa-steps-in-to-curb-dark-patterns" },
+      { name: "IAPP — India's CCPA guidelines on dark patterns", url: "https://iapp.org/news/a/india-s-ccpa-guidelines-on-dark-patterns-welcome-signal-but-law-is-still-soft" },
+    ],
+    methodology: "Compiled from the CCPA guidelines as summarised by Vikaspedia, Bar & Bench and IAPP, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);

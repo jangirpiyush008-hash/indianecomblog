@@ -1456,6 +1456,112 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from CBSA, CBP and CTV News, checked 2 December 2026.",
   },
+  {
+    id: "ca-gift-card-rules",
+    slug: "gift-card-expiry-rules-canada-provinces",
+    title: "Do gift cards expire in Canada? The rules by province",
+    seoTitle: "Do Gift Cards Expire in Canada? Rules by Province",
+    subtitle: "Most retail gift cards can't expire, but there are exceptions — and they differ by province.",
+    excerpt:
+      "Most Canadian gift cards can't expire, but rules vary: Ontario allows exceptions for spas and malls, Quebec bans expiry outright. What to check before you buy.",
+    category: "shopping",
+    tags: ["Gift Cards", "Holidays", "Consumer Rights", "Canada"],
+    publishedAt: "2026-12-02T11:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A customer paying at a shop counter",
+    keyTakeaways: [
+      "The Financial Consumer Agency of Canada says most gift cards don't expire, but provincial rules differ.",
+      "Ontario bans expiry on most retail gift cards, with exceptions such as some spa, salon and charity cards.",
+      "Quebec doesn't allow expiry dates on gift cards; Alberta voids expiry dates on most cards.",
+      "Promotional cards, prepaid credit cards and store credit from returns can follow different rules.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: a store gift card you buy in Canada usually keeps its value indefinitely, but check the card's terms — especially for spa, mall, promotional and prepaid credit cards." },
+      { type: "h2", id: "provinces", text: "Rules in key provinces" },
+      {
+        type: "table",
+        head: ["Province", "Rule"],
+        rows: [
+          ["Ontario", "Most retail cards can't expire; exceptions include some spa, salon and charitable cards; mall cards have special fee rules"],
+          ["Quebec", "Expiry dates not permitted on gift cards"],
+          ["Alberta", "Expiry dates generally not allowed"],
+          ["British Columbia", "Most cards can't expire; prize, promotional and some charity cards can"],
+        ],
+      },
+      { type: "h2", id: "check", text: "What to check before you buy" },
+      {
+        type: "ul",
+        items: [
+          "Read the card's terms on the back or the store's website.",
+          "Ask whether it's a store gift card or a prepaid credit card (Visa/Mastercard), which can carry fees.",
+          "Keep the receipt in case the card doesn't activate.",
+        ],
+      },
+      { type: "h2", id: "scams", text: "Avoid gift card scams" },
+      { type: "p", text: "The CRA, police and banks never ask to be paid in gift cards. If someone does, it's a scam — report it to the Canadian Anti-Fraud Centre." },
+    ],
+    faq: [
+      { question: "Do gift cards expire in Canada?", answer: "Most retail gift cards don't, but rules vary by province and some card types are exempt." },
+      { question: "Can gift cards expire in Ontario?", answer: "Most can't, but there are exceptions such as some spa, salon and charitable cards." },
+      { question: "Are prepaid Visa or Mastercard gift cards different?", answer: "Yes. They can have fees and different terms, so read them before buying." },
+      { question: "Where do I report a gift card scam?", answer: "To the Canadian Anti-Fraud Centre and your local police." },
+    ],
+    sources: [
+      { name: "Financial Consumer Agency of Canada — Gift cards", url: "https://www.canada.ca/en/financial-consumer-agency/services/payment/gift-cards.html" },
+      { name: "Ontario — Buying or using gift cards", url: "https://www.ontario.ca/page/buying-or-using-gift-cards" },
+      { name: "Office de la protection du consommateur — Expiry date rules", url: "https://www.opc.gouv.qc.ca/en/consumer/good-service/prepaid-card/cash/expiration/rules-expiry-date" },
+    ],
+    methodology: "Compiled from FCAC and provincial consumer agencies, checked 2 December 2026.",
+  },
+  {
+    id: "ca-winter-sneakers-allbirds",
+    slug: "waterproof-winter-sneakers-allbirds-canada",
+    title: "Winter-ready sneakers: 3 Allbirds picks with Canadian prices",
+    seoTitle: "Allbirds Winter Sneakers in Canada: 3 Picks and Prices",
+    subtitle: "A waterproof runner, a water-repellent Mizzle and a dry-day Cruiser — all half price on Allbirds' Canadian store when we checked.",
+    excerpt:
+      "Three Allbirds sneakers for a Canadian winter: the waterproof Wool Runner NZ ($95), the Mizzle ($85) and Wool Cruiser ($67.50), prices from allbirds.ca.",
+    category: "shopping",
+    tags: ["Sneakers", "Winter", "Allbirds", "Buying Guide"],
+    publishedAt: "2026-12-02T10:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A shopper carrying several shopping bags",
+    keyTakeaways: [
+      "On 2 December 2026, all three picks were 50% off on Allbirds' Canadian store.",
+      "Wool Runner NZ Waterproof: $95 (was $190) — the pick for slush.",
+      "Wool Runner Mizzle: $85 (was $170) — water-repellent for damp days.",
+      "Wool Cruiser: $67.50 (was $135) — cheapest, for dry cold. None are insulated winter boots.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for slushy sidewalks, get the waterproof Wool Runner NZ. For damp fall and early-winter days, the Mizzle is enough. For deep snow and serious cold, buy proper insulated boots instead." },
+      { type: "h2", id: "picks", text: "The three picks" },
+      { type: "products", slugs: ["ca-allbirds-mens-wool-runner-nz-waterproof", "ca-allbirds-womens-wool-runner-mizzle", "ca-allbirds-mens-wool-cruiser-natural-black"] },
+      { type: "h2", id: "compare", text: "Quick comparison" },
+      {
+        type: "table",
+        head: ["Model", "Weather", "Price we saw"],
+        rows: [
+          ["Wool Runner NZ Waterproof (men's)", "Slush and rain", "$95 (was $190)"],
+          ["Wool Runner Mizzle (women's)", "Damp and drizzle", "$85 (was $170)"],
+          ["Wool Cruiser (men's)", "Dry cold", "$67.50 (was $135)"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How we chose" },
+      { type: "p", text: "We chose one shoe per kind of weather and checked prices on Allbirds' Canadian store on 2 December 2026. We haven't wear-tested them; features are the brand's descriptions. These are plain store links — we don't earn a commission." },
+    ],
+    faq: [
+      { question: "Are Allbirds good for Canadian winters?", answer: "Waterproof models suit city slush, but they aren't insulated boots for deep snow or extreme cold." },
+      { question: "What's the difference between Mizzle and Waterproof?", answer: "Mizzle is water-repellent for drizzle; Waterproof models keep out heavier water." },
+      { question: "How much were these sneakers?", answer: "On 2 December 2026, $67.50 to $95 on allbirds.ca." },
+      { question: "Do you earn money from these links?", answer: "No. They're plain links to the brand's Canadian store." },
+    ],
+    sources: [
+      { name: "Allbirds Canada — Wool Runner NZ Waterproof", url: "https://www.allbirds.ca/products/mens-wool-runner-nz-waterproof-weathered-brown" },
+      { name: "Allbirds Canada — Wool Runner Mizzle", url: "https://www.allbirds.ca/products/womens-wool-runner-mizzles-natural-black" },
+      { name: "Allbirds Canada — Wool Cruiser", url: "https://www.allbirds.ca/products/mens-wool-cruiser-natural-black-natural-black-sole" },
+    ],
+    methodology: "Prices and product details read from Allbirds' Canadian store on 2 December 2026 (first listed size). Not wear-tested.",
+  },
 ];
 
 export const articles = buildArticles("ca", drafts);

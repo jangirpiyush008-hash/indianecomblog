@@ -1444,6 +1444,113 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the Australian Border Force and travel media, checked 2 December 2026.",
   },
+  {
+    id: "au-gift-card-rules",
+    slug: "gift-card-expiry-3-year-rule-australia",
+    title: "Gift cards in Australia: the 3-year expiry rule and what's not covered",
+    seoTitle: "Gift Cards in Australia: The 3-Year Expiry Rule Explained",
+    subtitle: "Most gift cards sold since November 2019 must last at least three years and can't carry post-purchase fees.",
+    excerpt:
+      "Most Australian gift cards sold since 1 November 2019 must last at least 3 years, with no post-purchase fees. What's exempt and what to do if a store closes.",
+    category: "shopping",
+    tags: ["Gift Cards", "Christmas", "Consumer Rights", "ACCC"],
+    publishedAt: "2026-12-02T11:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Sale tags and a gift box with a 50% sign",
+    keyTakeaways: [
+      "Since 1 November 2019, most gift cards sold in Australia must have a minimum 3-year expiry.",
+      "The expiry date must be clearly shown, and post-purchase fees such as account-keeping fees are banned.",
+      "Exemptions include second-hand cards, promotional and loyalty cards, and cards for a specific service.",
+      "If a retailer goes into administration, gift cards may not be honoured — use them sooner.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: a gift card bought for Christmas should be valid until at least late 2029. Check the expiry date on the card, keep the receipt, and don't sit on the balance for years." },
+      { type: "h2", id: "rules", text: "The rules" },
+      {
+        type: "table",
+        head: ["Rule", "What it means"],
+        rows: [
+          ["3-year minimum", "Most gift cards must be valid for at least 3 years"],
+          ["Expiry shown", "The expiry date must be displayed on the card"],
+          ["No post-purchase fees", "No account-keeping or similar fees after you buy"],
+          ["Some fees allowed", "Booking, credit card surcharge or replacement fees"],
+        ],
+      },
+      { type: "h2", id: "exempt", text: "What's exempt" },
+      {
+        type: "ul",
+        items: [
+          "Second-hand gift cards.",
+          "Promotional cards and loyalty or rewards cards.",
+          "Cards for a specific experience or service that has a natural end date.",
+          "Some donated or charity cards.",
+        ],
+      },
+      { type: "h2", id: "scams", text: "Gift card scams" },
+      { type: "p", text: "The ATO, Centrelink and banks never ask for payment in gift cards. If someone does, it's a scam — report it to Scamwatch." },
+    ],
+    faq: [
+      { question: "How long do gift cards last in Australia?", answer: "Most gift cards sold since 1 November 2019 must be valid for at least three years." },
+      { question: "Can gift cards have fees?", answer: "Post-purchase fees such as account-keeping fees are banned; some booking or replacement fees are allowed." },
+      { question: "Are all gift cards covered?", answer: "No. Second-hand, promotional and some service-specific cards are exempt." },
+      { question: "What if the store closes?", answer: "Cards may not be honoured if a business goes into administration, so use them sooner rather than later." },
+    ],
+    sources: [
+      { name: "ACCC — Gift cards", url: "https://www.accc.gov.au/business/advertising-and-promotions/gift-cards" },
+      { name: "ACCC — Advertising and selling guide: rules for gift cards", url: "https://www.accc.gov.au/publications/advertising-and-selling-guide/advertising-and-selling-guide/rules-for-gift-cards" },
+      { name: "Scamwatch", url: "https://www.scamwatch.gov.au/" },
+    ],
+    methodology: "Compiled from the ACCC and Scamwatch, checked 2 December 2026.",
+  },
+  {
+    id: "au-summer-sneakers-allbirds",
+    slug: "summer-sneakers-allbirds-australia-picks",
+    title: "Breathable summer sneakers: 3 Allbirds picks with Australian prices",
+    seoTitle: "Allbirds Summer Sneakers in Australia: 3 Picks and Prices",
+    subtitle: "Two breathable Tree Runners and an easy slip-on, priced on Allbirds' Australian store.",
+    excerpt:
+      "Three Allbirds sneakers for an Australian summer: the breathable Tree Runner NZ (from $60) and Wool Cruiser Slip On ($96), prices checked on allbirds.com.au.",
+    category: "shopping",
+    tags: ["Sneakers", "Summer", "Allbirds", "Buying Guide"],
+    publishedAt: "2026-12-02T10:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A shopper carrying several shopping bags",
+    keyTakeaways: [
+      "Allbirds' 'Tree' shoes use a eucalyptus-fibre upper the brand describes as breathable — better for summer than wool.",
+      "On 2 December 2026 the men's Tree Runner NZ in Burnt Olive was $60 (from $200).",
+      "The women's Tree Runner NZ in Blizzard was $120; the Wool Cruiser Slip On $96.",
+      "Prices vary by size and colour; check the store before you buy.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for hot days, choose a Tree Runner over the wool models. The discounted Burnt Olive colourway was the bargain when we checked. If you want something you can slip on at the airport, the Wool Cruiser Slip On is the easy option." },
+      { type: "h2", id: "picks", text: "The three picks" },
+      { type: "products", slugs: ["au-allbirds-mens-tree-runner-nz-burnt-olive", "au-allbirds-womens-tree-runner-nz-blizzard", "au-allbirds-womens-wool-cruiser-slip-on"] },
+      { type: "h2", id: "compare", text: "Quick comparison" },
+      {
+        type: "table",
+        head: ["Model", "Best for", "Price we saw"],
+        rows: [
+          ["Tree Runner NZ (men's, Burnt Olive)", "Hot days, value", "$60 (was $200)"],
+          ["Tree Runner NZ (women's, Blizzard)", "Hot days, light colour", "$120 (was $200)"],
+          ["Wool Cruiser Slip On (women's)", "Travel, easy on/off", "$96 (was $160)"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How we chose" },
+      { type: "p", text: "We picked shoes suited to an Australian summer and checked prices on Allbirds' Australian store on 2 December 2026. We haven't wear-tested them; features are the brand's descriptions. These are plain store links — we don't earn a commission." },
+    ],
+    faq: [
+      { question: "Which Allbirds are best for summer?", answer: "The Tree range, which uses a breathable eucalyptus-fibre upper according to the brand." },
+      { question: "How much were these sneakers?", answer: "On 2 December 2026, $60 to $120 on allbirds.com.au." },
+      { question: "Are Allbirds slip-ons good for travel?", answer: "They're easy to take on and off, which helps at airport security." },
+      { question: "Do you earn money from these links?", answer: "No. They're plain links to the brand's Australian store." },
+    ],
+    sources: [
+      { name: "Allbirds Australia — Men's Tree Runner NZ", url: "https://www.allbirds.com.au/products/tree-runner-nz-mens-burnt-olive-burnt-olive-sole" },
+      { name: "Allbirds Australia — Women's Tree Runner NZ", url: "https://www.allbirds.com.au/products/tree-runner-nz-womens-blizzard-blizzard-sole" },
+      { name: "Allbirds Australia — Women's Wool Cruiser Slip On", url: "https://www.allbirds.com.au/products/wool-cruiser-slip-on-womens-natural-black-blizzard-sole" },
+    ],
+    methodology: "Prices and product details read from Allbirds' Australian store on 2 December 2026 (first listed size). Not wear-tested.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);

@@ -1333,6 +1333,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Al Jazeera, Khaleej Times and RACER, checked 29 November 2026.",
   },
+  {
+    id: "sa-verify-online-store",
+    slug: "verify-online-store-saudi-business-center",
+    title: "How to check an online store is real in Saudi Arabia before you pay",
+    seoTitle: "Verify an Online Store in Saudi Arabia Before You Buy",
+    subtitle: "Maroof has been replaced. Verified e-stores are now checked through the Saudi Business Center.",
+    excerpt:
+      "Before buying online in Saudi Arabia, check the store is verified via the Saudi Business Center's 'Verify E-Store' service. How to check and spot fake stores.",
+    category: "shopping",
+    tags: ["Online Shopping", "Scams", "Saudi Business Center", "Consumer Rights"],
+    publishedAt: "2026-12-02T12:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person browsing an online store on a laptop",
+    keyTakeaways: [
+      "E-store verification moved from Maroof to the Saudi Business Center's Business Platform (business.sa).",
+      "Shoppers can check a store with the 'Verify E-Store' / verified store inquiry service.",
+      "Verified stores need an active commercial registration (or freelance document) and a business bank account linked to the store.",
+      "Report suspicious stores to the Ministry of Commerce through its official channels.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: before paying a new online store, look up its name or commercial registration on the Saudi Business Center's verification service. If it isn't verified, has no commercial registration number on the site, or only accepts bank transfers to a personal account, don't buy." },
+      { type: "h2", id: "how", text: "How to check a store" },
+      {
+        type: "ol",
+        items: [
+          "Find the store's commercial registration (CR) or verification number on its website.",
+          "Search it on the Saudi Business Center's 'Verify E-Store' service at business.sa.",
+          "Check that the name and activity match the website you're on.",
+          "Pay by card or a trusted payment method — avoid transfers to personal accounts.",
+        ],
+      },
+      { type: "h2", id: "red-flags", text: "Red flags" },
+      {
+        type: "table",
+        head: ["Warning sign", "Why it matters"],
+        rows: [
+          ["No CR or verification number", "Legitimate stores must be registered"],
+          ["Prices far below market", "A common lure for fake stores"],
+          ["Payment by personal transfer only", "Hard to recover money"],
+          ["No return or contact details", "Required by e-commerce rules"],
+        ],
+      },
+      { type: "h2", id: "report", text: "If something goes wrong" },
+      { type: "p", text: "Keep screenshots and payment receipts, contact your bank immediately about card payments, and file a complaint with the Ministry of Commerce through its app or unified number." },
+    ],
+    faq: [
+      { question: "Is Maroof still used to verify stores?", answer: "No. Verification moved to the Saudi Business Center's Business Platform." },
+      { question: "How do I check if an online store is verified?", answer: "Use the 'Verify E-Store' service on the Saudi Business Center platform (business.sa)." },
+      { question: "What does a verified store need?", answer: "An active commercial registration or freelance document and a business bank account linked to the store." },
+      { question: "Where do I report a fake store?", answer: "To the Ministry of Commerce through its official channels, and to your bank if you paid by card." },
+    ],
+    sources: [
+      { name: "Ministry of Commerce — E-stores registered via Business Platform instead of Maroof", url: "https://mc.gov.sa/en/mediacenter/News/Pages/29-03-23-02.aspx" },
+      { name: "Saudi Gazette — E-stores must be registered via Business platform", url: "https://saudigazette.com.sa/article/631184/SAUDI-ARABIA/E-stores-must-be-registered-via-nbspBusiness-platform-instead-of-Maroof" },
+      { name: "Salla Help — Verify store on Business Platform instead of Maroof", url: "https://help.salla.sa/en/article/verify-store-on-business-platform-instead-of-maroof/gno9ilestioyspm61yu5buzp" },
+    ],
+    methodology: "Compiled from the Ministry of Commerce, Saudi Gazette and Salla, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

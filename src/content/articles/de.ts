@@ -1449,6 +1449,63 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus Mitteilungen der Deutschen Bahn und ZDFheute, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-geschenke-umtauschen",
+    slug: "weihnachtsgeschenke-umtauschen-rechte",
+    title: "Weihnachtsgeschenke umtauschen: Welche Rechte Sie wirklich haben",
+    seoTitle: "Weihnachtsgeschenke umtauschen: Ihre Rechte im Überblick",
+    subtitle: "Im Laden ist Umtausch Kulanz. Online gilt das Widerrufsrecht, bei Mängeln die Gewährleistung.",
+    excerpt:
+      "Geschenk gefällt nicht? Im Laden gibt es kein gesetzliches Umtauschrecht, online 14 Tage Widerruf, bei Mängeln Gewährleistung. Tipps zu Gutschein und Kassenbon.",
+    category: "shopping",
+    tags: ["Weihnachten", "Umtausch", "Verbraucherrechte", "Einkaufen"],
+    publishedAt: "2026-12-02T12:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Eine Person hält ein Weihnachtspaket",
+    keyTakeaways: [
+      "Ein gesetzliches Umtauschrecht für intakte Ware aus dem Laden gibt es nicht – Umtausch ist freiwillige Kulanz.",
+      "Online, per Telefon oder Katalog gekaufte Ware können Käufer in der Regel 14 Tage nach Erhalt widerrufen.",
+      "Bei Mängeln gilt die gesetzliche Gewährleistung von zwei Jahren.",
+      "Viele Händler verlängern die Umtauschfrist über Weihnachten – Bedingungen auf dem Kassenbon prüfen.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Ob Sie ein unerwünschtes Geschenk aus dem Laden zurückgeben können, entscheidet der Händler. Bei Online-Käufen hat der Käufer ein Widerrufsrecht. Ist etwas kaputt, haben Sie Anspruch auf Nachbesserung oder Ersatz." },
+      { type: "h2", id: "ueberblick", text: "Ihre Rechte im Überblick" },
+      {
+        type: "table",
+        head: ["Situation", "Ihr Recht"],
+        rows: [
+          ["Gefällt nicht, im Laden gekauft", "Nur Kulanz des Händlers"],
+          ["Gefällt nicht, online gekauft", "14 Tage Widerrufsrecht ab Erhalt"],
+          ["Ware ist mangelhaft", "Gewährleistung: Nachbesserung oder Ersatz, ggf. Rücktritt"],
+          ["Gutschein statt Geld", "Bei Kulanz zulässig"],
+        ],
+      },
+      { type: "h2", id: "tipps", text: "Tipps" },
+      {
+        type: "ul",
+        items: [
+          "Beim Kauf nach der Umtauschfrist fragen und auf dem Kassenbon vermerken lassen.",
+          "Originalverpackung und Etiketten aufheben.",
+          "Bei Online-Käufen muss der Käufer den Widerruf erklären – nicht automatisch der Beschenkte.",
+        ],
+      },
+      { type: "h2", id: "ausnahmen", text: "Ausnahmen beim Widerruf" },
+      { type: "p", text: "Kein Widerrufsrecht gibt es zum Beispiel bei individuell angefertigter Ware, bei entsiegelter Software und Datenträgern sowie bei schnell verderblichen Lebensmitteln." },
+    ],
+    faq: [
+      { question: "Gibt es ein Umtauschrecht bei Geschenken?", answer: "Für intakte Ware aus dem Laden nicht – Umtausch ist Kulanz. Online gilt ein 14-tägiges Widerrufsrecht." },
+      { question: "Wie lange kann man online widerrufen?", answer: "In der Regel 14 Tage ab Erhalt der Ware." },
+      { question: "Was gilt bei kaputter Ware?", answer: "Die gesetzliche Gewährleistung von zwei Jahren: Nachbesserung oder Ersatz, notfalls Rücktritt." },
+      { question: "Muss ich einen Gutschein akzeptieren?", answer: "Bei Kulanzumtausch ja, wenn der Händler nur das anbietet. Bei Widerruf oder Mängeln haben Sie Anspruch auf Geld zurück." },
+    ],
+    sources: [
+      { name: "Verbraucherzentrale — Geschenke umtauschen: Das sind Ihre Rechte", url: "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/geschenke-umtauschen-das-sind-ihre-rechte-10498" },
+      { name: "Verbraucherzentrale — Von Widerruf bis Umtausch", url: "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/von-widerruf-bis-umtausch-wenn-sie-mit-der-ware-nicht-zufrieden-sind-5117" },
+      { name: "Verbraucherzentrale — Kaufen und Bezahlen: die häufigsten Rechtsirrtümer", url: "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/kaufen-und-bezahlen-die-haeufigsten-rechtsirrtuemer-23500" },
+    ],
+    methodology: "Zusammengestellt aus Informationen der Verbraucherzentrale, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

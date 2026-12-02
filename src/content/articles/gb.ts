@@ -1438,6 +1438,119 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from GOV.UK and Time Out, checked 2 December 2026.",
   },
+  {
+    id: "gb-christmas-gift-returns",
+    slug: "christmas-gift-returns-rights-uk",
+    title: "Returning Christmas presents: your rights vs the shop's goodwill policy",
+    seoTitle: "Returning Christmas Gifts: Your Rights in the UK",
+    subtitle: "Shops don't have to take back unwanted gifts bought in store — but online purchases and faulty items are different.",
+    excerpt:
+      "Unwanted Christmas presents: what UK law says about in-store and online returns, faulty goods under the Consumer Rights Act, gift receipts and extended returns.",
+    category: "shopping",
+    tags: ["Christmas", "Returns", "Consumer Rights", "Gifts"],
+    publishedAt: "2026-12-02T11:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A customer paying at a shop counter",
+    keyTakeaways: [
+      "There's no legal right to return an unwanted (not faulty) item bought in a shop — returns are at the shop's goodwill.",
+      "Online, by phone or mail order, you have 14 days to cancel after delivery, then 14 days to send it back.",
+      "Faulty items: under the Consumer Rights Act 2015 you can reject within 30 days for a full refund.",
+      "Many retailers extend Christmas returns into January — check the policy and ask for gift receipts.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for unwanted gifts, the shop's returns policy decides — so ask for gift receipts and check the Christmas returns deadline. If it was bought online, the buyer has cancellation rights. If it's faulty, the law is firmly on your side." },
+      { type: "h2", id: "rights", text: "Your rights at a glance" },
+      {
+        type: "table",
+        head: ["Situation", "Your right"],
+        rows: [
+          ["Unwanted, bought in store", "Only what the shop's policy offers"],
+          ["Unwanted, bought online", "14 days to cancel after delivery, 14 days to return"],
+          ["Faulty, within 30 days", "Full refund"],
+          ["Faulty, after 30 days (up to 6 months)", "Repair or replacement first; refund if that fails"],
+        ],
+      },
+      { type: "h2", id: "gifts", text: "If you received it as a gift" },
+      {
+        type: "ul",
+        items: [
+          "A gift receipt usually lets you exchange or get store credit under the shop's policy.",
+          "Statutory rights for faulty goods belong to the buyer, but many shops let the recipient return with a gift receipt.",
+          "Online cancellation rights are the buyer's — ask them to start the return.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Check the retailer's extended Christmas returns date, often in mid-to-late January.",
+          "Keep packaging and labels for unwanted items.",
+          "Some items can't be returned once opened, such as sealed audio, software or personalised goods.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can I return an unwanted Christmas present?", answer: "If bought in store, only under the shop's returns policy. If bought online, the buyer can usually cancel within 14 days of delivery." },
+      { question: "What are my rights if a gift is faulty?", answer: "Under the Consumer Rights Act 2015, you can reject faulty goods within 30 days for a full refund." },
+      { question: "Do I need a receipt to return a gift?", answer: "You'll usually need a receipt or gift receipt, or other proof of purchase." },
+      { question: "How long do Christmas returns last?", answer: "Many retailers extend returns into January; check each shop's policy." },
+    ],
+    sources: [
+      { name: "Citizens Advice — Changing your mind about something you've bought", url: "https://www.citizensadvice.org.uk/consumer/changed-your-mind/changing-your-mind-about-something-youve-bought/" },
+      { name: "Which? — Consumer Rights Act 2015", url: "https://www.which.co.uk/consumer-rights/regulation/consumer-rights-act-aKJYx8n5KiSl" },
+      { name: "Which? — I want to return my goods, what are my rights?", url: "https://www.which.co.uk/consumer-rights/advice/i-want-to-return-my-goods-what-are-my-rights-ams3G2z9V7lW" },
+    ],
+    methodology: "Compiled from Citizens Advice and Which?, checked 2 December 2026.",
+  },
+  {
+    id: "gb-winter-trainers-allbirds",
+    slug: "water-repellent-winter-trainers-allbirds-uk",
+    title: "Winter trainers for wet weather: 3 Allbirds picks with UK prices",
+    seoTitle: "Allbirds Winter Trainers for Wet Weather: 3 UK Picks",
+    subtitle: "Two water-repellent Mizzles at big discounts and one fully waterproof option, checked on Allbirds' UK store.",
+    excerpt:
+      "Three Allbirds trainers for a wet British winter: two water-repellent Wool Runner Mizzles (from £48) and the waterproof Wool Cruiser (£125), UK prices checked.",
+    category: "shopping",
+    tags: ["Trainers", "Winter", "Allbirds", "Buying Guide"],
+    publishedAt: "2026-12-02T10:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A shopper carrying several shopping bags",
+    keyTakeaways: [
+      "'Water-repellent' Mizzle trainers handle drizzle; 'Waterproof' models keep out heavier rain.",
+      "On 2 December 2026 the women's Wool Runner Mizzle was £48 (from £120) on Allbirds' UK store.",
+      "The men's Wool Runner Mizzle was £60 (from £120); the waterproof men's Wool Cruiser £125.",
+      "Prices vary by size and colour and change often.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for typical British drizzle, a discounted Mizzle is the value pick. If you're out in heavy rain a lot, pay more for the waterproof Wool Cruiser." },
+      { type: "h2", id: "picks", text: "The three picks" },
+      { type: "products", slugs: ["gb-allbirds-womens-wool-runner-mizzle", "gb-allbirds-mens-wool-runner-mizzle", "gb-allbirds-mens-wool-cruiser-waterproof"] },
+      { type: "h2", id: "compare", text: "Quick comparison" },
+      {
+        type: "table",
+        head: ["Model", "Weather", "Price we saw"],
+        rows: [
+          ["Wool Runner Mizzle (women's)", "Drizzle", "£48 (was £120)"],
+          ["Wool Runner Mizzle (men's)", "Drizzle", "£60 (was £120)"],
+          ["Wool Cruiser Waterproof (men's)", "Heavier rain", "£125"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How we chose" },
+      { type: "p", text: "We picked trainers for wet weather and checked prices on Allbirds' own UK store on 2 December 2026. We haven't wear-tested them; features are the brand's descriptions. These are plain store links — we don't earn a commission." },
+    ],
+    faq: [
+      { question: "Are Allbirds Mizzles waterproof?", answer: "No, they're water-repellent — fine for drizzle, not for standing in puddles." },
+      { question: "Which Allbirds are waterproof?", answer: "Models labelled 'Waterproof', such as the Wool Cruiser Waterproof." },
+      { question: "How much were these trainers?", answer: "On 2 December 2026, from £48 to £125 on Allbirds' UK store." },
+      { question: "Do you earn money from these links?", answer: "No. They're plain links to the brand's UK store." },
+    ],
+    sources: [
+      { name: "Allbirds UK — Women's Wool Runner Mizzle", url: "https://www.allbirds.co.uk/products/womens-wool-runner-mizzles-natural-black-rugged-khaki" },
+      { name: "Allbirds UK — Men's Wool Runner Mizzle", url: "https://www.allbirds.co.uk/products/mens-wool-runner-mizzles-stony-cream" },
+      { name: "Allbirds UK — Men's Wool Cruiser Waterproof", url: "https://www.allbirds.co.uk/products/mens-wool-cruiser-waterproof-dark-grey" },
+    ],
+    methodology: "Prices and product details read from Allbirds' UK store on 2 December 2026 (first listed size). Not wear-tested.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

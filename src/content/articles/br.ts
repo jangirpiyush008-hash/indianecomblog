@@ -1491,6 +1491,62 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir das regras da ANAC (Resolução 400), conferido em 2 de dezembro de 2026.",
   },
+  {
+    id: "br-trocar-presente-natal",
+    slug: "trocar-presente-de-natal-direitos-cdc",
+    title: "Trocar presente de Natal: o que a lei garante e o que depende da loja",
+    seoTitle: "Trocar Presente de Natal: Seus Direitos pelo CDC",
+    subtitle: "Na loja física, troca por gosto ou tamanho é cortesia. Online, há 7 dias de arrependimento. Com defeito, vale o CDC.",
+    excerpt:
+      "Presente de Natal não serviu? Na loja física, a troca é política da loja; online, 7 dias para desistir; com defeito, 30 ou 90 dias para reclamar pelo CDC.",
+    category: "shopping",
+    tags: ["Natal", "Troca", "Direitos do Consumidor", "Compras"],
+    publishedAt: "2026-12-02T12:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1512909006721-3d6018887383?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Pessoa segurando um pacote de Natal",
+    keyTakeaways: [
+      "Em loja física, a loja não é obrigada a trocar produto sem defeito por cor, tamanho ou gosto — mas, se prometeu, tem que cumprir.",
+      "Em compras on-line ou fora do estabelecimento, o CDC (art. 49) dá 7 dias para desistir, a partir do recebimento.",
+      "Com defeito, o prazo para reclamar é de 30 dias (não duráveis) ou 90 dias (duráveis).",
+      "Peça a política de troca por escrito ou na etiqueta e guarde a nota fiscal.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: para presentes comprados na loja física, valem as regras de troca que a loja divulgou. Se a compra foi on-line, quem comprou pode desistir em 7 dias. Se o produto veio com defeito, o Código de Defesa do Consumidor garante o conserto, a troca ou o dinheiro de volta." },
+      { type: "h2", id: "direitos", text: "Seus direitos em resumo" },
+      {
+        type: "table",
+        head: ["Situação", "Direito"],
+        rows: [
+          ["Sem defeito, comprado na loja", "Só se a loja oferecer troca (e deve cumprir o que prometeu)"],
+          ["Comprado on-line", "7 dias de arrependimento após o recebimento"],
+          ["Com defeito — produto não durável", "30 dias para reclamar"],
+          ["Com defeito — produto durável", "90 dias para reclamar"],
+        ],
+      },
+      { type: "h2", id: "dicas", text: "Dicas" },
+      {
+        type: "ul",
+        items: [
+          "Pergunte o prazo de troca na hora da compra e peça que conste na nota ou etiqueta.",
+          "Guarde a nota fiscal e a embalagem.",
+          "No arrependimento on-line, o valor pago deve ser devolvido integralmente, inclusive o frete.",
+          "Se a loja não resolver, procure o Procon ou o consumidor.gov.br.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "A loja é obrigada a trocar presente de Natal?", answer: "Não, se o produto não tiver defeito e for comprado na loja física. Mas, se a loja prometeu troca, deve cumprir." },
+      { question: "Quanto tempo tenho para devolver compra on-line?", answer: "7 dias a partir do recebimento, pelo direito de arrependimento (art. 49 do CDC)." },
+      { question: "E se o presente veio com defeito?", answer: "Você tem 30 dias (não duráveis) ou 90 dias (duráveis) para reclamar." },
+      { question: "Onde reclamar se a loja não resolver?", answer: "No Procon do seu estado ou no consumidor.gov.br." },
+    ],
+    sources: [
+      { name: "Planalto — Código de Defesa do Consumidor (Lei 8.078/1990)", url: "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm" },
+      { name: "Procon-SP — Trocas de presentes", url: "https://www.procon.sp.gov.br/" },
+      { name: "consumidor.gov.br", url: "https://www.consumidor.gov.br/" },
+    ],
+    methodology: "Reunido a partir do Código de Defesa do Consumidor e de orientações dos Procons, conferido em 2 de dezembro de 2026.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);
