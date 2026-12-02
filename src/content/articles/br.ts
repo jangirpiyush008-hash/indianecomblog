@@ -2056,6 +2056,71 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir de Tecnoblog, Procon-SC e Jus.com.br, conferido em 2 de dezembro de 2026.",
   },
+  {
+    id: "br-salario-minimo-2027",
+    slug: "salario-minimo-2027-valor-previsto-quando-comeca",
+    title: "Salário mínimo 2027: valor previsto de R$ 1.741 e quando começa a valer",
+    seoTitle: "Salário Mínimo 2027: Valor Previsto e Quando Começa",
+    subtitle: "O Orçamento de 2027 prevê alta de 7,4%, mas o valor final só sai em dezembro, depois do INPC de novembro.",
+    excerpt:
+      "O governo prevê salário mínimo de R$ 1.741 em 2027, alta de 7,4% sobre os R$ 1.621 atuais. O valor final sai por decreto após o INPC de novembro.",
+    category: "money",
+    tags: ["Salário Mínimo", "2027", "INPC", "Orçamento"],
+    publishedAt: "2026-12-02T18:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Cédulas de dinheiro de vários países espalhadas sobre a mesa",
+    keyTakeaways: [
+      "O Projeto de Lei Orçamentária (PLOA) de 2027 prevê salário mínimo de R$ 1.741.",
+      "Hoje o mínimo é R$ 1.621: a alta prevista é de R$ 120, ou 7,4%.",
+      "O valor ainda não é definitivo: depende do INPC de novembro, divulgado pelo IBGE em dezembro.",
+      "O novo mínimo passa a valer em 1º de janeiro de 2027, por decreto presidencial.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: a previsão oficial para 2027 é de R$ 1.741, mas o número só fica definido em dezembro, quando sai a inflação de novembro (INPC). O novo valor entra em vigor em 1º de janeiro e aparece no salário de janeiro, pago no início de fevereiro." },
+      { type: "h2", id: "valores", text: "Os números" },
+      {
+        type: "table",
+        head: ["", "Valor"],
+        rows: [
+          ["Salário mínimo atual (2026)", "R$ 1.621"],
+          ["Previsão no PLOA 2027", "R$ 1.741"],
+          ["Aumento previsto", "R$ 120 (7,4%)"],
+          ["Estimativa anterior (PLDO, agosto)", "R$ 1.717"],
+        ],
+      },
+      { type: "h2", id: "como", text: "Como o valor é definido" },
+      {
+        type: "ol",
+        items: [
+          "A Lei de Diretrizes Orçamentárias (PLDO) traz uma primeira estimativa.",
+          "O Projeto de Lei Orçamentária (PLOA), enviado ao Congresso até 31 de agosto, atualiza a previsão.",
+          "Em dezembro, o IBGE divulga o INPC de novembro.",
+          "O presidente publica o decreto com o valor final, válido a partir de 1º de janeiro.",
+        ],
+      },
+      { type: "h2", id: "impacto", text: "O que muda com o novo mínimo" },
+      {
+        type: "ul",
+        items: [
+          "Aposentadorias e benefícios do INSS no valor de um salário mínimo sobem junto.",
+          "O BPC/LOAS e o seguro-desemprego mínimo também acompanham o novo valor.",
+          "Contribuições de MEI e outros valores atrelados ao mínimo são reajustados.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Qual vai ser o salário mínimo em 2027?", answer: "A previsão do Orçamento é de R$ 1.741; o valor final sai por decreto em dezembro." },
+      { question: "Quando o novo salário mínimo começa a valer?", answer: "Em 1º de janeiro de 2027." },
+      { question: "Por que o valor pode mudar?", answer: "Porque o cálculo usa a inflação (INPC) acumulada até novembro, que só é divulgada em dezembro." },
+      { question: "Quanto é o salário mínimo hoje?", answer: "R$ 1.621 em 2026." },
+    ],
+    sources: [
+      { name: "Metrópoles — Governo anuncia salário mínimo de R$ 1.741 para 2027", url: "https://www.metropoles.com/brasil/governo-anuncia-salario-minimo-de-r-1-741-para-2027" },
+      { name: "Exame — Salário mínimo 2027: veja o reajuste e o novo valor", url: "https://exame.com/brasil/salario-minimo-2027-veja-o-reajuste-e-o-novo-valor/" },
+      { name: "Band — Durigan diz que salário mínimo será de R$ 1.741 em 2027", url: "https://www.band.com.br/economia/durigan-diz-que-salario-minimo-sera-de-r-1741-em-2027" },
+    ],
+    methodology: "Reunido a partir de Metrópoles, Exame e Band, conferido em 2 de dezembro de 2026. Atualizaremos quando o decreto com o valor final for publicado.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);

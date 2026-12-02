@@ -344,6 +344,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Super Bowl", "NFL", "ESPN", "Streaming"],
     publishedAt: "2026-11-27T10:00:00-05:00",
+    updatedAt: "2026-12-02T18:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A packed stadium under floodlights",
     keyTakeaways: [
@@ -351,6 +352,7 @@ const drafts: Draft[] = [
       "Venue: SoFi Stadium, Inglewood, California, home of the Rams and Chargers.",
       "TV: ESPN, simulcast on ABC; a Spanish-language feed is expected on ESPN Deportes.",
       "Streaming: Disney+ subscribers are set to be able to stream the game.",
+      "Halftime: Jay-Z headlines the Apple Music Super Bowl LXI Halftime Show, confirmed on October 26, 2026.",
     ],
     body: [
       { type: "h2", id: "when-where", text: "When and where" },
@@ -370,18 +372,22 @@ const drafts: Draft[] = [
         ],
       },
       { type: "p", text: "Joe Buck and Troy Aikman are set to call the game. It's ESPN's first Super Bowl and ABC's first since 2006." },
+      { type: "h2", id: "halftime", text: "Halftime show" },
+      { type: "p", text: "Jay-Z will headline the Apple Music Super Bowl LXI Halftime Show at SoFi Stadium, the NFL and Apple Music confirmed on October 26, 2026." },
       { type: "callout", title: "Plans can change", text: "Broadcast and streaming arrangements are as announced and could change before kickoff. Kickoff time is usually confirmed closer to the game." },
     ],
     faq: [
       { question: "When is the 2027 Super Bowl?", answer: "Sunday, February 14, 2027." },
+      { question: "Who is performing at the 2027 Super Bowl halftime show?", answer: "Jay-Z headlines the Apple Music Super Bowl LXI Halftime Show." },
       { question: "Can I watch the Super Bowl for free?", answer: "ABC is simulcasting the game, so it should be available free over the air with an antenna." },
     ],
     sources: [
+      { name: "FOX 4 — Jay-Z confirmed to perform the Super Bowl LXI Halftime Show", url: "https://www.fox4news.com/news/jay-z-confirmed-perform-super-bowl-lxi-halftime-show" },
       { name: "ESPN — Super Bowl 2027 on ESPN: date, location, venue", url: "https://www.espn.com/nfl/story/_/id/47819308/super-bowl-2027-espn-how-watch-schedule-facts-stats" },
       { name: "Disney+ — How to watch the Super Bowl 2027", url: "https://www.disneyplus.com/explore/articles/how-to-watch-the-super-bowl-2027" },
       { name: "NBC New York — Super Bowl 61 location, date and how to watch", url: "https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/" },
     ],
-    methodology: "Compiled from ESPN, Disney+ and NBC reporting, checked 27 November 2026.",
+    methodology: "Compiled from ESPN, Disney+ and NBC reporting, checked 2 December 2026.",
   },
   {
     id: "us-holiday-shopping-rights",

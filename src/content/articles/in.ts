@@ -1556,6 +1556,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Cricket", "ICC", "World Cup", "Team India"],
     publishedAt: "2026-11-28T11:00:00+05:30",
+    updatedAt: "2026-12-02T18:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1624526267942-ab0ff8a3e972?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A batsman playing a shot in front of the stumps",
     keyTakeaways: [
@@ -1563,6 +1564,7 @@ const drafts: Draft[] = [
       "14 teams will play 57 matches at 12 venues: eight in South Africa, three in Zimbabwe and one in Namibia.",
       "The format has three rounds before the semi-finals and final, including a 'Super' stage.",
       "Ten teams had qualified directly by 30 September 2026; the rest come through a qualifier from 26 February to 21 March 2027.",
+      "India open against Australia in Cape Town on 7 October 2027 and play Pakistan in Johannesburg on 10 October.",
     ],
     body: [
       { type: "p", text: "Short answer: the 50-over World Cup returns to Africa for the first time since 2003, running for seven weeks from 2 October 2027. India are among the teams that qualified directly, and the ICC opened a ticket ballot alongside the fixture release." },
@@ -1586,12 +1588,23 @@ const drafts: Draft[] = [
           "57 matches in total, up from 48 at the 2023 edition in India.",
         ],
       },
+      { type: "h2", id: "india-fixtures", text: "India's key fixtures" },
+      {
+        type: "table",
+        head: ["Date", "Match", "Venue"],
+        rows: [
+          ["7 October 2027", "India vs Australia (tournament group-stage opener)", "Newlands, Cape Town"],
+          ["10 October 2027", "India vs Pakistan", "Johannesburg"],
+          ["17 November 2027", "First semi-final", "Newlands, Cape Town"],
+          ["21 November 2027", "Final", "Johannesburg"],
+        ],
+      },
       { type: "h2", id: "india", text: "What it means for Indian fans" },
       {
         type: "ul",
         items: [
           "South Africa is 3.5 hours behind IST, so afternoon starts there are evening matches in India.",
-          "Watch the ICC's official site for India's fixtures and the ticket ballot.",
+          "The ICC published the full fixture list on 1 October 2026; check its site for the ticket ballot.",
           "Check visa rules for South Africa, Zimbabwe or Namibia early if you plan to travel.",
         ],
       },
@@ -1600,14 +1613,17 @@ const drafts: Draft[] = [
       { question: "When is the 2027 Cricket World Cup?", answer: "From 2 October to 21 November 2027." },
       { question: "Where is the 2027 Cricket World Cup?", answer: "In South Africa, Zimbabwe and Namibia, across 12 venues." },
       { question: "How many teams are in the 2027 World Cup?", answer: "14 teams playing 57 matches." },
+      { question: "When do India play Pakistan at the 2027 World Cup?", answer: "On 10 October 2027 in Johannesburg, which also hosts the final on 21 November." },
       { question: "How do I get tickets?", answer: "Through the ICC's official ticket ballot, which opened with the fixture release." },
     ],
     sources: [
+      { name: "ICC — Fixture schedule announced for Men's Cricket World Cup 2027", url: "https://www.icc-cricket.com/media-releases/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027" },
+      { name: "Al Jazeera — India vs Pakistan scheduled for 10 October at Cricket World Cup 2027", url: "https://www.aljazeera.com/sports/2026/10/1/india-vs-pakistan-scheduled-for-october-10-2027-at-cricket-world-cup" },
       { name: "ICC — Fixture schedule announced for Men's Cricket World Cup 2027", url: "https://www.icc-cricket.com/news/fixture-schedule-announced-for-icc-men-s-cricket-world-cup-2027" },
       { name: "ICC — Men's Cricket World Cup 2027 venues and brand revealed", url: "https://www.icc-cricket.com/news/men-s-cricket-world-cup-2027-venues-and-brand-revealed" },
       { name: "EWN — ICC announces schedule for 2027 Men's Cricket World Cup", url: "https://www.ewn.co.za/2026/10/02/icc-announces-schedule-for-2027-men-s-cricket-world-cup" },
     ],
-    methodology: "Compiled from ICC announcements and EWN, checked 28 November 2026.",
+    methodology: "Compiled from ICC announcements and EWN, checked 2 December 2026.",
   },
   {
     id: "in-ipl-2027-auction",

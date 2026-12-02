@@ -1,32 +1,214 @@
 {
   "classes": {
-    "sports-events": { "label": "Sports schedules and results", "days": 1 },
-    "shopping-deals": { "label": "Shopping deals and offers", "days": 1 },
-    "entertainment-releases": { "label": "OTT, movies and entertainment", "days": 7 },
-    "product-prices": { "label": "Product prices and availability", "days": 7 },
-    "ai-tech": { "label": "AI tools and technology", "days": 7 },
-    "travel-rules": { "label": "Travel advisories, visas and travel prices", "days": 7 },
-    "policy": { "label": "Government policies and regulations", "days": 7 },
-    "finance-rates": { "label": "Banking, tax and financial rates", "days": 7 },
-    "health": { "label": "Health guidelines", "days": 7 },
-    "seasonal": { "label": "Lifestyle and seasonal content", "days": 30 },
-    "evergreen": { "label": "Evergreen guides", "days": 120 }
+    "sports-events": {
+      "label": "Sports schedules and results",
+      "days": 1
+    },
+    "shopping-deals": {
+      "label": "Shopping deals and offers",
+      "days": 1
+    },
+    "entertainment-releases": {
+      "label": "OTT, movies and entertainment",
+      "days": 7
+    },
+    "product-prices": {
+      "label": "Product prices and availability",
+      "days": 7
+    },
+    "ai-tech": {
+      "label": "AI tools and technology",
+      "days": 7
+    },
+    "travel-rules": {
+      "label": "Travel advisories, visas and travel prices",
+      "days": 7
+    },
+    "policy": {
+      "label": "Government policies and regulations",
+      "days": 7
+    },
+    "finance-rates": {
+      "label": "Banking, tax and financial rates",
+      "days": 7
+    },
+    "health": {
+      "label": "Health guidelines",
+      "days": 7
+    },
+    "seasonal": {
+      "label": "Lifestyle and seasonal content",
+      "days": 30
+    },
+    "evergreen": {
+      "label": "Evergreen guides",
+      "days": 120
+    }
   },
   "default": "evergreen",
   "rules": [
-    { "class": "sports-events", "keywords": ["ipl", "wpl", "cricket", "world-cup", "border-gavaskar", "super-bowl", "nba", "nhl", "six-nations", "rugby", "grand-prix", "darts", "handball", "vierschanzen", "tour-de-france", "saudi-cup", "asian-cup", "dakar", "bbl", "big-bash", "australian-open", "boxing-day-test", "world-juniors", "winter-games"] },
-    { "class": "shopping-deals", "keywords": ["black-friday", "shopping-festival", "deals", "sale-"] },
-    { "class": "entertainment-releases", "keywords": ["ott", "oscars", "golden-globes", "brit-awards", "cesar", "juno", "berlinale", "lollapalooza", "glastonbury", "bbb", "soundstorm", "global-village", "riyadh-season", "weihnachtsmaerkte", "fete-des-lumieres", "carnaval", "reveillon", "new-years", "fireworks", "sheikh-zayed-festival"] },
-    { "class": "travel-rules", "category": "travel" },
-    { "class": "finance-rates", "category": "money" },
-    { "class": "ai-tech", "category": "ai-tools" },
-    { "class": "health", "keywords": ["vaccine", "flu", "health", "nhs", "sehhaty", "bulk-billing", "psy", "farmacia", "abha", "sunscreen", "aqi", "carbon-monoxide", "genetic"] },
-    { "class": "policy", "keywords": ["rules", "law", "ban", "act-", "-act", "regulation", "code", "levy", "gesetz", "loi", "lei-", "verordnung", "pflicht", "interdiction", "obrigatori", "mandatory", "fine", "minimum-age"] },
-    { "class": "ai-tech", "category": "technology" },
-    { "class": "seasonal", "keywords": ["christmas", "noel", "weihnacht", "natal", "winter", "holiday", "feriados", "feiertage", "jours-feries", "national-day", "ramadan", "silvester", "13-salario", "prime-de-noel", "gift"] },
-    { "class": "seasonal", "category": "lifestyle" },
-    { "class": "seasonal", "category": "entertainment" },
-    { "class": "policy", "category": "shopping" }
+    {
+      "class": "sports-events",
+      "keywords": [
+        "ipl",
+        "wpl",
+        "cricket",
+        "world-cup",
+        "border-gavaskar",
+        "super-bowl",
+        "nba",
+        "nhl",
+        "six-nations",
+        "rugby",
+        "grand-prix",
+        "darts",
+        "handball",
+        "vierschanzen",
+        "tour-de-france",
+        "saudi-cup",
+        "asian-cup",
+        "dakar",
+        "bbl",
+        "big-bash",
+        "australian-open",
+        "boxing-day-test",
+        "world-juniors",
+        "winter-games"
+      ]
+    },
+    {
+      "class": "shopping-deals",
+      "keywords": [
+        "black-friday",
+        "shopping-festival",
+        "deals",
+        "sale-"
+      ]
+    },
+    {
+      "class": "entertainment-releases",
+      "keywords": [
+        "ott",
+        "oscars",
+        "golden-globes",
+        "brit-awards",
+        "cesar",
+        "juno",
+        "berlinale",
+        "lollapalooza",
+        "glastonbury",
+        "bbb",
+        "soundstorm",
+        "global-village",
+        "riyadh-season",
+        "weihnachtsmaerkte",
+        "fete-des-lumieres",
+        "carnaval",
+        "reveillon",
+        "new-years",
+        "fireworks",
+        "sheikh-zayed-festival"
+      ]
+    },
+    {
+      "class": "travel-rules",
+      "category": "travel"
+    },
+    {
+      "class": "finance-rates",
+      "category": "money"
+    },
+    {
+      "class": "ai-tech",
+      "category": "ai-tools"
+    },
+    {
+      "class": "health",
+      "keywords": [
+        "vaccine",
+        "flu",
+        "health",
+        "nhs",
+        "sehhaty",
+        "bulk-billing",
+        "psy",
+        "farmacia",
+        "abha",
+        "sunscreen",
+        "aqi",
+        "carbon-monoxide",
+        "genetic"
+      ]
+    },
+    {
+      "class": "policy",
+      "keywords": [
+        "rules",
+        "law",
+        "ban",
+        "act-",
+        "-act",
+        "regulation",
+        "code",
+        "levy",
+        "gesetz",
+        "loi",
+        "lei-",
+        "verordnung",
+        "pflicht",
+        "interdiction",
+        "obrigatori",
+        "mandatory",
+        "fine",
+        "minimum-age"
+      ]
+    },
+    {
+      "class": "ai-tech",
+      "category": "technology"
+    },
+    {
+      "class": "seasonal",
+      "keywords": [
+        "christmas",
+        "noel",
+        "weihnacht",
+        "natal",
+        "winter",
+        "holiday",
+        "feriados",
+        "feiertage",
+        "jours-feries",
+        "national-day",
+        "ramadan",
+        "silvester",
+        "13-salario",
+        "prime-de-noel",
+        "gift"
+      ]
+    },
+    {
+      "class": "seasonal",
+      "category": "lifestyle"
+    },
+    {
+      "class": "seasonal",
+      "category": "entertainment"
+    },
+    {
+      "class": "policy",
+      "category": "shopping"
+    }
   ],
-  "overrides": {}
+  "overrides": {
+    "de:de-black-friday-rechte": "seasonal",
+    "ca:ca-black-friday-pricing-rules": "seasonal",
+    "br:br-black-friday-direitos": "seasonal",
+    "us:us-holiday-shopping-rights": "seasonal",
+    "fr:fr-black-friday-droits": "seasonal",
+    "au:au-consumer-guarantees-sales": "seasonal",
+    "gb:gb-tv-licence-2026-27": "policy",
+    "gb:gb-black-friday-consumer-rights": "seasonal",
+    "gb:gb-state-pension-april-2027": "finance-rates"
+  }
 }

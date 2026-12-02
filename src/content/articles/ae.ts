@@ -12,13 +12,15 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["AECB", "Credit Score", "Dubai", "UAE PASS", "Loans"],
     publishedAt: "2026-11-25T09:00:00+04:00",
+    updatedAt: "2026-12-02T18:00:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Customer paying with a smartphone at a shop counter",
     featured: true,
     keyTakeaways: [
       "Credit reports and scores in the UAE come from the Al Etihad Credit Bureau (AECB), also called Etihad Credit Bureau.",
       "Get them on etihadbureau.ae or the Etihad Credit Bureau app, logging in with UAE PASS.",
-      "AECB's own FAQ lists AED 10.50 (incl. VAT) for the score and AED 157.50 (incl. VAT) for the full report — some news sites quote older prices, so confirm in the app.",
+      "AECB's FAQ lists the personal credit report at AED 84 including VAT. Khaleej Times reports the score at about AED 10 — the price at checkout in the app is the one that applies.",
+      "Since 29 October 2026, AECB's Credit Score 3i adds a score for people new to credit or new to the UAE.",
       "The score PDF arrives instantly after payment.",
     ],
     body: [
@@ -45,16 +47,21 @@ const drafts: Draft[] = [
       { type: "h2", id: "fees", text: "What it costs" },
       {
         type: "table",
-        caption: "Official AECB FAQ figures; news outlets quote different, older prices",
+        caption: "Report price from AECB's FAQ, checked 2 December 2026; score price as reported by Khaleej Times",
         head: ["Product", "Price (incl. VAT)"],
         rows: [
-          ["Credit Score", "AED 10.50"],
-          ["Credit Report", "AED 157.50"],
+          ["Credit Report", "AED 84 (AECB FAQ)"],
+          ["Credit Score", "About AED 10 (reported; confirm in the app)"],
         ],
       },
       {
         type: "p",
-        text: "Some guides list AED 84 for the full report. The bureau prices its products according to the list approved by the UAE Cabinet, so the price in the app at checkout is the one that applies.",
+        text: "The bureau prices its products according to the list approved by the UAE Cabinet, so the price shown in the app at checkout is the one that applies.",
+      },
+      { type: "h2", id: "score-3i", text: "New: Credit Score 3i" },
+      {
+        type: "p",
+        text: "On 29 October 2026 the bureau launched Credit Score 3i. It keeps the main score (300–850) and adds a separate score for people with little or no credit history, such as new residents, so they can show their record sooner.",
       },
       { type: "h2", id: "errors", text: "Found an error?" },
       {
@@ -65,7 +72,7 @@ const drafts: Draft[] = [
     faq: [
       {
         question: "How much does an AECB credit score cost?",
-        answer: "AECB's own FAQ lists AED 10.50 including VAT for the credit score. Confirm the current price in the app before paying.",
+        answer: "Khaleej Times reports about AED 10 for the score; AECB's FAQ lists the full credit report at AED 84 including VAT. Confirm the price in the app before paying.",
       },
       {
         question: "Do I need UAE PASS?",
@@ -73,11 +80,12 @@ const drafts: Draft[] = [
       },
     ],
     sources: [
-      { name: "Etihad Credit Bureau — FAQs: Credit report & score", url: "https://etihadbureau.ae/faqs/19" },
-      { name: "UAE Government portal — Financial credibility for individuals and companies", url: "https://u.ae/en/information-and-services/business/financial-credibility-for-individuals-and-companies" },
+      { name: "Khaleej Times — UAE residents can rebuild credit scores within six months", url: "https://www.khaleejtimes.com/business/finance/uae-residents-can-now-rebuild-credit-scores-within-6-months-under-new-system" },
+      { name: "WAM — Etihad Credit Bureau launches Credit Score 3i", url: "https://www.wam.ae/en/article/c2zjlsl-etihad-credit-bureau-launches-credit-score-with" },
+      { name: "Etihad Credit Bureau — FAQs (Personal)", url: "https://etihadbureau.ae/en/Support/FAQs/Personal" },
       { name: "Gulf News — How to check your credit score in the UAE", url: "https://gulfnews.com/living-in-uae/banking/how-to-check-your-credit-score-in-the-uae-1.500232779" },
     ],
-    methodology: "Compiled from the Etihad Credit Bureau, the UAE government portal and Gulf News, checked 25 November 2026.",
+    methodology: "Compiled from the Etihad Credit Bureau, WAM, Khaleej Times and Gulf News, checked 2 December 2026.",
   },
   {
     id: "ae-nol-card-guide",
@@ -259,12 +267,13 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Dubai Shopping Festival", "DSF", "Dubai", "Events"],
     publishedAt: "2026-11-27T10:00:00+04:00",
+    updatedAt: "2026-12-02T18:00:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
       "Dates: Friday 4 December 2026 to Sunday 17 January 2027.",
       "Nightly shows are scheduled from 5 December, 7:30pm to 10:30pm, according to WAM.",
-      "Retail promotions, raffles and concert line-ups are announced in stages.",
+      "Opening weekend: Rashed Al Majed at Coca-Cola Arena on 4 December and Steve Aoki on 5 December; retail offers and raffles are announced in stages.",
       "Official updates: mydsf.ae and @DubaiFestivals.",
     ],
     body: [
@@ -288,17 +297,32 @@ const drafts: Draft[] = [
           "Nightly light and drone shows.",
         ],
       },
+      { type: "h2", id: "opening", text: "Opening weekend" },
+      {
+        type: "table",
+        head: ["Date", "What's on"],
+        rows: [
+          ["Fri 4 December", "Rashed Al Majed, Coca-Cola Arena"],
+          ["Sat 5 December", "Steve Aoki, Coca-Cola Arena"],
+          ["Nightly from 5 December", "JBR–Bluewaters light show, 7:30–10:30pm: two drone shows, a laser show and building projections"],
+          ["19–20 December", "Collectors Hub"],
+        ],
+      },
       { type: "callout", title: "Shop smart", text: "Compare a sale price with what the item normally costs. Big percentage-off signs don't always mean the lowest price of the year." },
     ],
     faq: [
       { question: "When is the Dubai Shopping Festival 2026?", answer: "From 4 December 2026 to 17 January 2027." },
+      { question: "Who is performing on DSF opening weekend?", answer: "Rashed Al Majed on 4 December and Steve Aoki on 5 December, both at Coca-Cola Arena." },
+      { question: "Where can I watch the DSF drone shows?", answer: "At the nightly JBR–Bluewaters show from 5 December, 7:30–10:30pm." },
       { question: "Where can I find official DSF information?", answer: "On mydsf.ae and the @DubaiFestivals social accounts." },
     ],
     sources: [
+      { name: "Gulf Business — DSF returns with Steve Aoki, drone shows and 45 days of deals", url: "https://gulfbusiness.com/en/2026/retail/dubai-shopping-festival-returns-with-steve-aoki-drone-shows-and-45-days-of-deals/" },
+      { name: "The National — DSF to light up the skyline with 45 nights of light shows", url: "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/02/dubai-shopping-festival-2026-to-light-up-citys-skyline-with-45-nights-of-light-shows/" },
       { name: "WAM — Dubai Shopping Festival to launch 32nd edition on 4 December", url: "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th" },
       { name: "Emirates 24|7 — DSF is back for its 32nd edition", url: "https://www.emirates247.com/uae/dubai-shopping-festival-is-back-for-its-32nd-edition-and-this-is-whats-new-for-2026-27/6760" },
     ],
-    methodology: "Compiled from WAM and Emirates 24|7, checked 27 November 2026.",
+    methodology: "Compiled from WAM and Emirates 24|7, checked 2 December 2026.",
   },
   {
     id: "ae-consumer-rights-returns",
@@ -1301,16 +1325,17 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Formula 1", "Abu Dhabi", "Yas Island", "Sports"],
     publishedAt: "2026-11-29T11:00:00+04:00",
+    updatedAt: "2026-12-02T18:00:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A packed indoor arena with colourful lighting",
     keyTakeaways: [
       "The Abu Dhabi Grand Prix closes the 2026 F1 season at Yas Marina Circuit.",
       "Most sources list 3–6 December 2026, with the race on Sunday 6 December around 5pm local time.",
       "F1 confirmed in August that the race would go ahead as scheduled.",
-      "Race tickets include the Yasalam after-race concerts; named acts include Zara Larsson, Lewis Capaldi and Imagine Dragons.",
+      "Race tickets include the Yasalam after-race concerts: Kings of Leon replaced Zara Larsson on the opening night, alongside Lewis Capaldi.",
     ],
     body: [
-      { type: "p", text: "Short answer: the season finale is next weekend. Buy only through the official Abu Dhabi GP site or its ticket partner, and plan your transport — Yas Island traffic is heavy on race day." },
+      { type: "p", text: "Short answer: the season finale is this weekend. Buy only through the official Abu Dhabi GP site or its ticket partner, and plan your transport — Yas Island traffic is heavy on race day." },
       { type: "h2", id: "facts", text: "Key facts" },
       {
         type: "table",
@@ -1322,6 +1347,19 @@ const drafts: Draft[] = [
           ["Concerts", "Yasalam after-race concerts, included with race tickets"],
         ],
       },
+      { type: "h2", id: "concerts", text: "Yasalam concert line-up" },
+      {
+        type: "table",
+        head: ["Night", "Act"],
+        rows: [
+          ["Wed 2 December", "Andrea Bocelli (Yasalam Classics)"],
+          ["Thu 3 December", "Kings of Leon and Lewis Capaldi"],
+          ["Fri 4 December", "Alex Warren"],
+          ["Sat 5 December", "Imagine Dragons"],
+          ["Sun 6 December", "The Chainsmokers and The Script"],
+        ],
+      },
+      { type: "p", text: "Zara Larsson withdrew from the opening night and Kings of Leon took her place. The after-race concerts are for race-ticket holders, with Golden Circle upgrades sold separately." },
       { type: "h2", id: "tickets", text: "Tickets" },
       {
         type: "ul",
@@ -1338,14 +1376,18 @@ const drafts: Draft[] = [
       { question: "When is the Abu Dhabi Grand Prix 2026?", answer: "3–6 December 2026, with the race on Sunday 6 December." },
       { question: "Where is the Abu Dhabi Grand Prix?", answer: "At Yas Marina Circuit on Yas Island." },
       { question: "Do race tickets include the concerts?", answer: "Yes, race tickets include access to the Yasalam after-race concerts." },
+      { question: "Who is playing the Yasalam concerts?", answer: "Kings of Leon and Lewis Capaldi on 3 December, Alex Warren on 4 December, Imagine Dragons on 5 December, and The Chainsmokers and The Script on 6 December. Andrea Bocelli plays a Yasalam Classics show on 2 December." },
       { question: "Is the 2026 race going ahead?", answer: "Yes. Formula 1 confirmed in August 2026 that it would take place as scheduled." },
     ],
     sources: [
+      { name: "Gulf News — The Chainsmokers and The Script join Yasalam line-up", url: "https://gulfnews.com/entertainment/the-chainsmokers-the-script-join-yasalam-after-race-concerts-line-up-1.500652714" },
+      { name: "Yas Marina Circuit — Yasalam after-race concerts", url: "https://www.yasmarinacircuit.com/en/web/abu-dhabi-grand-prix/yasalam-after-race-concerts" },
+      { name: "The National — Kings of Leon replace Zara Larsson at Abu Dhabi F1 concert", url: "https://www.thenationalnews.com/arts-culture/music-stage/2026/10/28/kings-of-leon-replace-zara-larsson-at-abu-dhabi-f1-grand-prix-concert/" },
       { name: "Gulf News — Abu Dhabi to host 2026 F1 season finale at Yas Marina", url: "https://gulfnews.com/sport/abu-dhabi-to-host-2026-f1-season-finale-at-yas-marina-circuit-1.500746214" },
       { name: "Khaleej Times — F1 confirms Abu Dhabi Grand Prix on schedule", url: "https://www.khaleejtimes.com/sports/f1/f1-abu-dhabi-grand-prix-confirmed-december-on-schedule" },
       { name: "Visit Abu Dhabi — F1 Etihad Abu Dhabi Grand Prix", url: "https://visitabudhabi.ae/en/events/platinum-events/f1-etihad-abudhabi-grand-prix" },
     ],
-    methodology: "Compiled from UAE media and Visit Abu Dhabi, checked 29 November 2026. One listing gives 4–7 December; confirm on the official site.",
+    methodology: "Compiled from UAE media and Visit Abu Dhabi, checked 2 December 2026. One listing gives 4–7 December; confirm on the official site.",
   },
   {
     id: "ae-sheikh-zayed-festival-2026-27",

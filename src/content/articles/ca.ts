@@ -1221,11 +1221,12 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["NHL", "Hockey", "Winter Classic", "Sports"],
     publishedAt: "2026-11-29T10:30:00-05:00",
+    updatedAt: "2026-12-02T18:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1504450758481-7338eba7524a?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A packed indoor arena with colourful lighting",
     keyTakeaways: [
       "The Heritage Classic was played in Winnipeg on October 25, 2026: Jets vs. Canadiens at Princess Auto Stadium.",
-      "The 2027 Winter Classic has the Utah Mammoth hosting the Colorado Avalanche at Rice-Eccles Stadium, Salt Lake City, reported for December 31, 2026.",
+      "The 2027 Winter Classic has the Utah Mammoth hosting the Colorado Avalanche at Rice-Eccles Stadium, Salt Lake City, set for December 31, 2026.",
       "The 2027 Stadium Series is the Dallas Stars vs. Vegas Golden Knights at AT&T Stadium on February 20, 2027.",
       "In Canada, national NHL games air on Sportsnet and stream on Sportsnet+.",
     ],
@@ -1237,7 +1238,7 @@ const drafts: Draft[] = [
         head: ["Event", "Matchup", "Venue", "Date"],
         rows: [
           ["Heritage Classic", "Canadiens at Jets", "Princess Auto Stadium, Winnipeg", "Oct 25, 2026 (played)"],
-          ["Winter Classic", "Avalanche at Mammoth", "Rice-Eccles Stadium, Salt Lake City", "Dec 31, 2026 (reported)"],
+          ["Winter Classic", "Avalanche at Mammoth", "Rice-Eccles Stadium, Salt Lake City", "Dec 31, 2026"],
           ["Stadium Series", "Golden Knights at Stars", "AT&T Stadium, Arlington", "Feb 20, 2027"],
         ],
       },
@@ -1253,16 +1254,17 @@ const drafts: Draft[] = [
     ],
     faq: [
       { question: "Where is the 2027 NHL Winter Classic?", answer: "Rice-Eccles Stadium in Salt Lake City, with the Utah Mammoth hosting the Colorado Avalanche." },
-      { question: "When is the 2027 Winter Classic?", answer: "It's reported for December 31, 2026; the NHL lists the time as to be confirmed." },
+      { question: "When is the 2027 Winter Classic?", answer: "December 31, 2026 (New Year's Eve), as confirmed by the NHL; the exact puck-drop time is still to be announced." },
       { question: "Is there an outdoor game in Canada this season?", answer: "The Heritage Classic was in Winnipeg on October 25, 2026." },
       { question: "How can I watch the Winter Classic in Canada?", answer: "On Sportsnet, with streaming on Sportsnet+." },
     ],
     sources: [
+      { name: "NHL.com — 2027 Winter Classic set for New Year's Eve", url: "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-2027-winter-classic-set-for-new-years-eve" },
       { name: "NHL.com — Mammoth, Avalanche 2027 Winter Classic set for New Year's Eve", url: "https://www.nhl.com/news/utah-mammoth-colorado-avalanche-2027-winter-classic-set-for-new-years-eve" },
       { name: "NHL.com — Jets to host Canadiens in 2026 Heritage Classic", url: "https://www.nhl.com/news/jets-to-host-canadiens-in-2026-tim-hortons-nhl-heritage-classic" },
       { name: "Yardbarker — Avalanche to visit Mammoth for 2027 Winter Classic", url: "https://www.yardbarker.com/nhl/articles/avalanche_to_visit_mammoth_for_2027_winter_classic/s1_17050_43300954" },
     ],
-    methodology: "Compiled from NHL.com and sports media, checked 29 November 2026.",
+    methodology: "Compiled from NHL.com and sports media, checked 2 December 2026.",
   },
   {
     id: "ca-carbon-monoxide-safety",

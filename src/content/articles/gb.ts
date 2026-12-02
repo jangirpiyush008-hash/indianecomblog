@@ -420,10 +420,11 @@ const drafts: Draft[] = [
     seoTitle: "State Pension April 2027: 3.9% Rise to £250.70 a Week",
     subtitle: "Earnings growth beat inflation, so that's the figure the triple lock uses this time.",
     excerpt:
-      "The full new state pension is set to rise from £241.30 to £250.70 a week from April 2027, a 3.9% increase under the triple lock. Pension Credit's standard minimum guarantee rises by the same rate.",
+      "The Budget confirmed the full new state pension rises 3.9% to £250.70 a week from April 2027, plus a new Pension Tax Allowance for low-income pensioners.",
     category: "money",
     tags: ["State Pension", "Triple Lock", "Pension Credit", "DWP"],
     publishedAt: "2026-11-27T12:00:00+00:00",
+    updatedAt: "2026-12-02T18:00:00+00:00",
     heroImage: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A calculator and financial documents on a desk",
     keyTakeaways: [
@@ -431,6 +432,7 @@ const drafts: Draft[] = [
       "The rise is 3.9% — earnings growth — which beat September's CPI inflation of 3.5%.",
       "Pension Credit standard minimum guarantee: £247.30 a week single, £377.40 for couples.",
       "Increases take effect from April 2027, when the new tax year begins.",
+      "New from April 2027: a Pension Tax Allowance worth up to £94 a year for pensioners whose total income is at or below the full new state pension (£13,036.40), running to April 2030.",
     ],
     body: [
       { type: "h2", id: "triple-lock", text: "How the triple lock works" },
@@ -445,6 +447,11 @@ const drafts: Draft[] = [
           ["Pension Credit — couple (weekly)", "—", "£377.40"],
         ],
       },
+      { type: "h2", id: "tax", text: "The new Pension Tax Allowance" },
+      {
+        type: "p",
+        text: "The full new state pension (£13,036.40 a year from April 2027) will be slightly above the £12,570 personal allowance. To stop people who live only on it from paying a small tax bill, the Budget created a Pension Tax Allowance from 6 April 2027 to 5 April 2030. It is worth up to £94 in 2027-28 and is tapered away by £1 for every £3 of income above the full new state pension. The state pension itself stays taxable income.",
+      },
       { type: "h2", id: "check", text: "Worth checking" },
       {
         type: "ul",
@@ -456,15 +463,18 @@ const drafts: Draft[] = [
       },
     ],
     faq: [
-      { question: "How much will the state pension be in April 2027?", answer: "The full new state pension is set to be £250.70 a week." },
+      { question: "How much will the state pension be in April 2027?", answer: "£250.70 a week (£13,036.40 a year) for the full new state pension, as confirmed in the Budget." },
+      { question: "Will I pay tax on my state pension?", answer: "The state pension is taxable, but from April 2027 a new Pension Tax Allowance worth up to £94 helps pensioners whose total income is at or below the full new state pension." },
       { question: "Why is the rise 3.9%?", answer: "Under the triple lock, earnings growth (3.9%) was higher than CPI inflation (3.5%) and 2.5%." },
     ],
     sources: [
+      { name: "GOV.UK — Budget 2026", url: "https://www.gov.uk/government/publications/budget-2026-document/budget-2026-html" },
+      { name: "GOV.UK — Pension Tax Allowance explainer", url: "https://www.gov.uk/government/publications/pension-tax-allowance-explainer/pension-tax-allowance-explainer" },
       { name: "CIPP — Statutory review for state pension and rates 2027/28", url: "https://www.cipp.org.uk/resources/news/statutory-review-for-state-pension-and-rates-27-28.html" },
       { name: "Pension Bible — State pension increase 2027", url: "https://www.pensionbible.co.uk/guides/state-pension-increase-2027" },
       { name: "GOV.UK — Check your State Pension forecast", url: "https://www.gov.uk/check-state-pension" },
     ],
-    methodology: "Compiled from CIPP and pension guides citing DWP figures, checked 27 November 2026. Rates are final once the uprating order is approved by Parliament.",
+    methodology: "Compiled from GOV.UK Budget 2026 documents, CIPP and pension guides citing DWP figures, checked 2 December 2026. Pension Tax Allowance details from GOV.UK.",
   },
   {
     id: "gb-landline-switch-off",

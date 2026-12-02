@@ -6,3 +6,17 @@ One dated entry per change run: which articles changed, what changed, and the so
 - in: new OTT article for 30 Nov–4 Dec; old November URL 301s to it.
 - in: boAt/Noise prices re-read from brand stores (Spark ₹1,399, Prime 702 ₹2,099, Rockerz 430 ₹1,599, Eutopia 2 ₹4,999, ColorFit Ultra 4 ₹4,999, Kore ₹4,999).
 - in: Jio Google AI Pro closed to new claims after 29 Oct 2026; FASTag annual pass ₹3,075 since 1 Apr 2026; IPL auction confirmed 16 Dec Goa; WPL venues Vadodara/Mumbai; Tatkal counter OTP; DigiYatra ~38 airports; Search Live languages; PM Surya Ghar 50 lakh homes; GRAP stages.
+
+## 2026-12-02 — first daily check applied (plan: content-ops/plans/2026-12-02.md)
+- ae `abu-dhabi-grand-prix-2026-dates-tickets-concerts`: Kings of Leon replaced Zara Larsson; full Yasalam line-up 2–6 Dec. Sources: The National, Yas Marina Circuit, Gulf News.
+- ae `aecb-credit-score-uae-how-to-check`: corrected report price to AED 84 (AECB FAQ; the old AED 10.50 figure was the cheque-clearance indicator), score ~AED 10 as reported by Khaleej Times, added Credit Score 3i (29 Oct 2026, WAM); removed dead u.ae link.
+- ae `dubai-shopping-festival-2026-2027-dates`: opening weekend (Rashed Al Majed 4 Dec, Steve Aoki 5 Dec), nightly JBR–Bluewaters shows, Collectors Hub. Sources: The National, Gulf Business.
+- gb `state-pension-increase-april-2027`: Budget confirmation; new Pension Tax Allowance (up to £94, 6 Apr 2027–5 Apr 2030). Sources: GOV.UK Pension Tax Allowance explainer, Budget 2026.
+- in `cricket-world-cup-2027-dates-venues-format`: India v Australia 7 Oct (Cape Town), India v Pakistan 10 Oct (Johannesburg), semi 17 Nov, final 21 Nov. Sources: ICC, Al Jazeera.
+- us `super-bowl-2027-date-how-to-watch`: Jay-Z headlines halftime. Source: FOX 4.
+- de `black-friday-widerruf-umtausch-streichpreise` / fr `black-friday-retractation-garantie-prix-reference`: mandatory online withdrawal button since 19 Jun 2026. Sources: Verbraucherzentrale, UFC-Que Choisir, economie.gouv.fr.
+- de `handball-wm-2027-spielplan-spielorte-tickets`: 35-man extended squad; final squad 14 Dec. Source: Flashscore.
+- ca `nhl-outdoor-games-2026-27-winter-classic-stadium-series`: Winter Classic confirmed for 31 Dec 2026. Source: NHL.com.
+- NEW br `salario-minimo-2027-valor-previsto-quando-comeca`: PLOA 2027 projects R$ 1.741 (+7.4%); final value by decree after November INPC. Sources: Metrópoles, Exame, Band.
+- Monitoring: Black Friday rights articles moved to the 30-day seasonal class; UK TV licence and state pension reclassified.
+- Deferred (need official announcements first): RBI policy (4 Dec), France SMIC 2027 (decree late Dec), Saudi 2027 budget.
