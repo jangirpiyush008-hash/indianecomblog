@@ -1908,6 +1908,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the Communications, Space and Technology Commission, checked 2 December 2026.",
   },
+  {
+    id: "sa-customs-online-orders",
+    slug: "customs-online-orders-saudi-sar-1000-vat",
+    title: "Customs on online orders from abroad: the SAR 1,000 rule and VAT",
+    seoTitle: "Saudi Customs on Online Orders: SAR 1,000 and VAT",
+    subtitle: "Orders under SAR 1,000 are exempt from customs duty — but 15% VAT and a SAR 15 processing fee can still apply.",
+    excerpt:
+      "Online orders from abroad under SAR 1,000 (goods plus shipping and insurance) are exempt from customs duty in Saudi Arabia, but VAT and a SAR 15 fee can apply.",
+    category: "shopping",
+    tags: ["Customs", "ZATCA", "Online Shopping", "VAT"],
+    publishedAt: "2026-12-02T10:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A shopper talking to staff at a store counter",
+    keyTakeaways: [
+      "Individual online purchases from abroad are exempt from customs duty when the total (goods + shipping + insurance) is under SAR 1,000.",
+      "Personal goods aren't exempt from 15% VAT.",
+      "ZATCA charges a SAR 15 customs processing fee on individuals' online-store shipments up to SAR 1,000.",
+      "Above SAR 1,000, customs duty applies — check rates with ZATCA or your courier.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: keep orders from overseas stores under SAR 1,000 including shipping to avoid customs duty. You'll usually still pay 15% VAT and a small processing fee." },
+      { type: "h2", id: "rules", text: "The rules" },
+      {
+        type: "table",
+        head: ["", "Under SAR 1,000", "SAR 1,000 and above"],
+        rows: [
+          ["Customs duty", "Exempt", "Applies"],
+          ["VAT (15%)", "Applies", "Applies"],
+          ["Processing fee", "SAR 15", "Depends on value"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Shipping and insurance count towards the SAR 1,000 total.",
+          "Check whether the store collects taxes at checkout.",
+          "Pay customs charges only through the courier's official app or ZATCA — beware fake SMS links.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Do I pay customs on online orders in Saudi Arabia?", answer: "Not if the total including shipping and insurance is under SAR 1,000." },
+      { question: "Do I pay VAT on imports under SAR 1,000?", answer: "Yes, personal goods aren't exempt from 15% VAT." },
+      { question: "Is there a customs fee?", answer: "ZATCA charges a SAR 15 processing fee on individuals' online-store shipments up to SAR 1,000." },
+      { question: "What counts towards SAR 1,000?", answer: "The goods, shipping costs and insurance." },
+    ],
+    sources: [
+      { name: "ZATCA — E-stores customers", url: "https://zatca.gov.sa/en/RulesRegulations/Taxes/Pages/customs-individual/e-stores-customers.aspx" },
+      { name: "Saudi Gazette — Customs: no duty for shipments valued below SR1,000", url: "https://saudigazette.com.sa/article/611390" },
+      { name: "ZATCA — Customs fees news", url: "https://zatca.gov.sa/en/MediaCenter/News/Pages/news-1282.aspx" },
+    ],
+    methodology: "Compiled from ZATCA and Saudi Gazette, checked 2 December 2026.",
+  },
+  {
+    id: "sa-product-warranty-rights",
+    slug: "product-warranty-rights-saudi-two-years",
+    title: "Product warranty rights in Saudi Arabia: what you're entitled to",
+    seoTitle: "Saudi Warranty Rights: 2 Years on New Products",
+    subtitle: "New products carry at least a two-year warranty under Saudi consumer protection rules. Here's how to use it.",
+    excerpt:
+      "Saudi consumer protection rules require at least a 2-year warranty on new products. How to claim repairs from the agent, keep proof and complain if refused.",
+    category: "shopping",
+    tags: ["Warranty", "Consumer Rights", "Ministry of Commerce", "Electronics"],
+    publishedAt: "2026-12-02T09:30:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A cardboard parcel being handed over",
+    keyTakeaways: [
+      "Saudi rules require a warranty of at least two years on new products, according to reports on the Consumer Protection Law.",
+      "Used products and services carry at least one year, per the same reports.",
+      "If a product has a manufacturing fault during the warranty, contact the agent for repair.",
+      "If the agent doesn't respond, complain to the Ministry of Commerce.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: keep your invoice and warranty card. If a new appliance or phone develops a fault within two years, take it to the agent or seller for repair. If they refuse, file a complaint with the Ministry of Commerce." },
+      { type: "h2", id: "periods", text: "Minimum warranty periods" },
+      {
+        type: "table",
+        head: ["Item", "Minimum warranty"],
+        rows: [
+          ["New products", "2 years"],
+          ["Used products", "1 year"],
+          ["Services", "1 year"],
+        ],
+      },
+      { type: "h2", id: "claim", text: "How to claim" },
+      {
+        type: "ol",
+        items: [
+          "Contact the seller or authorised agent with your invoice.",
+          "Describe the fault and ask for repair under warranty.",
+          "Get a job card or receipt for the repair request.",
+          "If unresolved, complain through the Ministry of Commerce's channels.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How long is the warranty in Saudi Arabia?", answer: "At least two years on new products, according to reports on the Consumer Protection Law." },
+      { question: "Who repairs a faulty product?", answer: "The authorised agent or seller, during the warranty period." },
+      { question: "What if the agent won't fix it?", answer: "Complain to the Ministry of Commerce." },
+      { question: "Do I need the invoice?", answer: "Yes, keep it as proof of purchase date." },
+    ],
+    sources: [
+      { name: "Sabq — New consumer protection law: warranty requirements", url: "https://sabq.org/en/article/3b3m8uz" },
+      { name: "Saudi Gazette — Minimum 2 years' warranty must for products", url: "https://saudigazette.com.sa/article/100267" },
+      { name: "Ministry of Commerce — Consumer rights guide on purchasing, maintenance and spare parts", url: "https://mc.gov.sa/en/mediacenter/News/Pages/09-03-17-01.aspx" },
+    ],
+    methodology: "Compiled from Sabq, Saudi Gazette and the Ministry of Commerce, checked 2 December 2026. Check mc.gov.sa for the current law text.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

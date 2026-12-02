@@ -2183,6 +2183,128 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from NeGD, Kotak and PhonePe, checked 2 December 2026.",
   },
+  {
+    id: "in-bis-crs-isi-check-electronics",
+    slug: "check-bis-crs-r-number-isi-mark-electronics",
+    title: "Buying a charger or power bank? How to check its BIS registration in seconds",
+    seoTitle: "Check BIS R-Number and ISI Mark on Electronics",
+    subtitle: "Electronics like chargers, power banks and adapters must carry a BIS registration number. Here's how to verify it.",
+    excerpt:
+      "Many electronics sold in India need BIS registration. Check the R-number or ISI licence on the BIS Care app or website before you buy chargers and power banks.",
+    category: "shopping",
+    tags: ["BIS", "ISI Mark", "Electronics", "Product Safety"],
+    publishedAt: "2026-12-02T10:00:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A cardboard parcel being handed over",
+    keyTakeaways: [
+      "Many electronics, such as mobile chargers and adapters, must be registered under BIS's Compulsory Registration Scheme (CRS) and show an R-number.",
+      "Other products carry the ISI mark with a licence (CM/L) number.",
+      "You can verify both free in the official BIS Care app or on the BIS website.",
+      "Use the R-number for CRS electronics and the CM/L number for ISI goods — they're searched separately.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: before buying a charger, power bank or adapter — especially from an unknown online seller — find the 'R-' number on the product or listing and check it in the BIS Care app. If it doesn't match the brand and product, don't buy." },
+      { type: "h2", id: "how", text: "How to check" },
+      {
+        type: "ol",
+        items: [
+          "Install the official BIS Care app (or use the BIS website).",
+          "For electronics, choose the CRS option and enter the R-number (e.g. R-12345678).",
+          "For ISI-marked goods, verify the licence (CM/L) number.",
+          "Check that the brand, product and manufacturer match.",
+        ],
+      },
+      { type: "h2", id: "marks", text: "Which mark to look for" },
+      {
+        type: "table",
+        head: ["Mark", "Typical products", "Number to check"],
+        rows: [
+          ["CRS (Standard Mark with R-number)", "Chargers, adapters, power banks, many electronics", "R-number"],
+          ["ISI mark", "Appliances, cables, helmets and more", "CM/L licence number"],
+          ["Hallmark (HUID)", "Gold jewellery", "6-digit HUID"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Fake chargers can overheat — don't risk an unverified one.",
+          "If the number is invalid, report it through the BIS Care app.",
+          "Keep the invoice in case you need to complain.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How do I check if a charger is BIS certified?", answer: "Enter its R-number in the BIS Care app's CRS verification option." },
+      { question: "Where is the R-number?", answer: "Printed on the product or its packaging, often on the charger body." },
+      { question: "Is the BIS Care app free?", answer: "Yes, it's the official free app from the Bureau of Indian Standards." },
+      { question: "What if the number doesn't match?", answer: "Don't buy, and report it through the BIS Care app." },
+    ],
+    sources: [
+      { name: "BIS — BIS Care app", url: "https://www.services.bis.gov.in/php/BIS_2.0/BISBlog/bis-care-app/" },
+      { name: "BIS — BIS apps", url: "https://www.bis.gov.in/bis-apps/" },
+      { name: "App Store — BIS Care app", url: "https://apps.apple.com/in/app/bis-care-app/id6443724891" },
+    ],
+    methodology: "Compiled from the Bureau of Indian Standards and the BIS Care app listing, checked 2 December 2026.",
+  },
+  {
+    id: "in-charged-above-mrp-complaint",
+    slug: "charged-above-mrp-how-to-complain-legal-metrology",
+    title: "Charged more than MRP? Here's how to complain",
+    seoTitle: "Charged Above MRP? How to Complain in India",
+    subtitle: "Selling a packaged product above its printed MRP is illegal — even by a rupee. MRP already includes all taxes.",
+    excerpt:
+      "Shops, restaurants and airports can't charge more than MRP on packaged goods, and GST can't be added on top. How to complain to Legal Metrology.",
+    category: "shopping",
+    tags: ["MRP", "Legal Metrology", "Consumer Rights", "Overcharging"],
+    publishedAt: "2026-12-02T09:30:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Rows of boxes in a large warehouse",
+    keyTakeaways: [
+      "Under the Legal Metrology (Packaged Commodities) Rules, 2011, packaged goods can't be sold above their printed retail price (MRP).",
+      "MRP includes all taxes, so adding GST on top is also overcharging.",
+      "Complain to your state's Legal Metrology department; you can separately seek compensation at a consumer commission.",
+      "Consumer commissions have penalised sellers even for small overcharges, such as on bottled water.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: ask for a bill, photograph the MRP on the pack, and complain to your state's Legal Metrology (Weights and Measures) department. You can also register a grievance with the National Consumer Helpline on 1915." },
+      { type: "h2", id: "steps", text: "How to complain" },
+      {
+        type: "ol",
+        items: [
+          "Get a bill showing the price charged.",
+          "Photograph the printed MRP on the product.",
+          "Complain to the Legal Metrology department in your state (online or in writing).",
+          "Register with the National Consumer Helpline (1915) for help.",
+          "For compensation, file at the District Consumer Commission.",
+        ],
+      },
+      { type: "h2", id: "include", text: "What to include" },
+      {
+        type: "table",
+        head: ["Detail", "Example"],
+        rows: [
+          ["Shop name and address", "As on the bill"],
+          ["Date and time", "When you were charged"],
+          ["Product and MRP", "Water bottle, MRP ₹20"],
+          ["Price charged", "₹30"],
+          ["Evidence", "Bill and photos"],
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can a shop charge more than MRP?", answer: "No. Selling packaged goods above the printed MRP is prohibited." },
+      { question: "Can GST be added on top of MRP?", answer: "No. MRP is inclusive of all taxes." },
+      { question: "Where do I complain about overcharging?", answer: "To your state's Legal Metrology department, and the National Consumer Helpline on 1915." },
+      { question: "Is a small overcharge worth reporting?", answer: "Yes. Even a rupee above MRP breaks the rules." },
+    ],
+    sources: [
+      { name: "DNA India — How to report a shopkeeper charging more than MRP", url: "https://www.dnaindia.com/personal-finance/report-shopkeeper-charging-more-than-mrp-step-by-step-guide-to-register-complaint-via-sms-umang-app-other-portals-3032606" },
+      { name: "Consumer Association Guide (CAG) — MRP and overcharging", url: "https://www.cag.org.in/blogs/maximum-retail-price-mrp-and-over-charging" },
+      { name: "Bar & Bench — Consumer Commission fines restaurant for selling above MRP", url: "https://www.barandbench.com/news/consumer-commission-slaps-7000-fine-restaurant-selling-water-beverages-above-mrp" },
+    ],
+    methodology: "Compiled from DNA India, CAG and Bar & Bench, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);

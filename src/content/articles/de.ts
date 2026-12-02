@@ -1907,6 +1907,116 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus Landeshauptstadt München, Berliner Zeitung und ÖKO-TEST, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-gewaehrleistung-garantie-unterschied",
+    slug: "gewaehrleistung-garantie-unterschied-rechte",
+    title: "Gewährleistung oder Garantie? Ihre Rechte bei defekter Ware",
+    seoTitle: "Gewährleistung vs. Garantie: Ihre Rechte bei Mängeln",
+    subtitle: "Die Gewährleistung gilt zwei Jahre und ist gesetzlich – die Garantie ist ein freiwilliges Extra.",
+    excerpt:
+      "Gewährleistung gilt 2 Jahre gegenüber dem Händler, im ersten Jahr trägt er die Beweislast. Die Garantie ist freiwillig. So reklamieren Sie richtig.",
+    category: "shopping",
+    tags: ["Gewährleistung", "Garantie", "Reklamation", "Verbraucherrechte"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Eine Kundin spricht mit Personal an der Ladentheke",
+    keyTakeaways: [
+      "Die gesetzliche Gewährleistung gilt bei neuer Ware zwei Jahre – gegenüber dem Händler.",
+      "Bei Gebrauchtware kann sie auf ein Jahr verkürzt werden.",
+      "Seit 2022 gilt eine Beweislastumkehr von zwölf Monaten: Der Händler muss beweisen, dass die Ware mangelfrei war.",
+      "Eine Garantie ist freiwillig und kommt meist vom Hersteller – sie ersetzt die Gewährleistung nicht.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Ist ein Produkt kaputt, wenden Sie sich zuerst an den Händler – das ist Ihr Gewährleistungsrecht. Die Herstellergarantie ist eine zusätzliche Option, die Sie wählen können, aber nicht müssen." },
+      { type: "h2", id: "vergleich", text: "Der Unterschied" },
+      {
+        type: "table",
+        head: ["", "Gewährleistung", "Garantie"],
+        rows: [
+          ["Grundlage", "Gesetz", "Freiwillige Zusage"],
+          ["Gegenüber", "Händler", "Meist Hersteller"],
+          ["Dauer", "2 Jahre (Gebrauchtware: mind. 1 Jahr möglich)", "Frei festgelegt"],
+          ["Beweislast", "Im ersten Jahr beim Händler", "Nach Garantiebedingungen"],
+        ],
+      },
+      { type: "h2", id: "reklamieren", text: "So reklamieren Sie" },
+      {
+        type: "ol",
+        items: [
+          "Mangel dem Händler schriftlich melden, Kaufbeleg beilegen.",
+          "Reparatur oder Ersatz verlangen (Nacherfüllung).",
+          "Klappt das nicht, Rücktritt oder Preisminderung verlangen.",
+          "Bei Problemen: Verbraucherzentrale oder Schlichtungsstelle.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Wie lange gilt die Gewährleistung?", answer: "Bei neuer Ware zwei Jahre ab Übergabe." },
+      { question: "Was ist die Beweislastumkehr?", answer: "Im ersten Jahr muss der Händler beweisen, dass der Mangel beim Kauf noch nicht bestand." },
+      { question: "Muss ich mich an den Hersteller wenden?", answer: "Nein. Ihr Gewährleistungsanspruch richtet sich an den Händler." },
+      { question: "Ersetzt eine Garantie die Gewährleistung?", answer: "Nein, beide gelten nebeneinander." },
+    ],
+    sources: [
+      { name: "Europäisches Verbraucherzentrum — Gewährleistung und Garantie", url: "https://www.evz.de/einkaufen-internet/gewaehrleistung-und-garantie.html" },
+      { name: "Verbraucherzentrale Niedersachsen — Typische Irrtümer zu Gewährleistung und Garantie", url: "https://www.verbraucherzentrale-niedersachsen.de/themen/kaufen-reklamieren/produkte-kaufen/typische-irrtuemer-zu-gewaehrleistung-garantie-diese-fehler-koennen-sie-vermeiden" },
+      { name: "Verbraucherzentrale — Alles zu Gewährleistung und Garantie", url: "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/nachbesserung-und-ersatzlieferung-5068" },
+    ],
+    methodology: "Zusammengestellt aus Europäischem Verbraucherzentrum und Verbraucherzentralen, Stand 2. Dezember 2026.",
+  },
+  {
+    id: "de-zoll-kleinsendungen-3-euro",
+    slug: "zoll-kleinsendungen-temu-shein-3-euro-pauschale",
+    title: "Temu, Shein und Co.: Was der neue 3-Euro-Zoll für Ihre Bestellungen bedeutet",
+    seoTitle: "3-Euro-Zoll auf Kleinsendungen: Was sich ändert",
+    subtitle: "Die 150-Euro-Zollfreigrenze ist weg. Seit 1. Juli 2026 gilt eine Pauschale pro Warenkategorie.",
+    excerpt:
+      "Seit 1. Juli 2026 fallen auf Bestellungen aus Nicht-EU-Ländern unter 150 Euro 3 Euro Zoll pro Warenkategorie an. Rechenbeispiele und was noch dazukommt.",
+    category: "shopping",
+    tags: ["Zoll", "Temu", "Shein", "Online-Shopping"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Ein Kunde bezahlt mit dem Handy an der Kasse",
+    keyTakeaways: [
+      "Die 150-Euro-Zollfreigrenze für Kleinsendungen aus Drittstaaten ist seit 1. Juli 2026 entfallen.",
+      "Stattdessen gilt ein pauschaler Zoll von 3 Euro pro Warenkategorie – nicht pro Stück.",
+      "Beispiel des Finanzministeriums: zehn Paar Socken = 3 Euro; Socken, Kabelbinder und Hosen = 9 Euro.",
+      "Die Einfuhrumsatzsteuer fällt weiterhin an; eine zusätzliche Bearbeitungsgebühr ist angekündigt.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Bestellungen aus China und anderen Nicht-EU-Ländern werden etwas teurer – vor allem, wenn Sie viele verschiedene Artikel mischen. Prüfen Sie den Endpreis inklusive Abgaben vor dem Bezahlen." },
+      { type: "h2", id: "beispiele", text: "Rechenbeispiele" },
+      {
+        type: "table",
+        head: ["Bestellung", "Warenkategorien", "Zoll"],
+        rows: [
+          ["10 Paar Socken", "1", "3 Euro"],
+          ["5 T-Shirts", "1", "3 Euro"],
+          ["Socken, Kabelbinder, Hosen", "3", "9 Euro"],
+        ],
+      },
+      { type: "h2", id: "tipps", text: "Tipps" },
+      {
+        type: "ul",
+        items: [
+          "Artikel derselben Kategorie bündeln.",
+          "Händler aus der EU vergleichen – dort fällt kein Zoll an.",
+          "Vorsicht vor SMS mit „Zollgebühren“-Links – oft Betrug.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Wie hoch ist der neue Zoll auf Kleinsendungen?", answer: "3 Euro pro Warenkategorie bei Sendungen unter 150 Euro aus Nicht-EU-Ländern." },
+      { question: "Seit wann gilt er?", answer: "Seit 1. Juli 2026." },
+      { question: "Zählt jedes Teil einzeln?", answer: "Nein, gleiche Artikel derselben Kategorie zählen einmal." },
+      { question: "Fällt noch Mehrwertsteuer an?", answer: "Ja, die Einfuhrumsatzsteuer gilt weiterhin." },
+    ],
+    sources: [
+      { name: "Bundesfinanzministerium — Wegfall der 150-Euro-Zollfreigrenze", url: "https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Zoll/wegfall-der-150-euro-zollfreigrenze.html" },
+      { name: "Europäisches Verbraucherzentrum — Neue Zollpauschale ab 1. Juli 2026", url: "https://www.evz.de/themen/einkaufen-digitales/online-handel/zollpauschale-eu/" },
+      { name: "EU-Kommission — 3-Euro-Zoll auf Kleinsendungen", url: "https://commission.europa.eu/news-and-media/news/ensuring-fairness-and-safety-eur3-customs-duty-low-value-parcels-2026-06-29_de" },
+    ],
+    methodology: "Zusammengestellt aus Bundesfinanzministerium, Europäischem Verbraucherzentrum und EU-Kommission, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

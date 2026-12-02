@@ -1919,6 +1919,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from u.ae, Property Finder and Wego, checked 2 December 2026. Fees vary; confirm in the ICP app.",
   },
+  {
+    id: "ae-customs-duty-online-orders",
+    slug: "customs-duty-online-shopping-uae-aed-1000",
+    title: "Ordering from overseas sites? UAE customs duty on online shopping explained",
+    seoTitle: "UAE Customs Duty on Online Orders: AED 1,000 Rule",
+    subtitle: "Dubai Customs raised the duty-free threshold for e-commerce parcels to AED 1,000 in 2026. Above that, 5% duty applies.",
+    excerpt:
+      "Dubai Customs now exempts e-commerce parcels up to AED 1,000 from customs duty; above that, 5% applies. What about VAT and fees, and how to estimate your cost.",
+    category: "shopping",
+    tags: ["Customs", "Online Shopping", "Dubai Customs", "VAT"],
+    publishedAt: "2026-12-02T10:00:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A cardboard parcel being handed over",
+    keyTakeaways: [
+      "A 2026 Dubai Customs notice exempts goods up to AED 1,000 from customs duty (it was AED 300 since 2021).",
+      "Above the threshold, customs duty is 5% of the value including shipping and insurance.",
+      "VAT may still apply to imports below the threshold — check with your courier.",
+      "Couriers can add their own clearance and handling fees.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if your order from an overseas website is worth AED 1,000 or less, you shouldn't pay customs duty. Above that, budget about 5% on the full value including shipping — plus any VAT and courier fees." },
+      { type: "h2", id: "rules", text: "The rules" },
+      {
+        type: "table",
+        head: ["Order value", "Customs duty"],
+        rows: [
+          ["Up to AED 1,000", "Exempt"],
+          ["Above AED 1,000", "5% of goods + freight + insurance"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Check whether the website charges duties and taxes at checkout.",
+          "Ask your courier about clearance fees before ordering big items.",
+          "Some goods are restricted or banned — check before you buy.",
+          "Ignore SMS asking you to pay 'customs fees' via a link — a common scam.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Do I pay customs on online orders in the UAE?", answer: "Not on orders up to AED 1,000 under the 2026 Dubai Customs rule; 5% applies above that." },
+      { question: "How is customs duty calculated?", answer: "5% of the goods' value plus freight and insurance." },
+      { question: "Is VAT charged too?", answer: "VAT may apply; confirm with your courier." },
+      { question: "Are courier fees extra?", answer: "Yes, couriers may charge clearance or handling fees." },
+    ],
+    sources: [
+      { name: "Khaleej Times — Dubai Customs exempts goods worth up to Dh1,000 from import duty", url: "https://www.khaleejtimes.com/business/dubai-customs-exempt-goods-import-duty-amendments" },
+      { name: "Dubai Customs — Notice CN16 2026", url: "https://www.dubaicustoms.gov.ae/en/PoliciesAndNotices/Notices/CN16_2026.pdf" },
+      { name: "Gulf News — How to calculate customs charges on international online shopping", url: "https://gulfnews.com/living-in-uae/ask-us/shopping-online-internationally-here-is-how-you-can-calculate-customs-charges-to-the-uae-1.1590686274342" },
+    ],
+    methodology: "Compiled from Khaleej Times, Dubai Customs and Gulf News, checked 2 December 2026.",
+  },
+  {
+    id: "ae-bnpl-rules-uae",
+    slug: "buy-now-pay-later-uae-rules-tabby-tamara",
+    title: "Buy now, pay later in the UAE: the Central Bank rules and smart use",
+    seoTitle: "Buy Now Pay Later in the UAE: Rules and Tips",
+    subtitle: "BNPL providers must be licensed by the Central Bank of the UAE. Here's what that means for shoppers.",
+    excerpt:
+      "BNPL apps in the UAE must be licensed by the Central Bank under its short-term credit rules. What the rules cover, what to check, and how to avoid overspending.",
+    category: "shopping",
+    tags: ["Buy Now Pay Later", "CBUAE", "Tabby", "Credit"],
+    publishedAt: "2026-12-02T09:30:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Rows of boxes in a large warehouse",
+    keyTakeaways: [
+      "Since the Central Bank of the UAE (CBUAE) amended its Finance Companies Regulation in late 2023, BNPL counts as regulated short-term credit.",
+      "Providers must be licensed, or act as approved agents of licensed banks or finance companies.",
+      "The rules aim to protect customers; restricted licence firms shouldn't charge interest on short-term credit.",
+      "BNPL is still debt — missed payments can hurt your credit record.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: use only licensed BNPL providers, read the late-payment terms, and keep track of every plan. If you wouldn't buy it with a debit card, don't buy it on BNPL." },
+      { type: "h2", id: "rules", text: "What the rules say" },
+      {
+        type: "table",
+        head: ["Rule", "What it means"],
+        rows: [
+          ["Licensing", "Licensed by CBUAE or agent of a licensed bank/finance company"],
+          ["Interest", "Restricted licence firms shouldn't charge interest on short-term credit"],
+          ["Consumer protection", "Covered by CBUAE consumer protection standards"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Using BNPL wisely" },
+      {
+        type: "ul",
+        items: [
+          "Check the provider is licensed on the CBUAE register.",
+          "Turn on payment reminders.",
+          "Limit how many plans you run at once.",
+          "Complain to the provider first, then the Central Bank's consumer protection channel if needed.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is buy now, pay later regulated in the UAE?", answer: "Yes. The Central Bank brought BNPL under its short-term credit rules from late 2023." },
+      { question: "Do BNPL apps charge interest in the UAE?", answer: "Restricted licence finance companies shouldn't charge interest on short-term credit; check your plan's fees." },
+      { question: "Can BNPL affect my credit score?", answer: "Yes, missed payments can affect your credit record." },
+      { question: "How do I check a provider is licensed?", answer: "Use the Central Bank of the UAE's register of licensed institutions." },
+    ],
+    sources: [
+      { name: "CBUAE — Framework for the regulation of short-term credit facilities", url: "https://www.centralbank.ae/media/izlhi5rb/cbuae-introduces-framework-for-the-regulation-of-short-term-credit-facilities_en.pdf" },
+      { name: "The National — UAE Central Bank introduces rules to regulate short-term credit", url: "https://thenationalnews.com/business/money/2023/12/27/uae-central-bank-introduces-rules-to-regulate-short-term-credit-services" },
+      { name: "Gulf News — New UAE rules on buy now, pay later loans", url: "https://gulfnews.com/business/retail/new-uae-rules-on-buy-now-pay-later-loans-what-it-means-to-the-consumers-1.1703827667147" },
+    ],
+    methodology: "Compiled from the Central Bank of the UAE, The National and Gulf News, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);

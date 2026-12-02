@@ -1900,6 +1900,115 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après la Gendarmerie nationale, info.gouv.fr et Cybermalveillance.gouv.fr, vérifiée le 2 décembre 2026.",
   },
+  {
+    id: "fr-indice-durabilite",
+    slug: "indice-de-durabilite-televiseur-lave-linge-comment-lire",
+    title: "Indice de durabilité : comment le lire avant d'acheter une télé ou un lave-linge",
+    seoTitle: "Indice de durabilité : comment le lire avant d'acheter",
+    subtitle: "Il remplace l'indice de réparabilité pour les téléviseurs et les lave-linge, avec une note sur 10.",
+    excerpt:
+      "Depuis 2025, l'indice de durabilité remplace l'indice de réparabilité pour les télés et lave-linge. Ce que mesure la note sur 10 et comment s'en servir.",
+    category: "shopping",
+    tags: ["Indice de durabilité", "Électroménager", "Téléviseur", "Réparation"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une cliente parle au personnel au comptoir d’un magasin",
+    keyTakeaways: [
+      "L'indice de durabilité remplace l'indice de réparabilité pour les téléviseurs (depuis janvier 2025) et les lave-linge (depuis avril 2025).",
+      "Il donne une note sur 10 : plus elle est élevée, plus l'appareil est conçu pour durer.",
+      "Il combine la réparabilité, la fiabilité et la capacité d'amélioration et d'entretien.",
+      "Les vendeurs doivent afficher la note près du prix, en magasin comme en ligne.",
+    ],
+    body: [
+      { type: "p", text: "En bref : à prix comparable, préférez le modèle avec la meilleure note. Un appareil qui dure plus longtemps coûte souvent moins cher sur la durée." },
+      { type: "h2", id: "criteres", text: "Ce que la note prend en compte" },
+      {
+        type: "table",
+        head: ["Famille de critères", "Exemples"],
+        rows: [
+          ["Réparabilité", "Accès aux pièces, démontage, documentation"],
+          ["Fiabilité", "Tests de robustesse, garantie de durabilité"],
+          ["Amélioration et entretien", "Mises à jour, maintenance"],
+        ],
+      },
+      { type: "h2", id: "conseils", text: "Conseils" },
+      {
+        type: "ul",
+        items: [
+          "Comparez la note entre modèles d'une même gamme de prix.",
+          "Pour les autres produits (smartphones, ordinateurs), regardez l'indice de réparabilité.",
+          "En cas de panne hors garantie, pensez au bonus réparation chez un réparateur labellisé.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Qu'est-ce que l'indice de durabilité ?", answer: "Une note sur 10 indiquant si un appareil est conçu pour durer : réparabilité, fiabilité, entretien." },
+      { question: "Quels produits sont concernés ?", answer: "Les téléviseurs et les lave-linge pour l'instant." },
+      { question: "Où trouver la note ?", answer: "À côté du prix, en magasin et sur les sites de vente." },
+      { question: "L'indice de réparabilité existe-t-il encore ?", answer: "Oui, pour les autres catégories comme les smartphones." },
+    ],
+    sources: [
+      { name: "DGCCRF — Indice de durabilité de vos produits", url: "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/indice-de-durabilite-de-vos-produits-dequipements-electriques-et" },
+      { name: "Info.gouv.fr — Avant d'acheter, consultez l'indice de durabilité", url: "https://www.info.gouv.fr/actualite/avant-dacheter-consultez-lindice-de-durabilite-des-produits" },
+      { name: "ADEME — L'indice de durabilité pour bien choisir son téléviseur", url: "https://agirpourlatransition.ademe.fr/particuliers/conso/conso-responsable/lindice-durabilite-bien-choisir-televiseur" },
+    ],
+    methodology: "Synthèse d'après la DGCCRF, info.gouv.fr et l'ADEME, vérifiée le 2 décembre 2026.",
+  },
+  {
+    id: "fr-bonus-reparation",
+    slug: "bonus-reparation-montants-qualirepar-comment-faire",
+    title: "Bonus réparation : jusqu'à 60 € de remise pour faire réparer vos appareils",
+    seoTitle: "Bonus réparation 2026 : montants et comment en profiter",
+    subtitle: "Une remise déduite directement de la facture chez un réparateur labellisé QualiRépar, pour les appareils hors garantie.",
+    excerpt:
+      "Le bonus réparation offre de 15 à 60 € de remise sur la réparation d'appareils hors garantie chez un réparateur QualiRépar. Montants et démarche.",
+    category: "shopping",
+    tags: ["Bonus réparation", "QualiRépar", "Électroménager", "Réparation"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un client paie avec son téléphone en caisse",
+    keyTakeaways: [
+      "Le bonus réparation est une remise forfaitaire déduite de la facture, pas un remboursement.",
+      "Il faut passer par un réparateur labellisé QualiRépar.",
+      "Les montants vont généralement de 15 à 60 € selon l'appareil (par exemple 25 € pour un smartphone).",
+      "L'appareil ne doit plus être sous garantie.",
+    ],
+    body: [
+      { type: "p", text: "En bref : avant de remplacer un appareil en panne, cherchez un réparateur QualiRépar près de chez vous. Le bonus est déduit automatiquement de la facture — vous n'avez aucun dossier à remplir." },
+      { type: "h2", id: "montants", text: "Exemples de montants" },
+      {
+        type: "table",
+        head: ["Appareil", "Bonus"],
+        rows: [
+          ["Smartphone", "25 €"],
+          ["Tablette", "25 €"],
+          ["Four posable", "15 €"],
+          ["Autres appareils", "De 15 à 60 € selon l'appareil"],
+        ],
+      },
+      { type: "h2", id: "comment", text: "Comment en bénéficier" },
+      {
+        type: "ol",
+        items: [
+          "Vérifiez que l'appareil n'est plus sous garantie.",
+          "Trouvez un réparateur labellisé dans l'annuaire QualiRépar.",
+          "Faites réparer : le bonus est déduit du montant TTC de la facture.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Combien rapporte le bonus réparation ?", answer: "Généralement de 15 à 60 € selon l'appareil." },
+      { question: "Faut-il faire une demande ?", answer: "Non, le réparateur labellisé déduit le bonus directement de la facture." },
+      { question: "Puis-je l'utiliser sous garantie ?", answer: "Non, l'appareil doit être hors garantie." },
+      { question: "Où trouver un réparateur ?", answer: "Dans l'annuaire des réparateurs labellisés QualiRépar." },
+    ],
+    sources: [
+      { name: "Bercy Infos — Bonus réparation : comment ça marche ?", url: "https://www.economie.gouv.fr/particuliers/bonus-reparation-comment-ca-marche" },
+      { name: "UFC-Que Choisir — Bonus réparation", url: "https://www.quechoisir.org/actualite-bonus-reparation-le-dispositif-en-passe-d-etre-devoye-n173506/" },
+      { name: "Darty — Label QualiRépar", url: "https://www.darty.com/services/entretien-reparation/label-qualirepar" },
+    ],
+    methodology: "Synthèse d'après Bercy Infos, UFC-Que Choisir et Darty, vérifiée le 2 décembre 2026. Les montants dépendent du barème des éco-organismes.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

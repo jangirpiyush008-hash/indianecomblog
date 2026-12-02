@@ -1945,6 +1945,117 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir de InfoMoney, Contábeis e Nubank, conferido em 2 de dezembro de 2026.",
   },
+  {
+    id: "br-garantia-legal-cdc-produto-defeito",
+    slug: "garantia-legal-produto-defeito-prazos-cdc",
+    title: "Produto com defeito: prazos da garantia legal e o que a loja tem que fazer",
+    seoTitle: "Produto com Defeito: Garantia Legal e Prazos do CDC",
+    subtitle: "Você tem 90 dias para reclamar de defeito em produto durável, e o fornecedor tem 30 dias para consertar.",
+    excerpt:
+      "Pelo CDC, você tem 30 dias (não duráveis) ou 90 dias (duráveis) para reclamar de defeito, e o fornecedor tem 30 dias para consertar. Veja seus direitos.",
+    category: "shopping",
+    tags: ["Garantia", "CDC", "Direitos do Consumidor", "Defeito"],
+    publishedAt: "2026-12-02T10:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1556740758-90de374c12ad?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Cliente conversando com atendente no balcão da loja",
+    keyTakeaways: [
+      "A garantia legal é de 30 dias para produtos não duráveis e 90 dias para duráveis (art. 26 do CDC).",
+      "Em defeito oculto, o prazo conta a partir de quando você percebe o problema.",
+      "O fornecedor tem até 30 dias para consertar; se não resolver, você escolhe troca, devolução do dinheiro ou abatimento.",
+      "A garantia do fabricante se soma à legal — não a substitui.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: guarde a nota fiscal e a ordem de serviço. Leve o produto à loja ou à assistência técnica dentro do prazo. Se em 30 dias não estiver resolvido, exija troca, dinheiro de volta ou desconto." },
+      { type: "h2", id: "prazos", text: "Os prazos" },
+      {
+        type: "table",
+        head: ["", "Prazo"],
+        rows: [
+          ["Reclamar (não duráveis)", "30 dias"],
+          ["Reclamar (duráveis)", "90 dias"],
+          ["Conserto pelo fornecedor", "Até 30 dias"],
+          ["Troca por arrependimento em loja física", "Não é obrigatória por lei (política da loja)"],
+        ],
+      },
+      { type: "h2", id: "dicas", text: "Dicas" },
+      {
+        type: "ul",
+        items: [
+          "Peça protocolo de tudo: entrega, ordem de serviço e prazos.",
+          "Produtos essenciais podem ter troca imediata.",
+          "Sem solução? Reclame no consumidor.gov.br ou no Procon.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Qual o prazo de garantia legal?", answer: "30 dias para não duráveis e 90 dias para duráveis." },
+      { question: "Quanto tempo a loja tem para consertar?", answer: "Até 30 dias." },
+      { question: "E se não consertar em 30 dias?", answer: "Você pode escolher troca, devolução do valor ou abatimento no preço." },
+      { question: "A garantia do fabricante substitui a legal?", answer: "Não, ela é complementar." },
+    ],
+    sources: [
+      { name: "Idec — Garantia: entenda os prazos para reclamar de produto com defeito", url: "https://idec.org.br/consultas/dicas-e-direitos/garantia-entenda-os-prazos-para-reclamar-de-produto-com-defeito" },
+      { name: "Idec — Garantia de loja ou fabricante", url: "https://idec.org.br/dicas-e-direitos/garantia-de-loja-ou-fabricante" },
+      { name: "Migalhas — Garantia legal e contratual de produtos", url: "https://www.migalhas.com.br/depeso/429381/garantia-legal-e-contratual-de-produtos-direitos-do-consumidor" },
+    ],
+    methodology: "Reunido a partir do Idec e Migalhas, conferido em 2 de dezembro de 2026.",
+  },
+  {
+    id: "br-consumidor-gov-br-como-reclamar",
+    slug: "consumidor-gov-br-como-reclamar-procon",
+    title: "Como reclamar no consumidor.gov.br (e quando ir ao Procon)",
+    seoTitle: "Consumidor.gov.br: Como Reclamar e Quando Ir ao Procon",
+    subtitle: "A empresa tem até 10 dias para responder sua reclamação na plataforma do governo.",
+    excerpt:
+      "No consumidor.gov.br, a empresa tem até 10 dias para responder. Passo a passo para reclamar, avaliar a resposta e quando levar o caso ao Procon.",
+    category: "shopping",
+    tags: ["Consumidor.gov.br", "Procon", "Reclamação", "Direitos do Consumidor"],
+    publishedAt: "2026-12-02T09:30:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Uma caixa de papelão sendo entregue",
+    keyTakeaways: [
+      "O consumidor.gov.br é a plataforma oficial do governo federal para reclamar de empresas cadastradas.",
+      "Depois de registrada a reclamação, a empresa tem até 10 dias para responder.",
+      "Você pode comentar, marcar como resolvida ou não e avaliar o atendimento.",
+      "A plataforma não substitui o Procon — se não resolver, procure o Procon do seu estado.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: tente primeiro o SAC da empresa e anote o protocolo. Sem solução, entre no consumidor.gov.br com sua conta gov.br, veja se a empresa está cadastrada e registre a reclamação com documentos." },
+      { type: "h2", id: "passos", text: "Passo a passo" },
+      {
+        type: "ol",
+        items: [
+          "Entre em consumidor.gov.br (ou no app) com sua conta gov.br.",
+          "Confira se a empresa está cadastrada.",
+          "Descreva o problema, informe o protocolo do SAC e anexe notas e prints.",
+          "Aguarde a resposta da empresa (até 10 dias).",
+          "Avalie a resposta: resolvida ou não resolvida.",
+        ],
+      },
+      { type: "h2", id: "procon", text: "Quando ir ao Procon" },
+      {
+        type: "table",
+        head: ["Situação", "Caminho"],
+        rows: [
+          ["Empresa não cadastrada na plataforma", "Procon do seu estado"],
+          ["Reclamação não resolvida", "Procon ou Juizado Especial Cível"],
+          ["Dano maior ou urgente", "Juizado Especial Cível"],
+        ],
+      },
+    ],
+    faq: [
+      { question: "Quanto tempo a empresa tem para responder no consumidor.gov.br?", answer: "Até 10 dias." },
+      { question: "Preciso de conta gov.br?", answer: "Sim, o acesso é feito com a conta gov.br." },
+      { question: "O consumidor.gov.br substitui o Procon?", answer: "Não. Se não resolver, você pode procurar o Procon." },
+      { question: "É gratuito?", answer: "Sim." },
+    ],
+    sources: [
+      { name: "Tecnoblog — Como reclamar no Consumidor.gov.br", url: "https://tecnoblog.net/responde/como-reclamar-no-consumidor-gov-br/" },
+      { name: "Procon-SC — Manual do Consumidor.gov.br", url: "https://www.procon.sc.gov.br/wp-content/uploads/2024/04/manual_consumidor_gov.pdf" },
+      { name: "Jus.com.br — Consumidor.gov.br: resolva seus problemas em poucos dias", url: "https://jus.com.br/artigos/94181/consumidor-gov-br-resolva-seus-problemas-em-poucos-dias" },
+    ],
+    methodology: "Reunido a partir de Tecnoblog, Procon-SC e Jus.com.br, conferido em 2 de dezembro de 2026.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);
