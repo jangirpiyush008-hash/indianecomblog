@@ -7,6 +7,21 @@ const fit = (src: string) => (src.includes("cdn.shopify.com") ? "object-contain 
 import { formatShortDate } from "@/lib/utils";
 import type { Article } from "@/types/content";
 import { cn } from "@/lib/utils";
+import { DICTIONARIES } from "@/config/dictionaries";
+
+/** "Updated 2 Dec 2026" — shown only when an article's content was revised after publishing. */
+function Updated({ article, sep = true }: { article: Article; sep?: boolean }) {
+  if (!article.updatedAt || article.updatedAt.slice(0, 10) === article.publishedAt.slice(0, 10)) return null;
+  const dict = DICTIONARIES[(article.lang || "en").slice(0, 2) as keyof typeof DICTIONARIES] ?? DICTIONARIES.en;
+  return (
+    <>
+      {sep && <span>·</span>}
+      <time dateTime={article.updatedAt} className="text-accent">
+        {dict.ui.updated} {formatShortDate(article.updatedAt, article.lang)}
+      </time>
+    </>
+  );
+}
 
 /** Large feature card — used for hero */
 export function FeatureArticleCard({ article }: { article: Article }) {
@@ -51,6 +66,7 @@ export function FeatureArticleCard({ article }: { article: Article }) {
           <time dateTime={article.publishedAt}>{formatShortDate(article.publishedAt, article.lang)}</time>
           <span>·</span>
           <span>{article.readingTime}</span>
+          <Updated article={article} />
         </div>
       </div>
     </Link>
@@ -103,6 +119,7 @@ export function ArticleCard({
         <span>{article.author.name}</span>
         <span>·</span>
         <span>{article.readingTime}</span>
+        <Updated article={article} />
       </div>
     </Link>
   );
@@ -142,8 +159,9 @@ export function ArticleListCard({
         <h3 className="font-editorial text-lg font-semibold leading-tight text-ink group-hover:text-accent-dark transition-colors">
           {article.title}
         </h3>
-        <div className="mt-2 text-[11px] font-mono uppercase tracking-[0.15em] text-ink-40">
-          {article.readingTime}
+        <div className="mt-2 flex items-center gap-2 text-[11px] font-mono uppercase tracking-[0.15em] text-ink-40">
+          <span>{article.readingTime}</span>
+          <Updated article={article} />
         </div>
       </div>
     </Link>
@@ -177,8 +195,11 @@ export function ArticleHCard({ article }: { article: Article }) {
         <p className="mt-2 text-sm text-ink-60 line-clamp-2 hidden md:block">
           {article.excerpt}
         </p>
-        <div className="mt-2 text-[11px] font-mono uppercase tracking-[0.15em] text-ink-40">
-          {article.author.name} · {article.readingTime}
+        <div className="mt-2 flex flex-wrap items-center gap-2 text-[11px] font-mono uppercase tracking-[0.15em] text-ink-40">
+          <span>{article.author.name}</span>
+          <span>·</span>
+          <span>{article.readingTime}</span>
+          <Updated article={article} />
         </div>
       </div>
     </Link>

@@ -18,8 +18,8 @@ const drafts: Draft[] = [
   {
     id: "a-anc-earbuds-under-2500",
     slug: "best-anc-earbuds-under-2500-india",
-    title: "Best ANC earbuds under ₹2,500 in India (November 2026)",
-    seoTitle: "Best ANC Earbuds Under ₹2,500 in India — November 2026 Prices",
+    title: "Best ANC earbuds under ₹2,500 in India (December 2026)",
+    seoTitle: "Best ANC Earbuds Under ₹2,500 in India — December 2026 Prices",
     subtitle: "Three boAt earbuds with active noise cancellation, compared on what the brand actually promises and what they cost today.",
     excerpt:
       "boAt sells three ANC earbuds under ₹2,500 on its own store right now. Here is how the Airdopes Plus Spark ANC, Airdopes 423 ANC and Airdopes Prime 702 ANC compare on noise cancellation, battery and price.",
