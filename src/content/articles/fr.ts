@@ -1489,6 +1489,192 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après Service-Public.fr et economie.gouv.fr, vérifiée le 2 décembre 2026.",
   },
+  {
+    id: "fr-vignette-suisse-2027",
+    slug: "vignette-suisse-2027-prix-e-vignette",
+    title: "Vignette suisse 2027 : prix, e-vignette et validité pour les skieurs français",
+    seoTitle: "Vignette suisse 2027 : prix, e-vignette et validité",
+    subtitle: "40 francs suisses pour circuler sur les autoroutes, valable dès le 1er décembre 2026.",
+    excerpt:
+      "Pour rouler sur les autoroutes suisses, il faut la vignette 2027 : 40 CHF, papier ou électronique, valable du 1er décembre 2026 au 31 janvier 2028.",
+    category: "travel",
+    tags: ["Suisse", "Vignette", "Ski", "Voiture"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un autocar garé en montagne au crépuscule",
+    keyTakeaways: [
+      "La vignette suisse 2027 coûte 40 CHF, en version autocollante ou électronique (e-vignette).",
+      "Elle est valable du 1er décembre 2026 au 31 janvier 2028.",
+      "Il n'existe pas de vignette de courte durée en Suisse.",
+      "Achetez l'e-vignette uniquement sur la boutique officielle e-vignette.ch.",
+    ],
+    body: [
+      { type: "p", text: "En bref : si vous passez par les autoroutes suisses pour aller skier ou rejoindre l'Italie, achetez la vignette 2027 avant de partir. L'e-vignette est liée à votre plaque d'immatriculation et s'achète en quelques minutes." },
+      { type: "h2", id: "essentiel", text: "L'essentiel" },
+      {
+        type: "table",
+        head: ["", "Vignette suisse 2027"],
+        rows: [
+          ["Prix", "40 CHF"],
+          ["Formats", "Autocollant ou e-vignette (même prix)"],
+          ["Validité", "1er décembre 2026 – 31 janvier 2028"],
+          ["Vignette courte durée", "N'existe pas"],
+          ["Achat en ligne officiel", "e-vignette.ch"],
+        ],
+      },
+      { type: "h2", id: "conseils", text: "Conseils" },
+      {
+        type: "ul",
+        items: [
+          "Vérifiez bien votre plaque lors de l'achat de l'e-vignette.",
+          "Méfiez-vous des sites qui revendent la vignette plus cher.",
+          "Une remorque ou une caravane nécessite sa propre vignette.",
+          "En Autriche, la vignette 2027 est désormais uniquement numérique.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Combien coûte la vignette suisse 2027 ?", answer: "40 francs suisses." },
+      { question: "Quand la vignette 2027 est-elle valable ?", answer: "Du 1er décembre 2026 au 31 janvier 2028." },
+      { question: "Existe-t-il une vignette suisse pour quelques jours ?", answer: "Non, il n'y a pas de vignette de courte durée en Suisse." },
+      { question: "Où acheter l'e-vignette ?", answer: "Sur la boutique officielle e-vignette.ch." },
+    ],
+    sources: [
+      { name: "ch.ch — Vignette autoroutière", url: "https://ch.ch/fr/vignette-autoroutiere" },
+      { name: "OFDF — FAQ vignette et e-vignette", url: "https://www.bazg.admin.ch/fr/faq-vignette-et-achat-d-e-vignette" },
+      { name: "L'Automobiliste — Quelle vignette pour les autoroutes suisses cet hiver ?", url: "https://lautomobiliste.fr/14/11/2026/autoroutes-suisses-vignette-2027-validite-hiver/" },
+    ],
+    methodology: "Synthèse d'après ch.ch, l'OFDF et L'Automobiliste, vérifiée le 2 décembre 2026.",
+  },
+  {
+    id: "fr-passeport-prix-delais",
+    slug: "passeport-prix-timbre-fiscal-delais-2026",
+    title: "Passeport : prix, timbre fiscal et délais pour l'obtenir à temps",
+    seoTitle: "Passeport : prix, timbre fiscal et délais en 2026",
+    subtitle: "86 € pour un adulte, une pré-demande en ligne et un rendez-vous en mairie — à anticiper avant les vacances.",
+    excerpt:
+      "Faire un passeport en France : timbre fiscal de 86 € pour un adulte, pré-demande sur l'ANTS, rendez-vous en mairie et délais de plusieurs semaines.",
+    category: "travel",
+    tags: ["Passeport", "ANTS", "Démarches", "Voyage"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une carte, un carnet, un appareil photo et un sac à dos préparés pour un voyage",
+    keyTakeaways: [
+      "Le timbre fiscal pour un passeport adulte coûte 86 € (43 € en Guyane).",
+      "On l'achète en ligne sur timbres.impots.gouv.fr ou chez un buraliste agréé.",
+      "Il faut faire une pré-demande sur l'ANTS puis prendre rendez-vous dans une mairie équipée.",
+      "Les délais peuvent atteindre plusieurs semaines, surtout avant l'été : anticipez.",
+    ],
+    body: [
+      { type: "p", text: "En bref : faites votre pré-demande en ligne, achetez le timbre fiscal électronique, réservez un rendez-vous en mairie le plus tôt possible, puis retirez le passeport dans les 3 mois après le SMS de mise à disposition." },
+      { type: "h2", id: "etapes", text: "Les étapes" },
+      {
+        type: "ol",
+        items: [
+          "Achetez le timbre fiscal (86 € pour un majeur) sur timbres.impots.gouv.fr.",
+          "Faites la pré-demande sur le site de l'ANTS.",
+          "Prenez rendez-vous dans une mairie équipée d'un dispositif de recueil.",
+          "Présentez-vous avec les justificatifs et une photo conforme.",
+          "Retirez votre passeport dans les 3 mois suivant sa mise à disposition.",
+        ],
+      },
+      { type: "h2", id: "prix", text: "Le prix" },
+      {
+        type: "table",
+        head: ["Demandeur", "Timbre fiscal"],
+        rows: [
+          ["Majeur", "86 €"],
+          ["Majeur en Guyane", "43 €"],
+          ["Mineur", "Montant réduit (voir service-public.fr)"],
+        ],
+      },
+      { type: "h2", id: "conseils", text: "Conseils" },
+      {
+        type: "ul",
+        items: [
+          "Le timbre électronique est valable un an ; remboursable en ligne sous 18 mois s'il n'est pas utilisé.",
+          "Consultez les délais de rendez-vous par département sur le site de l'ANTS.",
+          "Méfiez-vous des sites privés qui facturent la démarche.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Combien coûte un passeport pour un adulte ?", answer: "86 € de timbre fiscal (43 € en Guyane)." },
+      { question: "Où acheter le timbre fiscal ?", answer: "En ligne sur timbres.impots.gouv.fr ou chez un buraliste agréé." },
+      { question: "Combien de temps faut-il pour obtenir un passeport ?", answer: "Plusieurs semaines entre le rendez-vous et la mise à disposition, davantage avant l'été." },
+      { question: "Combien de temps pour retirer mon passeport ?", answer: "3 mois après sa mise à disposition, sinon il est détruit." },
+    ],
+    sources: [
+      { name: "Service-Public.fr — Passeport : comment acheter un timbre fiscal ?", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F21258" },
+      { name: "Service-Public.fr — Passeport d'un majeur : première demande", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F35154" },
+      { name: "Ulysse — Délais passeport en 2026", url: "https://ulysse.com/news/delai-passeport-france-2026-combien-temps-astuces" },
+    ],
+    methodology: "Synthèse d'après Service-Public.fr et Ulysse, vérifiée le 2 décembre 2026.",
+  },
+  {
+    id: "fr-droits-passagers-aeriens",
+    slug: "vol-retarde-annule-indemnisation-reforme",
+    title: "Vol retardé ou annulé : votre indemnisation aujourd'hui et ce que change la réforme",
+    seoTitle: "Vol retardé ou annulé : indemnisation et réforme UE",
+    subtitle: "Jusqu'en octobre 2027, les règles actuelles s'appliquent : de 250 à 600 € dès 3 heures de retard.",
+    excerpt:
+      "Vol retardé de plus de 3 heures ou annulé ? Le règlement européen 261/2004 prévoit 250, 400 ou 600 €. La réforme ne s'appliquera qu'à partir d'octobre 2027.",
+    category: "travel",
+    tags: ["Droits des passagers", "Vols", "Indemnisation", "Voyage"],
+    publishedAt: "2026-12-02T09:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un voyageur attend à la porte d'embarquement",
+    keyTakeaways: [
+      "Le règlement (CE) 261/2004 prévoit une indemnisation dès 3 heures de retard à l'arrivée.",
+      "250 € jusqu'à 1 500 km, 400 € jusqu'à 3 500 km, 600 € au-delà.",
+      "Une réforme adoptée en 2026 doit s'appliquer à partir d'octobre 2027 : d'ici là, rien ne change.",
+      "Pas d'indemnisation en cas de circonstances extraordinaires, mais l'assistance (repas, hôtel) reste due.",
+    ],
+    body: [
+      { type: "p", text: "En bref : si vous arrivez avec plus de 3 heures de retard pour une raison imputable à la compagnie, réclamez l'indemnisation par écrit à la compagnie. En cas de refus, suivez les recours indiqués sur economie.gouv.fr (DGAC, médiation)." },
+      { type: "h2", id: "montants", text: "Les montants actuels" },
+      {
+        type: "table",
+        head: ["Distance", "Indemnisation"],
+        rows: [
+          ["Jusqu'à 1 500 km", "250 €"],
+          ["1 500 à 3 500 km (et vols intra-UE plus longs)", "400 €"],
+          ["Plus de 3 500 km", "600 €"],
+        ],
+      },
+      { type: "h2", id: "reforme", text: "Ce que prévoit la réforme" },
+      {
+        type: "ul",
+        items: [
+          "Le nouveau règlement européen doit s'appliquer à partir d'octobre 2027.",
+          "Les démarches de réclamation doivent être simplifiées et harmonisées.",
+          "Jusqu'à son entrée en application, le règlement 261/2004 reste la référence.",
+        ],
+      },
+      { type: "h2", id: "demarches", text: "Comment réclamer" },
+      {
+        type: "ol",
+        items: [
+          "Gardez votre carte d'embarquement et les preuves de l'heure d'arrivée.",
+          "Écrivez à la compagnie en indiquant votre numéro de réservation.",
+          "En cas de refus ou de silence, suivez les recours officiels (DGAC, médiation).",
+          "Conservez les reçus de repas ou d'hôtel pour vous les faire rembourser.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "À partir de combien d'heures de retard suis-je indemnisé ?", answer: "Dès 3 heures de retard à l'arrivée, hors circonstances extraordinaires." },
+      { question: "Combien puis-je obtenir ?", answer: "250, 400 ou 600 € selon la distance du vol." },
+      { question: "La réforme s'applique-t-elle déjà ?", answer: "Non. Elle doit s'appliquer à partir d'octobre 2027." },
+      { question: "Que faire si la compagnie refuse ?", answer: "Suivre les recours officiels (DGAC, médiation), puis éventuellement la justice." },
+    ],
+    sources: [
+      { name: "Commission européenne — Accord sur la révision des droits des passagers aériens", url: "https://transport.ec.europa.eu/news-events/news/commission-welcomes-landmark-agreement-revised-air-passenger-rights-2026-06-15_en" },
+      { name: "CMS — New European Regulation on Air Passenger Rights", url: "https://cms.law/en/bel/legal-updates/new-european-regulation-on-air-passenger-rights-what-impact-for-the-air-transport-sector" },
+      { name: "economie.gouv.fr — Vol annulé ou retardé : quels sont vos droits ?", url: "https://www.economie.gouv.fr/particuliers/voyager-et-se-deplacer/vol-annule-ou-retarde-quels-sont-vos-droits" },
+    ],
+    methodology: "Synthèse d'après la Commission européenne, CMS et economie.gouv.fr, vérifiée le 2 décembre 2026.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

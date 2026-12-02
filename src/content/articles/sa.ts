@@ -1391,6 +1391,128 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the Ministry of Commerce, Saudi Gazette and Salla, checked 2 December 2026.",
   },
+  {
+    id: "sa-haramain-train-guide",
+    slug: "haramain-high-speed-train-tickets-guide",
+    title: "Haramain high-speed train: how to book Makkah–Madinah tickets",
+    seoTitle: "Haramain Train Guide: Booking, Classes and Luggage",
+    subtitle: "The fastest way between the two holy cities, via Jeddah. Book online, at stations or at ticket machines.",
+    excerpt:
+      "How to book the Haramain high-speed train between Makkah, Jeddah and Madinah: Economy vs Business, booking on sar.hhr.sa, luggage rules and discounts.",
+    category: "travel",
+    tags: ["Haramain Train", "Umrah", "Makkah", "Madinah"],
+    publishedAt: "2026-12-02T10:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Trains at a covered railway station",
+    keyTakeaways: [
+      "The Haramain High Speed Railway links Makkah, Jeddah (including King Abdulaziz Airport), King Abdullah Economic City and Madinah.",
+      "Book Economy or Business online at sar.hhr.sa, in the app, at stations or at ticket machines.",
+      "Fares vary by date and demand; VAT is added at checkout.",
+      "Makkah to Madinah takes a little over two hours.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: book online at sar.hhr.sa as early as possible — especially in Ramadan and Hajj season — and arrive at the station well before departure with your ID and e-ticket." },
+      { type: "h2", id: "book", text: "How to book" },
+      {
+        type: "ol",
+        items: [
+          "Go to sar.hhr.sa or the official app and choose 'Book a seat'.",
+          "Pick your route, date, trip type and number of passengers.",
+          "Choose Economy or Business.",
+          "Pay and receive your ticket by email.",
+        ],
+      },
+      { type: "h2", id: "facts", text: "Key facts" },
+      {
+        type: "table",
+        head: ["", "Details"],
+        rows: [
+          ["Stations", "Makkah, Jeddah (Sulaymaniyah and airport), KAEC, Madinah"],
+          ["Classes", "Economy and Business"],
+          ["Journey Makkah–Madinah", "About 2 hours 15–20 minutes"],
+          ["Discount", "50% for passengers with special needs (with valid ID)"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Check your Umrah package — some include transport, some don't.",
+          "Check luggage allowances before travel; large bags have limits.",
+          "Watch for seasonal discounts announced by SAR.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How do I book the Haramain train?", answer: "Online at sar.hhr.sa, in the app, at stations or at ticket machines." },
+      { question: "How long is the train from Makkah to Madinah?", answer: "About two hours and 15–20 minutes." },
+      { question: "Does the Haramain train stop at Jeddah airport?", answer: "Yes, there's a station at King Abdulaziz International Airport." },
+      { question: "Are there discounts?", answer: "Passengers with special needs get 50% off with valid ID; seasonal offers also run at times." },
+    ],
+    sources: [
+      { name: "Gulf News — All you need to know about the Haramain High-Speed Rail", url: "https://gulfnews.com/living-in-uae/transport/all-you-need-to-know-about-saudi-arabias-haramain-high-speed-rail-hhr-1.500224470" },
+      { name: "Wego — Haramain high-speed railway guide", url: "https://blog.wego.com/haramain-high-speed-railway/" },
+      { name: "Gulf News — How to travel between Mecca and Medina by train", url: "https://gulfnews.com/living-in-uae/ask-us/how-to-travel-between-mecca-and-medina-with-the-haramain-high-speed-railway-1.500100810" },
+    ],
+    methodology: "Compiled from Gulf News and Wego, checked 2 December 2026. Check sar.hhr.sa for current fares and timetables.",
+  },
+  {
+    id: "sa-riyadh-air-guide",
+    slug: "riyadh-air-routes-tickets-what-to-know",
+    title: "Riyadh Air: routes, how to book and what to expect from Saudi's new airline",
+    seoTitle: "Riyadh Air: Routes, Booking and What to Know",
+    subtitle: "The new national carrier began flying in June 2026 with Boeing 787 Dreamliners to London, Dubai, Cairo and more.",
+    excerpt:
+      "Riyadh Air started flying on 10 June 2026. Routes including London, Jeddah, Dubai, Cairo, Madrid and Manchester, how to book, and India plans.",
+    category: "travel",
+    tags: ["Riyadh Air", "Airlines", "Riyadh", "Air Travel"],
+    publishedAt: "2026-12-02T09:30:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "An aircraft wing above the clouds",
+    keyTakeaways: [
+      "Riyadh Air's first commercial flight, Riyadh to London Heathrow, flew on 10 June 2026.",
+      "Launch routes: London, Jeddah, Dubai, Cairo, Madrid and Manchester, all on Boeing 787-9 Dreamliners.",
+      "Book on the Riyadh Air website or app, or through travel agents.",
+      "India routes (Delhi, Mumbai, Bengaluru, Hyderabad, Chennai) have been reported as planned but weren't on sale in mid-2026.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: Riyadh Air now flies from Riyadh to a handful of cities on new Dreamliners. Compare fares with Saudia and others on your route, and book through the official website or app." },
+      { type: "h2", id: "routes", text: "Launch routes" },
+      {
+        type: "table",
+        head: ["Route", "Started"],
+        rows: [
+          ["Riyadh – London Heathrow", "10 June 2026"],
+          ["Riyadh – Jeddah", "14 June 2026"],
+          ["Riyadh – Dubai", "18 June 2026"],
+          ["Riyadh – Cairo", "25 June 2026"],
+          ["Riyadh – Madrid", "17 July 2026"],
+          ["Riyadh – Manchester", "23 July 2026"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Schedules for a new airline change often — check your flight a few days before travel.",
+          "Compare baggage allowances with other airlines before booking.",
+          "Book only through the official site, app or a known travel agent.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When did Riyadh Air start flying?", answer: "Its first commercial flight, Riyadh to London Heathrow, was on 10 June 2026." },
+      { question: "Where does Riyadh Air fly?", answer: "Launch routes include London, Jeddah, Dubai, Cairo, Madrid and Manchester." },
+      { question: "What aircraft does Riyadh Air use?", answer: "Boeing 787-9 Dreamliners." },
+      { question: "Does Riyadh Air fly to India?", answer: "India routes have been reported as planned but weren't on sale as of mid-2026." },
+    ],
+    sources: [
+      { name: "One Mile at a Time — Riyadh Air launches: six routes unveiled", url: "https://onemileatatime.com/news/riyadh-air-tickets-sale-launch/" },
+      { name: "Arab News — Riyadh Air begins Jeddah service", url: "https://www.arabnews.pk/business/riyadh-air-begins-jeddah-service-with-inaugural-domestic-flight-2647235" },
+      { name: "Khaleej Times — Riyadh Air launches daily flights to Dubai", url: "https://www.khaleejtimes.com/world/gulf/saudi-airline-riyadh-air-dubai-daily-flights" },
+    ],
+    methodology: "Compiled from One Mile at a Time, Arab News and Khaleej Times, checked 2 December 2026. Check Riyadh Air for current schedules.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

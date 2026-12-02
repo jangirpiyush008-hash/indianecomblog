@@ -1618,6 +1618,137 @@ const drafts: Draft[] = [
     ],
     methodology: "Prices and product details read from Allbirds' US store on 2 December 2026 (first listed size/colour). Not wear-tested.",
   },
+  {
+    id: "us-passport-online-renewal",
+    slug: "renew-us-passport-online-how-it-works",
+    title: "How to renew your US passport online (and who can't)",
+    seoTitle: "Renew Your US Passport Online: Who Qualifies and the Cost",
+    subtitle: "Adults in the US can renew a passport book online for $130. Kids, first-timers and people abroad still need paper.",
+    excerpt:
+      "Renewing a US passport online costs $130 for a book and is open to eligible adults in the US. Who qualifies and why there's no expedited option.",
+    category: "travel",
+    tags: ["Passport", "State Department", "International Travel", "Travel Admin"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A map, notebook, camera and backpack laid out for trip planning",
+    keyTakeaways: [
+      "Online renewal is open to adults renewing a passport while in the United States.",
+      "It isn't available for children, first-time applicants, people living abroad or expedited service.",
+      "Fees: $130 for a passport book, $30 for a card, $160 for both.",
+      "Allow several weeks for routine processing plus mailing — don't renew online if you need to travel soon.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you're an adult in the US with a recent, undamaged passport, apply on travel.state.gov, upload a digital photo, pay $130, and wait for your new passport by mail. If you need it fast, use the paper form with expedited service instead." },
+      { type: "h2", id: "eligible", text: "Who can renew online" },
+      {
+        type: "table",
+        head: ["You can renew online if…", "You can't if…"],
+        rows: [
+          ["You're 25 or older and in the US", "You're applying for a child"],
+          ["Your last passport was a regular adult passport", "It's your first passport"],
+          ["It's undamaged and in your possession", "You live outside the US"],
+          ["You're not changing your name (or have documents)", "You need expedited service"],
+        ],
+      },
+      { type: "h2", id: "fees", text: "Fees" },
+      {
+        type: "ul",
+        items: [
+          "Passport book: $130.",
+          "Passport card: $30.",
+          "Book and card: $160.",
+          "Expedited service (+$60) is only available on mail applications.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Your old passport is cancelled once you apply — don't apply if you have a trip coming up.",
+          "Use a recent photo that meets the rules; photo rejections are a common delay.",
+          "Apply only on travel.state.gov — third-party sites charge extra.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can I renew my US passport online?", answer: "Yes, if you're an eligible adult in the US renewing a regular passport." },
+      { question: "How much does online passport renewal cost?", answer: "$130 for a passport book, $30 for a card, or $160 for both." },
+      { question: "Can I expedite an online renewal?", answer: "No. Expedited service is only available for mail applications." },
+      { question: "Can I renew a child's passport online?", answer: "No. Children's passports need an in-person application." },
+    ],
+    sources: [
+      { name: "U.S. State Department — Renew your passport online", url: "https://travel.state.gov/content/travel/en/passports/have-passport/renew-online.html" },
+      { name: "ABC7 — US passport online renewals now fully open", url: "https://abc7news.com/post/us-passport-online-renewals-now-fully-open-americans-heres-how-works/15319697/" },
+      { name: "AARP — How to renew your passport online", url: "https://www.aarp.org/travel/travel-tips/transportation/how-to-renew-passport-online/" },
+    ],
+    methodology: "Compiled from the State Department, ABC7 and AARP, checked 2 December 2026. Check travel.state.gov for current processing times.",
+  },
+  {
+    id: "us-global-entry-guide",
+    slug: "global-entry-cost-how-to-apply-enrollment-on-arrival",
+    title: "Global Entry: $120 for five years, and the fastest way to finish your interview",
+    seoTitle: "Global Entry: Cost, How to Apply, Enrollment on Arrival",
+    subtitle: "Skip the long immigration line when you come home — and get TSA PreCheck included.",
+    excerpt:
+      "Global Entry costs $120 for five years and includes TSA PreCheck. How to apply and how Enrollment on Arrival skips the interview wait.",
+    category: "travel",
+    tags: ["Global Entry", "TSA PreCheck", "International Travel", "CBP"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "The view from a plane window at sunset",
+    keyTakeaways: [
+      "Global Entry costs $120 (non-refundable) and lasts five years; renewal is also $120.",
+      "It speeds you through US immigration and includes TSA PreCheck.",
+      "After conditional approval, you need an interview — at an enrollment center or through Enrollment on Arrival.",
+      "Enrollment on Arrival lets you finish the interview when you land from an international flight at participating airports.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: apply on the Trusted Traveler Programs website, pay $120, and once you're conditionally approved, do your interview through Enrollment on Arrival on your next trip home instead of waiting weeks for an enrollment-center slot." },
+      { type: "h2", id: "steps", text: "How to apply" },
+      {
+        type: "ol",
+        items: [
+          "Create an account on the official Trusted Traveler Programs (TTP) site.",
+          "Fill in the application and pay the $120 fee.",
+          "Wait for conditional approval after the background check.",
+          "Complete the interview at an enrollment center or via Enrollment on Arrival.",
+          "Add your Known Traveler Number to airline bookings to get TSA PreCheck.",
+        ],
+      },
+      { type: "h2", id: "worth", text: "Is it worth it?" },
+      {
+        type: "table",
+        head: ["", "Global Entry", "TSA PreCheck only"],
+        rows: [
+          ["Cost", "$120 / 5 years", "Less (varies by provider)"],
+          ["Faster US re-entry", "Yes", "No"],
+          ["Faster airport security", "Yes (PreCheck included)", "Yes"],
+          ["Interview", "Required", "Required (in person)"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Many travel credit cards reimburse the Global Entry fee.",
+          "Renew early — you can apply up to a year before your membership expires.",
+          "Use only the official TTP website; third-party 'application services' charge extra.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How much is Global Entry?", answer: "$120 for five years, non-refundable." },
+      { question: "Does Global Entry include TSA PreCheck?", answer: "Yes. Use your Known Traveler Number when booking flights." },
+      { question: "What is Enrollment on Arrival?", answer: "A way for conditionally approved applicants to finish their interview when arriving in the US on an international flight." },
+      { question: "Where do I apply for Global Entry?", answer: "On the official Trusted Traveler Programs (TTP) website." },
+    ],
+    sources: [
+      { name: "NerdWallet — What is Global Entry and how do I get it?", url: "https://www.nerdwallet.com/article/travel/what-is-global-entry-how-do-i-get-it" },
+      { name: "Federal Register — Global Entry fee rule", url: "https://www.govinfo.gov/content/pkg/FR-2024-04-02/html/2024-06851.htm" },
+      { name: "AFAR — Considering Global Entry? What to know first", url: "https://www.afar.com/magazine/what-is-global-entry-and-is-it-worth-it" },
+    ],
+    methodology: "Compiled from the Federal Register, NerdWallet and AFAR, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("us", drafts);

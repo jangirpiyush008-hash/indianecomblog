@@ -1506,6 +1506,127 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus Informationen der Verbraucherzentrale, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-fluggastrechte-reform",
+    slug: "fluggastrechte-entschaedigung-reform-2027",
+    title: "Fluggastrechte: Was bei Verspätung jetzt gilt – und was die Reform ab 2027 ändert",
+    seoTitle: "Fluggastrechte: Entschädigung jetzt und nach der Reform",
+    subtitle: "Bis Oktober 2027 gelten die bisherigen Regeln: ab drei Stunden Verspätung 250 bis 600 Euro.",
+    excerpt:
+      "Flug verspätet oder annulliert? Bis zur EU-Reform gilt: ab 3 Stunden 250, 400 oder 600 Euro Entschädigung. Was sich ab Oktober 2027 ändert und wie Sie fordern.",
+    category: "travel",
+    tags: ["Fluggastrechte", "Flugverspätung", "Entschädigung", "Flugreisen"],
+    publishedAt: "2026-12-02T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Ein Reisender wartet am Flughafen-Gate",
+    keyTakeaways: [
+      "Heute gilt die Fluggastrechteverordnung (EG) 261/2004: Entschädigung ab 3 Stunden Verspätung am Ziel.",
+      "Je nach Strecke 250 Euro (bis 1.500 km), 400 Euro (bis 3.500 km) oder 600 Euro (Langstrecke).",
+      "Die EU hat 2026 eine Reform beschlossen; sie soll ab Oktober 2027 gelten – bis dahin bleibt alles beim Alten.",
+      "Bei außergewöhnlichen Umständen wie Unwetter entfällt die Entschädigung, nicht aber die Betreuung.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Kommen Sie mehr als drei Stunden zu spät an und war es nicht höhere Gewalt, fordern Sie die Entschädigung direkt bei der Airline – schriftlich, mit Buchungsnummer und Flugdaten. Unabhängig davon haben Sie bei langen Wartezeiten Anspruch auf Verpflegung." },
+      { type: "h2", id: "betraege", text: "Entschädigung nach aktueller Regel" },
+      {
+        type: "table",
+        head: ["Flugstrecke", "Entschädigung"],
+        rows: [
+          ["Bis 1.500 km", "250 Euro"],
+          ["1.500–3.500 km (und längere Flüge innerhalb der EU)", "400 Euro"],
+          ["Über 3.500 km", "600 Euro"],
+        ],
+      },
+      { type: "h2", id: "reform", text: "Was die Reform ändern soll" },
+      {
+        type: "ul",
+        items: [
+          "Die neue EU-Verordnung soll ab Oktober 2027 gelten.",
+          "Fristen und Formulare für Anträge sollen vereinheitlicht werden.",
+          "Bis zum Geltungsbeginn gilt für alle Flüge die bisherige Verordnung.",
+        ],
+      },
+      { type: "h2", id: "so", text: "So gehen Sie vor" },
+      {
+        type: "ol",
+        items: [
+          "Belege sammeln: Bordkarte, Buchung, Ankunftszeit.",
+          "Entschädigung schriftlich bei der Airline fordern.",
+          "Bei Ablehnung: Schlichtungsstelle (söp) einschalten.",
+          "Verpflegungsbelege aufheben – auch diese Kosten können Sie verlangen.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Ab wann gibt es Entschädigung bei Flugverspätung?", answer: "Ab drei Stunden Verspätung bei der Ankunft am Endziel, sofern kein außergewöhnlicher Umstand vorliegt." },
+      { question: "Wie hoch ist die Entschädigung?", answer: "250, 400 oder 600 Euro, je nach Flugstrecke." },
+      { question: "Gilt schon die neue EU-Regel?", answer: "Nein. Die Reform soll ab Oktober 2027 gelten; bis dahin bleibt die alte Verordnung maßgeblich." },
+      { question: "Was tun, wenn die Airline nicht zahlt?", answer: "Die Schlichtungsstelle für den öffentlichen Personenverkehr (söp) einschalten oder rechtlich vorgehen." },
+    ],
+    sources: [
+      { name: "Stiftung Warentest — Reform der Fluggastrechte", url: "https://www.test.de/Reform-der-Fluggastrechte-Was-sich-fuer-Flugpassagiere-aendert-6321673-0/" },
+      { name: "Verbraucherzentrale NRW — Neue EU-Fluggastrechte", url: "https://www.verbraucherzentrale.nrw/node/123314" },
+      { name: "EU-Kommission — Einigung zu überarbeiteten Fluggastrechten", url: "https://transport.ec.europa.eu/news-events/news/commission-welcomes-landmark-agreement-revised-air-passenger-rights-2026-06-15_en" },
+    ],
+    methodology: "Zusammengestellt aus Stiftung Warentest, Verbraucherzentrale NRW und der EU-Kommission, Stand 2. Dezember 2026.",
+  },
+  {
+    id: "de-vignette-oesterreich-2027",
+    slug: "vignette-oesterreich-2027-preis-digital",
+    title: "Vignette Österreich 2027: nur noch digital und 108,90 Euro",
+    seoTitle: "Vignette Österreich 2027: Preis, digital, Gültigkeit",
+    subtitle: "Die Klebevignette ist Geschichte. Wer noch im Dezember kauft, zahlt den alten Preis.",
+    excerpt:
+      "Die österreichische Jahresvignette 2027 gibt es nur noch digital. Sie gilt ab 1. Dezember 2026 und kostet ab Januar 108,90 Euro. So kaufen Sie sie richtig.",
+    category: "travel",
+    tags: ["Österreich", "Vignette", "Autofahren", "Winterurlaub"],
+    publishedAt: "2026-12-02T09:30:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Ein Reisebus in den Bergen in der Dämmerung",
+    keyTakeaways: [
+      "Ab dem Vignettenjahr 2027 gibt es in Österreich nur noch die digitale Vignette – keine Klebevignette mehr.",
+      "Die Jahresvignette 2027 gilt vom 1. Dezember 2026 bis 31. Januar 2028.",
+      "Bis 31. Dezember 2026 kostet sie 106,80 Euro, ab 1. Januar 2027 108,90 Euro.",
+      "Online gekaufte digitale Vignetten gelten für Verbraucher wegen des Rücktrittsrechts erst 18 Tage nach dem Kauf – früh kaufen.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Kaufen Sie die digitale Vignette im offiziellen ASFINAG-Shop oder der App – und zwar rechtzeitig vor der Reise. Wer sie online als Privatperson kauft, muss die 18-Tage-Frist beachten oder an einer Verkaufsstelle kaufen." },
+      { type: "h2", id: "fakten", text: "Die Fakten" },
+      {
+        type: "table",
+        head: ["", "Vignette 2027"],
+        rows: [
+          ["Form", "Nur digital (an das Kennzeichen gebunden)"],
+          ["Gültigkeit Jahresvignette", "1.12.2026 – 31.1.2028"],
+          ["Preis bis 31.12.2026", "106,80 Euro"],
+          ["Preis ab 1.1.2027", "108,90 Euro"],
+          ["Vignette 2026 (geklebt)", "Gilt noch bis 31.1.2027"],
+        ],
+      },
+      { type: "h2", id: "kauf", text: "So kaufen Sie richtig" },
+      {
+        type: "ul",
+        items: [
+          "Nur im offiziellen ASFINAG-Shop, in der ASFINAG-App oder an Verkaufsstellen kaufen.",
+          "Inoffizielle Seiten verlangen oft deutlich mehr.",
+          "Kennzeichen genau prüfen – ein Tippfehler macht die Vignette ungültig.",
+          "Für kurze Reisen gibt es Tages-, 10-Tages- und 2-Monats-Vignetten.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Gibt es 2027 noch die Klebevignette in Österreich?", answer: "Nein, ab dem Vignettenjahr 2027 nur noch die digitale Vignette." },
+      { question: "Was kostet die Jahresvignette 2027?", answer: "106,80 Euro bis 31. Dezember 2026, danach 108,90 Euro." },
+      { question: "Ab wann gilt die Vignette 2027?", answer: "Ab 1. Dezember 2026 bis 31. Januar 2028." },
+      { question: "Warum gilt meine Online-Vignette erst nach 18 Tagen?", answer: "Wegen des Rücktrittsrechts für Verbraucher bei Online-Käufen. An Verkaufsstellen gilt sie sofort." },
+    ],
+    sources: [
+      { name: "ORF — Autobahnvignette ab 2027 nur noch digital", url: "https://orf.at/stories/3407756/" },
+      { name: "oesterreich.gv.at — Vignette für Kraftfahrzeuge bis 3,5 t", url: "https://www.oesterreich.gv.at/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3,5-t.html" },
+      { name: "Salzburg24 — Aus für Klebevignette, neue Preise", url: "https://www.salzburg24.at/news/oesterreich/aus-fuer-klebevignette-neue-preise-das-aendert-sich-2027-auf-oesterreichs-autobahnen-art-342286" },
+    ],
+    methodology: "Zusammengestellt aus ORF, oesterreich.gv.at und Salzburg24, Stand 2. Dezember 2026.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

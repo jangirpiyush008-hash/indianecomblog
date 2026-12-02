@@ -1551,6 +1551,120 @@ const drafts: Draft[] = [
     ],
     methodology: "Prices and product details read from Allbirds' Australian store on 2 December 2026 (first listed size). Not wear-tested.",
   },
+  {
+    id: "au-japan-tax-free-refund",
+    slug: "japan-tax-free-shopping-refund-system-2026",
+    title: "Japan tax-free shopping has changed: you now pay tax, then get it back",
+    seoTitle: "Japan Tax-Free Shopping Change: How the Refund Works",
+    subtitle: "Since 1 November 2026, shops charge consumption tax upfront and refund it once you leave Japan with the goods.",
+    excerpt:
+      "From 1 November 2026, Japan's tax-free shopping became a refund system: you pay the 10% tax at the till and get it back on departure. Minimum spend and tips.",
+    category: "travel",
+    tags: ["Japan", "Shopping Abroad", "Tax Refund", "Holidays"],
+    publishedAt: "2026-12-02T10:00:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1513407030348-c983a97b98d8?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "The Tokyo skyline and Tokyo Tower at dusk",
+    keyTakeaways: [
+      "For purchases from 1 November 2026, Japanese shops charge the full price including consumption tax.",
+      "The tax is refunded after export is confirmed when you leave Japan.",
+      "The minimum is still ¥5,000 before tax at one store on the same day.",
+      "Keep the goods with you and allow extra time at the airport for the departure check.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: you'll pay the full price in shops now. Show your passport so the purchase is registered as tax-free, keep the items (unused where required) and complete the departure procedure at the airport to get the tax refunded." },
+      { type: "h2", id: "changed", text: "What changed" },
+      {
+        type: "table",
+        head: ["", "Before Nov 2026", "From 1 Nov 2026"],
+        rows: [
+          ["At the till", "Tax removed immediately", "Full price including tax"],
+          ["Refund", "—", "After export is confirmed on departure"],
+          ["Minimum spend", "¥5,000 before tax", "¥5,000 before tax (unchanged)"],
+          ["Gold and platinum bullion", "Eligible", "No longer eligible"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Register with Visit Japan Web to make immigration and tax-free procedures smoother.",
+          "Carry tax-free purchases in your hand luggage if you can — you may be asked to show them.",
+          "Allow extra time at the airport for the departure check.",
+          "Ask the shop how the refund is paid (to card or another method).",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is Japan still tax-free for tourists?", answer: "Yes, but you now pay the tax at purchase and get it refunded when you leave Japan." },
+      { question: "When did the change start?", answer: "For purchases on or after 1 November 2026." },
+      { question: "What's the minimum spend?", answer: "¥5,000 before tax at the same store on the same day." },
+      { question: "Can I still buy gold tax-free?", answer: "No. Gold and platinum bullion and coins no longer qualify." },
+    ],
+    sources: [
+      { name: "Japan Tourism Agency — What is the Refund Method?", url: "https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00028.html" },
+      { name: "Narita Airport — A new tax-free shopping system, the Refund Method", url: "https://www.narita-airport.jp/en/news/refund/" },
+      { name: "japan-guide.com — Japan's tax-free shopping rules change from November 2026", url: "https://www.japan-guide.com/news/tax-free-shopping.html" },
+    ],
+    methodology: "Compiled from the Japan Tourism Agency, Narita Airport and japan-guide.com, checked 2 December 2026.",
+  },
+  {
+    id: "au-tourist-refund-scheme",
+    slug: "tourist-refund-scheme-gst-back-when-leaving-australia",
+    title: "Tourist Refund Scheme: how to get GST back when you leave Australia",
+    seoTitle: "Tourist Refund Scheme: Claim GST When Leaving Australia",
+    subtitle: "Australians heading overseas can claim GST and WET on goods bought here — if they spend $300+ and claim on departure day.",
+    excerpt:
+      "Spend $300+ (incl. GST) with one business within 60 days of flying out and you can claim back GST under the Tourist Refund Scheme. How to claim and use the app.",
+    category: "travel",
+    tags: ["GST", "Tax Refund", "International Travel", "Airports"],
+    publishedAt: "2026-12-02T09:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "An aircraft wing above the clouds",
+    keyTakeaways: [
+      "The Tourist Refund Scheme (TRS) lets departing travellers — including Australians — claim GST (and WET on wine) on goods bought in Australia.",
+      "You need to spend $300 or more (including GST) with a single business, within 60 days of departure, with a tax invoice.",
+      "Claim at the TRS facility at the international airport on the day you leave; the app only speeds things up.",
+      "You must carry the goods with you (or show them before check-in for oversized or liquid items).",
+    ],
+    body: [
+      { type: "p", text: "Short answer: buying a camera or laptop before an overseas trip? Ask the shop for a tax invoice, fill in the claim in the TRS app, and visit the TRS desk after passport control on departure day with the goods, invoice, passport and boarding pass." },
+      { type: "h2", id: "rules", text: "The rules" },
+      {
+        type: "table",
+        head: ["Rule", "Detail"],
+        rows: [
+          ["Minimum spend", "$300 incl. GST from one business (can be several invoices)"],
+          ["Timing", "Bought within 60 days before departure"],
+          ["Paperwork", "Original tax invoice with your name if over $1,000"],
+          ["Where to claim", "TRS facility at the international airport, on departure day"],
+          ["Deadline", "At least 30 minutes before your flight"],
+        ],
+      },
+      { type: "h2", id: "app", text: "Using the TRS app" },
+      { type: "p", text: "The app lets you enter your details and invoices before you get to the airport and generates a QR code. It doesn't lodge the claim on its own — you still need to present everything at the TRS facility." },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Liquids, aerosols and large items usually need checking in — show them to customs before check-in.",
+          "Allow plenty of time; queues can be long at busy times.",
+          "You can't claim on services or goods consumed in Australia.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can Australians use the Tourist Refund Scheme?", answer: "Yes. Departing Australian residents can claim, as long as they take the goods overseas." },
+      { question: "How much do I need to spend?", answer: "$300 or more, including GST, with a single business." },
+      { question: "Can I claim online?", answer: "No. The app speeds things up, but you claim at the airport TRS facility on departure day." },
+      { question: "How late can I claim?", answer: "At least 30 minutes before your flight departs." },
+    ],
+    sources: [
+      { name: "Australian Taxation Office — Tourist Refund Scheme", url: "https://www.ato.gov.au/businesses-and-organisations/gst-excise-and-indirect-taxes/gst/in-detail/rules-for-specific-transactions/international-transactions/gst-free-sales-to-travellers-departing-australia/tourist-refund-scheme" },
+      { name: "Sydney Airport — Tourist Refund Scheme", url: "https://sydneyairport.com.au/info-sheet/tourist-refund-scheme-article" },
+      { name: "Brisbane Airport — How to claim TRS before you depart", url: "https://www.bne.com.au/blog/travel-tips/how-to-claim-tourist-refund-scheme-trs" },
+    ],
+    methodology: "Compiled from the ATO, Sydney Airport and Brisbane Airport, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);

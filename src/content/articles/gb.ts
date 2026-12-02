@@ -1551,6 +1551,129 @@ const drafts: Draft[] = [
     ],
     methodology: "Prices and product details read from Allbirds' UK store on 2 December 2026 (first listed size). Not wear-tested.",
   },
+  {
+    id: "gb-ghic-ski-holiday",
+    slug: "ghic-card-ski-holiday-what-it-covers",
+    title: "Going skiing? What your free GHIC covers — and why you still need ski insurance",
+    seoTitle: "GHIC for Ski Holidays: What It Covers and What It Doesn't",
+    subtitle: "The free card gets you state healthcare in Europe. It won't pay for mountain rescue, private clinics or flying home.",
+    excerpt:
+      "The free UK GHIC covers state healthcare in the EU, but not mountain rescue, private ski clinics or repatriation. How to apply and what insurance to get.",
+    category: "travel",
+    tags: ["GHIC", "Skiing", "Travel Insurance", "Europe Travel"],
+    publishedAt: "2026-12-02T10:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1483664852095-d6cc6870702d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Snow-covered trees at sunset",
+    keyTakeaways: [
+      "The UK Global Health Insurance Card (GHIC) is free and lasts up to five years — apply only on the NHS website.",
+      "It covers necessary state healthcare in the EU at the same cost as locals, including pre-existing conditions.",
+      "It doesn't cover private treatment, mountain rescue, or repatriation to the UK.",
+      "Ski resorts often use private clinics, so winter-sports travel insurance is essential.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: get a free GHIC from the NHS website for everyone travelling, and buy travel insurance that specifically includes winter sports, mountain rescue and repatriation. The GHIC alone won't cover an injury on the slopes." },
+      { type: "h2", id: "covers", text: "What the GHIC does and doesn't cover" },
+      {
+        type: "table",
+        head: ["Covered", "Not covered"],
+        rows: [
+          ["Emergency state treatment and A&E", "Private clinics (common in ski resorts)"],
+          ["Pre-existing conditions (state care)", "Mountain or piste rescue"],
+          ["Routine maternity care", "Flights home (repatriation)"],
+          ["Some planned treatment with prior arrangement", "Lost or damaged ski equipment"],
+        ],
+      },
+      { type: "h2", id: "apply", text: "How to apply" },
+      {
+        type: "ol",
+        items: [
+          "Go to the official NHS GHIC page — it's free.",
+          "Apply for yourself and add children under 16 as dependants.",
+          "Allow a couple of weeks for the card to arrive.",
+          "If it hasn't arrived and you need treatment, ask for a Provisional Replacement Certificate.",
+        ],
+      },
+      { type: "h2", id: "insurance", text: "Choosing ski insurance" },
+      {
+        type: "ul",
+        items: [
+          "Check winter sports cover is included (many standard policies exclude it).",
+          "Look for mountain rescue, helicopter evacuation and repatriation.",
+          "Check off-piste rules and whether a helmet is required.",
+          "Declare any medical conditions.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Is the GHIC free?", answer: "Yes. Apply on the NHS website; copycat sites charge for something that's free." },
+      { question: "Does the GHIC cover skiing accidents?", answer: "It covers state treatment, but not mountain rescue, private clinics or repatriation." },
+      { question: "Do I still need travel insurance with a GHIC?", answer: "Yes, especially for skiing — get a policy with winter sports cover." },
+      { question: "Can children get a GHIC?", answer: "Children under 16 can be added as dependants on a parent's application." },
+    ],
+    sources: [
+      { name: "NHS — Apply for a free UK Global Health Insurance Card (GHIC)", url: "https://www.nhs.uk/using-the-nhs/healthcare-abroad/apply-for-a-free-uk-global-health-insurance-card-ghic/" },
+      { name: "Which? — Most travel insurance doesn't cover skiing", url: "https://www.which.co.uk/news/article/most-travel-insurance-policies-dont-cover-skiing-what-to-check-before-you-go-aTeKj8y3CWZN" },
+      { name: "MoneySavingExpert — Free EHIC/GHIC card", url: "https://www.moneysavingexpert.com/travel/free-ehic-card" },
+    ],
+    methodology: "Compiled from the NHS, Which? and MoneySavingExpert, checked 2 December 2026.",
+  },
+  {
+    id: "gb-airport-liquids-rules",
+    slug: "uk-airport-liquids-rules-100ml-2-litres",
+    title: "Airport liquids rules: which UK airports let you take 2 litres",
+    seoTitle: "UK Airport Liquids Rules: Where 2 Litres Is Allowed",
+    subtitle: "New scanners have scrapped the 100ml limit at some airports — but not everywhere, and not on your return flight.",
+    excerpt:
+      "Heathrow, Edinburgh and Birmingham let you carry containers up to 2 litres through security. Others still enforce 100ml. What to check before packing.",
+    category: "travel",
+    tags: ["Airports", "Hand Luggage", "Security", "Air Travel"],
+    publishedAt: "2026-12-02T09:30:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1530521954074-e64f6810b32d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A traveller waiting at an airport gate",
+    keyTakeaways: [
+      "Heathrow, Edinburgh and Birmingham allow liquid containers up to 2 litres through security, thanks to new CT scanners.",
+      "Some airports, including Manchester and Luton, were still enforcing the 100ml limit.",
+      "Rules depend on the airport you fly from — the return flight may still be limited to 100ml.",
+      "Even at 2-litre airports, empty vacuum flasks and metal bottles before security.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: check your departure airport's website before you pack. If you're unsure — or flying back from an airport abroad — stick to 100ml containers in a clear bag, which works everywhere." },
+      { type: "h2", id: "airports", text: "Where things stand" },
+      {
+        type: "table",
+        head: ["Airport", "Liquids limit"],
+        rows: [
+          ["Heathrow", "Up to 2 litres per container"],
+          ["Edinburgh", "Up to 2 litres"],
+          ["Birmingham", "Up to 2 litres"],
+          ["Manchester, Luton", "100ml (reported)"],
+          ["Others", "Check the airport's website"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Packing tips" },
+      {
+        type: "ul",
+        items: [
+          "Pack liquids for the strictest airport on your trip — usually the return leg abroad.",
+          "Empty vacuum flasks and metal water bottles; scanners can't see through them.",
+          "Medicines and baby food have separate allowances; carry them with proof if needed.",
+          "Duty-free liquids bought airside should stay in the sealed bag if you have a connection.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Has the 100ml rule been scrapped in the UK?", answer: "At some airports with new scanners, such as Heathrow, Edinburgh and Birmingham. Others still apply 100ml." },
+      { question: "Can I take 2 litres on my return flight?", answer: "Only if the airport you fly back from allows it. Many airports abroad still enforce 100ml." },
+      { question: "Do I still need a clear plastic bag?", answer: "At 2-litre airports, usually not; at 100ml airports, yes." },
+      { question: "Can I take a full water bottle through security?", answer: "At 2-litre airports, plastic bottles can be fine, but empty metal or insulated bottles." },
+    ],
+    sources: [
+      { name: "Which? — The UK's airport liquid rules for 2026", url: "https://www.which.co.uk/news/article/100ml-rule-at-uk-airport-security-new-scanners-avLDH4E9xSVg" },
+      { name: "Time Out — UK airports that have changed the 100ml liquids rule", url: "https://timeout.com/uk/news/eight-uk-airports-have-changed-the-100ml-liquids-rule-at-security-full-list-of-british-transport-hubs-that-dont-have-strict-liquid-limits-012626" },
+      { name: "The National — Heathrow lifts 100ml liquid limit", url: "https://www.thenationalnews.com/business/aviation/2026/01/23/heathrow-lifts-100ml-liquid-limit-and-lets-passengers-keep-laptops-in-bags" },
+    ],
+    methodology: "Compiled from Which?, Time Out and The National, checked 2 December 2026. Airport rules change — confirm with your airport.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

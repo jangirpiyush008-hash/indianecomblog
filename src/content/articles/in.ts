@@ -1884,6 +1884,136 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the CCPA guidelines as summarised by Vikaspedia, Bar & Bench and IAPP, checked 2 December 2026.",
   },
+  {
+    id: "in-thailand-digital-arrival-card",
+    slug: "thailand-digital-arrival-card-tdac-indians",
+    title: "Thailand Digital Arrival Card (TDAC): what Indian travellers must file before flying",
+    seoTitle: "Thailand TDAC for Indians: How to Fill the Arrival Card",
+    subtitle: "Even with visa-free entry, you need to submit the free online arrival card within 72 hours of landing.",
+    excerpt:
+      "Indians visiting Thailand must file the free Thailand Digital Arrival Card (TDAC) online within 72 hours before arrival. Where to file and mistakes to avoid.",
+    category: "travel",
+    tags: ["Thailand", "International Travel", "Arrival Card", "Visa-free"],
+    publishedAt: "2026-12-02T10:00:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A sunny beach with waves at sunrise",
+    keyTakeaways: [
+      "Since 1 May 2025, all foreign visitors to Thailand must submit the Thailand Digital Arrival Card (TDAC).",
+      "It's required even if you're visa-exempt or already hold a visa.",
+      "File it online within 72 hours before arrival on the official site, tdac.immigration.go.th.",
+      "It's free — any site charging you is not official.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: one to three days before your flight to Bangkok or Phuket, fill in the TDAC on the official immigration website, save the confirmation on your phone, and show it at immigration if asked." },
+      { type: "h2", id: "how", text: "How to file the TDAC" },
+      {
+        type: "ol",
+        items: [
+          "Go to the official portal, tdac.immigration.go.th, and choose 'Arrival Card'.",
+          "Enter your passport details, flight number and where you'll stay in Thailand.",
+          "Complete the short health declaration.",
+          "Submit within 72 hours before arrival and save the confirmation.",
+        ],
+      },
+      { type: "h2", id: "facts", text: "Key facts" },
+      {
+        type: "table",
+        head: ["", "TDAC"],
+        rows: [
+          ["Who needs it", "All foreign visitors, including visa-exempt Indians"],
+          ["When", "Within 72 hours before arrival"],
+          ["Cost", "Free"],
+          ["Mistakes", "You can't edit a submitted form — submit a new one"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Each traveller, including children, needs their own card (you can add family members in one submission).",
+          "Use the same passport you'll travel on.",
+          "Beware of agents charging fees for the TDAC — it's free on the official site.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Do Indians need the TDAC if Thailand is visa-free?", answer: "Yes. The TDAC is required even for visa-exempt travellers." },
+      { question: "When should I fill in the TDAC?", answer: "Within 72 hours before you arrive in Thailand." },
+      { question: "Is the Thailand Digital Arrival Card free?", answer: "Yes, it's free on the official immigration portal." },
+      { question: "Can I edit my TDAC after submitting?", answer: "No. If you made a mistake, submit a new form." },
+    ],
+    sources: [
+      { name: "Business Today — Thailand visa-free for Indians, but you still need this document", url: "https://www.businesstoday.in/nri/visa/story/thailand-back-to-being-visa-free-for-indians-but-you-will-still-need-this-document-543268-2026-07-16" },
+      { name: "Outlook Traveller — Thailand Digital Arrival Card mandatory from May 1", url: "https://www.outlooktraveller.com/News/thailand-introduces-digital-arrival-card-for-tourists" },
+      { name: "Zurich Kotak — Thailand Digital Arrival Card for Indian travellers", url: "https://www.zurichkotak.com/knowledge-center/travel-insurance/thailand-digital-arrival-card" },
+    ],
+    methodology: "Compiled from Business Today, Outlook Traveller and Zurich Kotak, checked 2 December 2026. Always use the official Thai immigration portal.",
+  },
+  {
+    id: "in-e-passport-india",
+    slug: "e-passport-india-chip-how-to-get",
+    title: "India's e-passport: what the chip does and how to get one",
+    seoTitle: "India e-Passport: What the Chip Does and How to Get One",
+    subtitle: "Chip-enabled passports are now issued across India's passport network. Your old passport stays valid until it expires.",
+    excerpt:
+      "India's chip-enabled e-passport is issued across Passport Seva Kendras since 2025. What the chip stores, whether you need to swap, and how to apply.",
+    category: "travel",
+    tags: ["Passport", "e-Passport", "Passport Seva", "International Travel"],
+    publishedAt: "2026-12-02T09:30:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "The view from a plane window at sunset",
+    keyTakeaways: [
+      "The MEA says e-passports have been issued since 26 May 2025 across all passport offices, Passport Seva Kendras and Post Office PSKs.",
+      "An embedded chip holds your details and biometric data in encrypted form.",
+      "Existing non-chip passports remain valid until they expire — you don't need to replace yours early.",
+      "Apply as usual through Passport Seva; new and renewed passports are issued as e-passports.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: you don't need to do anything special. When you apply for a new passport or renew an old one through Passport Seva, you'll receive a chip-enabled e-passport. Your current passport works until its expiry date." },
+      { type: "h2", id: "what", text: "What's different about an e-passport" },
+      {
+        type: "table",
+        head: ["Feature", "What it means"],
+        rows: [
+          ["Embedded chip", "Stores your personal and biometric data, encrypted"],
+          ["Symbol on cover", "Marks it as an e-passport"],
+          ["Faster checks", "Supports automated border gates where available"],
+          ["Harder to forge", "The chip data can be checked against the printed page"],
+        ],
+      },
+      { type: "h2", id: "apply", text: "How to apply" },
+      {
+        type: "ol",
+        items: [
+          "Register on the Passport Seva portal or mPassport Seva app.",
+          "Fill in the form and pay the fee online.",
+          "Book an appointment at a Passport Seva Kendra or Post Office PSK.",
+          "Attend with original documents for biometrics and verification.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Keep the passport away from strong magnets and don't bend the cover where the chip sits.",
+          "Use only passportindia.gov.in or the official app — avoid agents charging extra.",
+          "Check the official fee on the portal before you pay.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Do I need to replace my old passport with an e-passport?", answer: "No. Your current passport remains valid until it expires." },
+      { question: "How do I get an e-passport in India?", answer: "Apply or renew through Passport Seva; new passports are issued with a chip." },
+      { question: "What does the e-passport chip store?", answer: "Your personal details and biometric data, in encrypted form." },
+      { question: "Where are e-passports issued?", answer: "Across passport offices, Passport Seva Kendras and Post Office Passport Seva Kendras, according to the MEA." },
+    ],
+    sources: [
+      { name: "News On AIR — Passport Seva Programme 2.0", url: "https://newsonair.gov.in/eam-dr-s-jaishankar-says-passport-seva-programme-2-0-enhancing-ease-of-travel-and-citizen-services/" },
+      { name: "Business Standard — e-Passports in India: benefits and rollout", url: "https://www.business-standard.com/immigration/e-passports-in-india-check-benefits-rollout-and-who-can-get-them-125110501362_1.html" },
+      { name: "The Print — 80 lakh e-passports issued; all passports chipped by 2035", url: "https://theprint.in/diplomacy/80-lakh-e-passports-issued-since-may-all-passports-by-may-2035-to-be-chipped-mea-official/2786961" },
+    ],
+    methodology: "Compiled from MEA statements reported by News On AIR, Business Standard and The Print, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);

@@ -1562,6 +1562,128 @@ const drafts: Draft[] = [
     ],
     methodology: "Prices and product details read from Allbirds' Canadian store on 2 December 2026 (first listed size). Not wear-tested.",
   },
+  {
+    id: "ca-passport-online-renewal",
+    slug: "renew-canadian-passport-online-fee",
+    title: "Renewing your Canadian passport online: fees and what to know",
+    seoTitle: "Renew a Canadian Passport Online: Fees and Rules",
+    subtitle: "Online renewal is open to eligible adults, and the 10-year fee rose to $163.50 in March 2026.",
+    excerpt:
+      "Eligible adults can renew a Canadian passport online. The 10-year fee is $163.50 since March 31, 2026, the same online or in person. Steps and pitfalls.",
+    category: "travel",
+    tags: ["Passport", "IRCC", "International Travel", "Travel Admin"],
+    publishedAt: "2026-12-02T10:00:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A map, notebook, camera and backpack laid out for trip planning",
+    keyTakeaways: [
+      "Eligible adults in Canada can renew their passport online through an IRCC secure account.",
+      "Since March 31, 2026, a 10-year adult passport in Canada costs $163.50 (it was $160).",
+      "The fee is the same whether you renew online, in person or by mail.",
+      "Your current passport is cancelled when you submit — don't renew online right before a trip.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: if you're an eligible adult in Canada and don't need to travel soon, renew online through your IRCC account, upload a digital photo and pay $163.50 for a 10-year passport. If you're travelling in the next few weeks, use urgent or express service in person instead." },
+      { type: "h2", id: "fees", text: "Fees in Canada" },
+      {
+        type: "table",
+        head: ["Passport", "Fee (from March 31, 2026)"],
+        rows: [
+          ["Adult, 10 years", "$163.50"],
+          ["Applying from outside Canada (10 years)", "$266.25"],
+          ["Same price online, in person or by mail", "Yes"],
+        ],
+      },
+      { type: "h2", id: "steps", text: "How to renew online" },
+      {
+        type: "ol",
+        items: [
+          "Check you're eligible on canada.ca (adult renewal, passport not damaged).",
+          "Sign in to your IRCC secure account and start the online renewal.",
+          "Upload a compliant digital photo.",
+          "Pay the fee and submit; your old passport is cancelled.",
+          "Wait for the new passport by mail.",
+        ],
+      },
+      { type: "h2", id: "tips", text: "Tips" },
+      {
+        type: "ul",
+        items: [
+          "Don't book travel until the new passport arrives.",
+          "Use only canada.ca — avoid third-party renewal services.",
+          "For urgent travel, visit a Service Canada passport office with proof of travel.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Can I renew my Canadian passport online?", answer: "Yes, if you're an eligible adult; check eligibility on canada.ca." },
+      { question: "How much is a Canadian passport in 2026?", answer: "$163.50 for a 10-year adult passport in Canada since March 31, 2026." },
+      { question: "Is online renewal cheaper?", answer: "No. The fee is the same online, in person or by mail." },
+      { question: "What happens to my old passport?", answer: "It's cancelled when you submit the online renewal." },
+    ],
+    sources: [
+      { name: "IRCC — Passport and travel document fee changes", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-passports/fees/fee-changes-passport.html" },
+      { name: "IRCC — Renew your passport online", url: "https://www.canada.ca/en/immigration-refugees-citizenship/services/application/online-account.html" },
+      { name: "Narcity — Canada lets all adults renew their passport online", url: "https://www.narcity.com/canadian-passport-renewal-online-eligible-adults" },
+    ],
+    methodology: "Compiled from IRCC and Narcity, checked 2 December 2026.",
+  },
+  {
+    id: "ca-carry-on-liquids-catsa",
+    slug: "carry-on-liquids-rules-canada-catsa-ct",
+    title: "Carry-on liquids in Canada: the 100 mL rule and the new CT scanner lanes",
+    seoTitle: "Carry-On Liquids in Canada: 100 mL Rule and CT Lanes",
+    subtitle: "Canada still has the 100 mL limit. In CT-equipped lanes, you can leave your liquids bag in your carry-on.",
+    excerpt:
+      "CATSA still limits carry-on liquids to 100 mL containers in a 1 L bag. In CT scanner lanes you can leave the bag packed. Medication and baby food exceptions.",
+    category: "travel",
+    tags: ["Airports", "CATSA", "Hand Luggage", "Holiday Travel"],
+    publishedAt: "2026-12-02T09:30:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "The view from a plane window at sunset",
+    keyTakeaways: [
+      "Liquids, aerosols and gels in carry-ons must be 100 mL or less, fitting in one 1 L clear resealable bag.",
+      "In CT-equipped screening lanes, you can keep that bag (and laptops) inside your carry-on.",
+      "Without a CT sign, take the bag and large electronics out as usual.",
+      "Medication, baby formula and breast milk aren't limited to 100 mL.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: pack liquids as you always have — 100 mL containers in a 1 L clear bag. If you get a CT lane, you won't need to take them out. Bigger containers go in checked baggage." },
+      { type: "h2", id: "rules", text: "The rules" },
+      {
+        type: "table",
+        head: ["Item", "Carry-on rule"],
+        rows: [
+          ["Liquids, aerosols, gels", "100 mL or less each, in one 1 L clear bag"],
+          ["CT scanner lanes", "Bag and laptops can stay in your carry-on"],
+          ["Standard lanes", "Take the bag and large electronics out"],
+          ["Medication", "Not limited to 100 mL — bring what you need"],
+          ["Baby formula, breast milk", "Allowed in reasonable quantities"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Holiday travel tips" },
+      {
+        type: "ul",
+        items: [
+          "Wrapped gifts may be unwrapped at screening — wrap them after you arrive.",
+          "Snow globes and jars of jam or sauce count as liquids.",
+          "Arrive early; airports are busiest around the holidays.",
+          "Check CATSA's online tool to see whether an item can go in your carry-on.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Has Canada dropped the 100 mL rule?", answer: "No. The 100 mL limit still applies, but CT lanes let you leave liquids in your bag." },
+      { question: "Which airports have CT scanners?", answer: "CATSA is rolling them out over several years; look for CT signs at screening or check CATSA's site." },
+      { question: "Can I bring medication over 100 mL?", answer: "Yes. Liquid medication isn't limited to 100 mL." },
+      { question: "Can I take wrapped presents through security?", answer: "Yes, but they may need to be unwrapped, so wrap them after the flight." },
+    ],
+    sources: [
+      { name: "CATSA — CT X-ray technology", url: "https://www.catsa-acsta.gc.ca/en/ct-x-ray" },
+      { name: "CATSA — Holiday travel survival guide for security screening", url: "https://www.catsa-acsta.gc.ca/en/blog/2025/holiday-travel-survival-guide-security-screening" },
+      { name: "CBC — New airport technology lets liquids, laptops stay in carry-ons", url: "https://www.cbc.ca/lite/story/1.7402232" },
+    ],
+    methodology: "Compiled from CATSA and CBC, checked 2 December 2026.",
+  },
 ];
 
 export const articles = buildArticles("ca", drafts);

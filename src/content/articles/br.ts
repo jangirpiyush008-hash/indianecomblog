@@ -1547,6 +1547,120 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir do Código de Defesa do Consumidor e de orientações dos Procons, conferido em 2 de dezembro de 2026.",
   },
+  {
+    id: "br-pedagio-free-flow",
+    slug: "pedagio-free-flow-como-pagar-evitar-multa",
+    title: "Pedágio free flow: como pagar e evitar a multa de R$ 195,23",
+    seoTitle: "Pedágio Free Flow: Como Pagar e Evitar Multa",
+    subtitle: "Sem cancela, a cobrança é pela placa. Quem não paga no prazo leva multa grave e 5 pontos na CNH.",
+    excerpt:
+      "No pedágio free flow não há cancela: pague pela placa no prazo da concessionária ou leve multa de R$ 195,23 e 5 pontos. Como consultar e pagar e evitar golpes.",
+    category: "travel",
+    tags: ["Free Flow", "Pedágio", "Viagem de Carro", "CNH"],
+    publishedAt: "2026-12-02T10:00:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Um ônibus estacionado numa estrada de serra ao entardecer",
+    keyTakeaways: [
+      "No free flow, pórticos leem a placa ou a tag, sem parar o carro.",
+      "Sem tag, você precisa pagar a tarifa no prazo informado pela concessionária.",
+      "Não pagar é evasão de pedágio: infração grave, multa de R$ 195,23 e 5 pontos na CNH.",
+      "Consulte e pague pelo app CNH do Brasil ou pelos canais oficiais da concessionária — há centenas de sites falsos.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: depois de passar por um pórtico free flow sem tag, abra o app CNH do Brasil (Veículos → seu veículo → Pedágio Eletrônico) ou o site oficial da concessionária e pague dentro do prazo. Com tag ativa, a cobrança é automática." },
+      { type: "h2", id: "como", text: "Como consultar e pagar" },
+      {
+        type: "ol",
+        items: [
+          "No app CNH do Brasil, vá em Veículos, escolha o carro e toque em Pedágio Eletrônico.",
+          "Ou use o site ou app oficial da concessionária da rodovia, informando a placa.",
+          "Pague pelo canal oficial dentro do prazo informado.",
+          "Guarde o comprovante.",
+        ],
+      },
+      { type: "h2", id: "multa", text: "Se não pagar" },
+      {
+        type: "table",
+        head: ["", "Consequência"],
+        rows: [
+          ["Infração", "Evasão de pedágio (grave)"],
+          ["Multa", "R$ 195,23"],
+          ["Pontos", "5 pontos na CNH"],
+          ["Prazo", "Varia por concessionária — confira o informado"],
+        ],
+      },
+      { type: "h2", id: "golpes", text: "Cuidado com golpes" },
+      { type: "p", text: "Há relatos de centenas de sites falsos que imitam portais de pagamento do free flow. Desconfie de links por SMS ou WhatsApp e pague só pelo app CNH do Brasil ou pelos canais oficiais da concessionária." },
+    ],
+    faq: [
+      { question: "Como pagar o pedágio free flow?", answer: "Pelo app CNH do Brasil ou pelos canais oficiais da concessionária, informando a placa, dentro do prazo." },
+      { question: "Qual a multa por não pagar o free flow?", answer: "R$ 195,23 e 5 pontos na CNH, por evasão de pedágio (infração grave)." },
+      { question: "Qual o prazo para pagar?", answer: "Varia por concessionária; confira o prazo informado no canal oficial." },
+      { question: "Preciso pagar se tenho tag?", answer: "Não manualmente: com tag ativa, a cobrança é automática." },
+    ],
+    sources: [
+      { name: "Serpro — Free flow", url: "https://www.serpro.gov.br/menu/noticias/noticias-2026/free-flow" },
+      { name: "Gazeta do Povo — Como pagar o pedágio free flow: regras, prazo e multa", url: "https://www.gazetadopovo.com.br/brasil/como-pagar-o-pedagio-free-flow-veja-regras-prazo-consulta-e-multa/" },
+      { name: "Diário do Rio — Prazo para pagar pedágio em atraso", url: "https://diariodorio.com/rio-de-janeiro/mobilidade/2026/11/16/free-flow-motoristas-tem-ate-esta-segunda-feira-para-pagar-pedagio-em-atraso-e-evitar-multa.html" },
+    ],
+    methodology: "Reunido a partir de Serpro, Gazeta do Povo e Diário do Rio, conferido em 2 de dezembro de 2026.",
+  },
+  {
+    id: "br-seguro-viagem-europa",
+    slug: "seguro-viagem-europa-obrigatorio-30-mil-euros",
+    title: "Seguro viagem para a Europa: por que é obrigatório e o que precisa cobrir",
+    seoTitle: "Seguro Viagem Europa: Obrigatório e Cobertura Mínima",
+    subtitle: "Brasileiros não precisam de visto para o Espaço Schengen, mas devem ter seguro com no mínimo 30 mil euros em despesas médicas.",
+    excerpt:
+      "Para entrar no Espaço Schengen, brasileiros precisam de seguro viagem com cobertura mínima de 30 mil euros. O que exigir na apólice e como comprovar.",
+    category: "travel",
+    tags: ["Seguro Viagem", "Europa", "Schengen", "Viagem Internacional"],
+    publishedAt: "2026-12-02T09:30:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Nuvens vistas de cima ao amanhecer",
+    keyTakeaways: [
+      "Brasileiros entram no Espaço Schengen sem visto para estadas de até 90 dias.",
+      "Mesmo assim, é exigido seguro com cobertura mínima de 30 mil euros para despesas médicas e hospitalares.",
+      "A apólice deve valer em todos os países do roteiro e durante toda a viagem.",
+      "Leve o certificado impresso ou no celular — a imigração pode pedir.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: contrate um seguro viagem com pelo menos 30 mil euros de cobertura médica, válido para todos os países Schengen do roteiro e todos os dias da viagem, e leve o certificado." },
+      { type: "h2", id: "exigencias", text: "O que a apólice precisa ter" },
+      {
+        type: "table",
+        head: ["Requisito", "Detalhe"],
+        rows: [
+          ["Cobertura médica", "Mínimo de 30 mil euros"],
+          ["Área", "Todos os países do Espaço Schengen visitados"],
+          ["Período", "Toda a estada"],
+          ["Repatriação", "Recomendada (médica e funerária)"],
+        ],
+      },
+      { type: "h2", id: "dicas", text: "Dicas" },
+      {
+        type: "ul",
+        items: [
+          "Para viagens com esqui ou esportes, confira se a apólice cobre essas atividades.",
+          "Alguns cartões de crédito oferecem seguro — confira se atende ao mínimo exigido.",
+          "Leve o certificado em inglês ou no idioma do país.",
+          "O seguro é diferente do ETIAS, a autorização de viagem que a UE prevê começar a exigir.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Seguro viagem é obrigatório para a Europa?", answer: "Sim, para o Espaço Schengen, com cobertura mínima de 30 mil euros em despesas médicas." },
+      { question: "Brasileiro precisa de visto para a Europa?", answer: "Não para turismo de até 90 dias no Espaço Schengen, mas precisa do seguro." },
+      { question: "O seguro do cartão de crédito vale?", answer: "Pode valer, se atender à cobertura mínima e às regras. Confira o certificado." },
+      { question: "A imigração pede o seguro?", answer: "Pode pedir. Leve o certificado impresso ou no celular." },
+    ],
+    sources: [
+      { name: "Melhores Destinos — Seguro viagem Europa", url: "https://www.melhoresdestinos.com.br/seguro-viagem-europa.html" },
+      { name: "Itatiaia — Seguro viagem é obrigatório? Saiba quando contratar", url: "https://www.itatiaia.com.br/turismo/seguro-viagem-e-obrigatorio-saiba-quando-contratar/" },
+      { name: "360meridianos — Seguro viagem Europa", url: "https://www.360meridianos.com/dica/seguro-viagem-europa" },
+    ],
+    methodology: "Reunido a partir de Melhores Destinos, Itatiaia e 360meridianos, conferido em 2 de dezembro de 2026. Confirme as exigências no consulado do país de destino.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);
