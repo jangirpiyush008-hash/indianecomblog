@@ -98,13 +98,14 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["Dubai Metro", "Nol Card", "RTA", "Public Transport"],
     publishedAt: "2026-11-26T09:00:00+04:00",
+    updatedAt: "2026-12-03T12:00:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A coach parked in the mountains at dusk",
     keyTakeaways: [
       "You need a Nol card (or ticket) for Dubai Metro, buses, tram and some water transport.",
       "Silver is the standard anonymous card; Gold gives access to the Gold Class cabin at double the fare; Blue is personalised; Red is a paper ticket for occasional trips.",
       "The RTA splits Dubai into 7 zones. You pay by zones crossed, with fares capped above 2 zones.",
-      "Prices vary between sources — check the RTA's official Nol fares page.",
+      "No card? Since October 2026 you can buy a QR ticket in the Nol Pay or S'hail app and scan your phone instead (AED 2 service fee per purchase).",
     ],
     body: [
       { type: "h2", id: "card-types", text: "Which card to get" },
@@ -138,17 +139,29 @@ const drafts: Draft[] = [
           "Keep a minimum balance for your trip — you can't exit with a negative fare.",
         ],
       },
+      { type: "h2", id: "qr-tickets", text: "QR tickets on your phone" },
+      {
+        type: "p",
+        text: "Since 9 October 2026 the RTA has offered digital QR tickets as an alternative to the paper Red ticket. Buy one in the Nol Pay or S'hail app, then scan the code on your phone at the Metro gate, on the bus reader or on the tram. An AED 2 service fee is added to each purchase, unused tickets stay valid for up to 90 days, and they can't be shared. Screenshots won't work because the code refreshes.",
+      },
+      {
+        type: "p",
+        text: "This is the first phase of the RTA's Nol upgrade. A next-generation Nol–Jaywan card began a pilot in November 2026, and later phases are expected to add bank-card and digital-wallet payments. Existing Silver, Gold and Blue cards keep working.",
+      },
     ],
     faq: [
-      { question: "Which Nol card should a tourist get?", answer: "For a few trips, a Red ticket; for a longer stay with many trips, a Silver card." },
+      { question: "Which Nol card should a tourist get?", answer: "For a few trips, a Red ticket or a QR ticket in the Nol Pay or S'hail app; for a longer stay with many trips, a Silver card." },
+      { question: "Can I use Dubai Metro without a Nol card?", answer: "Yes. Buy a QR ticket in the Nol Pay or S'hail app and scan your phone at the gate. Each purchase carries an AED 2 service fee." },
       { question: "How many fare zones does Dubai have?", answer: "Seven. Fares depend on how many zones you cross, with a cap above two." },
     ],
     sources: [
       { name: "RTA — Nol fares and zones", url: "https://rta.ae/wps/portal/rta/ae/public-transport/Nol-Fares?lang=en" },
       { name: "Emirates 24|7 — Dubai Nol card guide 2026", url: "https://www.emirates247.com/uae-guide/dubai-nol-card-guide-2026-which-card-should-you-get-how-much-does-it-cost-and-where-can-you-use-it/6390" },
       { name: "Visit Dubai — Getting around Dubai", url: "https://www.visitdubai.com/en/plan-your-trip/getting-around-dubai" },
+      { name: "Khaleej Times — Commuters can now use QR codes on Dubai Metro, buses, trams", url: "https://www.khaleejtimes.com/uae/transport/red-nol-ticket-holders-use-qr-codes-dubai-metro-buses-trams" },
+      { name: "Gulf News — Dubai Metro, bus and tram QR tickets: how to buy and use them", url: "https://gulfnews.com/living-in-uae/transport/dubai-metro-nol-qr-tickets-how-to-buy-use-fares-1.500707666" },
     ],
-    methodology: "Compiled from the RTA and Dubai news guides, checked 26 November 2026. Fares are not stated as fact where sources conflict.",
+    methodology: "Compiled from the RTA and Dubai news guides, checked 3 December 2026. Fares are not stated as fact where sources conflict.",
   },
   {
     id: "ae-hesabati-sim-check",

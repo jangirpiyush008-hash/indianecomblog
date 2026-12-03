@@ -151,13 +151,14 @@ const drafts: Draft[] = [
     category: "technology",
     tags: ["Kündigungsbutton", "Verbraucherrecht", "Abos", "BGB"],
     publishedAt: "2026-11-26T08:00:00+01:00",
+    updatedAt: "2026-12-03T09:00:00+01:00",
     heroImage: "https://images.unsplash.com/photo-1586880244406-556ebe35f282?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Eine Person surft in einem Onlineshop",
     keyTakeaways: [
       "Seit 1. Juli 2022 gilt § 312k BGB: Online abschließbare Dauerverträge müssen online kündbar sein.",
       "Der Button muss gut lesbar sein, etwa mit „Verträge hier kündigen“ beschriftet.",
       "Fehlt der Button oder ist er falsch umgesetzt, können Sie jederzeit und ohne Einhaltung einer Frist kündigen.",
-      "Ausnahmen gelten u. a. für bestimmte Finanzdienstleistungen.",
+      "BGH 2026: Auf der Bestätigungsseite sind keine Alternativangebote wie „Pausieren“ erlaubt, und die Pflicht gilt auch in Apps.",
     ],
     body: [
       { type: "h2", id: "was-gilt", text: "Was das Gesetz vorschreibt" },
@@ -175,6 +176,15 @@ const drafts: Draft[] = [
           "Speichern Sie die Bestätigung – das Unternehmen muss den Eingang unverzüglich per E-Mail bestätigen.",
         ],
       },
+      { type: "p", text: "Ausnahmen gelten u. a. für bestimmte Finanzdienstleistungen." },
+      { type: "h2", id: "bgh-2026", text: "Was der BGH 2026 klargestellt hat" },
+      {
+        type: "ul",
+        items: [
+          "Keine Ablenkung auf der Bestätigungsseite (Urteil vom 16. Juli 2026, I ZR 200/25): Nach dem Klick auf den Button darf die Seite nur die gesetzlich vorgesehenen Angaben und die Bestätigungsschaltfläche enthalten. Hinweise wie „Vertrag lieber pausieren“ sind unzulässig. Geklagt hatte der Verbraucherzentrale Bundesverband gegen die Fitnessstudiokette FitX.",
+          "Auch in Apps (Urteil vom 21. Oktober 2026, I ZR 243/25): Die Pflicht zum Kündigungsbutton gilt grundsätzlich auch in Smartphone-Apps – allerdings erst, wenn ein kostenpflichtiger Dauervertrag geschlossen ist. Eine bloße Registrierung reicht nicht, und Verträge, bei denen man nur mit seinen Daten bezahlt, sind nicht erfasst.",
+        ],
+      },
       { type: "h2", id: "kein-button", text: "Wenn der Button fehlt" },
       {
         type: "callout",
@@ -186,12 +196,16 @@ const drafts: Draft[] = [
     faq: [
       { question: "Seit wann gibt es den Kündigungsbutton?", answer: "Seit dem 1. Juli 2022 (§ 312k BGB)." },
       { question: "Was passiert, wenn es keinen Kündigungsbutton gibt?", answer: "Dann können Sie den Vertrag jederzeit ohne Kündigungsfrist kündigen." },
+      { question: "Darf mir der Anbieter beim Kündigen noch eine Pause oder ein Angebot vorschlagen?", answer: "Nicht auf der Bestätigungsseite des Kündigungsbuttons. Der BGH hat am 16. Juli 2026 (I ZR 200/25) entschieden, dass dort nur die gesetzlich vorgesehenen Angaben stehen dürfen." },
+      { question: "Gilt der Kündigungsbutton auch in Apps?", answer: "Ja, sobald Sie in der App einen kostenpflichtigen Dauervertrag abgeschlossen haben (BGH, 21. Oktober 2026, I ZR 243/25)." },
     ],
     sources: [
       { name: "Verbraucherzentrale — Kündigungsbutton", url: "https://www.verbraucherzentrale.de/kuendigungsbutton" },
       { name: "§ 312k BGB — gesetze-im-internet.de", url: "https://www.gesetze-im-internet.de/bgb/__312k.html" },
+      { name: "vzbv — Kündigen ohne Tricks (BGH, I ZR 200/25)", url: "https://www.vzbv.de/urteile/kuendigen-ohne-tricks" },
+      { name: "IT-Recht Kanzlei — Kündigungsbutton in Apps (BGH, I ZR 243/25)", url: "https://www.it-recht-kanzlei.de/kuendigungsbutton-in-apps-ab-wann-pflicht.html" },
     ],
-    methodology: "Zusammengestellt aus dem Gesetzestext und Informationen der Verbraucherzentrale, Stand 26. November 2026.",
+    methodology: "Zusammengestellt aus dem Gesetzestext, Informationen der Verbraucherzentrale und Berichten zu den BGH-Urteilen von 2026, Stand 3. Dezember 2026.",
   },
   {
     id: "de-feiertage-2027",

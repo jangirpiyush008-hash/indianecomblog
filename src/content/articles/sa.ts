@@ -86,12 +86,13 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["Saudi eVisa", "Visit Saudi", "Umrah", "Tourism"],
     publishedAt: "2026-11-26T09:00:00+03:00",
+    updatedAt: "2026-12-03T10:00:00+03:00",
     heroImage: "https://images.unsplash.com/photo-1488085061387-422e29b40080?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "The view from a plane window at sunset",
     keyTakeaways: [
       "The eVisa is valid for 12 months, multiple entry, with up to 90 days in total in Saudi Arabia.",
       "It covers tourism, family visits and Umrah — not Hajj or academic study.",
-      "Citizens of around 66 countries are eligible (lists vary by source); India and Pakistan are not on the list.",
+      "The official portal lists 72 eligible countries after Mexico, Serbia, Bosnia and Herzegovina and North Macedonia were added in November 2026; India and Pakistan are not on the list.",
       "Apply on the official Visit Saudi portal; the fee includes mandatory health insurance and isn't refundable.",
     ],
     body: [
@@ -107,7 +108,7 @@ const drafts: Draft[] = [
       { type: "h2", id: "who", text: "Who can apply" },
       {
         type: "p",
-        text: "Most 2026 lists name around 66 eligible countries, including the US, Canada, the UK and most of Europe. India and Pakistan aren't eligible for the standard eVisa. Check the Visit Saudi portal for the current list — it changes.",
+        text: "The Visit Saudi eVisa portal now says citizens of 72 countries can apply, including the US, Canada, the UK and most of Europe. The latest additions, announced on 5 November 2026, were Mexico, Serbia, Bosnia and Herzegovina and North Macedonia. India and Pakistan still aren't eligible for the standard eVisa. Check the portal before you apply — the list changes.",
       },
       { type: "h2", id: "how", text: "How to apply" },
       {
@@ -124,13 +125,15 @@ const drafts: Draft[] = [
     faq: [
       { question: "How long can I stay on a Saudi eVisa?", answer: "Up to 90 days in total during the eVisa's 12-month validity." },
       { question: "Can I perform Umrah on a tourist eVisa?", answer: "Yes. Umrah is permitted; Hajj is not." },
+      { question: "How many countries are eligible for the Saudi eVisa?", answer: "72, according to the official Visit Saudi eVisa portal in December 2026." },
     ],
     sources: [
+      { name: "Visit Saudi — Official eVisa portal", url: "https://visa.visitsaudi.com/" },
       { name: "Khaleej Times — How UAE and GCC residents can apply for a Saudi eVisa", url: "https://www.khaleejtimes.com/world/gulf/heres-how-uae-gcc-residents-can-apply-for-a-saudi-evisa" },
       { name: "Gulf News — Saudi eVisa: who is eligible and how to apply", url: "https://gulfnews.com/gulfnews/living-in-uae/visa-immigration/saudi-evisa-who-is-eligible-for-visa-on-arrival-in-saudi-arabia-1.1673617485700" },
       { name: "Wego — Saudi eVisa 2026", url: "https://blog.wego.com/saudi-e-visa/" },
     ],
-    methodology: "Compiled from Gulf news outlets and travel guides, checked 26 November 2026. Eligibility counts vary between sources; confirm on the official portal.",
+    methodology: "Compiled from the official Visit Saudi eVisa portal, Gulf news outlets and travel guides, checked 3 December 2026.",
   },
   {
     id: "sa-absher-guide",
@@ -143,6 +146,7 @@ const drafts: Draft[] = [
     category: "technology",
     tags: ["Absher", "Iqama", "Exit Re-Entry Visa", "Riyadh"],
     publishedAt: "2026-11-26T08:00:00+03:00",
+    updatedAt: "2026-12-03T10:00:00+03:00",
     heroImage: "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A person using a laptop and a phone",
     keyTakeaways: [
@@ -167,6 +171,14 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "authorise", text: "Authorising someone else" },
       { type: "p", text: "Absher now lets you electronically authorise another person to complete certain services for you — 23 at launch, including cancelling exit/re-entry visas and reporting a lost Iqama." },
+      { type: "h2", id: "new-services", text: "Newer services" },
+      {
+        type: "ul",
+        items: [
+          "Absher Travel for Visitors (launched 26 October 2026): visitors arriving by land, including GCC nationals, can enter their traveller, vehicle and insurance details in the Absher app before reaching the border crossing.",
+          "Driving licence printing: Absher Individuals now offers a service to print your driving licence. Absher shows the fee before you pay.",
+        ],
+      },
       { type: "callout", title: "Check timing rules", text: "Some services depend on your Iqama's remaining validity. If an exit/re-entry visa expires while you're abroad, self-service extension may no longer be possible — act before it lapses." },
     ],
     faq: [
@@ -177,8 +189,9 @@ const drafts: Draft[] = [
       { name: "ARY News — Absher unlocks 23 services through electronic authorization", url: "https://arynews.tv/absher-unlocks-23-services-through-electronic-authorization" },
       { name: "Wego — Saudi exit/re-entry visa extension on Absher and Muqeem", url: "https://blog.wego.com/saudi-exit-re-entry-visa-extension/" },
       { name: "Gulf News — Saudi Arabia revises fees for visa and Iqama services", url: "https://gulfnews.com/world/gulf/saudi/saudi-arabia-revises-fees-for-seven-services-including-visa-and-iqama-renewals-1.500010679" },
+      { name: "Saudi Gazette — Interior Ministry launches 'Absher Travel for Visitors' at land border crossings", url: "https://saudigazette.com.sa/article/665749/saudi-arabia/interior-ministry-launches-absher-travel-for-visitors-service-at-land-border-crossings" },
     ],
-    methodology: "Compiled from Gulf news coverage and residents' guides, checked 26 November 2026. Fees are not stated because sources conflict; Absher shows the current fee.",
+    methodology: "Compiled from Gulf news coverage and residents' guides, checked 3 December 2026. Fees are not stated because sources conflict; Absher shows the current fee.",
   },
   {
     id: "sa-public-holidays-2027",

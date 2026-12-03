@@ -8,16 +8,17 @@ const drafts: Draft[] = [
     seoTitle: "Free Credit Report in Canada: Equifax & TransUnion",
     subtitle: "Both Canadian credit bureaus give you your report free online, updated monthly. Equifax's score is free too. Here's how.",
     excerpt:
-      "Equifax and TransUnion both let you see your credit report free online, updated monthly. Equifax also shows your score free; TransUnion's free score is for Quebec residents.",
+      "Equifax and TransUnion both let you see your credit report free online, updated monthly. Equifax also shows your score free; TransUnion's free score is for Ontario and Quebec residents.",
     category: "money",
     tags: ["Credit Report", "Credit Score", "Equifax", "TransUnion", "FCAC"],
     publishedAt: "2026-11-25T09:00:00-05:00",
+    updatedAt: "2026-12-03T08:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Laptop screen showing financial charts",
     featured: true,
     keyTakeaways: [
       "Equifax and TransUnion both let you view your credit report free online, updated monthly.",
-      "Equifax's credit score is free online. TransUnion's free online score is only for Quebec residents.",
+      "Equifax's credit score is free online. TransUnion's free online score is for Ontario and Quebec residents.",
       "You can also request free reports by phone, mail or in person.",
       "Phone: Equifax 1-800-465-7166, TransUnion 1-800-663-9980.",
     ],
@@ -33,7 +34,7 @@ const drafts: Draft[] = [
         head: ["", "Equifax", "TransUnion"],
         rows: [
           ["Credit report online", "Free, updated monthly", "Free 'Consumer Disclosure', updated monthly"],
-          ["Credit score online", "Free, updated monthly", "Free for Quebec residents only"],
+          ["Credit score online", "Free, updated monthly", "Free for Ontario and Quebec residents (with the Consumer Disclosure)"],
           ["By phone", "1-800-465-7166", "1-800-663-9980"],
           ["By mail or in person", "Yes (two pieces of ID in person)", "Yes (two pieces of ID in person)"],
         ],
@@ -69,7 +70,7 @@ const drafts: Draft[] = [
     faq: [
       {
         question: "Is my credit score free in Canada?",
-        answer: "Equifax's score is free online. TransUnion's free online score is available to Quebec residents only, per the FCAC.",
+        answer: "Equifax's score is free online. TransUnion's online score is free for residents of Ontario and Quebec as part of the Consumer Disclosure, per the FCAC.",
       },
       {
         question: "How often is the free report updated?",
@@ -80,7 +81,7 @@ const drafts: Draft[] = [
       { name: "Government of Canada (FCAC) — Getting your credit report and credit score", url: "https://www.canada.ca/en/financial-consumer-agency/services/credit-reports-score/order-credit-report.html" },
       { name: "Equifax Canada — How to get a free credit report", url: "https://www.equifax.ca/personal/education/credit-score/articles/-/learn/how-to-get-a-free-credit-report/" },
     ],
-    methodology: "Compiled from the Financial Consumer Agency of Canada and Equifax Canada, checked 25 November 2026.",
+    methodology: "Compiled from the Financial Consumer Agency of Canada and Equifax Canada, checked 3 December 2026.",
   },
   {
     id: "ca-flight-delay-compensation",

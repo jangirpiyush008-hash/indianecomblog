@@ -12,6 +12,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["FICP", "Banque de France", "Crédit", "Fichage bancaire"],
     publishedAt: "2026-11-25T09:00:00+01:00",
+    updatedAt: "2026-12-03T09:00:00+01:00",
     heroImage: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Une personne paie en ligne avec une carte bancaire",
     featured: true,
@@ -26,6 +27,11 @@ const drafts: Draft[] = [
       {
         type: "p",
         text: "Le Fichier national des incidents de remboursement des crédits aux particuliers (FICP) est géré par la Banque de France. Il recense les incidents de paiement caractérisés sur des crédits et les mesures de surendettement. Les prêteurs le consultent avant d'accorder un crédit.",
+      },
+      {
+        type: "callout",
+        title: "Nouveau : paiement fractionné et mini-crédits",
+        text: "Depuis le 20 novembre 2026, le paiement en 3 ou 4 fois et les mini-crédits de moins de 200 € relèvent du crédit à la consommation (directive européenne 2023/2225). La Banque de France a créé des codes spécifiques pour ces crédits dans le FICP, et les organismes qui les proposent peuvent désormais tenir compte d'une inscription.",
       },
       { type: "h2", id: "consulter", text: "Comment le consulter gratuitement" },
       {
@@ -66,8 +72,9 @@ const drafts: Draft[] = [
       { name: "Banque de France — Accéder aux informations vous concernant dans les fichiers d'incidents", url: "https://www.banque-france.fr/fr/a-votre-service/particuliers/fichiers-incident-bancaire" },
       { name: "CNIL — FICP : fichier national des incidents de remboursement", url: "https://www.cnil.fr/fr/ficp-fichier-national-des-incidents-de-remboursement-des-credits-aux-particuliers" },
       { name: "Banque de France — Huit idées reçues sur les fichiers d'incidents", url: "https://www.banque-france.fr/fr/actualites/huit-idees-recues-sur-les-inscriptions-aux-fichiers-dincidents-de-paiement" },
+      { name: "MoneyVox — Découvert, paiement en plusieurs fois, petits crédits : ce qui change à partir du 20 novembre", url: "https://www.moneyvox.fr/credit/actualites/111234/decouvert-paiement-en-plusieurs-fois-petits-credits-ce-qui-change-a-partir-du-20-novembre" },
     ],
-    methodology: "Rédigé à partir des informations de la Banque de France et de la CNIL, vérifiées le 25 novembre 2026.",
+    methodology: "Rédigé à partir des informations de la Banque de France et de la CNIL, vérifiées le 3 décembre 2026.",
   },
   {
     id: "fr-fin-bloctel-demarchage",
@@ -136,6 +143,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["Livret A", "LDDS", "LEP", "Épargne"],
     publishedAt: "2026-11-26T08:00:00+01:00",
+    updatedAt: "2026-12-03T09:00:00+01:00",
     heroImage: "https://images.unsplash.com/photo-1601597111158-2fceff292cdc?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Une main tape un code sur un distributeur",
     keyTakeaways: [
@@ -170,17 +178,24 @@ const drafts: Draft[] = [
         ],
       },
       { type: "callout", title: "Révision du taux", text: "Le taux du Livret A est réexaminé deux fois par an, en février et en août." },
+      { type: "h2", id: "fevrier-2027", text: "Et au 1er février 2027 ?" },
+      {
+        type: "p",
+        text: "Le prochain taux sera fixé à partir de la formule officielle (moyenne de l'inflation et du taux interbancaire €STR sur le second semestre 2026), puis annoncé par le gouvernement vers la mi-janvier. Les prévisions publiées en novembre 2026 (BPCE L'Observatoire, Guide de la Banque) le situent autour de 2,6 à 2,7 %. Ce ne sont que des estimations : le gouvernement peut retenir un autre taux, et 1,7 % reste en vigueur jusqu'au 31 janvier 2027.",
+      },
     ],
     faq: [
-      { question: "Quel est le taux du Livret A en novembre 2026 ?", answer: "1,7 % net, depuis le 1er août 2026." },
+      { question: "Quel est le taux du Livret A en décembre 2026 ?", answer: "1,7 % net, depuis le 1er août 2026 et au moins jusqu'au 31 janvier 2027." },
+      { question: "Le taux du Livret A va-t-il augmenter en février 2027 ?", answer: "Les prévisions de novembre 2026 tablent sur environ 2,6 à 2,7 %, mais le taux officiel ne sera connu qu'à la mi-janvier 2027." },
       { question: "Quel est le plafond du Livret A ?", answer: "22 950 € pour un particulier, hors intérêts capitalisés." },
     ],
     sources: [
       { name: "Service-Public.fr — Livret A", url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2365" },
       { name: "Service-Public.fr — Livret A : le taux passe à 1,7 %", url: "https://www.service-public.gouv.fr/particuliers/actualites/A15818" },
       { name: "Banque de France — Taux de l'épargne réglementée", url: "https://www.banque-france.fr/fr/statistiques/taux-et-cours/taux-de-lepargne-reglementee" },
+      { name: "Guide de la Banque — Taux du Livret A en février 2027", url: "https://www.guidedelabanque.fr/placements/article/taux-livret-a-fevrier-2027" },
     ],
-    methodology: "Synthèse des informations de Service-Public.fr et de la Banque de France, vérifiées le 26 novembre 2026. Calcul d'intérêts simplifié.",
+    methodology: "Synthèse des informations de Service-Public.fr et de la Banque de France, vérifiées le 3 décembre 2026. Calcul d'intérêts simplifié ; les taux de février 2027 sont des prévisions, pas des taux officiels.",
   },
   {
     id: "fr-jours-feries-2027",
@@ -2072,6 +2087,94 @@ const drafts: Draft[] = [
     ],
     methodology: "Prix et descriptions relevés sur la boutique officielle Cabaïa le 3 décembre 2026. Nous n'avons pas testé ces produits.",
     productSlugs: ["fr-cabaia-sac-a-dos-adventurer-medium-new-york", "fr-cabaia-trousse-de-toilette-maui", "fr-cabaia-bonnet-elder-flower-lila"],
+  },
+  {
+    id: "fr-paiement-fractionne-credit-conso",
+    slug: "paiement-fractionne-credit-consommation-ce-qui-change",
+    title: "Paiement en 3 ou 4 fois et mini-crédits : ce qui change depuis le 20 novembre 2026",
+    seoTitle: "Paiement en 3 ou 4 fois : ce qui change en 2026",
+    subtitle: "Le paiement fractionné et les petits crédits de moins de 200 € sont désormais encadrés comme un crédit à la consommation. Ce que cela change avant vos achats de Noël.",
+    excerpt:
+      "Depuis le 20 novembre 2026, le paiement en plusieurs fois et les mini-crédits relèvent du crédit à la consommation : information, solvabilité, publicité encadrée.",
+    category: "money",
+    tags: ["Paiement fractionné", "Crédit à la consommation", "Mini-crédit", "FICP"],
+    publishedAt: "2026-12-03T09:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une personne porte plusieurs sacs de courses",
+    keyTakeaways: [
+      "Depuis le 20 novembre 2026, les paiements fractionnés (3 mois ou moins) et les crédits de moins de 200 € sont soumis aux règles du crédit à la consommation.",
+      "Le prêteur doit vérifier votre solvabilité et vous remettre une information précontractuelle plus claire.",
+      "Les publicités doivent porter la mention « Attention ! Un crédit coûte de l'argent et doit être remboursé ».",
+      "Les contrats signés avant le 20 novembre 2026 restent soumis aux anciennes règles.",
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Réponse rapide : payer en 3 ou 4 fois, ou souscrire un mini-crédit de moins de 200 €, revient désormais juridiquement à souscrire un crédit à la consommation. Depuis le 20 novembre 2026, ces facilités de paiement ne sont plus exemptées : le prêteur doit vous informer clairement, vérifier que vous pouvez rembourser, et sa publicité est encadrée.",
+      },
+      { type: "h2", id: "pourquoi", text: "Pourquoi les règles changent" },
+      {
+        type: "p",
+        text: "La France a transposé la deuxième directive européenne sur le crédit à la consommation (directive 2023/2225) par une ordonnance publiée au Journal officiel du 4 septembre 2025. Les nouvelles règles s'appliquent depuis le 20 novembre 2026. Jusqu'ici, les prêts de moins de 200 € et ceux remboursés en 3 mois ou moins échappaient au cadre protecteur du crédit à la consommation. Désormais, le champ couvre les crédits jusqu'à 100 000 €, quels que soient leur montant ou leur durée.",
+      },
+      {
+        type: "p",
+        text: "L'objectif est de limiter le surendettement : selon l'Observatoire de l'inclusion bancaire, 17 % des dossiers de surendettement de 2024 comportaient un paiement fractionné ou un mini-crédit, contre 7 % en 2023 et 1 % en 2022.",
+      },
+      { type: "h2", id: "ce-qui-change", text: "Ce qui change pour vous" },
+      {
+        type: "table",
+        head: ["", "Avant le 20 novembre 2026", "Depuis le 20 novembre 2026"],
+        rows: [
+          ["Paiement en 3 ou 4 fois (3 mois ou moins)", "Hors crédit à la consommation", "Crédit à la consommation"],
+          ["Mini-crédit de moins de 200 €", "Hors crédit à la consommation", "Crédit à la consommation"],
+          ["Vérification de solvabilité", "Non obligatoire", "Obligatoire"],
+          ["Information précontractuelle", "Allégée", "Complète et plus lisible"],
+          ["Plafond du crédit à la consommation", "75 000 €", "100 000 €"],
+        ],
+      },
+      {
+        type: "ul",
+        items: [
+          "Information : le prêteur doit vous expliquer plus clairement le coût, le droit de rétractation et les conséquences d'un retard de paiement.",
+          "Solvabilité : il doit évaluer votre capacité à rembourser, de façon proportionnée au montant.",
+          "Publicité : la mention « Attention ! Un crédit coûte de l'argent et doit être remboursé » devient obligatoire, et les messages vantant la facilité d'accès sont interdits.",
+        ],
+      },
+      { type: "h2", id: "ficp", text: "Et le fichage FICP ?" },
+      {
+        type: "p",
+        text: "La Banque de France a créé de nouveaux codes pour enregistrer les mini-crédits et les paiements fractionnés dans le FICP. Pour ces petits crédits, la consultation du fichier par le prêteur reste facultative, selon La finance pour tous : une inscription n'entraîne donc pas un refus automatique, mais elle peut être prise en compte. Vous pouvez consulter gratuitement le FICP auprès de la Banque de France.",
+      },
+      { type: "h2", id: "conseils", text: "Avant de payer en plusieurs fois" },
+      {
+        type: "ul",
+        items: [
+          "Additionnez vos échéances en cours : plusieurs paiements fractionnés peuvent peser lourd sur un même mois.",
+          "Vérifiez si des frais s'appliquent : le coût est souvent exprimé en pourcentage de l'achat, ce qui le rend difficile à comparer avec un TAEG.",
+          "Conservez les documents précontractuels et le contrat remis par le prêteur.",
+          "En cas de difficulté, contactez le prêteur tôt : la directive renforce aussi l'accompagnement des emprunteurs en difficulté.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Contrats en cours",
+        text: "Un paiement en plusieurs fois souscrit avant le 20 novembre 2026 reste soumis aux règles en vigueur au moment de sa signature.",
+      },
+    ],
+    faq: [
+      { question: "Le paiement en 3 fois est-il un crédit ?", answer: "Oui. Depuis le 20 novembre 2026, le paiement fractionné de 3 mois ou moins relève du crédit à la consommation." },
+      { question: "Les mini-crédits de moins de 200 € sont-ils concernés ?", answer: "Oui. Les crédits de moins de 200 € ne sont plus exemptés des règles du crédit à la consommation." },
+      { question: "Le prêteur doit-il vérifier ma solvabilité pour un paiement en 4 fois ?", answer: "Oui, de façon proportionnée au montant, comme pour tout crédit à la consommation." },
+      { question: "Peut-on me refuser un paiement fractionné si je suis inscrit au FICP ?", answer: "Le prêteur décide. Pour ces petits crédits, la consultation du FICP est facultative, mais une inscription peut être prise en compte." },
+      { question: "Mes paiements en plusieurs fois déjà en cours changent-ils ?", answer: "Non. Les contrats signés avant le 20 novembre 2026 restent soumis aux anciennes règles." },
+    ],
+    sources: [
+      { name: "MoneyVox — Découvert, paiement en plusieurs fois, petits crédits : ce qui change à partir du 20 novembre", url: "https://www.moneyvox.fr/credit/actualites/111234/decouvert-paiement-en-plusieurs-fois-petits-credits-ce-qui-change-a-partir-du-20-novembre" },
+      { name: "La finance pour tous — Crédit à la consommation : de nouvelles règles en 2026", url: "https://www.lafinancepourtous.com/2025/09/19/credit-a-la-consommation-de-nouvelles-regles-en-2026/" },
+      { name: "INC — Mini-crédits et paiements fractionnés : quels risques ?", url: "https://www.inc-conso.fr/content/mini-credits-et-paiements-fractionnes-quels-risques" },
+    ],
+    methodology: "Rédigé à partir de MoneyVox, de La finance pour tous (IEFP) et de l'Institut national de la consommation, vérifiés le 3 décembre 2026. Les règles détaillées figurent dans l'ordonnance de transposition et le Code de la consommation.",
   },
 ];
 

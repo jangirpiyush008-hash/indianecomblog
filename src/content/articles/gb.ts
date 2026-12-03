@@ -2019,6 +2019,81 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from GOV.UK and Which?, checked 2 December 2026.",
   },
+  {
+    id: "gb-fuel-duty-2027",
+    slug: "fuel-duty-cut-extended-july-2027",
+    title: "Fuel duty: the 5p cut is extended to July 2027 — what it means at the pump",
+    seoTitle: "Fuel Duty 2027: 5p Cut Extended to July",
+    subtitle: "Budget 2026 cancelled the January rise. Here's the current rate, when it's due to change, and what that means for drivers.",
+    excerpt:
+      "Budget 2026 extended the 5p fuel duty cut for six more months and deferred the RPI rise to 1 July 2027. Duty stays at 52.95p a litre for now.",
+    category: "money",
+    tags: ["Fuel Duty", "Petrol Prices", "Budget 2026", "Driving"],
+    publishedAt: "2026-12-03T08:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1506521781263-d8422e82f27a?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Aerial view of cars in a car park",
+    keyTakeaways: [
+      "Fuel duty on petrol and diesel is 52.95p per litre, including the temporary 5p cut.",
+      "Budget 2026 (28 October 2026) extended the 5p cut by a further six months, so it no longer ends on 31 December 2026.",
+      "The planned RPI-linked rise has been deferred to 1 July 2027.",
+      "VAT at 20% is charged on top of the duty and the fuel price.",
+    ],
+    body: [
+      {
+        type: "p",
+        text: "Short answer: fuel duty is not going up on 1 January 2027. In Budget 2026 the Chancellor extended the 5p-per-litre cut for another six months and pushed the planned inflation-linked (RPI) increase back to 1 July 2027. Until then, duty on standard petrol and diesel stays at 52.95p a litre.",
+      },
+      { type: "h2", id: "what-changed", text: "What the Budget changed" },
+      {
+        type: "table",
+        head: ["", "Before Budget 2026", "After Budget 2026"],
+        rows: [
+          ["5p cut", "Due to end on 31 December 2026", "Extended for a further six months"],
+          ["Duty rate (petrol and diesel)", "52.95p/litre to 31 December 2026", "52.95p/litre until the RPI rise"],
+          ["Next planned rise", "1 January 2027", "1 July 2027"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Before the Budget, GOV.UK's amended 2026–27 rates showed the cut ending on 31 December 2026, with duty returning to 55.95p a litre from 1 January 2027. The Budget replaced that plan. The Budget announcement doesn't state the July 2027 rate, so treat any figure for July you see quoted as provisional until HMRC publishes it.",
+      },
+      { type: "h2", id: "pump-prices", text: "What it means for pump prices" },
+      {
+        type: "ul",
+        items: [
+          "Duty is a fixed amount per litre, so it doesn't change with oil prices — but pump prices still move with wholesale costs and the exchange rate.",
+          "VAT is charged on the total, including duty, so a duty change affects the pump price by slightly more than the duty change itself.",
+          "Keeping the 5p cut avoids an increase in January, but it doesn't mean pump prices will fall.",
+        ],
+      },
+      { type: "h2", id: "save", text: "Ways to pay less for fuel" },
+      {
+        type: "ul",
+        items: [
+          "Compare local prices before you fill up — supermarket forecourts are often cheaper than motorway services.",
+          "Avoid premium fuels unless your car's manual requires them.",
+          "Check tyre pressures and remove roof boxes you aren't using to cut fuel use.",
+        ],
+      },
+      {
+        type: "callout",
+        title: "Watch for July 2027",
+        text: "Unless the government changes course again, the deferred RPI increase is due on 1 July 2027. We'll update this page when the rate is confirmed.",
+      },
+    ],
+    faq: [
+      { question: "Is fuel duty going up in January 2027?", answer: "No. Budget 2026 extended the 5p cut for six more months and deferred the planned increase to 1 July 2027." },
+      { question: "What is fuel duty on petrol now?", answer: "52.95p per litre on standard unleaded petrol and diesel, plus VAT at 20%." },
+      { question: "When does the 5p fuel duty cut end?", answer: "It was extended by a further six months in Budget 2026, with the deferred RPI rise due on 1 July 2027." },
+      { question: "Does a fuel duty freeze mean cheaper petrol?", answer: "Not necessarily. It prevents a tax rise, but pump prices still follow wholesale costs." },
+    ],
+    sources: [
+      { name: "GOV.UK — Budget 2026: Breathing space for today, hope for the future", url: "https://www.gov.uk/government/news/budget-2026-breathing-space-for-today-hope-for-the-future" },
+      { name: "GOV.UK — Amended Fuel Duty rates: 2026 to 2027", url: "https://www.gov.uk/government/publications/amended-fuel-duty-rates-for-2026-to-2027/amended-fuel-duty-rates-2026-to-2027" },
+      { name: "GOV.UK — Fuel duty rates: 2026 to 2027", url: "https://www.gov.uk/government/publications/fuel-duty-rates-for-2026-to-2027" },
+    ],
+    methodology: "Compiled from the GOV.UK Budget 2026 announcement and HMRC fuel duty rates, checked 3 December 2026. The July 2027 rate is not stated because it has not been confirmed in legislation.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);
