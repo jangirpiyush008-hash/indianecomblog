@@ -43,6 +43,7 @@ const nextConfig: NextConfig = {
       { protocol: "https", hostname: "cdn.sanity.io" },
       { protocol: "https", hostname: "m.media-amazon.com" },
       { protocol: "https", hostname: "rukminim2.flixcart.com" },
+      { protocol: "https", hostname: "contents.mediadecathlon.com" },
       { protocol: "https", hostname: "**.supabase.co" },
       { protocol: "https", hostname: "**.googleusercontent.com" },
     ],

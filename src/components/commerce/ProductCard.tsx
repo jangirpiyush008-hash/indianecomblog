@@ -27,6 +27,17 @@ function Price({ product, size }: { product: Product; size: string }) {
 import type { Product } from "@/types/content";
 import { AffiliateLink } from "./AffiliateLink";
 
+/** Customer rating, only when it came from a named store — always shown with that source. */
+function Rating({ product }: { product: Product }) {
+  if (product.rating == null || !product.ratingSource) return null;
+  return (
+    <p className="text-xs text-ink-60 mb-3">
+      <span className="text-ink font-semibold">★ {product.rating.toFixed(1)}</span>{" "}
+      · {commerce(product).ratingFrom(product.ratingSource, product.reviewCount)}
+    </p>
+  );
+}
+
 const checked = (p: Product) => formatDateFor(p.verifiedAt, p.country, { day: "numeric", month: "short", year: "numeric" });
 
 export function ProductCard({
@@ -60,11 +71,12 @@ export function ProductCard({
       </div>
       <div className="p-5 flex flex-col flex-1">
         <div className="text-[11px] font-mono uppercase tracking-[0.2em] text-ink-40 mb-2">
-          {product.brand} · {product.category}
+          {product.brand} · {product.subcategory ?? product.category}
         </div>
         <h3 className="font-editorial text-base font-semibold text-ink leading-snug mb-2 line-clamp-2">
           {product.name}
         </h3>
+        <Rating product={product} />
         {product.keyFeatures?.length ? (
           <ul className="text-xs text-ink-60 space-y-1 mb-4">
             {product.keyFeatures.slice(0, 3).map((f) => (

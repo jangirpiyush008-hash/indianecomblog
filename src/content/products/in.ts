@@ -1,4 +1,5 @@
 import type { Product } from "@/types/content";
+import { catalog, CATALOG_VERIFIED } from "./in-catalog";
 
 /**
  * Real products, priced from the brand's own store.
@@ -30,7 +31,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-airdopes-423-anc",
     name: "boAt Airdopes 423 ANC",
     brand: "boAt",
-    category: "Wireless Earbuds",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame2147234686.png?v=1793706128",
     price: 1599,
@@ -49,7 +51,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-airdopes-prime-702-anc",
     name: "boAt Airdopes Prime 702 ANC",
     brand: "boAt",
-    category: "Wireless Earbuds",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_50445a70-f39a-4c0f-a517-5ed995744445.png?v=1793087077",
     price: 2099,
@@ -68,7 +71,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-airdopes-plus-spark-anc",
     name: "boAt Airdopes Plus Spark ANC",
     brand: "boAt",
-    category: "Wireless Earbuds",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/463.png?v=1792407306",
     price: 1399,
     originalPrice: 4990,
@@ -86,7 +90,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-airdopes-prime-700-anc",
     name: "boAt Airdopes Prime 700 ANC",
     brand: "boAt",
-    category: "Wireless Earbuds",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/ad700_anc_pp.109.png",
     price: 1899,
     originalPrice: 7990,
@@ -104,7 +109,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-nirvana-zenith-pro",
     name: "boAt Nirvana Zenith Pro",
     brand: "boAt",
-    category: "Wireless Earbuds",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard_3_4b082e15-f8ef-4669-b20f-672c114e1513.png",
     price: 2499,
     originalPrice: 14990,
@@ -122,7 +128,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-rockerz-430-gen-2",
     name: "boAt Rockerz 430 Gen 2",
     brand: "boAt",
-    category: "Wireless Headphones",
+    category: "Electronics",
+    subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame2147234603.png?v=1793962138",
     price: 1599,
@@ -141,7 +148,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-nirvana-eutopia-2-anc",
     name: "boAt Nirvana Eutopia 2 ANC",
     brand: "boAt",
-    category: "Wireless Headphones",
+    category: "Electronics",
+    subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame1597880962.png?v=1783059568",
     price: 4999,
@@ -160,7 +168,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "boat-ultima-vogue-2",
     name: "boAt Ultima Vogue 2",
     brand: "boAt",
-    category: "Smartwatches",
+    category: "Electronics",
+    subcategory: "Smartwatches",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame_14_21a9a84f-32e4-4c5f-8730-2b1f57de3e2c.png?v=1781613507",
     price: 2799,
@@ -179,7 +188,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "noise-colorfit-ultra-4",
     name: "Noise ColorFit Ultra 4",
     brand: "Noise",
-    category: "Smartwatches",
+    category: "Electronics",
+    subcategory: "Smartwatches",
     image: "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
     price: 4999,
     originalPrice: 7999,
@@ -197,7 +207,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "noise-kore",
     name: "Noise ColorFit Kore Smartwatch",
     brand: "Noise",
-    category: "Smartwatches",
+    category: "Electronics",
+    subcategory: "Smartwatches",
     image:
       "https://cdn.shopify.com/s/files/1/0997/6284/files/Artboard1copy_result_6385a067-75b4-4e6f-b193-6867ec8a7423.webp?v=1793962088",
     price: 4999,
@@ -214,7 +225,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "noise-colorfit-pulse-air",
     name: "Noise ColorFit Pulse Air Smartwatch",
     brand: "Noise",
-    category: "Smartwatches",
+    category: "Electronics",
+    subcategory: "Smartwatches",
     image:
       "https://cdn.shopify.com/s/files/1/0997/6284/files/Frame2147240823_result.webp?v=1793255091",
     price: 1399,
@@ -230,7 +242,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     slug: "noise-buds-mini-x",
     name: "Noise Buds Mini X",
     brand: "Noise",
-    category: "Wireless Earbuds",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0997/6284/files/Buds_MINI_X_7.png?v=1792345677",
     price: 1199,
     originalPrice: 2999,
@@ -254,7 +267,15 @@ export function assertFullEarnKaroUrl(url: string) {
   }
 }
 
-export const products: Product[] = raw.map((p) => {
+const all = [...raw, ...catalog.map((p) => ({ ...p, verifiedAt: CATALOG_VERIFIED }))];
+
+const seen = new Set<string>();
+for (const p of all) {
+  if (seen.has(p.slug)) throw new Error(`Duplicate India product slug: ${p.slug}`);
+  seen.add(p.slug);
+}
+
+export const products: Product[] = all.map((p) => {
   if (p.affiliateUrl) assertFullEarnKaroUrl(p.affiliateUrl);
   return {
     ...p,

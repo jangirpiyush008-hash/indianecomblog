@@ -10,6 +10,7 @@ import { SearchTracker } from "@/components/analytics/SearchTracker";
 import { toAnalyticsItem } from "@/lib/analytics/items";
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
 import { urls, DESKS, type Desk } from "@/config/countries";
+import { COMMERCE_COPY } from "@/config/commerce-copy";
 import type { Edition } from "@/lib/edition";
 import type { Article, Product, Trend } from "@/types/content";
 import type { TrendingSearch } from "@/lib/trends/live";
@@ -259,7 +260,6 @@ export function ShoppingView({ e }: { e: Edition }) {
   const guideIds = new Set(guides.map((g) => g.id));
   const explainers = articlesByDesk(e.code, "shopping").filter((a) => !guideIds.has(a.id));
   const products = productsFor(e.code);
-  const top = [...products].sort((a, b) => (b.discount ?? 0) - (a.discount ?? 0)).slice(0, 4);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={crumbs(e, e.dict.sections.shopping, urls.section(e.code, "shopping"))} />
@@ -284,12 +284,84 @@ export function ShoppingView({ e }: { e: Edition }) {
           </Container>
         </section>
       )}
+      {products.length > 0 ? (
+        <ShopSections e={e} products={products} />
+      ) : (
+        <section className="py-14 bg-cream-100">
+          <Container size="xl">
+            <p className="text-ink-60 max-w-2xl">{e.dict.ui.dealsSoon}</p>
+          </Container>
+        </section>
+      )}
+    </>
+  );
+}
+
+const byDiscount = (a: Product, b: Product) => (b.discount ?? 0) - (a.discount ?? 0);
+
+/** Category tiles, best discounts, the top pick per category, then a short row per category. */
+function ShopSections({ e, products }: { e: Edition; products: Product[] }) {
+  const copy = COMMERCE_COPY[e.country.lang];
+  const base = urls.section(e.code, "deals");
+  const cats = productCategories(e.code);
+  const inCat = (c: string) => products.filter((p) => p.category === c).sort(byDiscount);
+  const best = [...products].sort(byDiscount).slice(0, 8);
+  const perCat = cats.map((c) => inCat(c)[0]).filter(Boolean);
+  const hasAffiliate = products.some((p) => p.affiliateUrl);
+  return (
+    <>
+      {cats.length > 1 && (
+        <section className="py-14 border-b border-line">
+          <Container size="xl">
+            <SectionHeading eyebrow={e.dict.sections.deals} title={copy.shopByCategory} seeMoreHref={base} seeMoreLabel={e.dict.ui.seeAll} />
+            <ul className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+              {cats.map((c) => (
+                <li key={c}>
+                  <Link href={`${base}?type=${slugify(c)}`} className="block h-full p-4 border border-line hover:border-ink bg-paper">
+                    <span className="block font-editorial font-semibold text-ink">{c}</span>
+                    <span className="block mt-1 font-mono text-[10px] uppercase tracking-[0.15em] text-ink-40">{copy.productCount(inCat(c).length)}</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </Container>
+        </section>
+      )}
       <section className="py-14 bg-cream-100">
         <Container size="xl">
-          <SectionHeading eyebrow={e.dict.sections.deals} title={e.dict.ui.dealsH1(e.country.phrase)} seeMoreHref={urls.section(e.code, "deals")} seeMoreLabel={e.dict.ui.seeAll} />
-          {top.length ? <ProductGrid products={top} placement="shopping-hub" /> : <p className="text-ink-60 max-w-2xl">{e.dict.ui.dealsSoon}</p>}
+          <SectionHeading eyebrow={e.dict.sections.deals} title={copy.bestDiscounts} seeMoreHref={base} seeMoreLabel={e.dict.ui.seeAll} />
+          <ProductGrid products={best} placement="shopping-best-discounts" />
         </Container>
       </section>
+      {perCat.length > 2 && (
+        <section className="py-14 border-b border-line">
+          <Container size="xl">
+            <SectionHeading eyebrow={e.dict.sections.deals} title={copy.bestPerCategory} />
+            <p className="-mt-4 mb-8 text-sm text-ink-60 max-w-2xl">{copy.bestPerCategoryIntro}</p>
+            <ProductGrid products={perCat} placement="shopping-top-picks" />
+          </Container>
+        </section>
+      )}
+      {cats.length > 1 &&
+        cats
+          .filter((c) => inCat(c).length >= 4)
+          .map((c) => (
+            <section key={c} className="py-14 border-b border-line">
+              <Container size="xl">
+                <SectionHeading eyebrow={copy.productCount(inCat(c).length)} title={c} seeMoreHref={`${base}?type=${slugify(c)}`} seeMoreLabel={e.dict.ui.seeAll} />
+                <ProductGrid products={inCat(c).slice(0, 4)} placement={`shopping-${slugify(c)}`} />
+              </Container>
+            </section>
+          ))}
+      {hasAffiliate && (
+        <section className="py-10">
+          <Container size="xl">
+            <p className="text-sm text-ink-60 max-w-2xl">
+              {copy.disclosure} <Link href="/affiliate-disclosure" className="underline">{e.dict.ui.howWeMakeMoney}</Link>
+            </p>
+          </Container>
+        </section>
+      )}
     </>
   );
 }
@@ -328,7 +400,7 @@ export function DealsView({ e, type }: { e: Edition; type?: string }) {
               <h2 className="sr-only">{active ?? e.dict.sections.deals}</h2>
               <ProductGrid products={list} placement="deals" />
               <p className="mt-10 text-sm text-ink-60 max-w-2xl">
-                {e.dict.ui.affiliateNote} <Link href="/affiliate-disclosure" className="underline">{e.dict.ui.howWeMakeMoney}</Link>
+                {all.some((p) => p.affiliateUrl) ? COMMERCE_COPY[e.country.lang].disclosure : e.dict.ui.affiliateNote} <Link href="/affiliate-disclosure" className="underline">{e.dict.ui.howWeMakeMoney}</Link>
               </p>
             </Container>
           </section>

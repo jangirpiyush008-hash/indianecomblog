@@ -101,8 +101,16 @@ export function guideArticles(country: CountryCode): Article[] {
   return articlesFor(country).filter((a) => a.productSlugs?.length);
 }
 
+/** Display order for shopping categories; anything not listed follows, in data order. */
+const CATEGORY_ORDER = [
+  "Electronics", "Beauty & Skincare", "Personal Care", "Fashion", "Home & Kitchen",
+  "Health & Fitness", "Travel & Lifestyle", "Baby & Kids", "Sports & Outdoor", "Office & Productivity",
+];
+
 export function productCategories(country: CountryCode): string[] {
-  return [...new Set(productsFor(country).map((p) => p.category))];
+  const cats = [...new Set(productsFor(country).map((p) => p.category))];
+  const rank = (c: string) => (CATEGORY_ORDER.includes(c) ? CATEGORY_ORDER.indexOf(c) : CATEGORY_ORDER.length);
+  return cats.map((c, i) => [c, i] as const).sort((a, b) => rank(a[0]) - rank(b[0]) || a[1] - b[1]).map(([c]) => c);
 }
 
 /** All articles in every edition — only for global sitemaps/feeds and author pages. */

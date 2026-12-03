@@ -97,7 +97,10 @@ export interface Product {
   slug: string;
   name: string;
   brand: string;
+  /** Top-level shopping category, e.g. "Electronics" or "Beauty & Skincare". */
   category: string;
+  /** Narrower type within the category, e.g. "Wireless Earbuds". */
+  subcategory?: string;
   image: string;
   /** Selling price on the merchant's own site when last verified. Omitted when not verified. */
   price?: number;
@@ -107,6 +110,8 @@ export interface Product {
   /** Only set when taken from a reliable, named source. Never invented. */
   rating?: number;
   reviewCount?: number;
+  /** Who the rating comes from (e.g. "Flipkart"). Shown next to every rating. */
+  ratingSource?: string;
   merchant: Merchant;
   merchantName: string;
   /** Full, tested affiliate tracking URL (never a shortener). Empty until the programme is approved. */

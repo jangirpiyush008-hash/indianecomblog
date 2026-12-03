@@ -26,7 +26,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Earbuds", "ANC", "boAt", "Buying Guide", "Under 2500"],
     publishedAt: "2026-11-25T11:00:00+05:30",
-    updatedAt: "2026-12-02T20:00:00+05:30",
+    updatedAt: "2026-12-03T18:00:00+05:30",
     heroImage: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard_3_4b082e15-f8ef-4669-b20f-672c114e1513.png",
     heroImageAlt: "boAt Nirvana Zenith Pro earbuds and charging case",
     featured: true,
@@ -92,6 +92,9 @@ const drafts: Draft[] = [
         ],
       },
       { type: "products", slugs: ["boat-rockerz-430-gen-2"] },
+      { type: "h2", id: "more-anc", text: "Two more boAt ANC earbuds under ₹2,500" },
+      { type: "p", text: "When we rechecked boAt's store on 3 December 2026, two more ANC models were ₹1,799 each. The Airdopes Prime 701 ANC is listed with 46dB hybrid ANC and up to 50 hours of playback; the Nirvana Ion ANC is listed with up to 120 hours of playback. These are boAt's own figures, which we have not tested." },
+      { type: "products", slugs: ["boat-airdopes-prime-701-anc", "boat-nirvana-ion-anc"] },
     ],
     faq: [
       {
@@ -119,7 +122,7 @@ const drafts: Draft[] = [
     ],
     methodology:
       "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store on 2 December 2026, after checking boAt's full earbud range. We have not measured ANC or battery life ourselves.",
-    productSlugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-zenith-pro"],
+    productSlugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-zenith-pro", "boat-airdopes-prime-701-anc", "boat-nirvana-ion-anc"],
   },
   {
     id: "a-amoled-smartwatch-under-6000",
@@ -567,6 +570,7 @@ const drafts: Draft[] = [
     category: "lifestyle",
     tags: ["Sunscreen", "Skincare", "SPF", "PA++++"],
     publishedAt: "2026-11-24T12:00:00+05:30",
+    updatedAt: "2026-12-03T18:00:00+05:30",
     heroImage: unsplash("1556228720-195a672e8a03"),
     heroImageAlt: "Skincare tube on a white background",
     keyTakeaways: [
@@ -602,6 +606,8 @@ const drafts: Draft[] = [
           ["Oily or acne-prone skin", "Gel or fluid textures labelled non-comedogenic"],
         ],
       },
+      { type: "p", text: "One example of an SPF 50 gel texture for oily skin is Foxtale's Ice-burst matte gel sunscreen, ₹575 on Foxtale's own store on 3 December 2026. Check the PA rating printed on the pack before you buy; we have not tested it." },
+      { type: "products", slugs: ["foxtale-ice-burst-cooling-spf-50-matte-gel-sunscreen-for-oily-skin"] },
       { type: "h2", id: "how-much", text: "How much, and how often" },
       {
         type: "ul",
@@ -1951,6 +1957,7 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["Thailand", "International Travel", "Arrival Card", "Visa-free"],
     publishedAt: "2026-12-02T10:00:00+05:30",
+    updatedAt: "2026-12-03T18:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A sunny beach with waves at sunrise",
     keyTakeaways: [
@@ -1991,6 +1998,9 @@ const drafts: Draft[] = [
           "Beware of agents charging fees for the TDAC — it's free on the official site.",
         ],
       },
+      { type: "h2", id: "cabin-bag", text: "Travelling with cabin bags only?" },
+      { type: "p", text: "If you need a cabin bag for the trip, these two from VIP's own store were ₹1,395 (cabin trolley) and ₹849 (35-litre laptop backpack) on 3 December 2026. Check your airline's cabin size and weight limits before buying." },
+      { type: "products", slugs: ["vip-alfa-excel-secure-cabin-trolley", "vip-alfa-ez-carry-35l-laptop-backpack-black"] },
     ],
     faq: [
       { question: "Do Indians need the TDAC if Thailand is visa-free?", answer: "Yes. The TDAC is required even for visa-exempt travellers." },
@@ -2250,6 +2260,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["BIS", "ISI Mark", "Electronics", "Product Safety"],
     publishedAt: "2026-12-02T10:00:00+05:30",
+    updatedAt: "2026-12-03T18:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A cardboard parcel being handed over",
     keyTakeaways: [
@@ -2289,6 +2300,9 @@ const drafts: Draft[] = [
           "Keep the invoice in case you need to complain.",
         ],
       },
+      { type: "h2", id: "brand-stores", text: "Buying a charger or power bank" },
+      { type: "p", text: "Buying from the brand's own store lowers the risk of fakes. For example, boAt's 35W GaN charger was ₹799 and its 10,000mAh Energyshroom PB300 Neo power bank ₹1,099 on boAt's store on 3 December 2026. Check the R-number on whatever you buy, these included." },
+      { type: "products", slugs: ["boat-35w-gan-charger", "boat-energyshroom-pb300-neo"] },
     ],
     faq: [
       { question: "How do I check if a charger is BIS certified?", answer: "Enter its R-number in the BIS Care app's CRS verification option." },
