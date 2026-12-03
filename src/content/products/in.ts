@@ -1,5 +1,6 @@
 import type { Product } from "@/types/content";
 import { catalog, CATALOG_VERIFIED } from "./in-catalog";
+import { catalog2, CATALOG2_VERIFIED } from "./in-catalog-2";
 
 /**
  * Real products, priced from the brand's own store.
@@ -267,7 +268,11 @@ export function assertFullEarnKaroUrl(url: string) {
   }
 }
 
-const all = [...raw, ...catalog.map((p) => ({ ...p, verifiedAt: CATALOG_VERIFIED }))];
+const all = [
+  ...raw,
+  ...catalog.map((p) => ({ ...p, verifiedAt: CATALOG_VERIFIED })),
+  ...catalog2.map((p) => ({ ...p, verifiedAt: CATALOG2_VERIFIED })),
+];
 
 const seen = new Set<string>();
 for (const p of all) {
