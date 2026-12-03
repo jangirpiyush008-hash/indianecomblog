@@ -34,13 +34,20 @@ export async function submitIndexNow(paths: string[]): Promise<{ ok: boolean; st
 }
 
 /**
- * What to ping after a deploy: pages that change often (edition homes and trending),
+ * What to ping after a deploy: pages that change often (edition homes, trending and the
+ * shopping, deals and guides pages),
  * plus articles published or updated in the last 14 days. Unchanged old articles are
  * left to the sitemap, as IndexNow asks.
  */
 export function freshUrls(days = 14): string[] {
   const since = Date.now() - days * 86_400_000;
-  const live = ALL_COUNTRIES.flatMap((c) => [urls.home(c.code), urls.section(c.code, "trending")]);
+  const live = ALL_COUNTRIES.flatMap((c) => [
+    urls.home(c.code),
+    urls.section(c.code, "trending"),
+    urls.section(c.code, "shopping"),
+    urls.section(c.code, "deals"),
+    urls.section(c.code, "guides"),
+  ]);
   const articles = everyArticle()
     .filter((a) => +new Date(a.updatedAt ?? a.publishedAt) >= since)
     .map((a) => a.url);
