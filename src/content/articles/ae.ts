@@ -2070,6 +2070,66 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from the Central Bank of the UAE, The National and Gulf News, checked 2 December 2026.",
   },
+  {
+    id: "ae-airpods-which-to-buy-2026",
+    slug: "airpods-which-to-buy-uae-prices-december-2026",
+    title: "Which AirPods to buy in the UAE (December 2026): AirPods 5 vs Pro 3 vs Max 2",
+    seoTitle: "Which AirPods to Buy in the UAE: Prices, December 2026",
+    subtitle: "Official Apple UAE prices, compared for gifting: from AED 549 to AED 2,099.",
+    excerpt:
+      "AirPods 5 start at AED 549, AirPods Pro 3 cost AED 949 and AirPods Max 2 AED 2,099 on Apple's UAE store. Which one suits who, and what to check.",
+    category: "shopping",
+    tags: ["AirPods", "Apple", "Gift Guide", "Headphones"],
+    publishedAt: "2026-12-03T12:00:00+04:00",
+    heroImage: "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
+    heroImageAlt: "Apple AirPods Pro 3 earbuds and charging case",
+    keyTakeaways: [
+      "AirPods 5: from AED 549 on Apple's UAE store — Active Noise Cancellation at the lowest AirPods price.",
+      "AirPods Pro 3: AED 949 — Apple calls its noise cancelling the best of any in-ear headphones.",
+      "AirPods Max 2: AED 2,099 — the over-ear option.",
+      "Prices checked on apple.com on 3 December 2026; authorised resellers sometimes sell for less.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for most people, AirPods 5 (from AED 549) are the sensible gift — they now have noise cancelling. Pay AED 949 for AirPods Pro 3 if the person flies often or commutes somewhere loud. AirPods Max 2 at AED 2,099 only make sense for someone who prefers over-ear headphones." },
+      { type: "h2", id: "picks", text: "Our picks" },
+      { type: "products", slugs: ["ae-apple-airpods-5", "ae-apple-airpods-pro-3", "ae-apple-airpods-max-2"] },
+      { type: "h2", id: "compare", text: "How they compare" },
+      {
+        type: "table",
+        caption: "Prices from Apple's UAE store, 3 December 2026",
+        head: ["", "AirPods 5", "AirPods Pro 3", "AirPods Max 2"],
+        rows: [
+          ["Price", "From AED 549", "AED 949", "AED 2,099"],
+          ["Style", "In-ear", "In-ear", "Over-ear"],
+          ["Noise cancelling", "Yes", "Apple's strongest in-ear", "Yes"],
+          ["Best for", "Everyday use", "Flights, commutes", "Home and travel"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Before you buy" },
+      {
+        type: "ul",
+        items: [
+          "AirPods work best with an iPhone; on Android many smart features don't work.",
+          "Buy from Apple or an authorised reseller and keep the invoice for warranty.",
+          "Compare the price at an authorised reseller — it is sometimes lower than Apple's own.",
+          "Check the return policy if it's a gift.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How much are AirPods in the UAE?", answer: "On 3 December 2026, Apple's UAE store listed AirPods 5 from AED 549, AirPods Pro 3 at AED 949 and AirPods Max 2 at AED 2,099." },
+      { question: "Do AirPods 5 have noise cancelling?", answer: "Yes. Apple lists Active Noise Cancellation for AirPods 5." },
+      { question: "Are AirPods Pro 3 worth the extra money?", answer: "If you fly or commute in noise, yes — Apple says they have its best in-ear noise cancelling. For everyday listening, AirPods 5 are enough." },
+      { question: "Do AirPods work with Android phones?", answer: "They connect over Bluetooth, but many features are designed for iPhone." },
+    ],
+    sources: [
+      { name: "Apple UAE — AirPods", url: "https://www.apple.com/ae/airpods/" },
+      { name: "Apple UAE — AirPods Pro 3", url: "https://www.apple.com/ae/airpods-pro/" },
+      { name: "Apple UAE — AirPods Max 2", url: "https://www.apple.com/ae/airpods-max/" },
+    ],
+    methodology: "Prices read from Apple's the UAE online store on 3 December 2026. Features are Apple's own descriptions; we have not tested these products.",
+    productSlugs: ["ae-apple-airpods-5", "ae-apple-airpods-pro-3", "ae-apple-airpods-max-2"],
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);

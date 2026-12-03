@@ -2015,6 +2015,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Synthèse d'après Bercy Infos, UFC-Que Choisir et Darty, vérifiée le 2 décembre 2026. Les montants dépendent du barème des éco-organismes.",
   },
+  {
+    id: "fr-idees-cadeaux-cabaia-2026",
+    slug: "idees-cadeaux-cabaia-sac-a-dos-bonnet-trousse",
+    title: "Idées cadeaux Cabaïa : sac à dos, trousse et bonnet en promotion",
+    seoTitle: "Idées cadeaux Cabaïa : sac à dos, trousse et bonnet",
+    subtitle: "Trois cadeaux de la marque française, de 15 € à 53,40 €, prix vérifiés sur la boutique officielle.",
+    excerpt:
+      "Sac à dos Adventurer à 53,40 € (au lieu de 89 €), trousse de toilette à 20,30 € et bonnet à 15 € : trois idées cadeaux Cabaïa, prix vérifiés le 3 décembre.",
+    category: "shopping",
+    tags: ["Idées cadeaux", "Cabaïa", "Sac à dos", "Noël"],
+    publishedAt: "2026-12-03T12:00:00+01:00",
+    heroImage: "https://cdn.shopify.com/s/files/1/1922/9711/files/TDM_S24_ADVENTURER_MEDIUM_NEWYORK_3701328303947_01.webp",
+    heroImageAlt: "Sac à dos Cabaïa Adventurer Medium New York",
+    keyTakeaways: [
+      "Sac à dos Adventurer Medium New York : 53,40 € au lieu de 89 € sur cabaia.fr.",
+      "Trousse de toilette Medium Maui : 20,30 € au lieu de 29 €.",
+      "Bonnet Elder Flower Lila : 15 € au lieu de 30 €.",
+      "Prix relevés le 3 décembre 2026 ; les promotions et les stocks changent vite.",
+    ],
+    body: [
+      { type: "p", text: "En bref : pour un cadeau utile, le sac à dos Adventurer Medium est la meilleure affaire du moment à 53,40 €. Pour un petit budget, le bonnet à 15 € ou la trousse de toilette à 20,30 € se glissent facilement sous le sapin." },
+      { type: "h2", id: "selection", text: "Notre sélection" },
+      { type: "products", slugs: ["fr-cabaia-sac-a-dos-adventurer-medium-new-york", "fr-cabaia-trousse-de-toilette-maui", "fr-cabaia-bonnet-elder-flower-lila"] },
+      { type: "h2", id: "comparatif", text: "Les trois idées en un coup d'œil" },
+      {
+        type: "table",
+        caption: "Prix de la boutique officielle Cabaïa, 3 décembre 2026",
+        head: ["", "Prix", "Prix barré", "Pour qui"],
+        rows: [
+          ["Sac à dos Adventurer Medium New York", "53,40 €", "89 €", "Étudiants, voyageurs"],
+          ["Trousse de toilette Medium Maui", "20,30 €", "29 €", "Ceux qui voyagent"],
+          ["Bonnet Elder Flower Lila", "15 €", "30 €", "Petit budget"],
+        ],
+      },
+      { type: "h2", id: "conseils", text: "Conseils" },
+      {
+        type: "ul",
+        items: [
+          "Le prix barré doit être le plus bas des 30 jours précédant la promotion : vous pouvez le signaler sur SignalConso en cas de doute.",
+          "Achat en ligne : 14 jours pour vous rétracter, via la fonction de rétractation du site.",
+          "Vérifiez les délais de livraison avant Noël.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Combien coûte le sac à dos Cabaïa Adventurer Medium ?", answer: "Le modèle New York était à 53,40 € au lieu de 89 € sur cabaia.fr le 3 décembre 2026." },
+      { question: "Les sacs à dos Cabaïa sont-ils garantis ?", answer: "Cabaïa indique une garantie à vie sur ses sacs à dos ; consultez les conditions sur son site." },
+      { question: "Quelle idée cadeau Cabaïa à moins de 20 € ?", answer: "Le bonnet Elder Flower Lila, à 15 € le 3 décembre 2026." },
+      { question: "Puis-je retourner un cadeau acheté en ligne ?", answer: "Oui, vous disposez de 14 jours pour vous rétracter après réception." },
+    ],
+    sources: [
+      { name: "Cabaïa — Sac à dos Adventurer Medium New York", url: "https://www.cabaia.fr/products/sac-a-dos-adventurer-medium-new-york" },
+      { name: "Cabaïa — Trousse de toilette Medium Maui", url: "https://www.cabaia.fr/products/trousse-de-toilette-maui" },
+      { name: "Cabaïa — Bonnet Elder Flower Lila", url: "https://www.cabaia.fr/products/bonnet-sans-pompon-elder-flower-lila" },
+    ],
+    methodology: "Prix et descriptions relevés sur la boutique officielle Cabaïa le 3 décembre 2026. Nous n'avons pas testé ces produits.",
+    productSlugs: ["fr-cabaia-sac-a-dos-adventurer-medium-new-york", "fr-cabaia-trousse-de-toilette-maui", "fr-cabaia-bonnet-elder-flower-lila"],
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

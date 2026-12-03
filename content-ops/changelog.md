@@ -26,3 +26,9 @@ One dated entry per change run: which articles changed, what changed, and the so
 - us/gb Allbirds guides: Black Friday sale ended — prices back to full ($105–$150; £120–£125). ca prices unchanged.
 - au Allbirds guide: men's Tree Runner NZ Burnt Olive sold out in all sizes; replaced with Medium Grey (A$120, was A$200).
 - Footer: "Follow" row driven by brand.social (empty until profiles exist).
+
+## 2026-12-03 — products for the remaining editions, social profiles
+- NEW ae `airpods-which-to-buy-uae-prices-december-2026` and sa `airpods-which-to-buy-saudi-prices-december-2026`: Apple official store prices (AED 549/949/2,099; SAR 599/1,049/2,299).
+- NEW de `merino-geschenke-skisocken-thermounterwaesche-snocks` (SNOCKS, €24.99–119.99), fr `idees-cadeaux-cabaia-sac-a-dos-bonnet-trousse` (Cabaïa, €15–53.40, on sale), br `presentes-natal-insider-camiseta-bermuda` (Insider, R$179–369). Plain official-store links with UTM.
+- Removed stale "reduced/half price" verdicts from Allbirds products after Black Friday.
+- Site footer and Organization schema now list https://x.com/trendnations_ and https://www.facebook.com/trendnations.

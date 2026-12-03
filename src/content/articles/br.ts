@@ -2121,6 +2121,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Reunido a partir de Metrópoles, Exame e Band, conferido em 2 de dezembro de 2026. Atualizaremos quando o decreto com o valor final for publicado.",
   },
+  {
+    id: "br-presentes-natal-insider-2026",
+    slug: "presentes-natal-insider-camiseta-bermuda",
+    title: "Presentes de Natal da Insider: camisetas e bermuda para o verão",
+    seoTitle: "Presentes de Natal Insider: Camisetas e Bermuda",
+    subtitle: "Três ideias da marca brasileira de roupas com tecnologia têxtil, de R$ 179 a R$ 369.",
+    excerpt:
+      "Camiseta Core por R$ 179, Henley Game Changer por R$ 269 e bermuda Sail-in por R$ 369: três presentes de Natal da Insider, preços conferidos em 3 de dezembro.",
+    category: "shopping",
+    tags: ["Presentes de Natal", "Insider", "Roupas", "Verão"],
+    publishedAt: "2026-12-03T12:00:00-03:00",
+    heroImage: "https://cdn.shopify.com/s/files/1/0526/4123/5093/files/01_crop_camisetacore.jpg",
+    heroImageAlt: "Camiseta Core da Insider",
+    keyTakeaways: [
+      "Camiseta Premium Core T-Shirt: R$ 179 (de R$ 189) na loja oficial da Insider.",
+      "Camiseta Henley Game Changer: R$ 269.",
+      "Bermuda Ripstop Sail-in: R$ 369 — leve e com repelência à água, para o Natal no calor.",
+      "Preços conferidos em 3 de dezembro de 2026; tamanhos podem esgotar.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: a camiseta Core por R$ 179 é o presente mais seguro. Para algo mais arrumado, a Henley Game Changer por R$ 269. E como o Natal no Brasil é no verão, a bermuda Sail-in por R$ 369 é uma boa escolha para quem viaja no fim de ano." },
+      { type: "h2", id: "escolhas", text: "Nossas escolhas" },
+      { type: "products", slugs: ["br-insider-camiseta-core-t-shirt", "br-insider-camiseta-henley-game-changer", "br-insider-bermuda-ripstop-sail-in"] },
+      { type: "h2", id: "comparativo", text: "Comparativo" },
+      {
+        type: "table",
+        caption: "Preços da loja oficial da Insider, 3 de dezembro de 2026",
+        head: ["", "Preço", "Destaque (segundo a marca)"],
+        rows: [
+          ["Camiseta Premium Core", "R$ 179", "Tecido mais encorpado, anti odor"],
+          ["Camiseta Henley Game Changer", "R$ 269", "Botões ocultos, toque macio"],
+          ["Bermuda Ripstop Sail-in", "R$ 369", "Leve, repelente à água"],
+        ],
+      },
+      { type: "h2", id: "dicas", text: "Dicas" },
+      {
+        type: "ul",
+        items: [
+          "Confira a tabela de medidas da marca antes de escolher o tamanho.",
+          "Compra on-line tem 7 dias de direito de arrependimento pelo CDC.",
+          "Veja os prazos de entrega antes do Natal.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Quanto custa a camiseta Core da Insider?", answer: "R$ 179 na loja oficial em 3 de dezembro de 2026." },
+      { question: "A Insider tem bermuda para o verão?", answer: "Sim, a bermuda Ripstop Sail-in custa R$ 369 e, segundo a marca, é leve e repele água." },
+      { question: "Posso trocar um presente comprado on-line?", answer: "Você tem 7 dias de direito de arrependimento em compras on-line, pelo Código de Defesa do Consumidor." },
+      { question: "As camisetas Insider são anti odor?", answer: "A marca diz que os tecidos têm ação anti odor; não testamos." },
+    ],
+    sources: [
+      { name: "Insider — Camiseta Premium Core T-Shirt", url: "https://www.insiderstore.com.br/products/camiseta-premium-encorpada-core-t-shirt" },
+      { name: "Insider — Camiseta Henley Game Changer", url: "https://www.insiderstore.com.br/products/camiseta-henley-game-changer-1" },
+      { name: "Insider — Bermuda Ripstop Sail-in", url: "https://www.insiderstore.com.br/products/bermuda-ripstop-casual-masculina-sail-in" },
+    ],
+    methodology: "Preços e descrições da loja oficial da Insider, conferidos em 3 de dezembro de 2026. Não testamos os produtos.",
+    productSlugs: ["br-insider-camiseta-core-t-shirt", "br-insider-camiseta-henley-game-changer", "br-insider-bermuda-ripstop-sail-in"],
+  },
 ];
 
 export const articles = buildArticles("br", drafts);

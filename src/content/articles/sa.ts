@@ -2017,6 +2017,66 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from Sabq, Saudi Gazette and the Ministry of Commerce, checked 2 December 2026. Check mc.gov.sa for the current law text.",
   },
+  {
+    id: "sa-airpods-which-to-buy-2026",
+    slug: "airpods-which-to-buy-saudi-prices-december-2026",
+    title: "Which AirPods to buy in Saudi Arabia (December 2026): AirPods 5 vs Pro 3 vs Max 2",
+    seoTitle: "Which AirPods to Buy in Saudi Arabia: Prices, December 2026",
+    subtitle: "Official Apple Saudi Arabia prices, compared for gifting: from SAR 599 to SAR 2,299.",
+    excerpt:
+      "AirPods 5 start at SAR 599, AirPods Pro 3 cost SAR 1,049 and AirPods Max 2 SAR 2,299 on Apple's Saudi store. Which one suits who, and what to check.",
+    category: "shopping",
+    tags: ["AirPods", "Apple", "Gift Guide", "Headphones"],
+    publishedAt: "2026-12-03T12:00:00+03:00",
+    heroImage: "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
+    heroImageAlt: "Apple AirPods Pro 3 earbuds and charging case",
+    keyTakeaways: [
+      "AirPods 5: from SAR 599 on Apple's Saudi store — Active Noise Cancellation at the lowest AirPods price.",
+      "AirPods Pro 3: SAR 1,049 — Apple calls its noise cancelling the best of any in-ear headphones.",
+      "AirPods Max 2: SAR 2,299 — the over-ear option.",
+      "Prices checked on apple.com on 3 December 2026; authorised resellers sometimes sell for less.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for most people, AirPods 5 (from SAR 599) are the sensible gift — they now have noise cancelling. Pay SAR 1,049 for AirPods Pro 3 if the person flies often or commutes somewhere loud. AirPods Max 2 at SAR 2,299 only make sense for someone who prefers over-ear headphones." },
+      { type: "h2", id: "picks", text: "Our picks" },
+      { type: "products", slugs: ["sa-apple-airpods-5", "sa-apple-airpods-pro-3", "sa-apple-airpods-max-2"] },
+      { type: "h2", id: "compare", text: "How they compare" },
+      {
+        type: "table",
+        caption: "Prices from Apple's Saudi store, 3 December 2026",
+        head: ["", "AirPods 5", "AirPods Pro 3", "AirPods Max 2"],
+        rows: [
+          ["Price", "From SAR 599", "SAR 1,049", "SAR 2,299"],
+          ["Style", "In-ear", "In-ear", "Over-ear"],
+          ["Noise cancelling", "Yes", "Apple's strongest in-ear", "Yes"],
+          ["Best for", "Everyday use", "Flights, commutes", "Home and travel"],
+        ],
+      },
+      { type: "h2", id: "tips", text: "Before you buy" },
+      {
+        type: "ul",
+        items: [
+          "AirPods work best with an iPhone; on Android many smart features don't work.",
+          "Buy from Apple or an authorised reseller and keep the invoice for warranty.",
+          "Compare the price at an authorised reseller — it is sometimes lower than Apple's own.",
+          "Check the return policy if it's a gift.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "How much are AirPods in Saudi Arabia?", answer: "On 3 December 2026, Apple's Saudi store listed AirPods 5 from SAR 599, AirPods Pro 3 at SAR 1,049 and AirPods Max 2 at SAR 2,299." },
+      { question: "Do AirPods 5 have noise cancelling?", answer: "Yes. Apple lists Active Noise Cancellation for AirPods 5." },
+      { question: "Are AirPods Pro 3 worth the extra money?", answer: "If you fly or commute in noise, yes — Apple says they have its best in-ear noise cancelling. For everyday listening, AirPods 5 are enough." },
+      { question: "Do AirPods work with Android phones?", answer: "They connect over Bluetooth, but many features are designed for iPhone." },
+    ],
+    sources: [
+      { name: "Apple Saudi Arabia — AirPods", url: "https://www.apple.com/sa/airpods/" },
+      { name: "Apple Saudi Arabia — AirPods Pro 3", url: "https://www.apple.com/sa/airpods-pro/" },
+      { name: "Apple Saudi Arabia — AirPods Max 2", url: "https://www.apple.com/sa/airpods-max/" },
+    ],
+    methodology: "Prices read from Apple's Saudi Arabia online store on 3 December 2026. Features are Apple's own descriptions; we have not tested these products.",
+    productSlugs: ["sa-apple-airpods-5", "sa-apple-airpods-pro-3", "sa-apple-airpods-max-2"],
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

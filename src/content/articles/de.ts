@@ -2026,6 +2026,64 @@ const drafts: Draft[] = [
     ],
     methodology: "Zusammengestellt aus Bundesfinanzministerium, Europäischem Verbraucherzentrum und EU-Kommission, Stand 2. Dezember 2026.",
   },
+  {
+    id: "de-merino-geschenke-snocks-2026",
+    slug: "merino-geschenke-skisocken-thermounterwaesche-snocks",
+    title: "Warme Geschenke aus Merino: Skisocken und Thermounterwäsche von SNOCKS",
+    seoTitle: "Merino-Geschenke: Skisocken & Thermowäsche von SNOCKS",
+    subtitle: "Drei Geschenkideen für Wintersportler und Frostbeulen, Preise direkt aus dem SNOCKS-Shop.",
+    excerpt:
+      "Merino-Skisocken für 24,99 € und Merino-Thermounterwäsche für 119,99 €: drei warme Geschenkideen vom Mannheimer Label SNOCKS, Preise geprüft am 3. Dezember.",
+    category: "shopping",
+    tags: ["Geschenkideen", "Merino", "Wintersport", "SNOCKS"],
+    publishedAt: "2026-12-03T12:00:00+01:00",
+    heroImage: "https://cdn.shopify.com/s/files/1/0048/8285/8054/files/ai_generated_SKI_004_black_Titelbild_1er-Menge_01_ed4b3853-571a-4360-95ef-8e8c8971cf58.webp",
+    heroImageAlt: "Schwarz-graue Merino-Skisocken von SNOCKS",
+    keyTakeaways: [
+      "Skisocken Merino: 24,99 € – zur Hälfte aus Merinowolle, Größen 35 bis 50.",
+      "Thermounterwäsche Merino für Herren und Damen: je 119,99 € – 90 % Merinowolle.",
+      "Alle Preise aus dem SNOCKS-Onlineshop am 3. Dezember 2026; Farben und Größen können ausverkaufen.",
+      "Online gekauft? Sie haben 14 Tage Widerrufsrecht – praktisch, falls die Größe nicht passt.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Für ein kleines Geschenk sind die Merino-Skisocken für 24,99 € ideal. Wer Ski fährt oder morgens lange draußen ist, freut sich über die Merino-Thermounterwäsche für 119,99 € – es gibt sie im Herren- und im Damenschnitt." },
+      { type: "h2", id: "auswahl", text: "Unsere Auswahl" },
+      { type: "products", slugs: ["de-snocks-skisocken-merino", "de-snocks-thermounterwaesche-herren-merino", "de-snocks-thermounterwaesche-damen-merino"] },
+      { type: "h2", id: "vergleich", text: "Die drei Ideen im Vergleich" },
+      {
+        type: "table",
+        caption: "Preise aus dem SNOCKS-Onlineshop, 3. Dezember 2026",
+        head: ["", "Preis", "Material", "Größen"],
+        rows: [
+          ["Skisocken Merino", "24,99 €", "50 % Merinowolle", "35–50"],
+          ["Thermounterwäsche Herren", "119,99 €", "90 % Merino, 10 % Elasthan", "M–XXL"],
+          ["Thermounterwäsche Damen", "119,99 €", "90 % Merino, 10 % Elasthan", "XS–L"],
+        ],
+      },
+      { type: "h2", id: "tipps", text: "Tipps zum Schenken" },
+      {
+        type: "ul",
+        items: [
+          "Größe vorher heimlich prüfen – bei Thermowäsche sitzt sie eng am Körper.",
+          "Merino nach Pflegeetikett waschen (Socken bis 30 °C, Thermowäsche bis 40 °C laut SNOCKS).",
+          "Versandfristen vor Weihnachten beachten.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Was kosten die SNOCKS-Skisocken aus Merino?", answer: "24,99 € im SNOCKS-Onlineshop am 3. Dezember 2026." },
+      { question: "Woraus besteht die SNOCKS-Thermounterwäsche?", answer: "Laut SNOCKS aus 90 % Merinowolle und 10 % Elasthan." },
+      { question: "Gibt es die Thermounterwäsche auch für Damen?", answer: "Ja, im Damenschnitt in den Größen XS bis L, ebenfalls für 119,99 €." },
+      { question: "Kann ich online gekaufte Geschenke zurückgeben?", answer: "Ja, bei Online-Käufen gilt ein 14-tägiges Widerrufsrecht." },
+    ],
+    sources: [
+      { name: "SNOCKS — Skisocken Merino", url: "https://snocks.com/products/skisocken-merino" },
+      { name: "SNOCKS — Thermounterwäsche Herren Merino", url: "https://snocks.com/products/thermounterwaesche-herren-merino" },
+      { name: "SNOCKS — Thermounterwäsche Damen Merino", url: "https://snocks.com/products/thermounterwaesche-damen-merino" },
+    ],
+    methodology: "Preise und Materialangaben aus dem SNOCKS-Onlineshop, Stand 3. Dezember 2026. Wir haben die Produkte nicht selbst getestet.",
+    productSlugs: ["de-snocks-skisocken-merino", "de-snocks-thermounterwaesche-herren-merino", "de-snocks-thermounterwaesche-damen-merino"],
+  },
 ];
 
 export const articles = buildArticles("de", drafts);

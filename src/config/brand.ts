@@ -18,7 +18,10 @@ export const brand = {
    * in the Organization schema's sameAs. Add each one only once the account exists.
    * Keys: instagram, x, facebook, linkedin, youtube, threads.
    */
-  social: {} as Record<string, string>,
+  social: {
+    x: "https://x.com/trendnations_",
+    facebook: "https://www.facebook.com/trendnations",
+  } as Record<string, string>,
   colors: {
     ink: "#0A0A0B",
     cream: "#FAF6F1",
