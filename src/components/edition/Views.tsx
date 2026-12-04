@@ -16,7 +16,7 @@ import type { Article, Product, Trend } from "@/types/content";
 import type { TrendingSearch } from "@/lib/trends/live";
 import { articlesByDesk, articlesFor, guideArticles, productsFor, productCategories, slugify, tagsFor } from "@/lib/content";
 import { formatRelativeTime } from "@/lib/utils";
-import { breadcrumbSchema, itemListSchema, jsonLd } from "@/lib/seo/schema";
+import { breadcrumbSchema, itemListSchema, jsonLd, productListSchema } from "@/lib/seo/schema";
 
 // ───────────────────────────────────────────── shared pieces
 
@@ -310,6 +310,7 @@ function ShopSections({ e, products }: { e: Edition; products: Product[] }) {
   const hasAffiliate = products.some((p) => p.affiliateUrl);
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productListSchema(copy.bestDiscounts, best))} />
       {cats.length > 1 && (
         <section className="py-14 border-b border-line">
           <Container size="xl">
@@ -376,6 +377,7 @@ export function DealsView({ e, type }: { e: Edition; type?: string }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={crumbs(e, e.dict.sections.deals, base)} />
+      {list.length > 0 && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(productListSchema(active ?? e.dict.sections.deals, list))} />}
       <PageHero eyebrow={`${e.country.flag} ${e.dict.sections.deals}`} title={e.dict.ui.dealsH1(e.country.phrase)} intro={all.length ? e.dict.ui.shoppingIntro : undefined} />
       {all.length === 0 ? (
         <section className="py-16">

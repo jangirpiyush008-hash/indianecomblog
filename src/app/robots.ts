@@ -6,7 +6,17 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       { userAgent: "*", allow: "/", disallow: ["/admin", "/api"] },
       // Answer engines are allowed so articles can be cited (GEO).
-      { userAgent: ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "PerplexityBot", "Google-Extended", "Bingbot"], allow: "/", disallow: ["/admin", "/api"] },
+      {
+        userAgent: [
+          "GPTBot", "OAI-SearchBot", "ChatGPT-User",
+          "ClaudeBot", "Claude-SearchBot", "Claude-User",
+          "PerplexityBot", "Perplexity-User",
+          "Google-Extended", "Applebot", "Applebot-Extended",
+          "Bingbot", "DuckAssistBot", "Amazonbot", "Meta-ExternalAgent", "MistralAI-User", "YouBot", "CCBot",
+        ],
+        allow: "/",
+        disallow: ["/admin", "/api"],
+      },
     ],
     sitemap: `${siteConfig.url}/sitemap.xml`,
     host: siteConfig.url,

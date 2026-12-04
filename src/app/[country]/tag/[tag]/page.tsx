@@ -7,6 +7,7 @@ import { COUNTRY_CODES, urls } from "@/config/countries";
 import { edition } from "@/lib/edition";
 import { articlesByTag, slugify, tagsFor } from "@/lib/content";
 import { breadcrumbSchema, itemListSchema, jsonLd } from "@/lib/seo/schema";
+import { ogImage } from "@/lib/seo/meta";
 
 export const dynamicParams = false;
 
@@ -19,11 +20,19 @@ export async function generateMetadata({ params }: { params: Promise<{ country: 
   const e = edition(country);
   const name = tagsFor(e.code).find((t) => slugify(t) === tag);
   if (!name) return {};
-  const n = articlesByTag(e.code, tag).length;
+  const list = articlesByTag(e.code, tag);
+  const n = list.length;
+  const title = `${name} — ${e.country.name}`;
+  // A real description from the articles themselves, not a two-word label.
+  const latest = list.slice(0, 2).map((a) => a.title).join("; ");
+  const full = `${name} (${e.country.name}) — ${n} ${e.dict.ui.explainers.toLowerCase()}: ${latest}`;
+  const description = full.length > 158 ? `${full.slice(0, 155).replace(/\s+\S*$/, "")}…` : full;
   return {
-    title: `${name} — ${e.country.name}`,
-    description: `${name}: ${e.dict.ui.explainers}`,
+    title,
+    description,
     alternates: { canonical: urls.tag(e.code, tag) },
+    openGraph: { url: urls.tag(e.code, tag), title, description, type: "website", images: [ogImage(e.code, title)] },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage(e.code, title)] },
     robots: n < 2 ? { index: false, follow: true } : undefined,
   };
 }

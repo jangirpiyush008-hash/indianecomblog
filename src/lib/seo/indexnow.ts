@@ -51,5 +51,5 @@ export function freshUrls(days = 14): string[] {
   const articles = everyArticle()
     .filter((a) => +new Date(a.updatedAt ?? a.publishedAt) >= since)
     .map((a) => a.url);
-  return ["/", ...live, ...articles];
+  return ["/", "/llms.txt", "/llms-full.txt", ...live, ...articles];
 }

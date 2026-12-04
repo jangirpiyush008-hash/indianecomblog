@@ -3,7 +3,7 @@ BASE="http://localhost:3100"
 def get(u):
     return urllib.request.urlopen(BASE+u).read().decode()
 # collect article URLs from sitemaps
-idx=get("/sitemap.xml"); files=re.findall(r"<loc>[^<]*/sitemaps/([^<]+)</loc>",idx)
+idx=get("/sitemap.xml"); files=[f for f in re.findall(r"<loc>[^<]*/sitemaps/([^<]+)</loc>",idx) if f!="news.xml"]  # news.xml repeats recent articles
 urls=[]
 for f in files:
     sm=get("/sitemaps/"+f)

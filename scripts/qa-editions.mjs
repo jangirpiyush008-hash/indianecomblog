@@ -69,7 +69,10 @@ async function routing() {
 
 async function sitemapUrls() {
   const idx = await (await get("/sitemap.xml")).text();
-  const files = [...idx.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(/^https?:\/\/[^/]+/, ""));
+  const all = [...idx.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1].replace(/^https?:\/\/[^/]+/, ""));
+  check("Sitemap index lists the Google News sitemap", all.includes("/sitemaps/news.xml"), all.join(","));
+  // The news sitemap repeats recent article URLs from the edition sitemaps; it is checked on its own below.
+  const files = all.filter((f) => f !== "/sitemaps/news.xml");
   check("Sitemap index lists global + 10 edition sitemaps", files.length === 11, String(files.length));
   const perEdition = {};
   const alternates = new Set();

@@ -16,6 +16,8 @@ export function GET() {
     "",
     "> Independent explainers on what's trending in 10 countries: technology, AI tools, money, shopping, lifestyle, entertainment and travel. Every article lists its sources, the date facts and prices were checked, and how the information was gathered. Product guides compare published specs, store prices and named buyer ratings; we say when we have not tested a product.",
     "",
+    "Full answers (key takeaways, FAQs and sources): " + `${o}/llms-full.txt`,
+    "",
     "Editorial standards: " + `${o}/editorial-policy` + " · Corrections: " + `${o}/corrections-policy` + " · Affiliate disclosure: " + `${o}/affiliate-disclosure`,
     "",
   ];

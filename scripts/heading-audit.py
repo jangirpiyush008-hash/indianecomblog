@@ -2,7 +2,7 @@ import re, urllib.request, html, collections
 B="http://localhost:3100"
 get=lambda u: urllib.request.urlopen(B+u).read().decode()
 idx=get("/sitemap.xml"); urls=[]
-for f in re.findall(r"/sitemaps/([^<]+)</loc>",idx):
+for f in [f for f in re.findall(r"/sitemaps/([^<]+)</loc>",idx) if f!="news.xml"]:  # news.xml repeats recent articles
     for loc in re.findall(r"<loc>([^<]+)</loc>",get("/sitemaps/"+f)):
         p=re.sub(r"^https?://[^/]+","",loc)
         if p.count("/")==3 and "/tag/" not in p: urls.append(p)

@@ -26,6 +26,11 @@ export function sectionLanguages(key: SectionKey | "home"): Record<string, strin
   return out;
 }
 
+/** Branded 1200×630 preview card for pages without their own hero image. */
+export function ogImage(code: CountryCode, title: string) {
+  return { url: `/og/${code}?t=${encodeURIComponent(title)}`, width: 1200, height: 630, alt: title };
+}
+
 export function sectionMetadata(
   code: CountryCode,
   key: SectionKey | "home",
@@ -38,7 +43,8 @@ export function sectionMetadata(
     title: key === "home" ? { absolute: title } : title,
     description,
     alternates: { canonical: path, languages: indexable ? sectionLanguages(key) : undefined },
-    openGraph: { url: path, title, description, locale: COUNTRIES[code].locale.replace("-", "_"), type: "website" },
+    openGraph: { url: path, title, description, locale: COUNTRIES[code].locale.replace("-", "_"), type: "website", images: [ogImage(code, title)] },
+    twitter: { card: "summary_large_image", title, description, images: [ogImage(code, title)] },
     robots: indexable ? undefined : { index: false, follow: true },
   };
 }

@@ -25,6 +25,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   };
 }
 
+/** Full cards for the newest articles; the rest as plain links, so the page stays light but every article stays linked. */
+const CARD_COUNT = 24;
+
 export default async function AuthorPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const author = allAuthors.find((a) => a.slug === slug);
@@ -91,10 +94,32 @@ export default async function AuthorPage({ params }: { params: Promise<{ slug: s
         <Container size="xl">
           <SectionHeading eyebrow="Latest" title={`Articles by ${author.name}`} />
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
-            {articles.map((a) => (
+            {articles.slice(0, CARD_COUNT).map((a) => (
               <ArticleCard key={a.id} article={a} />
             ))}
           </div>
+          {articles.length > CARD_COUNT && (
+            <div className="mt-16 grid md:grid-cols-2 gap-x-12 gap-y-10">
+              {desks.map((code) => {
+                const rest = articles.slice(CARD_COUNT).filter((a) => a.country.toUpperCase() === code);
+                if (!rest.length) return null;
+                return (
+                  <div key={code}>
+                    <h2 className="font-mono text-[11px] uppercase tracking-[0.2em] text-accent font-semibold mb-4">
+                      More from the {code} edition ({rest.length})
+                    </h2>
+                    <ul className="space-y-2">
+                      {rest.map((a) => (
+                        <li key={a.id}>
+                          <Link href={a.url} className="text-ink-80 hover:text-accent leading-snug">{a.title}</Link>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                );
+              })}
+            </div>
+          )}
         </Container>
       </section>
     </>

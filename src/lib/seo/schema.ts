@@ -119,6 +119,21 @@ export function productSchema(product: Product) {
   };
 }
 
+/** ItemList of Product + Offer entries for shopping and deals pages (no third-party ratings). */
+export function productListSchema(name: string, products: Product[], limit = 50) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name,
+    numberOfItems: Math.min(products.length, limit),
+    itemListElement: products.slice(0, limit).map((p, i) => {
+      // eslint-disable-next-line @typescript-eslint/no-unused-vars
+      const { "@context": _ctx, ...item } = productSchema(p);
+      return { "@type": "ListItem", position: i + 1, item };
+    }),
+  };
+}
+
 export function itemListSchema(name: string, items: { name: string; url: string }[]) {
   return {
     "@context": "https://schema.org",
