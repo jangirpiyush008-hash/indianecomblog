@@ -104,7 +104,7 @@ export function guideArticles(country: CountryCode): Article[] {
 /** Display order for shopping categories; anything not listed follows, in data order. */
 const CATEGORY_ORDER = [
   "Electronics", "Beauty & Skincare", "Personal Care", "Fashion", "Home & Kitchen",
-  "Health & Fitness", "Travel & Lifestyle", "Baby & Kids", "Sports & Outdoor", "Office & Productivity",
+  "Health & Fitness", "Travel & Lifestyle", "Baby & Kids", "Sports & Outdoor", "Office & Productivity", "Tools & subscriptions",
 ];
 
 export function productCategories(country: CountryCode): string[] {

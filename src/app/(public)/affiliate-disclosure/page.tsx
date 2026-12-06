@@ -27,6 +27,9 @@ export default function AffiliateDisclosurePage() {
       <p>
         Our product links currently go through <strong>EarnKaro</strong>, an Indian affiliate platform. Clicking one takes you through EarnKaro&apos;s tracking address (linkredirect.in) and on to the retailer&apos;s own product page — for example the boAt or Noise store. We use the full tracking link, not a URL shortener, so you can always see where it goes.
       </p>
+      <p>
+        Links to online courses, travel eSIMs, VPNs, website hosting and other subscriptions (in the India, US and UK editions) go through <strong>Cuelinks</strong>. Clicking one takes you through Cuelinks&apos; tracking address (linksredirect.com) and the provider&apos;s own affiliate network, then on to the provider&apos;s page — for example Coursera or Airalo. If you buy or subscribe, we may earn a commission at no extra cost to you.
+      </p>
 
       <h2>How to recognise an affiliate link</h2>
       <ul>

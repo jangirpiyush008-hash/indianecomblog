@@ -120,6 +120,9 @@ async function pages(perEdition, alternates) {
       const affLinks = hrefs(main).filter((h) => /linkredirect\.in|earnkaro|bitli\.in/.test(h));
       if (cc !== "in" && affLinks.length) aff.push(`${u}: ${affLinks[0]}`);
       if (affLinks.some((h) => /bitli\.in/.test(h))) aff.push(`${u} uses a short link`);
+      const clLinks = hrefs(main).filter((h) => /linksredirect\.com|cuelink/.test(h));
+      if (!["in", "us", "gb"].includes(cc) && clLinks.length) aff.push(`${u}: Cuelinks link outside IN/US/UK`);
+      if (clLinks.some((h) => !/^https:\/\/linksredirect\.com\/\?cid=340051&/.test(h.replace(/&amp;/g, "&")))) aff.push(`${u} has a non-Link-Kit Cuelinks URL`);
     }
     check(`[${cc}] all sitemap pages return 200 with no cross-edition links`, leaks.length === 0, leaks.slice(0, 3).join(" | "));
     check(`[${cc}] exactly one H1 per page`, h1s.length === 0, h1s.slice(0, 3).join(", "));

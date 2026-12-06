@@ -8,7 +8,7 @@ import { isCountryCode } from "@/config/countries";
 export const maxDuration = 10;
 
 /** Only affiliate destinations we generate are allowed (prevents open redirects). */
-const ALLOWED_HOSTS = new Set(["trackingv3.linkredirect.in"]);
+const ALLOWED_HOSTS = new Set(["trackingv3.linkredirect.in", "linksredirect.com"]);
 
 const bodySchema = z.object({
   productSlug: z.string().max(200).optional(),

@@ -118,7 +118,7 @@ export interface Product {
   affiliateUrl?: string;
   /** Plain merchant product page the affiliate link resolves to. */
   sourceUrl: string;
-  affiliateNetwork: "earnkaro" | "amazon" | "awin" | "impact" | "cj" | "rakuten" | "admitad" | "commission-factory" | "a8" | "mercadolivre" | "other";
+  affiliateNetwork: "earnkaro" | "amazon" | "awin" | "impact" | "cj" | "rakuten" | "admitad" | "commission-factory" | "a8" | "mercadolivre" | "cuelinks" | "other";
   /** Manufacturer-stated specs, as published on the product page. */
   keyFeatures?: string[];
   verdict?: string;

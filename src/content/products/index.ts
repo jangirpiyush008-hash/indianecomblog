@@ -1,6 +1,7 @@
 import type { Product } from "@/types/content";
 import type { CountryCode } from "@/config/countries";
 import { products as inProducts } from "./in";
+import { toolsFor } from "./tools";
 import { usRetail, gbRetail, caRetail, auRetail, aeRetail, saRetail, deRetail, frRetail, brRetail } from "./retail";
 
 /**
@@ -9,7 +10,7 @@ import { usRetail, gbRetail, caRetail, auRetail, aeRetail, saRetail, deRetail, f
  * programme is approved. Every product is real and priced from the store — no placeholders.
  */
 export const PRODUCTS: Record<CountryCode, Product[]> = {
-  in: inProducts, us: usRetail, gb: gbRetail, ca: caRetail, au: auRetail, ae: aeRetail, sa: saRetail, de: deRetail, fr: frRetail, br: brRetail,
+  in: [...inProducts, ...toolsFor("in")], us: [...usRetail, ...toolsFor("us")], gb: [...gbRetail, ...toolsFor("gb")], ca: caRetail, au: auRetail, ae: aeRetail, sa: saRetail, de: deRetail, fr: frRetail, br: brRetail,
 };
 
 for (const [code, list] of Object.entries(PRODUCTS)) {

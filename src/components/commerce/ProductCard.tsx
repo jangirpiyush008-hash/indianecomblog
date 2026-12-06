@@ -1,4 +1,10 @@
 import Image from "next/image";
+
+/** Brand image hosts that refuse server-side fetches; the browser loads these directly. */
+const DIRECT_IMAGE_HOSTS = new Set(["saily.com", "www.bluehost.com"]);
+const loadDirect = (src: string) => {
+  try { return DIRECT_IMAGE_HOSTS.has(new URL(src).hostname); } catch { return false; }
+};
 import { cn } from "@/lib/utils";
 import { COUNTRIES, formatPrice, formatDateFor } from "@/config/countries";
 import { DICTIONARIES } from "@/config/dictionaries";
@@ -56,6 +62,7 @@ export function ProductCard({
       <div className="relative aspect-square overflow-hidden bg-cream-100">
         <Image
           src={product.image}
+          unoptimized={loadDirect(product.image)}
           alt={product.name}
           fill
           sizes="(min-width: 1024px) 25vw, 50vw"
@@ -125,6 +132,7 @@ export function ProductCardHorizontal({
       <div className="relative w-28 h-28 sm:w-36 sm:h-36 flex-shrink-0 bg-cream-100 overflow-hidden">
         <Image
           src={product.image}
+          unoptimized={loadDirect(product.image)}
           alt={product.name}
           fill
           sizes="144px"
