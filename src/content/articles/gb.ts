@@ -2,6 +2,63 @@ import { buildArticles, type Draft } from "../build";
 
 const drafts: Draft[] = [
   {
+    id: "gb-subscription-rules-january-2027",
+    slug: "subscription-rules-january-2027-cancel-renewal-reminders",
+    title: "New subscription rules from 1 January 2027: easier cancelling, renewal reminders and a new cooling-off period",
+    seoTitle: "UK Subscription Rules From January 2027: Cancel, Reminders, Refunds",
+    subtitle: "New rules under the Digital Markets, Competition and Consumers Act are due to cover subscriptions taken out from 1 January 2027.",
+    excerpt:
+      "Subscription contracts entered into from 1 January 2027 are due to come under new rules: clear information up front, reminders before trials end and long renewals, an easy way to cancel and a new 14-day cooling-off period.",
+    category: "money",
+    tags: ["Subscriptions", "Consumer Rights", "DMCC Act", "Cancelling"],
+    publishedAt: "2026-12-06T11:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A customer paying with a phone at a shop counter",
+    keyTakeaways: [
+      "New subscription rules under the Digital Markets, Competition and Consumers Act 2024 are due to come into force on 1 January 2027.",
+      "They are due to apply to subscription contracts entered into on or after 1 January 2027, not to existing ones.",
+      "Businesses will have to give clear information up front, send reminders before free or discounted trials end and before certain longer renewals, and provide an easy way to cancel.",
+      "There will be a new 14-day cooling-off period after certain trials and renewals, as well as the usual 14 days at sign-up.",
+      "The draft regulations must be approved by both Houses of Parliament before they are made.",
+    ],
+    body: [
+      { type: "h2", id: "when", text: "When the rules start" },
+      { type: "p", text: "The new subscription regime comes from the Digital Markets, Competition and Consumers Act 2024. It had been expected in 2026, was pushed back to spring 2027, and has now been brought forward to 1 January 2027. The detailed rules are in draft regulations laid before Parliament; they follow the affirmative procedure, so both Houses must approve them before they are made. The rules are due to apply to subscriptions entered into on or after 1 January 2027." },
+      { type: "h2", id: "what-changes", text: "What businesses will have to do" },
+      {
+        type: "ul",
+        items: [
+          "Give you clear information about the subscription before you sign up.",
+          "Send reminders at key points, including before a free or discounted trial ends and before certain longer-term automatic renewals.",
+          "Provide a straightforward way to cancel.",
+        ],
+      },
+      { type: "h2", id: "cooling-off", text: "Your new cancellation rights" },
+      { type: "p", text: "As now, you will usually have 14 days after signing up to cancel without penalty. On top of that, there will be a new 14-day cooling-off period after certain free trials and renewals end, and you may also be able to cancel without penalty, and possibly get a refund, if a business breaks the new rules." },
+      { type: "callout", title: "Existing subscriptions", text: "Subscriptions you already have are not expected to come under the new rules automatically. Check your current subscriptions now and cancel any you no longer use." },
+      { type: "h2", id: "now", text: "What you can do now" },
+      {
+        type: "ol",
+        items: [
+          "List your subscriptions from your bank and card statements.",
+          "Note trial end dates and renewal dates in your calendar.",
+          "Cancel anything you don't use, and keep the confirmation email.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When do the new UK subscription rules start?", answer: "They are due to come into force on 1 January 2027, for subscriptions entered into on or after that date, subject to Parliament approving the regulations." },
+      { question: "Do the rules apply to subscriptions I already have?", answer: "They are due to apply to contracts entered into on or after 1 January 2027, so existing subscriptions are not expected to be covered automatically." },
+      { question: "Will I get reminders before a free trial ends?", answer: "Yes. Businesses will have to send reminders before a free or discounted trial ends and before certain longer-term renewals." },
+      { question: "What is the new cooling-off period?", answer: "A new 14-day period after certain trials and renewals, in addition to the usual 14 days at sign-up." },
+    ],
+    sources: [
+      { name: "Gowling WLG — The countdown is on: new DMCCA subscription rules landing in January 2027", url: "https://gowlingwlg.com/insights-resources/articles/2026/the-countdown-is-on-new-dmcca-subscription-rules-landing-in-january-2027" },
+      { name: "Draft Consumer Subscription Contracts Regulations 2026 (legislation.gov.uk)", url: "https://www.legislation.gov.uk/ukdsi/2026/9780348287912" },
+    ],
+    methodology: "Compiled from the draft regulations and a law firm's summary, checked 6 December 2026. The regulations were still in draft when we checked; we will update this article when they are made. Not legal advice.",
+  },
+  {
     id: "gb-best-ai-courses-certificate",
     slug: "best-online-ai-courses-with-certificate",
     title: "Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared",
@@ -584,10 +641,11 @@ const drafts: Draft[] = [
     category: "technology",
     tags: ["Digital Switchover", "Landline", "Telecare", "Openreach"],
     publishedAt: "2026-11-27T14:00:00+00:00",
+    updatedAt: "2026-12-06T10:00:00+00:00",
     heroImage: "https://images.unsplash.com/photo-1523966211575-eb4a01e7dd51?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "An old telephone handset on a plain background",
     keyTakeaways: [
-      "The analogue phone network (PSTN) is being replaced by digital lines, with landlines due to be upgraded by January 2027.",
+      "The analogue phone network (PSTN) is being replaced by digital lines. BT plans to retire its old landline network on the Openreach network by 31 January 2027, according to Ofcom.",
       "Your phone will plug into your broadband router (or a provider-supplied adapter) instead of the wall socket.",
       "Telecare alarms, some security alarms and other devices that use the phone line may stop working — check with the supplier now.",
       "Providers must tell you before you switch. Be wary of unexpected calls about the switchover.",
@@ -613,10 +671,11 @@ const drafts: Draft[] = [
       { type: "p", text: "Your own phone provider will contact you about the switchover. Don't give payment or bank details to unexpected callers claiming you must pay to keep your landline." },
     ],
     faq: [
-      { question: "When are UK landlines switching off?", answer: "The analogue network is due to be retired, with landlines upgraded to digital by January 2027." },
+      { question: "When are UK landlines switching off?", answer: "BT plans to retire its old landline network by 31 January 2027, according to Ofcom. By then, customers on the BT Openreach network should have moved to a digital landline or another service that works the same way." },
       { question: "Will my personal alarm still work?", answer: "Not necessarily. Check with your alarm provider and tell your phone provider you use one." },
     ],
     sources: [
+      { name: "Ofcom — The future of landline calls", url: "https://www.ofcom.org.uk/phones-and-broadband/landline-phones/future-of-landline-calls" },
       { name: "GOV.UK — Moving landlines to digital technologies", url: "https://www.gov.uk/guidance/moving-landlines-to-digital-technologies" },
       { name: "Citizens Advice — Check your personal alarm will work after the landline switch off", url: "https://citizensadvice.org.uk/consumer/phone-internet-downloads-or-tv/check-your-personal-alarm-will-work-after-the-landline-switch-off" },
       { name: "Which? — Protecting telecare users in the shift to digital", url: "https://www.which.co.uk/policy-and-insight/article/closing-the-gaps-protecting-telecare-users-in-the-shift-from-analogue-to-digital-azmhv4i4Uknj" },

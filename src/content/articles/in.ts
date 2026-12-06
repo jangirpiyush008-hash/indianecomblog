@@ -14,6 +14,75 @@ const unsplash = (id: string) =>
   `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1600&h=1000&q=80`;
 
 const drafts: Draft[] = [
+  {
+    id: "in-rbi-repo-rate-hike-december-2026",
+    slug: "rbi-repo-rate-hike-december-2026-emi-fd",
+    title: "RBI raises repo rate to 6%: what it means for your home-loan EMI and FD rates",
+    seoTitle: "RBI Repo Rate Hike to 6% (Dec 2026): EMI and FD Impact",
+    subtitle: "The MPC raised the repo rate by 50 basis points on 4 December as inflation crossed 6%. Here is how it reaches your loan and your deposits.",
+    excerpt:
+      "The RBI's Monetary Policy Committee raised the repo rate by 50 bps to 6.00% on 4 December 2026. What it means for floating-rate home loans, EMIs and fixed-deposit rates, with a worked example.",
+    category: "money",
+    tags: ["RBI", "Repo Rate", "Home Loan", "EMI", "Fixed Deposit"],
+    publishedAt: "2026-12-06T11:00:00+05:30",
+    heroImage: unsplash("1565514020179-026b92b84bb6"),
+    heroImageAlt: "A rolled-up bundle of banknotes",
+    keyTakeaways: [
+      "The repo rate is now 6.00%, up 50 basis points. The SDF rate is 5.75%; the MSF rate and Bank Rate are 6.25%.",
+      "The stance stays 'calibrated tightening'. CPI inflation rose to 6.1% in October, above the 6% upper tolerance level for the first time in two years.",
+      "Repo-linked (EBLR) floating home loans usually rise at the loan's next reset date; MCLR-linked loans follow more slowly.",
+      "Example: a ₹50 lakh, 20-year loan going from 8.50% to 9.00% raises the EMI by about ₹1,595 a month (assumptions below).",
+      "FD rates may rise as banks reprice deposits, but no bank is obliged to. The next MPC meeting is 3–5 February 2027.",
+    ],
+    body: [
+      { type: "h2", id: "decision", text: "What the RBI decided" },
+      { type: "p", text: "At its meeting ending on 4 December 2026, the Monetary Policy Committee voted to raise the policy repo rate by 50 basis points to 6.00%. The standing deposit facility (SDF) rate moves to 5.75%, and the marginal standing facility (MSF) rate and the Bank Rate to 6.25%. The MPC kept its stance of 'calibrated tightening' and said the size and length of the tightening cycle is not yet known." },
+      { type: "p", text: "The reason is inflation. Headline CPI inflation rose from 5.5% in September to 6.1% in October, above the upper tolerance level for the first time in two years, driven mainly by food. The RBI now projects CPI inflation of 5.3% for 2026-27 and real GDP growth of 7.5%." },
+      { type: "h2", id: "emi", text: "What happens to your home-loan EMI" },
+      {
+        type: "ul",
+        items: [
+          "Repo-linked loans (EBLR/RLLR): most floating-rate home loans since October 2019 are linked to the repo rate. Banks pass the change on at the loan's reset date, which is set out in your loan agreement (often every three months).",
+          "MCLR-linked loans: these change when the bank revises its MCLR and your loan resets, usually every six or twelve months.",
+          "Fixed-rate loans: no change during the fixed period.",
+          "Banks often keep the EMI the same and extend the tenure instead. Ask your bank which it will do; you can usually choose a higher EMI to avoid a longer loan.",
+        ],
+      },
+      {
+        type: "table",
+        caption: "Worked example — assumes the full 0.50 percentage point is passed on, 20-year tenure, no prepayments",
+        head: ["Loan amount", "EMI at 8.50%", "EMI at 9.00%", "Extra per month"],
+        rows: [
+          ["₹30 lakh", "₹26,035", "₹26,992", "₹957"],
+          ["₹50 lakh", "₹43,391", "₹44,986", "₹1,595"],
+        ],
+      },
+      { type: "p", text: "These are illustrations, not your bank's figures. Your actual rate depends on the bank's spread over the repo rate and your loan terms." },
+      { type: "h2", id: "fd", text: "What happens to FD rates" },
+      { type: "p", text: "When the repo rate rises, banks often raise fixed-deposit rates over the following weeks, especially for one- to three-year terms. This isn't automatic, and each bank decides its own rates. If you are about to open an FD, compare rates across banks and consider splitting money across tenures rather than locking it all in at once." },
+      { type: "h2", id: "what-to-do", text: "What you can do now" },
+      {
+        type: "ol",
+        items: [
+          "Check your loan's benchmark (repo-linked or MCLR) and next reset date in your loan statement or bank app.",
+          "Decide whether you want a higher EMI or a longer tenure, and tell your bank.",
+          "If you have spare cash, a part-prepayment reduces interest on floating-rate home loans; banks can't charge prepayment penalties on floating-rate loans to individuals.",
+          "Compare FD rates before renewing a deposit.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is the RBI repo rate now?", answer: "6.00%, after the MPC raised it by 50 basis points on 4 December 2026." },
+      { question: "When will my home-loan EMI go up?", answer: "For repo-linked loans, at your loan's next reset date. Many banks extend the tenure instead of raising the EMI unless you ask otherwise." },
+      { question: "Will FD rates go up?", answer: "They may, as banks reprice deposits after a repo hike, but banks are not obliged to raise them." },
+      { question: "When is the next RBI policy meeting?", answer: "The MPC is scheduled to meet from 3 to 5 February 2027. Minutes of the December meeting will be published on 18 December 2026." },
+    ],
+    sources: [
+      { name: "RBI — Monetary Policy Statement, 4 December 2026", url: "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116" },
+      { name: "RBI — Governor's Statement, 4 December 2026", url: "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64117" },
+    ],
+    methodology: "Rates and projections from the RBI's policy statement and Governor's statement of 4 December 2026. EMI figures are our own calculation using the standard EMI formula and the assumptions stated in the table. Not financial advice.",
+  },
   // ─────────────────────────────────────────────────────────── TOOLS & SUBSCRIPTIONS (Cuelinks)
   {
     id: "in-best-ai-courses-certificate",
@@ -2147,17 +2216,18 @@ const drafts: Draft[] = [
     slug: "ipl-2027-auction-date-goa-purse-slots",
     title: "IPL 2027 auction: date, venue, purses and how many slots each team has",
     seoTitle: "IPL 2027 Auction: Date, Venue, Purses and Slots",
-    subtitle: "The mini-auction is set for 16 December in Goa. Lucknow have the biggest purse; Gujarat the smallest.",
+    subtitle: "The mini-auction is set for 16 December in Goa, with 282 shortlisted players for 66 slots. Lucknow have the biggest purse; Gujarat the smallest.",
     excerpt:
-      "IPL 2027 mini-auction on 16 December in Goa: 10 teams, ₹297.95 crore and 66 slots between them. Purses, retentions and how to watch.",
+      "IPL 2027 mini-auction on 16 December in Goa: 282 shortlisted players, 10 teams, ₹297.95 crore and 66 slots between them. Purses, retentions and how to watch.",
     category: "entertainment",
     tags: ["IPL", "Cricket", "IPL Auction", "Sports"],
     publishedAt: "2026-11-28T10:30:00+05:30",
-    updatedAt: "2026-12-02T16:00:00+05:30",
+    updatedAt: "2026-12-06T10:00:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1531415074968-036ba1b575da?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A red cricket ball resting on grass",
     keyTakeaways: [
-      "The IPL 2027 mini-auction is confirmed for 16 December 2026 at ITC Grand Goa; the final player list is due about a week before.",
+      "The IPL 2027 mini-auction is confirmed for 16 December 2026 at ITC Grand Goa.",
+      "The final shortlist, released on 3 December, has 282 players, cut from 1,220 registrations. 25 of them are in the top ₹2 crore base-price bracket, reportedly including Ben Stokes, Trent Boult and Deepak Chahar.",
       "Together the 10 teams have ₹297.95 crore and 66 slots, including 25 for overseas players.",
       "Lucknow Super Giants have the largest remaining purse (₹47.45 crore); Gujarat Titans the smallest (₹8.75 crore).",
       "Retentions closed in mid-November; Gujarat kept the biggest squad, with 22 players.",
@@ -2174,6 +2244,8 @@ const drafts: Draft[] = [
           ["All 10 teams", "₹297.95 crore", "66 slots, 25 overseas"],
         ],
       },
+      { type: "h2", id: "shortlist", text: "The final shortlist" },
+      { type: "p", text: "The IPL released the final auction list on 3 December: 282 players from 1,220 who registered, competing for 66 slots (25 overseas). Outlook India reports 25 players in the top ₹2 crore base-price bracket, including Ben Stokes, Trent Boult and Deepak Chahar, and South Africa with the most overseas players (16)." },
       { type: "h2", id: "retentions", text: "Retention highlights" },
       {
         type: "ul",
@@ -2194,6 +2266,7 @@ const drafts: Draft[] = [
       { question: "Is it a mega or mini auction?", answer: "A mini-auction." },
     ],
     sources: [
+      { name: "Outlook India — IPL 2027 auction final shortlist (3 Dec 2026)", url: "https://www.outlookindia.com/sports/cricket/ipl-2027-auction-final-shortlist-282-players-rs-2-crore-base-price-list-goa-ben-stokes-deepak-chahar-trent-boult" },
       { name: "OneIndia — IPL 2027 auction date, time and venue confirmed", url: "https://www.oneindia.com/sports/cricket/ipl-2027-auction-date-time-and-venue-confirmed-goa-to-host-bidding-event-on-16-december-8262989.html" },
       { name: "Business Today — IPL 2027 mini-auction set for December 16 in Goa", url: "https://www.businesstoday.in/sports/ipl/story/ipl-2027-auction-mini-auction-set-for-december-16-in-goa-all-you-need-to-know-563837-2026-10-27" },
       { name: "Outlook — IPL 2027 mini-auction, retention deadline", url: "https://www.outlookindia.com/sports/cricket/ipl-2027-mini-auction-date-venue-announced-goa-retention-deadline-report" },

@@ -94,6 +94,7 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["APPR", "Flight Delays", "Air Canada", "WestJet", "CTA"],
     publishedAt: "2026-11-26T09:00:00-05:00",
+    updatedAt: "2026-12-06T09:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Aircraft wing above the clouds",
     keyTakeaways: [
@@ -124,6 +125,7 @@ const drafts: Draft[] = [
           "You can't be paid twice for the same disruption under another country's rules.",
         ],
       },
+      { type: "callout", title: "Changes on the way", text: "Amendments made to the Canada Transportation Act in 2023 put the burden on airlines to prove a disruption was an exceptional circumstance. Draft APPR amendments to implement this were published in the Canada Gazette in December 2025, and Bill C-31, tabled on May 2, 2026, proposes further changes. Until new rules are in force, the current amounts in the table apply." },
       { type: "h2", id: "claim", text: "How to claim" },
       {
         type: "ol",
@@ -139,10 +141,11 @@ const drafts: Draft[] = [
       { question: "Do weather delays qualify?", answer: "No compensation is owed for situations outside the airline's control, such as weather." },
     ],
     sources: [
+      { name: "Canadian Transportation Agency — Air passenger protection (transition book 2026)", url: "https://otc-cta.gc.ca/eng/transition-book-chair-2026/air-passenger-protection" },
       { name: "Canadian Transportation Agency — Flight delays, cancellations, refunds and compensation", url: "https://protection-passager-passenger.otc-cta.gc.ca/en/refunds-and-compensation/flight-delays-cancellations-rebooking-refunds-compensation" },
       { name: "Air Passenger Protection Regulations (SOR/2019-150)", url: "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/section-19.html" },
     ],
-    methodology: "Compiled from the Canadian Transportation Agency and the regulation text, checked 26 November 2026.",
+    methodology: "Compiled from the Canadian Transportation Agency and the regulation text, checked 26 November 2026; upcoming changes checked on the CTA website on 6 December 2026.",
   },
   {
     id: "ca-spam-dncl",
@@ -411,20 +414,21 @@ const drafts: Draft[] = [
     id: "ca-rrsp-tfsa-cpp-2027",
     slug: "rrsp-tfsa-cpp-limits-2027",
     title: "RRSP, TFSA and CPP in 2027: the new limits Canadians should know",
-    seoTitle: "2027 RRSP Limit ($35,390), TFSA Limit Update & CPP YMPE ($76,700)",
-    subtitle: "The RRSP ceiling is set; the TFSA limit is usually confirmed in late November or December.",
+    seoTitle: "2027 TFSA Limit ($7,500), RRSP Limit ($35,390) & CPP YMPE ($76,700)",
+    subtitle: "The CRA has confirmed all three: the TFSA limit rises to $7,500, the RRSP limit to $35,390 and CPP's YMPE to $76,700.",
     excerpt:
-      "The 2027 RRSP dollar limit is $35,390 and CPP's maximum pensionable earnings rise to $76,700. The 2027 TFSA limit hadn't been officially announced at the time of writing.",
+      "The 2027 TFSA dollar limit is $7,500 (up from $7,000), the RRSP dollar limit is $35,390 and CPP's maximum pensionable earnings rise to $76,700, according to the CRA.",
     category: "money",
     tags: ["RRSP", "TFSA", "CPP", "CRA"],
     publishedAt: "2026-11-27T12:00:00-05:00",
+    updatedAt: "2026-12-06T09:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A rolled-up bundle of banknotes",
     keyTakeaways: [
       "RRSP dollar limit for 2027: $35,390 (up from $33,810).",
       "Your own RRSP room is 18% of last year's earned income up to that limit, minus any pension adjustment, plus unused room.",
       "CPP year's maximum pensionable earnings (YMPE) for 2027: $76,700 (up from $74,600).",
-      "TFSA: $7,000 for 2026; the 2027 figure wasn't officially announced as of November 27, 2026.",
+      "TFSA dollar limit for 2027: $7,500 (up from $7,000), confirmed by the CRA. Cumulative room since 2009 reaches $116,500 for someone eligible every year.",
     ],
     body: [
       { type: "h2", id: "rrsp", text: "RRSP" },
@@ -433,8 +437,9 @@ const drafts: Draft[] = [
       {
         type: "ul",
         items: [
-          "The 2026 limit is $7,000. Cumulative room since 2009 reached $109,000 in 2026 for someone eligible every year.",
-          "The annual limit is indexed to inflation and rounded to the nearest $500. Some forecasts expect $7,500 for 2027, but that's a projection.",
+          "The 2027 limit is $7,500, up from $7,000 in 2024–2026. The CRA lists it on its limits page.",
+          "Cumulative room since 2009 reaches $116,500 in 2027 for someone who was 18 or older and resident in Canada every year since 2009.",
+          "The annual limit is indexed to inflation and rounded to the nearest $500.",
           "Over-contributions are taxed at 1% a month, so confirm your room before depositing in January.",
         ],
       },
@@ -444,7 +449,7 @@ const drafts: Draft[] = [
     ],
     faq: [
       { question: "What is the 2027 RRSP limit?", answer: "$35,390, or 18% of your 2026 earned income if lower, minus any pension adjustment." },
-      { question: "What is the 2027 TFSA limit?", answer: "It hadn't been officially announced as of November 27, 2026. The 2026 limit is $7,000." },
+      { question: "What is the 2027 TFSA limit?", answer: "$7,500, up from $7,000 in 2026, according to the CRA. Total room since 2009 is $116,500 for someone eligible every year." },
     ],
     sources: [
       { name: "CRA — MP, DB, RRSP, DPSP, ALDA, TFSA limits, YMPE and the YAMPE", url: "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html" },

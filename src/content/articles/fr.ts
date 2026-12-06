@@ -2,6 +2,66 @@ import { buildArticles, type Draft } from "../build";
 
 const drafts: Draft[] = [
   {
+    id: "fr-smic-hausse-decembre-2026",
+    slug: "smic-hausse-decembre-2026-montant-net-brut",
+    title: "SMIC : +1,6 % au 1er décembre 2026, les nouveaux montants",
+    seoTitle: "SMIC décembre 2026 : 12,51 € brut de l'heure, 1 897,35 € par mois",
+    subtitle: "Le salaire minimum a été revalorisé dès le 1er décembre, avec un coup de pouce du Gouvernement. Montants horaires et mensuels, Mayotte et minimum garanti.",
+    excerpt:
+      "Depuis le 1er décembre 2026, le SMIC brut passe de 12,31 € à 12,51 € de l'heure, soit 1 897,35 € par mois pour 35 heures. Ce qui change sur votre fiche de paie, et ce qu'il faut savoir pour janvier 2027.",
+    category: "money",
+    tags: ["SMIC", "Salaire minimum", "Fiche de paie", "Emploi"],
+    publishedAt: "2026-12-06T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1607863680198-23d4b2565df0?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Une tirelire rose posée sur une table",
+    keyTakeaways: [
+      "Le SMIC augmente de 1,6 % au 1er décembre 2026 (décret du 25 novembre 2026, publié au Journal officiel du 26 novembre).",
+      "SMIC horaire brut : 12,51 € (contre 12,31 €), hors Mayotte.",
+      "SMIC mensuel brut pour 35 heures par semaine : 1 897,35 €, soit 30,33 € de plus.",
+      "Mayotte : 9,71 € brut de l'heure, 1 472,68 € par mois. Le minimum garanti passe à 4,39 €.",
+      "Le montant au 1er janvier 2027 sera fixé mi-décembre selon le calcul légal ; aucune nouvelle hausse n'est garantie.",
+    ],
+    body: [
+      { type: "h2", id: "pourquoi", text: "Pourquoi le SMIC augmente en décembre" },
+      { type: "p", text: "Le SMIC est normalement revalorisé chaque 1er janvier. Cette année, le décret du 25 novembre 2026 anticipe cette revalorisation annuelle au 1er décembre et y ajoute un « coup de pouce » décidé par le Gouvernement. Au total, la hausse est de 1,6 %." },
+      { type: "h2", id: "montants", text: "Les nouveaux montants" },
+      {
+        type: "table",
+        caption: "SMIC au 1er décembre 2026 (source : ministère du Travail)",
+        head: ["", "Horaire brut", "Mensuel brut (35 h)"],
+        rows: [
+          ["Métropole et outre-mer (hors Mayotte)", "12,51 €", "1 897,35 €"],
+          ["Mayotte", "9,71 €", "1 472,68 €"],
+        ],
+      },
+      { type: "p", text: "Le montant net dépend de vos cotisations (complémentaire santé, statut, etc.) : vérifiez votre fiche de paie de décembre, versée en général fin décembre ou début janvier." },
+      { type: "h2", id: "qui", text: "Qui est concerné" },
+      {
+        type: "ul",
+        items: [
+          "Tous les salariés payés au SMIC, y compris à temps partiel (au prorata des heures).",
+          "Les salariés payés un peu au-dessus du SMIC peuvent bénéficier d'une hausse si leur convention collective, un accord d'entreprise ou leur contrat le prévoit.",
+          "Le minimum garanti, utilisé notamment pour évaluer les avantages en nature comme les repas dans les hôtels, cafés et restaurants, passe à 4,39 €.",
+        ],
+      },
+      { type: "h2", id: "janvier", text: "Et au 1er janvier 2027 ?" },
+      { type: "p", text: "Le montant applicable au 1er janvier 2027 sera fixé mi-décembre selon le calcul légal (inflation et évolution du salaire des ouvriers et employés). Comme la revalorisation annuelle a été anticipée, il est possible qu'il n'y ait pas de nouvelle hausse en janvier. Nous mettrons cet article à jour dès la publication." },
+      { type: "callout", title: "À vérifier sur votre fiche de paie", text: "Si vous êtes payé au SMIC et que votre salaire de décembre n'intègre pas la hausse, parlez-en à votre employeur ou au service RH, puis à l'inspection du travail si besoin." },
+    ],
+    faq: [
+      { question: "Quel est le montant du SMIC au 1er décembre 2026 ?", answer: "12,51 € brut de l'heure, soit 1 897,35 € brut par mois pour 35 heures par semaine (hors Mayotte)." },
+      { question: "De combien le SMIC augmente-t-il ?", answer: "De 1,6 % : le taux horaire brut passe de 12,31 € à 12,51 €, soit 30,33 € brut de plus par mois à temps plein." },
+      { question: "Le SMIC augmentera-t-il encore en janvier 2027 ?", answer: "Le montant au 1er janvier 2027 sera fixé mi-décembre. Une nouvelle hausse n'est pas garantie, la revalorisation annuelle ayant été anticipée." },
+      { question: "Quel est le SMIC à Mayotte ?", answer: "9,71 € brut de l'heure, soit 1 472,68 € brut par mois pour 35 heures." },
+    ],
+    sources: [
+      { name: "Code du travail numérique — SMIC : une augmentation au 1er décembre 2026", url: "https://code.travail.gouv.fr/actualite/smic-une-augmentation-au-1er-decembre-2026-quelles-consequences-sur-les-salaires" },
+      { name: "WebLex — SMIC : les nouveaux montants applicables au 1er décembre 2026", url: "https://www.weblex.fr/weblex-actualite/smic-les-nouveaux-montants-applicables-au-1er-decembre-2026" },
+      { name: "Service-Public (Entreprendre) — Actualité SMIC", url: "https://entreprendre.service-public.gouv.fr/actualites/A19175" },
+    ],
+    methodology: "Montants relevés sur le site du ministère du Travail (code.travail.gouv.fr) le 6 décembre 2026, ancien taux horaire confirmé par WebLex.",
+  },
+  {
     id: "fr-ficp-banque-de-france",
     slug: "savoir-si-on-est-fiche-banque-de-france-ficp",
     title: "Fiché à la Banque de France ? Comment consulter gratuitement le FICP",

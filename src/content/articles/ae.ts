@@ -280,7 +280,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Dubai Shopping Festival", "DSF", "Dubai", "Events"],
     publishedAt: "2026-11-27T10:00:00+04:00",
-    updatedAt: "2026-12-02T18:00:00+04:00",
+    updatedAt: "2026-12-06T10:00:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
@@ -306,10 +306,12 @@ const drafts: Draft[] = [
         items: [
           "Discounts across malls and retailers, typically announced in waves through the festival.",
           "Concerts and citywide events, with line-ups confirmed closer to the dates.",
-          "Raffles and prize draws tied to purchases at participating outlets.",
+          "Raffles and prize draws tied to purchases at participating outlets, including the main 'Win Your Dream in Dubai' draw (see below).",
           "Nightly light and drone shows.",
         ],
       },
+      { type: "h2", id: "raffle", text: "The main raffle: 'Win Your Dream in Dubai'" },
+      { type: "p", text: "Spend Dh500 at participating retailers to enter the festival's main draw. According to Khaleej Times, one winner will take home all five prizes at the end of the festival: an apartment, a luxury car, a kilo of gold, a Dh500,000 shopping spree and a cash prize, worth Dh3.5 million combined. More than 22 community malls are running a separate promotion with weekly cash and car prizes." },
       { type: "h2", id: "opening", text: "Opening weekend" },
       {
         type: "table",
@@ -330,6 +332,7 @@ const drafts: Draft[] = [
       { question: "Where can I find official DSF information?", answer: "On mydsf.ae and the @DubaiFestivals social accounts." },
     ],
     sources: [
+      { name: "Khaleej Times — How spending Dh500 at DSF can win an apartment, gold, car", url: "https://www.khaleejtimes.com/dubai-shopping-festival-win-apartment-car-gold" },
       { name: "Gulf Business — DSF returns with Steve Aoki, drone shows and 45 days of deals", url: "https://gulfbusiness.com/en/2026/retail/dubai-shopping-festival-returns-with-steve-aoki-drone-shows-and-45-days-of-deals/" },
       { name: "The National — DSF to light up the skyline with 45 nights of light shows", url: "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/02/dubai-shopping-festival-2026-to-light-up-citys-skyline-with-45-nights-of-light-shows/" },
       { name: "WAM — Dubai Shopping Festival to launch 32nd edition on 4 December", url: "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th" },

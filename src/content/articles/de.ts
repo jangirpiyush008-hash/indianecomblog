@@ -86,23 +86,28 @@ const drafts: Draft[] = [
   {
     id: "de-deutschlandticket-2026",
     slug: "deutschlandticket-preis-kuendigung",
-    title: "Deutschlandticket 2026: 63 € im Monat – und bis wann Sie kündigen müssen",
-    seoTitle: "Deutschlandticket 2026: Preis, Kündigung, Jobticket",
-    subtitle: "Das Ticket für Nah- und Regionalverkehr kostet seit Januar 2026 mehr. Was gilt, für wen es sich lohnt und wie die Kündigung funktioniert.",
+    title: "Deutschlandticket 2027: 66,80 € ab Januar – und bis wann Sie kündigen müssen",
+    seoTitle: "Deutschlandticket 2027: 66,80 € – Preis, Kündigung bis 10.12., Jobticket",
+    subtitle: "Ab 1. Januar 2027 kostet das Ticket 66,80 € im Monat. Was gilt, für wen es sich lohnt und bis wann Sie kündigen müssen, wenn Sie den neuen Preis nicht zahlen wollen.",
     excerpt:
-      "Das Deutschlandticket kostet 2026 63 € im Monat. Es ist ein monatlich kündbares Abo – wer zum Monatsende aussteigen will, muss in der Regel bis zum 10. kündigen.",
+      "Ab 1. Januar 2027 kostet das Deutschlandticket 66,80 € statt 63 € im Monat. Wer zum Jahresende aussteigen will, muss in der Regel bis zum 10. Dezember kündigen.",
     category: "travel",
     tags: ["Deutschlandticket", "ÖPNV", "Deutsche Bahn", "Jobticket"],
     publishedAt: "2026-11-26T09:00:00+01:00",
+    updatedAt: "2026-12-06T09:00:00+01:00",
     heroImage: "https://images.unsplash.com/photo-1532105956626-9569c03602f6?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Züge in einer überdachten Bahnhofshalle",
     keyTakeaways: [
-      "Preis 2026: 63 € pro Monat (vorher 58 €).",
+      "Preis ab 1. Januar 2027: 66,80 € pro Monat (2026: 63 €). Erstmals nach dem Preisindex der Verkehrsministerkonferenz festgelegt.",
+      "Jobticket 2027: 63,46 €, Semesterticket: 40,08 € pro Monat.",
       "Gültig deutschlandweit in Bussen, Straßenbahnen, U- und S-Bahnen sowie im Regionalverkehr (RE, RB) – nicht im Fernverkehr wie ICE oder IC.",
       "Es ist ein Abo, monatlich kündbar – in der Regel bis zum 10. des Monats zum Monatsende.",
       "Als Jobticket gibt es Rabatt, wenn der Arbeitgeber mindestens 25 % zuschießt.",
     ],
     body: [
+      { type: "h2", id: "preis-2027", text: "Neuer Preis ab Januar 2027" },
+      { type: "p", text: "Der Preis steigt zum 1. Januar 2027 um 3,80 € auf 66,80 € pro Monat. Damit greift erstmals der Preisindex, den die Verkehrsministerkonferenz im März einstimmig beschlossen hat; er stützt sich auf Personal-, Energie- und allgemeine Kosten. Das Jobticket kostet 2027 63,46 €, das Semesterticket 40,08 €." },
+      { type: "callout", title: "Kündigen bis 10. Dezember", text: "Wer den neuen Preis nicht zahlen will, muss in der Regel bis zum 10. Dezember kündigen, damit das Abo Ende Dezember endet. Einzelne Anbieter haben abweichende Fristen – prüfen Sie Ihre Vertragsbedingungen." },
       { type: "h2", id: "was-gilt", text: "Wo das Ticket gilt" },
       {
         type: "ul",
@@ -131,14 +136,16 @@ const drafts: Draft[] = [
       { type: "p", text: "Zahlt der Arbeitgeber mindestens 25 % des Preises, gewähren die Verkehrsunternehmen zusätzlich 5 % Rabatt. Fragen Sie in der Personalabteilung nach." },
     ],
     faq: [
-      { question: "Was kostet das Deutschlandticket 2026?", answer: "63 € pro Monat." },
+      { question: "Was kostet das Deutschlandticket 2027?", answer: "66,80 € pro Monat ab 1. Januar 2027 (2026: 63 €)." },
+      { question: "Bis wann muss ich kündigen, um den neuen Preis nicht zu zahlen?", answer: "In der Regel bis zum 10. Dezember 2026, damit das Abo zum 31. Dezember endet. Einzelne Anbieter können andere Fristen haben." },
       { question: "Bis wann muss ich das Deutschlandticket kündigen?", answer: "In der Regel bis zum 10. eines Monats, damit es zum Monatsende endet. Die Frist kann je nach Anbieter abweichen." },
       { question: "Gilt das Deutschlandticket im ICE?", answer: "Nein. Es gilt nur im Nah- und Regionalverkehr." },
     ],
     sources: [
+      { name: "Bayerisches Verkehrsministerium — Deutschlandticket ab 2027 66,80 Euro (30.09.2026)", url: "https://www.stmb.bayern.de/med/pressemitteilungen/pressearchiv/2026/115/index.php" },
       { name: "Deutsche Bahn — Deutschlandticket FAQ", url: "https://www.bahn.de/angebot/regio/deutschland-ticket" },
     ],
-    methodology: "Zusammengestellt aus Angaben der Deutschen Bahn und der Verbraucherzentrale, Stand 26. November 2026.",
+    methodology: "Zusammengestellt aus Angaben der Deutschen Bahn, der Verbraucherzentrale und des Bayerischen Verkehrsministeriums, Stand 6. Dezember 2026.",
   },
   {
     id: "de-kuendigungsbutton",
@@ -1198,12 +1205,13 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Skispringen", "Vierschanzentournee", "Wintersport", "Sport"],
     publishedAt: "2026-11-29T11:00:00+01:00",
+    updatedAt: "2026-12-06T10:00:00+01:00",
     heroImage: "https://images.unsplash.com/photo-1517299321609-52687d1bc55a?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Eine verschneite Landschaft mit kleiner Hütte",
     keyTakeaways: [
       "Die 75. Vierschanzentournee läuft vom 28. Dezember 2026 bis 6. Januar 2027.",
       "Stationen wie immer: Oberstdorf, Garmisch-Partenkirchen, Innsbruck und Bischofshofen.",
-      "Neu: Erstmals ist eine Vierschanzentournee der Frauen geplant, mit Wettbewerben an den Qualifikationstagen der Männer.",
+      "Neu: Die FIS hat die erste Vierschanzentournee der Frauen bestätigt – 28.12. Oberstdorf, 31.12. Garmisch-Partenkirchen, 2.1. Innsbruck, 5.1. Bischofshofen, jeweils am Qualifikationstag der Männer.",
       "Innsbruck ist laut Veranstalter für den 2. und 3. Januar 2027 angesetzt; Neujahrsspringen in Garmisch traditionell am 1. Januar.",
     ],
     body: [
@@ -1220,6 +1228,18 @@ const drafts: Draft[] = [
         ],
       },
       { type: "p", text: "Der FIS-Kalender war im Herbst noch vorläufig; die genauen Tage stehen auf vierschanzentournee.com." },
+      { type: "h3", text: "Vierschanzentournee der Frauen" },
+      {
+        type: "table",
+        head: ["Station", "Termin"],
+        rows: [
+          ["Oberstdorf", "28. Dezember 2026"],
+          ["Garmisch-Partenkirchen", "31. Dezember 2026"],
+          ["Innsbruck", "2. Januar 2027"],
+          ["Bischofshofen", "5. Januar 2027"],
+        ],
+      },
+      { type: "p", text: "Die FIS hat die Premiere bei der Tagung ihres Komitees in Portorož bestätigt. Die Frauen springen jeweils am Qualifikationstag der Männer; die Frauen-Tournee löst die bisherige Two-Nights-Tour ab." },
       { type: "h2", id: "tv", text: "Übertragung" },
       {
         type: "ul",
@@ -1232,9 +1252,9 @@ const drafts: Draft[] = [
     ],
     faq: [
       { question: "Wann ist die Vierschanzentournee 2026/27?", answer: "Vom 28. Dezember 2026 bis 6. Januar 2027." },
-      { question: "Gibt es eine Vierschanzentournee der Frauen?", answer: "Ja, sie ist für 2026/27 erstmals geplant." },
+      { question: "Gibt es eine Vierschanzentournee der Frauen?", answer: "Ja, 2026/27 erstmals, von der FIS bestätigt: 28.12. Oberstdorf, 31.12. Garmisch-Partenkirchen, 2.1. Innsbruck und 5.1. Bischofshofen." },
       { question: "Wo findet das Neujahrsspringen statt?", answer: "In Garmisch-Partenkirchen." },
-      { question: "Wo kann ich die Tournee sehen?", answer: "Im Free-TV bei ARD und ZDF, außerdem bei Eurosport." },
+      { question: "Wo kann ich die Tournee sehen?", answer: "Die Männer-Springen laufen traditionell im Free-TV bei ARD und ZDF, außerdem bei Eurosport. Für die Frauen-Wettbewerbe prüfen Sie das TV-Programm kurz vorher." },
     ],
     sources: [
       { name: "ZDFheute — Vierschanzentournee der Frauen kommt 2026/27", url: "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-frauen-saison-2026-2027-100.html" },

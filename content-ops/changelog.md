@@ -2,6 +2,20 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-06 — daily check applied (plans: content-ops/plans/2026-12-06.md and carried-over items from 2026-12-04.md)
+- ca `rrsp-tfsa-cpp-limits-2027`: 2027 TFSA limit $7,500 confirmed; cumulative room $116,500 since 2009. Source: CRA limits page (read in Chrome).
+- de `deutschlandticket-preis-kuendigung`: 66,80 € from 1 Jan 2027 (Jobticket 63,46 €, Semesterticket 40,08 €); cancel-by-10-December callout; title updated, slug kept. Source: Bayerisches Verkehrsministerium, 30.09.2026.
+- in `ipl-2027-auction-date-goa-purse-slots`: final shortlist of 282 from 1,220 registrations, 25 players at ₹2 crore base price. The 208/74 split was dropped because it was unconfirmed. Source: Outlook India.
+- au `help-debt-20-percent-cut-repayments`: 2026–27 thresholds and rates table ($69,528 minimum). Source: ATO (read in Chrome).
+- de `vierschanzentournee-2026-27-termine-tv`: women's Tournee confirmed by FIS (28.12., 31.12., 2.1., 5.1.); TV line limited to the men's events. Source: ZDFheute.
+- ca `flight-delay-compensation-canada-appr`: callout on the 2023 Act amendments, draft APPR amendments (Dec 2025) and Bill C-31 (2 May 2026). Source: CTA transition book 2026.
+- ae `dubai-shopping-festival-2026-2027-dates`: "Win Your Dream in Dubai" raffle (Dh500 spend, five prizes worth Dh3.5m). Source: Khaleej Times.
+- gb `landline-digital-switchover-january-2027`: exact date of 31 January 2027 for the BT Openreach network. Source: Ofcom.
+- NEW in `rbi-repo-rate-hike-december-2026-emi-fd`: repo 6.00% (+50 bps), SDF 5.75%, MSF 6.25%, CPI 6.1%, worked EMI example. Sources: RBI policy statement and Governor's statement, 4 Dec 2026.
+- NEW fr `smic-hausse-decembre-2026-montant-net-brut`: 12,51 €/h, 1 897,35 €/month, Mayotte 9,71 €, minimum garanti 4,39 €. No net figure (not on an official page); "first boost since 2012" dropped (unconfirmed). Sources: code.travail.gouv.fr, WebLex.
+- NEW gb `subscription-rules-january-2027-cancel-renewal-reminders`: due to come into force on 1 Jan 2027, draft SI (affirmative procedure). Sources: Gowling WLG, draft regulations.
+- Not changed: au sunscreen (CHOICE still describes the TGA rules as "proposed", which matches the article). Deferred: us Medicare reframe (8 Dec; cms.gov blocked curl), us Golden Globes nominees (7 Dec), Abu Dhabi GP result (7 Dec).
+
 ## 2026-12-03 — daily check applied (commit efcde50; plan: content-ops/plans/2026-12-03.md)
 - ae `dubai-nol-card-guide`: QR tickets via Nol Pay / S'hail since 9 Oct 2026 (AED 2 fee, 90-day validity), Nol–Jaywan pilot Nov 2026. Sources: Khaleej Times, Gulf News.
 - de `kuendigungsbutton-vertraege-online-kuendigen`: BGH 16.07.2026 I ZR 200/25 (no alternatives on confirmation page), BGH 21.10.2026 I ZR 243/25 (apps). Sources: vzbv, IT-Recht Kanzlei.

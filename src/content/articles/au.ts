@@ -510,13 +510,14 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["HELP", "HECS", "Student Loans", "ATO"],
     publishedAt: "2026-11-27T16:00:00+11:00",
+    updatedAt: "2026-12-06T10:00:00+11:00",
     heroImage: "https://images.unsplash.com/photo-1607863680198-23d4b2565df0?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A pink piggy bank on a table",
     keyTakeaways: [
       "All study and training loans that existed on 1 June 2025 were reduced by 20%.",
       "The ATO has completed the reductions; check your balance in myGov.",
-      "From 2025–26, compulsory repayments apply only to income above the threshold ($67,000 in 2025–26).",
-      "Thresholds are indexed each year — check the ATO for the current figure.",
+      "For 2026–27, the minimum repayment income is $69,528 (up from $67,000). You repay 15c for each $1 above it, up to $129,717.",
+      "Compulsory repayments apply only to income above the threshold, rather than your whole income.",
     ],
     body: [
       { type: "h2", id: "cut", text: "The 20% reduction" },
@@ -533,6 +534,19 @@ const drafts: Draft[] = [
           "Your employer withholds an amount through PAYG; the ATO balances it at tax time.",
         ],
       },
+      { type: "h2", id: "rates-2026-27", text: "2026–27 repayment rates" },
+      {
+        type: "table",
+        caption: "ATO study and training loan repayment thresholds, 2026–27",
+        head: ["Repayment income", "Compulsory repayment"],
+        rows: [
+          ["$0 – $69,528", "Nil"],
+          ["$69,529 – $129,717", "15c for each $1 over $69,528"],
+          ["$129,718 – $186,050", "$9,028 plus 17c for each $1 over $129,717"],
+          ["$186,051 and over", "10% of your total repayment income"],
+        ],
+      },
+      { type: "p", text: "Repayment income is more than your taxable income: it also adds reportable fringe benefits, net investment losses, reportable super contributions and exempt foreign employment income." },
       { type: "h2", id: "check", text: "What to check" },
       {
         type: "ol",
@@ -545,13 +559,14 @@ const drafts: Draft[] = [
     ],
     faq: [
       { question: "Has the 20% HECS cut been applied?", answer: "Yes. The Department of Education says the ATO has completed processing the reductions." },
-      { question: "What is the HELP repayment threshold?", answer: "It was $67,000 for 2025–26 and is indexed each year. Check the ATO for the current figure." },
+      { question: "What is the HELP repayment threshold for 2026–27?", answer: "$69,528 of repayment income, up from $67,000 in 2025–26. Above that you repay 15c for each $1 over the threshold, up to $129,717." },
     ],
     sources: [
+      { name: "ATO — Study and training loan repayment thresholds and rates", url: "https://www.ato.gov.au/tax-rates-and-codes/study-and-training-support-loans-rates-and-repayment-thresholds" },
       { name: "Department of Education — HELP indexation and debt reduction", url: "https://www.education.gov.au/help-indexation-and-debt-reduction" },
       { name: "ATO — Study and training support loan changes are now law", url: "https://www.ato.gov.au/tax-and-super-professionals/for-tax-professionals/tax-professionals-newsroom/study-and-training-support-loan-changes-are-now-law" },
     ],
-    methodology: "Compiled from the Department of Education and the ATO, checked 27 November 2026. Not financial advice.",
+    methodology: "Compiled from the Department of Education and the ATO; 2026–27 rates checked on the ATO website on 6 December 2026. Not financial advice.",
   },
   {
     id: "au-tax-cut-july-2026",
