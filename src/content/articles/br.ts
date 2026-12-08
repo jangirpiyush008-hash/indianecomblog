@@ -1666,18 +1666,20 @@ const drafts: Draft[] = [
     slug: "fgts-saque-aniversario-antecipacao-novas-regras",
     title: "Saque-aniversário do FGTS: as novas regras da antecipação",
     seoTitle: "Saque-Aniversário FGTS: Novas Regras da Antecipação",
-    subtitle: "Carência de 90 dias, parcelas entre R$ 100 e R$ 500 e menos antecipações por ano.",
+    subtitle: "Carência de 90 dias e parcelas entre R$ 100 e R$ 500. O corte de cinco para três antecipações por ano foi adiado para 31 de março.",
     excerpt:
-      "A antecipação do saque-aniversário do FGTS ficou mais restrita: carência de 90 dias, parcelas de R$ 100 a R$ 500 e limite anual. O que muda e o que avaliar.",
+      "Antecipação do saque-aniversário do FGTS: carência de 90 dias, parcelas de R$ 100 a R$ 500, e o corte para três parcelas por ano adiado para 31 de março.",
     category: "money",
     tags: ["FGTS", "Saque-Aniversário", "Crédito", "Trabalhador"],
     publishedAt: "2026-12-02T10:00:00-03:00",
+    updatedAt: "2026-12-08T10:00:00-03:00",
     heroImage: "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Um rolo de notas de dinheiro sobre fundo escuro",
     keyTakeaways: [
       "Quem adere ao saque-aniversário precisa esperar 90 dias para contratar a antecipação.",
       "Cada parcela antecipada fica entre R$ 100 e R$ 500.",
-      "No primeiro ano são até cinco parcelas; depois, até três, com uma operação por ano.",
+      "O Conselho Curador do FGTS adiou para 31 de março a redução do teto de cinco para três parcelas antecipadas por ano.",
+      "Até lá, continua valendo o limite de até cinco parcelas por ano.",
       "Contratos antigos mantêm as condições até o fim.",
     ],
     body: [
@@ -1689,11 +1691,13 @@ const drafts: Draft[] = [
         rows: [
           ["Carência após adesão", "90 dias"],
           ["Valor por parcela", "De R$ 100 a R$ 500"],
-          ["Parcelas no 1º ano", "Até 5"],
-          ["Depois do 1º ano", "Até 3, com uma operação por ano"],
+          ["Teto anual hoje", "Até 5 parcelas por ano"],
+          ["Corte para 3 parcelas", "Adiado para 31 de março"],
           ["Contratos já feitos", "Mantêm as condições originais"],
         ],
       },
+      { type: "h2", id: "adiamento", text: "Corte para três parcelas foi adiado" },
+      { type: "p", text: "Pela regra original, o teto de antecipação cairia de cinco para três parcelas por ano a partir de 1º de novembro. O Conselho Curador do FGTS adiou a mudança para 31 de março, por oito votos a dois e uma abstenção. Até lá, as antecipações seguem no modelo atual." },
       { type: "h2", id: "avaliar", text: "Antes de contratar" },
       {
         type: "ul",
@@ -1708,15 +1712,17 @@ const drafts: Draft[] = [
     faq: [
       { question: "Ainda dá para antecipar o saque-aniversário?", answer: "Sim, mas com carência de 90 dias e limites por parcela e por ano." },
       { question: "Qual o valor máximo por parcela?", answer: "R$ 500, com mínimo de R$ 100." },
+      { question: "Quantas parcelas posso antecipar agora?", answer: "Até cinco por ano. O corte para três parcelas foi adiado para 31 de março." },
       { question: "Meu contrato antigo muda?", answer: "Não. Contratos já feitos mantêm as condições até o fim." },
       { question: "Quem opta pelo saque-aniversário pode sacar tudo se for demitido?", answer: "Não. Recebe a multa rescisória, mas não o saldo da conta." },
     ],
     sources: [
+      { name: "InfoMoney — Conselho do FGTS prorroga regra de transição e trava corte no saque-aniversário", url: "https://www.infomoney.com.br/mercados/conselho-do-fgts-prorroga-regra-de-transicao-e-trava-corte-no-saque-aniversario/" },
       { name: "Brasil de Fato — Novas regras do saque-aniversário do FGTS entram em vigor", url: "https://www.brasildefato.com.br/2025/11/01/novas-regras-do-saque-aniversario-do-fgts-entram-em-vigor-neste-sabado/" },
       { name: "Tribuna de Minas — Saque-aniversário do FGTS tem novas restrições e prazos", url: "https://tribunademinas.com.br/noticias/economia/03-11-2025/saque-aniversario-do-fgts-tem-novas-restricoes-e-prazos.html" },
       { name: "Jornal Contábil — FGTS: novas regras para o saque-aniversário", url: "https://jornalcontabil.com.br/noticia/fgts-novas-regras-para-o-saque-aniversario-ja-estao-valendo/" },
     ],
-    methodology: "Reunido a partir de Brasil de Fato, Tribuna de Minas e Jornal Contábil, conferido em 2 de dezembro de 2026.",
+    methodology: "Reunido a partir de Brasil de Fato, Tribuna de Minas e Jornal Contábil, conferido em 2 de dezembro de 2026. Adiamento do corte conferido no InfoMoney em 8 de dezembro de 2026.",
   },
   {
     id: "br-pe-de-meia-2026",

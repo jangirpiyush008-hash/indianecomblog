@@ -44,6 +44,8 @@ type Tool = {
   reviewCount?: number;
   /** Editions the Cuelinks campaign accepts traffic from. */
   editions: CountryCode[];
+  /** When this tool's link was last redirect-checked, if later than TOOLS_VERIFIED. */
+  verified?: string;
 };
 
 const EVERYWHERE: CountryCode[] = ["in", "us", "gb"];
@@ -247,6 +249,102 @@ const TOOLS: Tool[] = [
     verdict: "A low-cost newsletter and email tool for small businesses.",
     editions: EVERYWHERE,
   },
+  {
+    key: "murf-ai",
+    name: "Murf AI voice generator",
+    brand: "Murf AI",
+    subcategory: "AI apps",
+    image: "https://cdn.prod.website-files.com/66b3765153a8a0c399c70981/670584e2dab709883eed3793_Home.webp",
+    url: "https://murf.ai/",
+    keyFeatures: ["Text-to-speech voiceovers", "Video and audio translation in 20+ languages", "API for developers"],
+    verdict: "A quick way to make natural-sounding voiceovers for videos, courses and presentations.",
+    editions: EVERYWHERE,
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "invideo-ai",
+    name: "InVideo AI video generator",
+    brand: "InVideo",
+    subcategory: "AI apps",
+    image: "https://pro-static-assets.invideo.io/images/large/Pasted_16_10_2026_at_19_54_50_8d5fd22857.png",
+    url: "https://invideo.io/",
+    keyFeatures: ["Text-to-video and AI shorts", "AI avatars and explainer videos", "Built-in video editor"],
+    verdict: "Turns a script or idea into a finished short video, useful for social media and explainers.",
+    editions: EVERYWHERE,
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "reclaim-ai",
+    name: "Reclaim.ai smart calendar",
+    brand: "Reclaim.ai",
+    subcategory: "AI apps",
+    image: "https://cdn.prod.website-files.com/5ec848ec2b50b6cfae06f6cc/65e2563b7c0658aed71828ac_open_graph_final.png",
+    url: "https://reclaim.ai/",
+    keyFeatures: ["AI scheduling for focus time, tasks and habits", "Works with Google Calendar and Outlook", "Free plan available"],
+    verdict: "Good if your calendar is packed and you want time for deep work blocked automatically.",
+    editions: EVERYWHERE,
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "manychat",
+    name: "Manychat chat marketing automation",
+    brand: "Manychat",
+    subcategory: "AI apps",
+    image: "https://cdn-webex-media.manychat.com/next-lp/contents/home-redesign/og-home-redesign.jpg",
+    url: "https://manychat.com/",
+    keyFeatures: ["Automated replies for Instagram, WhatsApp and Messenger", "Comment-to-DM flows for creators", "Free plan available"],
+    verdict: "Popular with creators and small shops that get lots of DMs and comments.",
+    editions: EVERYWHERE,
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "veed",
+    name: "VEED online video editor",
+    brand: "VEED",
+    subcategory: "AI apps",
+    image: "https://static-assets.veed.io/images/common/og_image_2026.jpg",
+    url: "https://www.veed.io/",
+    keyFeatures: ["Edit video in the browser", "Automatic subtitles and translation", "Background remover and converters"],
+    verdict: "A browser-based editor that is easy for quick social videos with subtitles.",
+    editions: ["us", "gb"],
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "getresponse",
+    name: "GetResponse email marketing",
+    brand: "GetResponse",
+    subcategory: "AI apps",
+    image: "https://us-wn-g.gr-cdn.com/_next/static/media/share.5be0c165.jpg",
+    url: "https://www.getresponse.com/",
+    keyFeatures: ["Newsletters and automation", "AI course creator and webinars", "170+ integrations"],
+    verdict: "An all-in-one email and webinar tool for creators who sell courses or run newsletters.",
+    editions: EVERYWHERE,
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "preply",
+    name: "Preply online language tutors",
+    brand: "Preply",
+    subcategory: "Online courses",
+    image: "https://avatars.preply.com/inbound/media/20231025/preply-home.jpg",
+    url: "https://preply.com/",
+    keyFeatures: ["One-to-one lessons with online tutors", "English and many other languages", "Learn on app or web"],
+    verdict: "Better than an app alone if you want to practise speaking with a real tutor.",
+    editions: EVERYWHERE,
+    verified: "2026-12-08T13:00:00+05:30",
+  },
+  {
+    key: "upgrad",
+    name: "upGrad online degrees and AI programmes",
+    brand: "upGrad",
+    subcategory: "Online courses",
+    image: "https://d2o2utebsixu4k.cloudfront.net/ug-share-image.png",
+    url: "https://www.upgrad.com/",
+    keyFeatures: ["Degrees and diplomas with partner universities", "AI and machine learning programmes", "Online, for working professionals"],
+    verdict: "For working professionals in India who want a university-backed AI or data qualification.",
+    editions: ["in"],
+    verified: "2026-12-08T13:00:00+05:30",
+  },
 ];
 
 const CURRENCY: Partial<Record<CountryCode, string>> = { in: "INR", us: "USD", gb: "GBP" };
@@ -275,7 +373,7 @@ export function toolsFor(country: CountryCode): Product[] {
       affiliateNetwork: "cuelinks",
       keyFeatures: t.keyFeatures,
       verdict: t.verdict,
-      verifiedAt: TOOLS_VERIFIED,
+      verifiedAt: t.verified ?? TOOLS_VERIFIED,
       availability: "in_stock",
     } satisfies Product;
   });

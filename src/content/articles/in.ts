@@ -95,6 +95,7 @@ const drafts: Draft[] = [
     category: "ai-tools",
     tags: ["AI Courses", "Coursera", "Udacity", "Certificates", "Careers"],
     publishedAt: "2026-12-06T12:30:00+05:30",
+    updatedAt: "2026-12-08T13:30:00+05:30",
     heroImage: "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~google-ai/XDP~SPECIALIZATION!~google-ai.jpeg",
     heroImageAlt: "Google AI Professional Certificate on Coursera",
     keyTakeaways: [
@@ -147,6 +148,9 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "how-we-picked", text: "How we picked" },
       { type: "p", text: "We chose widely recognised AI and data courses from Google, IBM and DeepLearning.AI on Coursera, and Udacity's AI school, and read each course page on 6 December 2026. Ratings are the ones Coursera and Udacity show. We have not taken the courses ourselves." },
+      { type: "h2", id: "ai-tools", text: "AI tools and a university option" },
+      { type: "p", text: "Once you have the basics, these AI tools put them to work, from voiceovers and short videos to calendar planning. If you want a university-backed qualification instead, upGrad runs AI and machine learning programmes with Indian universities." },
+      { type: "products", slugs: ["in-tool-murf-ai", "in-tool-invideo-ai", "in-tool-reclaim-ai", "in-tool-upgrad"] },
     ],
     faq: [
       { question: "Which is the best AI course for beginners in India?", answer: "Generative AI for Everyone by Andrew Ng is short and needs no coding. For a certificate employers recognise, the Google AI Professional Certificate on Coursera." },

@@ -2,6 +2,18 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-08 — products, Cuelinks AI tools and daily check (plan: content-ops/plans/2026-12-07.md plus the 8 Dec Medicare item)
+- ae `abu-dhabi-grand-prix-2026-dates-tickets-concerts`: result added (Verstappen 1st, Piastri +1.672s, Antonelli +2.315s; Antonelli 2026 champion on 442 pts); past tense; title updated, slug kept. Sources: formula1.com race result and drivers' standings.
+- br `fgts-saque-aniversario-antecipacao-novas-regras`: the cut from five to three anticipations a year is postponed to 31 March (vote 8–2, one abstention); five a year still allowed until then. Source: InfoMoney.
+- us `oscars-2027-date-nominations-how-to-watch`: Conan O'Brien hosts the 99th Oscars; producers Raj Kapoor and Katy Mullan. Source: PBS NewsHour.
+- us `golden-globes-2027-nominations-date-host-how-to-watch`: main film nominees table (picture, director, lead acting). Source: goldenglobes.com.
+- us `times-square-new-years-eve-ball-drop-guide`: Rockin' Eve on ABC and Disney+ at the same time for the first time; Seacrest hosts, Rita Ora co-hosts from Times Square. Source: ABC30.
+- us `medicare-open-enrollment-2027-part-d-premiums`: reframed as "open enrollment has ended" with the MA change window 1 Jan–31 Mar. No new premium figures added.
+- NEW gb `energy-price-cap-january-2027-100-household-energy-payment`: cap +26% for 1 Jan–31 Mar 2027 (£1,723 → £2,166), £100 Household Energy Payment (bands A–D, from 4 Jan, closes 31 May 2027), scam warning. Sources: Ofgem, GOV.UK factsheet.
+- Cuelinks: 8 new tools with redirect-verified tracking (Murf AI, InVideo AI, Reclaim.ai, Manychat, GetResponse, Preply everywhere; VEED US/UK; upGrad India). Untracked and left out: ElevenLabs, Tidio, MasterClass. QuillBot tracks but has no share image, so it was left for later. AI tool blocks added to the IN/US/UK AI course guides and the US website guide.
+- Products: 34 Myntra prices updated after a live check. Nykaa (10) pages are live and in stock; prices were not changed because the page defaults to a different pack size. Brand Shopify stores rate-limited the check (HTTP 429), so they are being re-checked.
+- Not done (no official source yet): de Führerschein deadline article; P2/P3 items (in aviation rules, ae traffic rules, sa Dakar, gb darts, br Pé-de-Meia, ca CPP/EI).
+
 ## 2026-12-06 — daily check applied (plans: content-ops/plans/2026-12-06.md and carried-over items from 2026-12-04.md)
 - ca `rrsp-tfsa-cpp-limits-2027`: 2027 TFSA limit $7,500 confirmed; cumulative room $116,500 since 2009. Source: CRA limits page (read in Chrome).
 - de `deutschlandticket-preis-kuendigung`: 66,80 € from 1 Jan 2027 (Jobticket 63,46 €, Semesterticket 40,08 €); cancel-by-10-December callout; title updated, slug kept. Source: Bayerisches Verkehrsministerium, 30.09.2026.
