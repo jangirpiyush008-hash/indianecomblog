@@ -1532,13 +1532,14 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Sneakers", "Winter", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00-05:00",
+    updatedAt: "2026-12-08T10:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
       "On 2 December 2026, all three picks were 50% off on Allbirds' Canadian store.",
       "Wool Runner NZ Waterproof: $95 (was $190) — the pick for slush.",
       "Wool Runner Mizzle: $85 (was $170) — water-repellent for damp days.",
-      "Wool Cruiser: $67.50 (was $135) — cheapest, for dry cold. None are insulated winter boots.",
+      "Wool Cruiser: $67.50 (was $135) — cheapest, for dry cold, but out of stock on allbirds.ca when we rechecked on 8 December. None are insulated winter boots.",
     ],
     body: [
       { type: "p", text: "Short answer: for slushy sidewalks, get the waterproof Wool Runner NZ. For damp fall and early-winter days, the Mizzle is enough. For deep snow and serious cold, buy proper insulated boots instead." },

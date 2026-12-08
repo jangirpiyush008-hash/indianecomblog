@@ -14,6 +14,8 @@ One dated entry per change run: which articles changed, what changed, and the so
 - Products: 34 Myntra prices updated after a live check. Nykaa (10) pages are live and in stock; prices were not changed because the page defaults to a different pack size. Brand Shopify stores rate-limited the check (HTTP 429), so they are being re-checked.
 - Not done (no official source yet): de Führerschein deadline article; P2/P3 items (in aviation rules, ae traffic rules, sa Dakar, gb darts, br Pé-de-Meia, ca CPP/EI).
 
+- Follow-up (same day): brand-store prices read in Chrome for 125 products (21 Shopify stores). 31 products changed: boAt (16 price changes; Rockerz 430 Gen 2 out of stock), Noise ColorFit Ultra 4 ₹5,999, Libas (5), Neeman's (2), Perfora strips, Beco, Allbirds US sale prices, Allbirds CA Wool Cruiser out of stock. Articles updated to match: in `best-anc-earbuds-under-2500-india`, `amoled-smartwatch-under-6000-boat-vs-noise`, `best-running-shoes-under-4500-myntra` (Skechers ₹1,781, checked on Myntra), ca `waterproof-winter-sneakers-allbirds-canada`. Flipkart (31) and Decathlon (17) pages are live but prices were not machine-readable, so they are unchanged.
+
 ## 2026-12-06 — daily check applied (plans: content-ops/plans/2026-12-06.md and carried-over items from 2026-12-04.md)
 - ca `rrsp-tfsa-cpp-limits-2027`: 2027 TFSA limit $7,500 confirmed; cumulative room $116,500 since 2009. Source: CRA limits page (read in Chrome).
 - de `deutschlandticket-preis-kuendigung`: 66,80 € from 1 Jan 2027 (Jobticket 63,46 €, Semesterticket 40,08 €); cancel-by-10-December callout; title updated, slug kept. Source: Bayerisches Verkehrsministerium, 30.09.2026.

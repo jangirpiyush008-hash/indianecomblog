@@ -16,7 +16,7 @@ import { catalog2, CATALOG2_VERIFIED } from "./in-catalog-2";
  * `assertFullEarnKaroUrl` below rejects them at build time.
  */
 
-const VERIFIED = "2026-12-02T16:00:00+05:30";
+const VERIFIED = "2026-12-08T16:00:00+05:30";
 
 const ek = (store: number, shareId: string, url: string) =>
   `https://trackingv3.linkredirect.in/visitretailer/${store}?id=2680365&shareid=${shareId}&dl=${encodeURIComponent(url)}`;
@@ -56,7 +56,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Wireless Earbuds",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_50445a70-f39a-4c0f-a517-5ed995744445.png?v=1793087077",
-    price: 2099,
+    price: 2199,
     originalPrice: 5990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -75,7 +75,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/463.png?v=1792407306",
-    price: 1399,
+    price: 1499,
     originalPrice: 4990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -94,7 +94,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/ad700_anc_pp.109.png",
-    price: 1899,
+    price: 2099,
     originalPrice: 7990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -133,7 +133,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame2147234603.png?v=1793962138",
-    price: 1599,
+    price: 1499,
     originalPrice: 2490,
     merchant: "boat",
     merchantName: "boAt store",
@@ -142,7 +142,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     keyFeatures: ["Up to 60h playback", "50mm drivers", "40ms low-latency mode", "Bluetooth 5.4"],
     verdict: "Over-ear option for long battery life. No ANC.",
     verifiedAt: VERIFIED,
-    availability: "in_stock",
+    availability: "out_of_stock",
   },
   {
     id: "p-boat-nirvana-eutopia-2-anc",
@@ -153,7 +153,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame1597880962.png?v=1783059568",
-    price: 4999,
+    price: 5999,
     originalPrice: 9990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -173,7 +173,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Smartwatches",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame_14_21a9a84f-32e4-4c5f-8730-2b1f57de3e2c.png?v=1781613507",
-    price: 2799,
+    price: 2699,
     originalPrice: 7999,
     merchant: "boat",
     merchantName: "boAt store",
@@ -192,8 +192,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Smartwatches",
     image: "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
-    price: 4999,
-    originalPrice: 7999,
+    price: 5999,
+    originalPrice: 8999,
     merchant: "noise",
     merchantName: "Noise store",
     sourceUrl: "https://www.gonoise.com/products/noise-colorfit-ultra-4-smartwatch",

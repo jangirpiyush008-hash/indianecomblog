@@ -467,33 +467,34 @@ const drafts: Draft[] = [
     slug: "best-running-shoes-under-4500-myntra",
     title: "Best running shoes under ₹4,500 on Myntra: Skechers, Puma and Nike",
     seoTitle: "Best Running Shoes Under ₹4,500 on Myntra — December 2026",
-    subtitle: "Three road running shoes rated 4.4 or higher by Myntra buyers, from ₹3,359.",
+    subtitle: "Three road running shoes rated 4.4 or higher by Myntra buyers, from ₹1,781.",
     excerpt:
-      "Puma ProSeries RapidRise at ₹3,359, Skechers Go Run Consistent at ₹3,519 and Nike Winflo 11 at ₹4,348: three well-rated running shoes on Myntra, prices checked 3 December.",
+      "Skechers Go Run Consistent at ₹1,781, Puma ProSeries RapidRise at ₹2,699 and Nike Winflo 11 at ₹4,347: three well-rated running shoes on Myntra, prices rechecked 8 December.",
     category: "shopping",
     tags: ["Running Shoes", "Myntra", "Buying Guide", "Nike", "Fitness"],
     publishedAt: "2026-12-04T09:20:00+05:30",
+    updatedAt: "2026-12-08T16:30:00+05:30",
     heroImage: "https://assets.myntassets.com/assets/images/29870689/2024/5/31/a563a82a-6d32-4f48-8283-5ab0a7f52f6d1717156266990NikeWinflo11MensRoadRunningShoes1.jpg",
     heroImageAlt: "Nike Winflo 11 road running shoes",
     keyTakeaways: [
-      "Lowest price: Puma ProSeries RapidRise at ₹3,359 (MRP ₹5,999), rated 4.4 by over 6,000 Myntra buyers.",
-      "Most reviewed: Skechers Go Run Consistent at ₹3,519 (MRP ₹5,499), rated 4.5 by over 18,000 buyers.",
-      "Biggest discount: Nike Winflo 11 at ₹4,348, half its ₹8,695 MRP, rated 4.5.",
-      "Prices are Myntra's on 3 December 2026; sizes sell out, so check yours is in stock.",
+      "Lowest price and most reviewed: Skechers Go Run Consistent at ₹1,781 (MRP ₹5,499, 67% off), rated 4.5 by over 18,000 Myntra buyers.",
+      "Puma ProSeries RapidRise at ₹2,699 (MRP ₹5,999), rated 4.4 by over 6,000 buyers.",
+      "Nike Winflo 11 at ₹4,347, half its ₹8,695 MRP, rated 4.5.",
+      "Prices are Myntra's on 8 December 2026; sizes sell out, so check yours is in stock.",
     ],
     body: [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
-      { type: "p", text: "The Skechers Go Run Consistent is the safest pick: 4.5 stars from more than 18,000 Myntra buyers at ₹3,519. If you want a Nike, the Winflo 11 is at half price (₹4,348). The Puma ProSeries RapidRise is the cheapest of the three at ₹3,359." },
+      { type: "p", text: "The Skechers Go Run Consistent is the safest pick and now also the cheapest: 4.5 stars from more than 18,000 Myntra buyers at ₹1,781, 67% below MRP. The Puma ProSeries RapidRise is ₹2,699. If you want a Nike, the Winflo 11 is at half price (₹4,347)." },
       { type: "products", slugs: ["skechers-men-go-run-consistent-running-shoes", "puma-proseries-rapidrise-running-shoes", "nike-winflo-11-men-s-road-running-shoes"] },
       { type: "h2", id: "comparison", text: "Side by side" },
       {
         type: "table",
-        caption: "Myntra prices and buyer ratings, 3 December 2026",
+        caption: "Myntra prices, 8 December 2026, and buyer ratings",
         head: ["", "Price", "MRP", "Myntra rating"],
         rows: [
-          ["Puma ProSeries RapidRise", "₹3,359", "₹5,999", "4.4 (6,198 ratings)"],
-          ["Skechers Go Run Consistent", "₹3,519", "₹5,499", "4.5 (18,493 ratings)"],
-          ["Nike Winflo 11", "₹4,348", "₹8,695", "4.5 (1,824 ratings)"],
+          ["Puma ProSeries RapidRise", "₹2,699", "₹5,999", "4.4 (6,198 ratings)"],
+          ["Skechers Go Run Consistent", "₹1,781", "₹5,499", "4.5 (18,493 ratings)"],
+          ["Nike Winflo 11", "₹4,347", "₹8,695", "4.5 (1,824 ratings)"],
         ],
       },
       { type: "h2", id: "how-to-choose", text: "Getting the right pair" },
@@ -510,8 +511,8 @@ const drafts: Draft[] = [
       { type: "p", text: "We looked at Myntra's men's sports shoes sorted by popularity on 3 December 2026 and kept shoes rated 4.4 or higher by at least 1,000 buyers, selling below MRP, one per brand. We have not run in them." },
     ],
     faq: [
-      { question: "What are the best running shoes under ₹4,000 on Myntra?", answer: "Of the shoes we compared, the Skechers Go Run Consistent (₹3,519) and Puma ProSeries RapidRise (₹3,359) on 3 December 2026." },
-      { question: "How much is the Nike Winflo 11 on Myntra?", answer: "₹4,348 on 3 December 2026, against an MRP of ₹8,695." },
+      { question: "What are the best running shoes under ₹4,000 on Myntra?", answer: "Of the shoes we compared, the Skechers Go Run Consistent (₹1,781) and Puma ProSeries RapidRise (₹2,699) on 8 December 2026." },
+      { question: "How much is the Nike Winflo 11 on Myntra?", answer: "₹4,347 on 8 December 2026, against an MRP of ₹8,695." },
       { question: "Can I return running shoes bought on Myntra if they don't fit?", answer: "Myntra lists the return or exchange window on each product page; check it before you order." },
       { question: "Did you test these shoes?", answer: "No. We compared prices and Myntra buyer ratings." },
     ],
@@ -594,20 +595,20 @@ const drafts: Draft[] = [
     slug: "best-anc-earbuds-under-2500-india",
     title: "Best ANC earbuds under ₹2,500 in India (December 2026)",
     seoTitle: "Best ANC Earbuds Under ₹2,500 in India — December 2026 Prices",
-    subtitle: "Three boAt earbuds with active noise cancellation, from ₹1,399 to ₹2,499, compared on what the brand promises and what they cost today.",
+    subtitle: "Three boAt earbuds with active noise cancellation, from ₹1,499 to ₹2,499, compared on what the brand promises and what they cost today.",
     excerpt:
-      "December picks from boAt's store: Airdopes Plus Spark ANC (₹1,399), Prime 700 ANC (₹1,899) and Nirvana Zenith Pro (₹2,499), compared on ANC and battery.",
+      "December picks from boAt's store: Airdopes Plus Spark ANC (₹1,499), Prime 700 ANC (₹2,099) and Nirvana Zenith Pro (₹2,499), compared on ANC and battery.",
     category: "shopping",
     tags: ["Earbuds", "ANC", "boAt", "Buying Guide", "Under 2500"],
     publishedAt: "2026-11-25T11:00:00+05:30",
-    updatedAt: "2026-12-03T18:00:00+05:30",
+    updatedAt: "2026-12-08T16:00:00+05:30",
     heroImage: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard_3_4b082e15-f8ef-4669-b20f-672c114e1513.png",
     heroImageAlt: "boAt Nirvana Zenith Pro earbuds and charging case",
     featured: true,
     trending: true,
     keyTakeaways: [
-      "Cheapest ANC pick: boAt Airdopes Plus Spark ANC at ₹1,399 (up to 35dB ANC, up to 55 hours).",
-      "Best value: boAt Airdopes Prime 700 ANC at ₹1,899 (up to 48dB hybrid ANC, 6 mics, multipoint).",
+      "Cheapest ANC pick: boAt Airdopes Plus Spark ANC at ₹1,499 (up to 35dB ANC, up to 55 hours).",
+      "Best value: boAt Airdopes Prime 700 ANC at ₹2,099 (up to 48dB hybrid ANC, 6 mics, multipoint).",
       "Strongest claims under ₹2,500: boAt Nirvana Zenith Pro at ₹2,499 (up to 50dB adaptive hybrid ANC, up to 80 hours).",
       "All prices are from boAt's own store on 2 December 2026. They change often — check before you buy.",
     ],
@@ -615,7 +616,7 @@ const drafts: Draft[] = [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
       {
         type: "p",
-        text: "For the least money, the Airdopes Plus Spark ANC is the pick at ₹1,399. For most commuters, the Airdopes Prime 700 ANC at ₹1,899 is the sweet spot: boAt rates its hybrid ANC up to 48dB and it can stay connected to two devices. If you can stretch to ₹2,499, the Nirvana Zenith Pro has the strongest ANC claim (50dB, adaptive) and the longest battery (80 hours) of any boAt earbud under ₹2,500.",
+        text: "For the least money, the Airdopes Plus Spark ANC is the pick at ₹1,499. For most commuters, the Airdopes Prime 700 ANC at ₹2,099 is the sweet spot: boAt rates its hybrid ANC up to 48dB and it can stay connected to two devices. If you can stretch to ₹2,499, the Nirvana Zenith Pro has the strongest ANC claim (50dB, adaptive) and the longest battery (80 hours) of any boAt earbud under ₹2,500.",
       },
       { type: "products", slugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-zenith-pro"] },
       { type: "h2", id: "comparison", text: "Side-by-side comparison" },
@@ -624,7 +625,7 @@ const drafts: Draft[] = [
         caption: "Manufacturer-stated specs and boAt store prices, 2 December 2026",
         head: ["", "Airdopes Plus Spark ANC", "Airdopes Prime 700 ANC", "Nirvana Zenith Pro"],
         rows: [
-          ["Price", "₹1,399", "₹1,899", "₹2,499"],
+          ["Price", "₹1,499", "₹2,099", "₹2,499"],
           ["MRP", "₹4,990", "₹7,990", "₹14,990"],
           ["ANC (claimed)", "Up to 35dB", "Up to 48dB hybrid", "Up to 50dB hybrid adaptive"],
           ["Battery (claimed, with case)", "Up to 55h", "Up to 50h", "Up to 80h"],
@@ -659,25 +660,25 @@ const drafts: Draft[] = [
       {
         type: "ul",
         items: [
-          "Students and first-time ANC buyers: Airdopes Plus Spark ANC (₹1,399).",
-          "Daily metro or bus commuters, and anyone switching between phone and laptop: Airdopes Prime 700 ANC (₹1,899).",
+          "Students and first-time ANC buyers: Airdopes Plus Spark ANC (₹1,499).",
+          "Daily metro or bus commuters, and anyone switching between phone and laptop: Airdopes Prime 700 ANC (₹2,099).",
           "Frequent flyers and long listening sessions: Nirvana Zenith Pro (₹2,499).",
-          "If you want over-ear headphones with long battery instead: boAt Rockerz 430 Gen 2 (₹1,599) — note it has no ANC.",
+          "If you want over-ear headphones with long battery instead: boAt Rockerz 430 Gen 2 (₹1,499, out of stock on boAt's store on 8 December) — note it has no ANC.",
         ],
       },
       { type: "products", slugs: ["boat-rockerz-430-gen-2"] },
       { type: "h2", id: "more-anc", text: "Two more boAt ANC earbuds under ₹2,500" },
-      { type: "p", text: "When we rechecked boAt's store on 3 December 2026, two more ANC models were ₹1,799 each. The Airdopes Prime 701 ANC is listed with 46dB hybrid ANC and up to 50 hours of playback; the Nirvana Ion ANC is listed with up to 120 hours of playback. These are boAt's own figures, which we have not tested." },
+      { type: "p", text: "When we rechecked boAt's store on 8 December 2026, two more ANC models were under ₹2,500: the Airdopes Prime 701 ANC at ₹2,199 and the Nirvana Ion ANC at ₹1,899. The Airdopes Prime 701 ANC is listed with 46dB hybrid ANC and up to 50 hours of playback; the Nirvana Ion ANC is listed with up to 120 hours of playback. These are boAt's own figures, which we have not tested." },
       { type: "products", slugs: ["boat-airdopes-prime-701-anc", "boat-nirvana-ion-anc"] },
     ],
     faq: [
       {
         question: "Which is the cheapest ANC earbud from boAt right now?",
-        answer: "On 2 December 2026, the boAt Airdopes Plus Spark ANC was ₹1,399 on boAt's own store, the lowest price among the ANC earbuds we compared.",
+        answer: "On 8 December 2026, the boAt Airdopes Plus Spark ANC was ₹1,499 on boAt's own store, the lowest price among the ANC earbuds we compared.",
       },
       {
         question: "Which boAt earbuds have the best ANC under ₹2,500?",
-        answer: "The Nirvana Zenith Pro, at ₹2,499 on 2 December 2026, with up to 50dB hybrid adaptive ANC claimed by boAt.",
+        answer: "The Nirvana Zenith Pro, at ₹2,499 on 8 December 2026, with up to 50dB hybrid adaptive ANC claimed by boAt.",
       },
       {
         question: "Is 48dB ANC better than 35dB ANC?",
@@ -695,7 +696,7 @@ const drafts: Draft[] = [
       { name: "boAt — Rockerz 430 Gen 2 product page", url: "https://www.boat-lifestyle.com/products/boat-rockerz-430-gen-2" },
     ],
     methodology:
-      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store on 2 December 2026, after checking boAt's full earbud range. We have not measured ANC or battery life ourselves.",
+      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store, rechecked on 8 December 2026, after checking boAt's full earbud range. We have not measured ANC or battery life ourselves.",
     productSlugs: ["boat-airdopes-plus-spark-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-zenith-pro", "boat-airdopes-prime-701-anc", "boat-nirvana-ion-anc"],
   },
   {
@@ -703,28 +704,28 @@ const drafts: Draft[] = [
     slug: "amoled-smartwatch-under-6000-boat-vs-noise",
     title: "AMOLED smartwatch on a budget: boAt Ultima Vogue 2 vs Noise ColorFit Ultra 4",
     seoTitle: "boAt Ultima Vogue 2 vs Noise ColorFit Ultra 4",
-    subtitle: "Both have a 1.96-inch AMOLED screen. One costs ₹2,799, the other ₹4,999. Here's what the extra money buys, according to the brands.",
+    subtitle: "Both have a 1.96-inch AMOLED screen. One costs ₹2,699, the other ₹5,999. Here's what the extra money buys, according to the brands.",
     excerpt:
       "The boAt Ultima Vogue 2 and Noise ColorFit Ultra 4 both list a 1.96-inch AMOLED display. We compare what each brand promises — brightness, battery, health tracking and build — against today's prices.",
     category: "technology",
     tags: ["Smartwatch", "AMOLED", "boAt", "Noise", "Comparison"],
     publishedAt: "2026-11-25T10:00:00+05:30",
-    updatedAt: "2026-12-02T16:00:00+05:30",
+    updatedAt: "2026-12-08T16:00:00+05:30",
     heroImage:
       "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
     heroImageAlt: "Noise ColorFit Ultra 4 smartwatch in black",
     featured: true,
     keyTakeaways: [
       'Both watches list a 1.96" AMOLED display.',
-      "boAt Ultima Vogue 2: ₹2,799 — metal build, Bluetooth calling, Type-C charging.",
-      "Noise ColorFit Ultra 4: ₹4,999 — 600-nit AMOLED with always-on display, up to 7 days battery, functional crown and AI features.",
+      "boAt Ultima Vogue 2: ₹2,699 — metal build, Bluetooth calling, Type-C charging.",
+      "Noise ColorFit Ultra 4: ₹5,999 — 600-nit AMOLED with always-on display, up to 7 days battery, functional crown and AI features.",
       "Pick the boAt for value; pick the Noise if outdoor brightness and the extra software features matter to you.",
     ],
     body: [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
       {
         type: "p",
-        text: "If you mostly want an AMOLED screen, notifications and calling on your wrist, the boAt Ultima Vogue 2 at ₹2,799 covers it for ₹2,200 less than the Noise. The Noise ColorFit Ultra 4 at ₹4,999 is for buyers who want a brighter (600-nit) always-on display, a functional crown and Noise's AI features.",
+        text: "If you mostly want an AMOLED screen, notifications and calling on your wrist, the boAt Ultima Vogue 2 at ₹2,699 covers it for ₹3,300 less than the Noise. The Noise ColorFit Ultra 4 at ₹5,999 is for buyers who want a brighter (600-nit) always-on display, a functional crown and Noise's AI features.",
       },
       { type: "products", slugs: ["boat-ultima-vogue-2", "noise-colorfit-ultra-4"] },
       { type: "h2", id: "comparison", text: "Spec comparison" },
@@ -733,7 +734,7 @@ const drafts: Draft[] = [
         caption: "Manufacturer-stated specs; prices from each brand's own store on 2 December 2026",
         head: ["", "boAt Ultima Vogue 2", "Noise ColorFit Ultra 4"],
         rows: [
-          ["Price", "₹2,799", "₹4,999"],
+          ["Price", "₹2,699", "₹5,999"],
           ["MRP", "₹7,999", "₹8,999"],
           ["Display", '1.96" AMOLED', '1.96" AMOLED, 600 nits peak'],
           ["Always-on display", "Not stated", "Yes"],
@@ -769,7 +770,7 @@ const drafts: Draft[] = [
     faq: [
       {
         question: "Which is cheaper, boAt Ultima Vogue 2 or Noise ColorFit Ultra 4?",
-        answer: "On 2 December 2026 the boAt Ultima Vogue 2 was ₹2,799 on boAt's store and the Noise ColorFit Ultra 4 was ₹4,999 on Noise's store.",
+        answer: "On 8 December 2026 the boAt Ultima Vogue 2 was ₹2,699 on boAt's store and the Noise ColorFit Ultra 4 was ₹5,999 on Noise's store.",
       },
       {
         question: "Do both have AMOLED displays?",
@@ -781,7 +782,7 @@ const drafts: Draft[] = [
       { name: "Noise — ColorFit Ultra 4 product page", url: "https://www.gonoise.com/products/noise-colorfit-ultra-4-smartwatch" },
     ],
     methodology:
-      "Specification comparison based on each manufacturer's product page, with prices read from the brands' own online stores on 2 December 2026. We have not tested these watches hands-on.",
+      "Specification comparison based on each manufacturer's product page, with prices read from the brands' own online stores, rechecked on 8 December 2026. We have not tested these watches hands-on.",
     productSlugs: ["boat-ultima-vogue-2", "noise-colorfit-ultra-4"],
   },
 
