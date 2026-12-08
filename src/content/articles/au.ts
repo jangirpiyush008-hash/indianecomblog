@@ -1528,7 +1528,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Sneakers", "Summer", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00+11:00",
-    updatedAt: "2026-12-02T20:00:00+11:00",
+    updatedAt: "2026-12-08T19:00:00+11:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
@@ -1553,6 +1553,9 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "how", text: "How we chose" },
       { type: "p", text: "We picked shoes suited to an Australian summer and checked prices on Allbirds' Australian store on 2 December 2026. We haven't wear-tested them; features are the brand's descriptions. These are plain store links — we don't earn a commission." },
+      { type: "h2", id: "more-picks", text: "More Allbirds summer sneakers on sale" },
+      { type: "p", text: "From Allbirds Australia's bestsellers on 8 December 2026: the Tree Runner in Jet Black was $108 (was $180) for men and women, and the Women's Tree Runner Go was $88 (was $220)." },
+      { type: "products", slugs: ["au-allbirds-mens-tree-runner-jet-black", "au-allbirds-womens-tree-runner-jet-black", "au-allbirds-womens-tree-runner-go-natural-black"] },
     ],
     faq: [
       { question: "Which Allbirds are best for summer?", answer: "The Tree range, which uses a breathable eucalyptus-fibre upper according to the brand." },

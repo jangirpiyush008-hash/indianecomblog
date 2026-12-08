@@ -10,7 +10,7 @@ import type { Product } from "@/types/content";
  * point at the same product page as sourceUrl.
  */
 
-export const CATALOG_VERIFIED = "2026-12-03T18:00:00+05:30";
+export const CATALOG_VERIFIED = "2026-12-08T13:30:00+05:30";
 
 export type CatalogItem = Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency" | "verifiedAt">;
 
@@ -1706,7 +1706,7 @@ export const catalog: CatalogItem[] = [
     category: "Office & Productivity",
     subcategory: "Mice",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/shopsy-mouse/h/j/y/wm118-optical-mouse-dell-enriched-transparent-original-imahbzgusjvfnmag.png",
-    price: 649,
+    price: 807,
     originalPrice: 1299,
     rating: 4.4,
     reviewCount: 38560,
@@ -1724,7 +1724,7 @@ export const catalog: CatalogItem[] = [
     category: "Office & Productivity",
     subcategory: "Keyboards",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/keyboard/multi-device-keyboard/1/f/d/km3322w-keyboard-mouse-combo-anti-fade-spill-resistant-keys-001-enriched-transparent-original-imahht3hupdeggyy.png",
-    price: 1499,
+    price: 1399,
     originalPrice: 3499,
     rating: 4.2,
     reviewCount: 36291,
@@ -1742,7 +1742,8 @@ export const catalog: CatalogItem[] = [
     category: "Office & Productivity",
     subcategory: "Keyboards",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/keyboard/m/v/k/-original-imahsg7q8yfzgatx.jpeg",
-    price: 799,
+    price: 699,
+    availability: "out_of_stock",
     originalPrice: 2499,
     rating: 4.3,
     reviewCount: 56351,
@@ -1778,7 +1779,7 @@ export const catalog: CatalogItem[] = [
     category: "Office & Productivity",
     subcategory: "Monitors",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/monitor/t/x/z/mon-0080-100-full-hd-va-panel-24-2024-mon-0080-frontech-original-imahnwgkpgjggfy3.jpeg",
-    price: 7257,
+    price: 7149,
     originalPrice: 17500,
     rating: 4.2,
     reviewCount: 1893,
@@ -1814,7 +1815,7 @@ export const catalog: CatalogItem[] = [
     category: "Office & Productivity",
     subcategory: "Webcams",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/webcam/9/m/z/-enriched-transparent-original-imahdaeykhv7m4u3.png",
-    price: 2745,
+    price: 2499,
     originalPrice: 5490,
     rating: 4.2,
     reviewCount: 1901,
@@ -1832,7 +1833,7 @@ export const catalog: CatalogItem[] = [
     category: "Personal Care",
     subcategory: "Trimmers",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/trimmer/j/p/r/0-5-20-mm-nht-1052-stainless-steel-corded-cordless-nova-original-imahrehzxmz35rdr.jpeg",
-    price: 699,
+    price: 635,
     originalPrice: 1995,
     rating: 4.1,
     reviewCount: 460950,
@@ -1868,7 +1869,7 @@ export const catalog: CatalogItem[] = [
     category: "Personal Care",
     subcategory: "Hair Dryers",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/hair-dryer/1/p/e/professional-nhp-8215-nova-original-imahr8ghyvsdq3dq.jpeg",
-    price: 1299,
+    price: 1221,
     originalPrice: 1699,
     rating: 4.2,
     reviewCount: 102140,
@@ -1904,7 +1905,7 @@ export const catalog: CatalogItem[] = [
     category: "Home & Kitchen",
     subcategory: "Kitchen Appliances",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/air-fryer/j/a/m/-original-imahzrjuwexy9p9k.jpeg",
-    price: 6499,
+    price: 8343,
     originalPrice: 8995,
     rating: 4.4,
     reviewCount: 5355,
@@ -1940,7 +1941,7 @@ export const catalog: CatalogItem[] = [
     category: "Baby & Kids",
     subcategory: "Toys",
     image: "https://rukminim2.flixcart.com/image/612/612/xif0q/block-construction/k/p/4/120-pcs-12-color-wooden-dominos-blocks-set-for-kids-toobil-resized-original-imahchfdxeydcbzk.jpeg",
-    price: 167,
+    price: 160,
     originalPrice: 499,
     rating: 4.2,
     reviewCount: 12604,

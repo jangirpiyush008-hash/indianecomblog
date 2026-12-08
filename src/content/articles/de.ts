@@ -2071,6 +2071,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Geschenkideen", "Merino", "Wintersport", "SNOCKS"],
     publishedAt: "2026-12-03T12:00:00+01:00",
+    updatedAt: "2026-12-08T09:00:00+01:00",
     heroImage: "https://cdn.shopify.com/s/files/1/0048/8285/8054/files/ai_generated_SKI_004_black_Titelbild_1er-Menge_01_ed4b3853-571a-4360-95ef-8e8c8971cf58.webp",
     heroImageAlt: "Schwarz-graue Merino-Skisocken von SNOCKS",
     keyTakeaways: [
@@ -2103,6 +2104,9 @@ const drafts: Draft[] = [
           "Versandfristen vor Weihnachten beachten.",
         ],
       },
+      { type: "h2", id: "bestseller", text: "Noch mehr SNOCKS-Bestseller als Geschenk" },
+      { type: "p", text: "Am 8. Dezember 2026 im SNOCKS-Shop unter den Bestsellern: Boxershorts im 6er-Pack für 48,99 €, Sneaker Socken (6 Paar) für 29,99 € und Füßlinge (6 Paar) für 34,99 €." },
+      { type: "products", slugs: ["de-snocks-boxershorts-6er-schwarz", "de-snocks-sneakersocken-6er-schwarz", "de-snocks-fusslinge-6er-schwarz"] },
     ],
     faq: [
       { question: "Was kosten die SNOCKS-Skisocken aus Merino?", answer: "24,99 € im SNOCKS-Onlineshop am 3. Dezember 2026." },
@@ -2116,7 +2120,7 @@ const drafts: Draft[] = [
       { name: "SNOCKS — Thermounterwäsche Damen Merino", url: "https://snocks.com/products/thermounterwaesche-damen-merino" },
     ],
     methodology: "Preise und Materialangaben aus dem SNOCKS-Onlineshop, Stand 3. Dezember 2026. Wir haben die Produkte nicht selbst getestet.",
-    productSlugs: ["de-snocks-skisocken-merino", "de-snocks-thermounterwaesche-herren-merino", "de-snocks-thermounterwaesche-damen-merino"],
+    productSlugs: ["de-snocks-skisocken-merino", "de-snocks-thermounterwaesche-herren-merino", "de-snocks-thermounterwaesche-damen-merino", "de-snocks-boxershorts-6er-schwarz", "de-snocks-sneakersocken-6er-schwarz", "de-snocks-fusslinge-6er-schwarz"],
   },
 ];
 

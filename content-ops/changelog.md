@@ -16,6 +16,10 @@ One dated entry per change run: which articles changed, what changed, and the so
 
 - Follow-up (same day): brand-store prices read in Chrome for 125 products (21 Shopify stores). 31 products changed: boAt (16 price changes; Rockerz 430 Gen 2 out of stock), Noise ColorFit Ultra 4 ₹5,999, Libas (5), Neeman's (2), Perfora strips, Beco, Allbirds US sale prices, Allbirds CA Wool Cruiser out of stock. Articles updated to match: in `best-anc-earbuds-under-2500-india`, `amoled-smartwatch-under-6000-boat-vs-noise`, `best-running-shoes-under-4500-myntra` (Skechers ₹1,781, checked on Myntra), ca `waterproof-winter-sneakers-allbirds-canada`. Flipkart (31) and Decathlon (17) pages are live but prices were not machine-readable, so they are unchanged.
 
+- Follow-up 2: Flipkart (31) and Decathlon (17) prices read in Chrome. Decathlon unchanged; Flipkart 15 changes (e.g. Galaxy S25 ₹59,499, vivo T5 Lite ₹20,499, Philips air fryer ₹8,343; SmartBuy keyboard combo out of stock). Phones-by-budget and work-from-home articles updated (new total ₹16,096).
+- 27 new products outside India (src/content/products/retail-2.ts), 3 per edition, prices read on the brand stores on 8 Dec: US Stanley (new article `stanley-gifts-under-50-tumbler-thermos-bottle`), UK/CA/AU Allbirds, UAE/Saudi Apple AirTag and Watch SE 3, DE SNOCKS, FR Cabaïa, BR Insider; each added as a section in that edition's existing shopping article. US Allbirds article updated to the current sale prices.
+- Fixed 25 timestamps dated later today (future times) to 08:00 UTC.
+
 ## 2026-12-06 — daily check applied (plans: content-ops/plans/2026-12-06.md and carried-over items from 2026-12-04.md)
 - ca `rrsp-tfsa-cpp-limits-2027`: 2027 TFSA limit $7,500 confirmed; cumulative room $116,500 since 2009. Source: CRA limits page (read in Chrome).
 - de `deutschlandticket-preis-kuendigung`: 66,80 € from 1 Jan 2027 (Jobticket 63,46 €, Semesterticket 40,08 €); cancel-by-10-December callout; title updated, slug kept. Source: Bayerisches Verkehrsministerium, 30.09.2026.

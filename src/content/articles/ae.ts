@@ -2105,6 +2105,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["AirPods", "Apple", "Gift Guide", "Headphones"],
     publishedAt: "2026-12-03T12:00:00+04:00",
+    updatedAt: "2026-12-08T12:00:00+04:00",
     heroImage: "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
     heroImageAlt: "Apple AirPods Pro 3 earbuds and charging case",
     keyTakeaways: [
@@ -2139,6 +2140,9 @@ const drafts: Draft[] = [
           "Check the return policy if it's a gift.",
         ],
       },
+      { type: "h2", id: "other-apple-gifts", text: "Other Apple gifts: AirTag and Apple Watch SE 3" },
+      { type: "p", text: "If AirPods are not the right gift, Apple's UAE store listed AirTag at AED 129 (AED 439 for a 4 pack) and Apple Watch SE 3 from AED 999 on 8 December 2026. AirTag needs an iPhone to set up." },
+      { type: "products", slugs: ["ae-apple-airtag", "ae-apple-airtag-4-pack", "ae-apple-watch-se-3"] },
     ],
     faq: [
       { question: "How much are AirPods in the UAE?", answer: "On 3 December 2026, Apple's UAE store listed AirPods 5 from AED 549, AirPods Pro 3 at AED 949 and AirPods Max 2 at AED 2,099." },
@@ -2152,7 +2156,7 @@ const drafts: Draft[] = [
       { name: "Apple UAE — AirPods Max 2", url: "https://www.apple.com/ae/airpods-max/" },
     ],
     methodology: "Prices read from Apple's the UAE online store on 3 December 2026. Features are Apple's own descriptions; we have not tested these products.",
-    productSlugs: ["ae-apple-airpods-5", "ae-apple-airpods-pro-3", "ae-apple-airpods-max-2"],
+    productSlugs: ["ae-apple-airpods-5", "ae-apple-airpods-pro-3", "ae-apple-airpods-max-2", "ae-apple-airtag", "ae-apple-airtag-4-pack", "ae-apple-watch-se-3"],
   },
 ];
 

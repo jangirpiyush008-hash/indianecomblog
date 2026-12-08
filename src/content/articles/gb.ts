@@ -68,7 +68,7 @@ const drafts: Draft[] = [
     category: "ai-tools",
     tags: ["AI Courses", "Coursera", "Udacity", "Certificates", "Careers"],
     publishedAt: "2026-12-06T12:30:00+00:00",
-    updatedAt: "2026-12-08T14:00:00+00:00",
+    updatedAt: "2026-12-08T08:00:00+00:00",
     heroImage: "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~google-ai/XDP~SPECIALIZATION!~google-ai.jpeg",
     heroImageAlt: "Google AI Professional Certificate on Coursera",
     keyTakeaways: ["To use AI at work: the Google AI Professional Certificate on Coursera, rated 4.8 by learners.", "For a short, non-technical start: Generative AI for Everyone by Andrew Ng (DeepLearning.AI), rated 4.8 from over 5,400 reviews.", "For a data career: Google Data Analytics (beginner), then IBM Data Science (Python and machine learning).", "To write AI code: Udacity's AI Programming with Python Nanodegree (NumPy, Pandas, PyTorch).", "Coursera courses are free to enrol on; the certificate needs a paid plan. The government's free AI Skills Hub is another option."],
@@ -1689,7 +1689,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Trainers", "Winter", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00+00:00",
-    updatedAt: "2026-12-02T20:00:00+00:00",
+    updatedAt: "2026-12-08T08:00:00+00:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
@@ -1714,6 +1714,9 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "how", text: "How we chose" },
       { type: "p", text: "We picked trainers for wet weather and checked prices on Allbirds' own UK store on 2 December 2026. We haven't wear-tested them; features are the brand's descriptions. These are plain store links — we don't earn a commission." },
+      { type: "h2", id: "more-picks", text: "More Allbirds picks for winter" },
+      { type: "p", text: "Checked on 8 December 2026 on allbirds.co.uk: the wool Allbirds Slipper is £70, the new Men's Dasher NZ running shoe is £125, and the Anytime Crew Sock is £18, an easy stocking filler." },
+      { type: "products", slugs: ["gb-allbirds-slipper-natural-black", "gb-allbirds-mens-dasher-nz-anthracite", "gb-allbirds-anytime-crew-sock-natural-black"] },
     ],
     faq: [
       { question: "Are Allbirds Mizzles waterproof?", answer: "No, they're water-repellent — fine for drizzle, not for standing in puddles." },
@@ -2270,7 +2273,7 @@ const drafts: Draft[] = [
       "The Ofgem energy price cap rises 26% from 1 January to 31 March 2027, taking a typical bill from £1,723 to £2,166 a year. Who gets the £100 Household Energy Payment and when.",
     category: "money",
     tags: ["Energy Bills", "Ofgem", "Price Cap", "Cost of Living"],
-    publishedAt: "2026-12-08T09:00:00+00:00",
+    publishedAt: "2026-12-08T08:00:00+00:00",
     heroImage: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A small model house next to a set of keys",
     keyTakeaways: [

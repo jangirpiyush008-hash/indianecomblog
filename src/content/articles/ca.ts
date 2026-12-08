@@ -1532,7 +1532,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Sneakers", "Winter", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00-05:00",
-    updatedAt: "2026-12-08T10:00:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
@@ -1557,6 +1557,9 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "how", text: "How we chose" },
       { type: "p", text: "We chose one shoe per kind of weather and checked prices on Allbirds' Canadian store on 2 December 2026. We haven't wear-tested them; features are the brand's descriptions. These are plain store links — we don't earn a commission." },
+      { type: "h2", id: "more-picks", text: "More Allbirds deals in Canada" },
+      { type: "p", text: "Checked on 8 December 2026 on allbirds.ca, these were half price: the Men's Anytime Full Zip Hoodie at $75 (was $150), the Anytime No Show Sock 3 Pack at $24 (was $48), and the Men's Canvas Pipers at $64 (was $128)." },
+      { type: "products", slugs: ["ca-allbirds-mens-anytime-full-zip-hoodie-bark-grey", "ca-allbirds-anytime-no-show-sock-3-pack-blizzard", "ca-allbirds-mens-canvas-pipers-natural-black"] },
     ],
     faq: [
       { question: "Are Allbirds good for Canadian winters?", answer: "Waterproof models suit city slush, but they aren't insulated boots for deep snow or extreme cold." },

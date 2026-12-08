@@ -2101,6 +2101,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Idées cadeaux", "Cabaïa", "Sac à dos", "Noël"],
     publishedAt: "2026-12-03T12:00:00+01:00",
+    updatedAt: "2026-12-08T09:00:00+01:00",
     heroImage: "https://cdn.shopify.com/s/files/1/1922/9711/files/TDM_S24_ADVENTURER_MEDIUM_NEWYORK_3701328303947_01.webp",
     heroImageAlt: "Sac à dos Cabaïa Adventurer Medium New York",
     keyTakeaways: [
@@ -2133,6 +2134,9 @@ const drafts: Draft[] = [
           "Vérifiez les délais de livraison avant Noël.",
         ],
       },
+      { type: "h2", id: "meilleures-ventes", text: "D'autres idées parmi les meilleures ventes Cabaïa" },
+      { type: "p", text: "Relevé le 8 décembre 2026 sur cabaia.fr, dans les meilleures ventes : le Crossbody Wanderer à 80 €, le sac de voyage Duffle Adventurer à 120 € et le portefeuille Medium à 35 €." },
+      { type: "products", slugs: ["fr-cabaia-crossbody-wanderer-aurland", "fr-cabaia-duffle-adventurer-lobito", "fr-cabaia-portefeuille-medium-moscou"] },
     ],
     faq: [
       { question: "Combien coûte le sac à dos Cabaïa Adventurer Medium ?", answer: "Le modèle New York était à 53,40 € au lieu de 89 € sur cabaia.fr le 3 décembre 2026." },
@@ -2146,7 +2150,7 @@ const drafts: Draft[] = [
       { name: "Cabaïa — Bonnet Elder Flower Lila", url: "https://www.cabaia.fr/products/bonnet-sans-pompon-elder-flower-lila" },
     ],
     methodology: "Prix et descriptions relevés sur la boutique officielle Cabaïa le 3 décembre 2026. Nous n'avons pas testé ces produits.",
-    productSlugs: ["fr-cabaia-sac-a-dos-adventurer-medium-new-york", "fr-cabaia-trousse-de-toilette-maui", "fr-cabaia-bonnet-elder-flower-lila"],
+    productSlugs: ["fr-cabaia-sac-a-dos-adventurer-medium-new-york", "fr-cabaia-trousse-de-toilette-maui", "fr-cabaia-bonnet-elder-flower-lila", "fr-cabaia-crossbody-wanderer-aurland", "fr-cabaia-duffle-adventurer-lobito", "fr-cabaia-portefeuille-medium-moscou"],
   },
   {
     id: "fr-paiement-fractionne-credit-conso",

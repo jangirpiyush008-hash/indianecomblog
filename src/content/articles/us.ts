@@ -11,7 +11,7 @@ const drafts: Draft[] = [
     category: "ai-tools",
     tags: ["AI Courses", "Coursera", "Udacity", "Certificates", "Careers"],
     publishedAt: "2026-12-06T07:30:00-05:00",
-    updatedAt: "2026-12-08T09:50:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~google-ai/XDP~SPECIALIZATION!~google-ai.jpeg",
     heroImageAlt: "Google AI Professional Certificate on Coursera",
     keyTakeaways: ["To use AI at work: the Google AI Professional Certificate on Coursera, rated 4.8 by learners.", "For a short, non-technical start: Generative AI for Everyone by Andrew Ng (DeepLearning.AI), rated 4.8 from over 5,400 reviews.", "For a data career: Google Data Analytics (beginner), then IBM Data Science (Python and machine learning).", "To write AI code: Udacity's AI Programming with Python Nanodegree (NumPy, Pandas, PyTorch).", "Coursera courses are free to enroll in; the certificate needs a paid plan."],
@@ -109,7 +109,7 @@ const drafts: Draft[] = [
     category: "technology",
     tags: ["Website", "Blogging", "Web Hosting", "WordPress", "Small Business"],
     publishedAt: "2026-12-06T07:50:00-05:00",
-    updatedAt: "2026-12-08T09:55:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://cdn.prod.website-files.com/59deb588800ae30001ec19c9/679345319c7f2f3d2301228b_Open%20Graph_final.jpg",
     heroImageAlt: "Beautiful.ai presentation software",
     keyTakeaways: ["You need four things: a domain name, hosting, a site builder (often WordPress) and a way to reach readers (email).", "Many hosts include a free domain for the first year; check the renewal price, which is usually higher.", "WordPress is free software; you pay for the hosting it runs on.", "Start a newsletter early: an email list is the audience you own if search or social traffic drops."],
@@ -695,7 +695,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["Medicare", "Part D", "Open Enrollment", "Seniors"],
     publishedAt: "2026-11-27T16:00:00-05:00",
-    updatedAt: "2026-12-08T10:00:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A doctor in a white coat holding a stethoscope",
     keyTakeaways: [
@@ -1247,7 +1247,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Golden Globes", "Awards Season", "Movies", "TV"],
     publishedAt: "2026-11-28T11:00:00-05:00",
-    updatedAt: "2026-12-08T09:30:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Confetti falling over a crowd at a live show",
     keyTakeaways: [
@@ -1383,7 +1383,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Oscars", "Awards Season", "Movies", "ABC"],
     publishedAt: "2026-11-29T11:00:00-05:00",
-    updatedAt: "2026-12-08T09:00:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Empty red seats in a cinema",
     keyTakeaways: [
@@ -1445,7 +1445,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["New Year's Eve", "New York", "Times Square", "Events"],
     publishedAt: "2026-11-29T10:30:00-05:00",
-    updatedAt: "2026-12-08T09:45:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Confetti in the air",
     keyTakeaways: [
@@ -1747,13 +1747,13 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Sneakers", "Winter", "Allbirds", "Buying Guide"],
     publishedAt: "2026-12-02T10:30:00-05:00",
-    updatedAt: "2026-12-02T20:00:00-05:00",
+    updatedAt: "2026-12-08T03:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
       "'Waterproof' keeps water out; 'water-repellent' (Allbirds' Mizzle) handles drizzle but not deep slush.",
-      "The Wool Runner NZ Waterproof is $150 on Allbirds' US store now that the Black Friday sale has ended (it was $85 during the sale).",
-      "The Wool Runner Mizzle is $125 and the Wool Cruiser $105 at full price, checked 2 December 2026.",
+      "The Wool Runner NZ Waterproof is on sale again at $90 (full price $150) on Allbirds' US store, checked 8 December 2026.",
+      "The Wool Runner Mizzle is $111.50 (was $125) and the Wool Cruiser $84 (was $105).",
       "Prices change often and vary by size and colour — check the store before you buy.",
     ],
     body: [
@@ -1765,13 +1765,13 @@ const drafts: Draft[] = [
         type: "table",
         head: ["Model", "Weather", "Price we saw"],
         rows: [
-          ["Wool Runner NZ Waterproof (women's)", "Slush and rain", "$150"],
-          ["Wool Runner Mizzle (women's)", "Drizzle and damp", "$125"],
-          ["Wool Cruiser (men's)", "Dry cold", "$105"],
+          ["Wool Runner NZ Waterproof (women's)", "Slush and rain", "$90 (was $150)"],
+          ["Wool Runner Mizzle (women's)", "Drizzle and damp", "$111.50 (was $125)"],
+          ["Wool Cruiser (men's)", "Dry cold", "$84 (was $105)"],
         ],
       },
       { type: "h2", id: "how", text: "How we chose" },
-      { type: "p", text: "We picked one model for each kind of winter weather and checked prices on Allbirds' own US store on 2 December 2026. We haven't wear-tested these shoes; features are the brand's own descriptions. These are plain store links — we don't earn a commission on them." },
+      { type: "p", text: "We picked one model for each kind of winter weather and checked prices on Allbirds' own US store on 2 December 2026, and rechecked them on 8 December. We haven't wear-tested these shoes; features are the brand's own descriptions. These are plain store links — we don't earn a commission on them." },
       { type: "h2", id: "fit", text: "Before you buy" },
       {
         type: "ul",
@@ -1785,7 +1785,7 @@ const drafts: Draft[] = [
     faq: [
       { question: "Are Allbirds waterproof?", answer: "Only models labelled 'Waterproof' are. The Mizzle is water-repellent, which handles drizzle but not deep puddles." },
       { question: "Are Allbirds good for snow?", answer: "They're fine for city slush in waterproof versions, but they aren't insulated snow boots." },
-      { question: "How much do Allbirds winter sneakers cost?", answer: "When we checked on 2 December 2026, these picks were $105 to $150 on Allbirds' US store at full price, after the Black Friday sale ended. Sizes are limited in some styles." },
+      { question: "How much do Allbirds winter sneakers cost?", answer: "When we rechecked on 8 December 2026, these picks were on sale at $84 to $111.50 on Allbirds' US store (full price $105 to $150). Sale prices can vary by size." },
       { question: "Do you earn money from these links?", answer: "No. These are plain links to the brand's store; if that changes, we'll say so." },
     ],
     sources: [
@@ -1793,7 +1793,7 @@ const drafts: Draft[] = [
       { name: "Allbirds US — Wool Runner Mizzle", url: "https://www.allbirds.com/products/womens-wool-runner-mizzles-natural-black-1" },
       { name: "Allbirds US — Wool Cruiser", url: "https://www.allbirds.com/products/mens-wool-cruiser-natural-black-white" },
     ],
-    methodology: "Prices and product details read from Allbirds' US store on 2 December 2026 (first listed size/colour). Not wear-tested.",
+    methodology: "Prices and product details read from Allbirds' US store on 2 December 2026 and rechecked on 8 December 2026 (first available size). Not wear-tested.",
   },
   {
     id: "us-passport-online-renewal",
@@ -2267,6 +2267,64 @@ const drafts: Draft[] = [
       { name: "Broadband Breakfast — FCC picks ioXt Alliance to head Cyber Trust Mark program", url: "https://broadbandbreakfast.com/fcc-picks-ioxt-alliance-to-head-cyber-trust-mark-program/" },
     ],
     methodology: "Compiled from Cooley, Nextgov and Broadband Breakfast, checked 2 December 2026.",
+  },
+  {
+    id: "us-stanley-gifts-under-50",
+    slug: "stanley-gifts-under-50-tumbler-thermos-bottle",
+    title: "Stanley gifts under $50: a tumbler, a classic thermos and a slim bottle",
+    seoTitle: "Stanley Gifts Under $50: Tumbler, Thermos and Bottle Prices",
+    subtitle: "Three in-stock picks from Stanley's own US store, from $33.75, with the prices we saw on 8 December.",
+    excerpt:
+      "Stanley gift ideas under $50: the IceFlow 40 oz tumbler on sale at $33.75, the Classic Legendary 1.1 qt thermos at $36 and the All Day Slim bottle at $40.",
+    category: "shopping",
+    tags: ["Gift Guide", "Stanley", "Drinkware", "Holiday Shopping"],
+    publishedAt: "2026-12-08T03:00:00-05:00",
+    heroImage: "https://cdn.shopify.com/s/files/1/0375/3269/6635/files/Web_PNG_Square-TheIceFlow_FastFlowTumbler40OZ-Hydrangea-Front.png",
+    heroImageAlt: "A Stanley IceFlow tumbler with a fast flow lid",
+    keyTakeaways: [
+      "Cheapest: the IceFlow Tumbler with Fast Flow Lid, 40 oz, at $33.75 (was $45) on Stanley's US store.",
+      "For hot drinks: the Classic Legendary Bottle, 1.1 qt, at $36.",
+      "For a work bag: the All Day Slim Bottle, 20 oz, at $40.",
+      "Prices were checked on 8 December 2026 for the first available colour; other colours may cost more or be sold out.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: for a gift under $50, the IceFlow 40 oz tumbler is the best value at $33.75 while it is on sale. If the person drinks coffee or tea on the go, the Classic Legendary thermos keeps drinks hot. The All Day Slim bottle suits someone who carries a bag every day." },
+      { type: "h2", id: "picks", text: "The three picks" },
+      { type: "products", slugs: ["us-stanley-iceflow-fast-flow-tumbler-40oz", "us-stanley-classic-legendary-bottle-1-1qt", "us-stanley-all-day-slim-bottle-20oz"] },
+      { type: "h2", id: "compare", text: "Quick comparison" },
+      {
+        type: "table",
+        head: ["Model", "Best for", "Price we saw"],
+        rows: [
+          ["IceFlow Tumbler, Fast Flow Lid, 40 oz", "Cold drinks in the car or at a desk", "$33.75 (was $45)"],
+          ["Classic Legendary Bottle, 1.1 qt", "Hot coffee or tea outdoors", "$36"],
+          ["All Day Slim Bottle, 20 oz", "Carrying in a bag", "$40"],
+        ],
+      },
+      { type: "h2", id: "how", text: "How we chose" },
+      { type: "p", text: "We looked at Stanley's own US store on 8 December 2026 and kept items that were in stock, under $50, and not limited-edition collaborations. We have not tested these products; features are Stanley's own descriptions." },
+      { type: "h2", id: "before", text: "Before you buy" },
+      {
+        type: "ul",
+        items: [
+          "Check the shipping cut-off date on Stanley's site if you need it before the holidays.",
+          "Colours sell out quickly; the price can differ between colours.",
+          "Stanley sells through many retailers, so compare prices before you buy.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "What is the cheapest Stanley tumbler right now?", answer: "Of the items we checked on 8 December 2026, the IceFlow Tumbler with Fast Flow Lid, 40 oz, was $33.75 on Stanley's US store, down from $45." },
+      { question: "Is a Stanley a good gift under $50?", answer: "Yes. All three picks here were under $50 on Stanley's own store on 8 December 2026." },
+      { question: "Do you earn money from these links?", answer: "No. These are plain links to Stanley's store; if that changes, we'll say so." },
+    ],
+    sources: [
+      { name: "Stanley 1913 — IceFlow Tumbler with Fast Flow Lid, 40 oz", url: "https://www.stanley1913.com/products/the-iceflow-fast-flow-tumbler-40-oz" },
+      { name: "Stanley 1913 — Classic Legendary Bottle, 1.1 qt", url: "https://www.stanley1913.com/products/classic-legendary-bottle-1-1-qt-1" },
+      { name: "Stanley 1913 — All Day Slim Bottle, 20 oz", url: "https://www.stanley1913.com/products/the-all-day-slim-bottle-20-oz" },
+    ],
+    methodology: "Prices and product details read from Stanley's US store on 8 December 2026 (first available colour). Not tested.",
+    productSlugs: ["us-stanley-iceflow-fast-flow-tumbler-40oz", "us-stanley-classic-legendary-bottle-1-1qt", "us-stanley-all-day-slim-bottle-20oz"],
   },
 ];
 

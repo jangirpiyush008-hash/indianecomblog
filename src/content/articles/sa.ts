@@ -2041,6 +2041,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["AirPods", "Apple", "Gift Guide", "Headphones"],
     publishedAt: "2026-12-03T12:00:00+03:00",
+    updatedAt: "2026-12-08T11:00:00+03:00",
     heroImage: "https://www.apple.com/v/airpods-pro/t/images/meta/og__c0ceegchesom_overview.png",
     heroImageAlt: "Apple AirPods Pro 3 earbuds and charging case",
     keyTakeaways: [
@@ -2075,6 +2076,9 @@ const drafts: Draft[] = [
           "Check the return policy if it's a gift.",
         ],
       },
+      { type: "h2", id: "other-apple-gifts", text: "Other Apple gifts: AirTag and Apple Watch SE 3" },
+      { type: "p", text: "If AirPods are not the right gift, Apple's Saudi store listed AirTag at SAR 139 (SAR 469 for a 4 pack) and Apple Watch SE 3 from SAR 1,099 on 8 December 2026. AirTag needs an iPhone to set up." },
+      { type: "products", slugs: ["sa-apple-airtag", "sa-apple-airtag-4-pack", "sa-apple-watch-se-3"] },
     ],
     faq: [
       { question: "How much are AirPods in Saudi Arabia?", answer: "On 3 December 2026, Apple's Saudi store listed AirPods 5 from SAR 599, AirPods Pro 3 at SAR 1,049 and AirPods Max 2 at SAR 2,299." },
@@ -2088,7 +2092,7 @@ const drafts: Draft[] = [
       { name: "Apple Saudi Arabia — AirPods Max 2", url: "https://www.apple.com/sa/airpods-max/" },
     ],
     methodology: "Prices read from Apple's Saudi Arabia online store on 3 December 2026. Features are Apple's own descriptions; we have not tested these products.",
-    productSlugs: ["sa-apple-airpods-5", "sa-apple-airpods-pro-3", "sa-apple-airpods-max-2"],
+    productSlugs: ["sa-apple-airpods-5", "sa-apple-airpods-pro-3", "sa-apple-airpods-max-2", "sa-apple-airtag", "sa-apple-airtag-4-pack", "sa-apple-watch-se-3"],
   },
 ];
 

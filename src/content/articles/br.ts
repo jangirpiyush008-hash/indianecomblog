@@ -1672,7 +1672,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["FGTS", "Saque-Aniversário", "Crédito", "Trabalhador"],
     publishedAt: "2026-12-02T10:00:00-03:00",
-    updatedAt: "2026-12-08T10:00:00-03:00",
+    updatedAt: "2026-12-08T05:00:00-03:00",
     heroImage: "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Um rolo de notas de dinheiro sobre fundo escuro",
     keyTakeaways: [
@@ -2138,6 +2138,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["Presentes de Natal", "Insider", "Roupas", "Verão"],
     publishedAt: "2026-12-03T12:00:00-03:00",
+    updatedAt: "2026-12-08T05:00:00-03:00",
     heroImage: "https://cdn.shopify.com/s/files/1/0526/4123/5093/files/01_crop_camisetacore.jpg",
     heroImageAlt: "Camiseta Core da Insider",
     keyTakeaways: [
@@ -2170,6 +2171,9 @@ const drafts: Draft[] = [
           "Veja os prazos de entrega antes do Natal.",
         ],
       },
+      { type: "h2", id: "mais-vendidos", text: "Mais presentes entre os mais vendidos da Insider" },
+      { type: "p", text: "Conferido em 8 de dezembro de 2026 na loja da Insider: Tech T-Shirt por R$ 149 (era R$ 169), Calça Jogger Hybrid por R$ 449 (era R$ 499) e Meia Spectrum Mid 2.0 por R$ 35 (era R$ 39)." },
+      { type: "products", slugs: ["br-insider-tech-t-shirt", "br-insider-hybrid-jogger", "br-insider-spectrum-socks-mid"] },
     ],
     faq: [
       { question: "Quanto custa a camiseta Core da Insider?", answer: "R$ 179 na loja oficial em 3 de dezembro de 2026." },
@@ -2183,7 +2187,7 @@ const drafts: Draft[] = [
       { name: "Insider — Bermuda Ripstop Sail-in", url: "https://www.insiderstore.com.br/products/bermuda-ripstop-casual-masculina-sail-in" },
     ],
     methodology: "Preços e descrições da loja oficial da Insider, conferidos em 3 de dezembro de 2026. Não testamos os produtos.",
-    productSlugs: ["br-insider-camiseta-core-t-shirt", "br-insider-camiseta-henley-game-changer", "br-insider-bermuda-ripstop-sail-in"],
+    productSlugs: ["br-insider-camiseta-core-t-shirt", "br-insider-camiseta-henley-game-changer", "br-insider-bermuda-ripstop-sail-in", "br-insider-tech-t-shirt", "br-insider-hybrid-jogger", "br-insider-spectrum-socks-mid"],
   },
 ];
 

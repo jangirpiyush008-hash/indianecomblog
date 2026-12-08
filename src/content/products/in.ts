@@ -16,7 +16,7 @@ import { catalog2, CATALOG2_VERIFIED } from "./in-catalog-2";
  * `assertFullEarnKaroUrl` below rejects them at build time.
  */
 
-const VERIFIED = "2026-12-08T16:00:00+05:30";
+const VERIFIED = "2026-12-08T13:30:00+05:30";
 
 const ek = (store: number, shareId: string, url: string) =>
   `https://trackingv3.linkredirect.in/visitretailer/${store}?id=2680365&shareid=${shareId}&dl=${encodeURIComponent(url)}`;
