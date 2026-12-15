@@ -17,6 +17,11 @@ One dated entry per change run: which articles changed, what changed, and the so
 - Social: 6 X posts and 5 Facebook posts published (links in content-ops/social/2026-12-15.md). The 12 Dec Fed draft is marked superseded.
 - Note: this run overlapped with the 9 Dec session in the same working tree; its commit 645beec included these article edits before the product data was pushed (a840a6d followed within minutes).
 
+## 2026-12-15 — shop expansion (commits 97c3f52, 66b20f1)
+- India: 121 new products (100 Myntra, 21 Flipkart) in src/content/products/in-catalog-3.ts; every category now 30+ (350 total). All on verified full EarnKaro links (id 2680365). Product cards show an "Our take" verdict built from the store's rating, price vs MRP and a real spec.
+- Outside India: 149 products on Cuelinks Link Kit links (channel 340051) in src/content/products/retail-cuelinks.ts: Shokz and Little Tikes (US), Liz Earle (UK), Oroton (AU), KOSPET (UAE, Saudi), KICKS CREW and OLIVE YOUNG Global (all 9). Each link's redirect checked to pass through the merchant's affiliate network. Prices only where the store sells in the edition's currency.
+- Automation: scheduled task trendnations-product-refresh (every 2 days) refreshes the India shop.
+
 ## 2026-12-15 — 9 Dec plan applied, plus ChatGPT Skydive in all editions (commits 7053b34, 645beec)
 - NEW de `fuehrerschein-umtausch-frist-19-januar-2027`: 2002–2004 cards by 19 Jan 2027, full deadline table to 2033, documents, ~25 € fee, 10 € warning fine. Source: Bundesregierung FAQ (read in Chrome), ADAC, ZDFheute.
 - NEW ae `uae-new-traffic-rules-january-2027`: Cabinet Decision 174/2026 from 1 Jan 2027 (9-hour limit, two-year registration, child seats, e-scooter permits from 15, delivery riders); five-vehicle cap postponed 9 Nov 2026. Sources: WAM, Gulf News, The National.
