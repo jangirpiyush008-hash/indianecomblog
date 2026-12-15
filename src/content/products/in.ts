@@ -16,7 +16,7 @@ import { catalog2, CATALOG2_VERIFIED } from "./in-catalog-2";
  * `assertFullEarnKaroUrl` below rejects them at build time.
  */
 
-const VERIFIED = "2026-12-08T13:30:00+05:30";
+const VERIFIED = "2026-12-15T12:30:00+05:30";
 
 const ek = (store: number, shareId: string, url: string) =>
   `https://trackingv3.linkredirect.in/visitretailer/${store}?id=2680365&shareid=${shareId}&dl=${encodeURIComponent(url)}`;
@@ -56,7 +56,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Wireless Earbuds",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/1_50445a70-f39a-4c0f-a517-5ed995744445.png?v=1793087077",
-    price: 2199,
+    price: 2099,
     originalPrice: 5990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -75,7 +75,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/463.png?v=1792407306",
-    price: 1499,
+    price: 1899,
     originalPrice: 4990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -94,7 +94,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/ad700_anc_pp.109.png",
-    price: 2099,
+    price: 1899,
     originalPrice: 7990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -113,14 +113,33 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard_3_4b082e15-f8ef-4669-b20f-672c114e1513.png",
-    price: 2499,
+    price: 2899,
     originalPrice: 14990,
     merchant: "boat",
     merchantName: "boAt store",
     sourceUrl: "https://www.boat-lifestyle.com/products/nirvana-zenith-pro-wireless-earphones",
     affiliateUrl: ek(BOAT, "LnrfN2v", "https://www.boat-lifestyle.com/products/nirvana-zenith-pro-wireless-earphones"),
     keyFeatures: ["Up to 50dB hybrid adaptive ANC", "Up to 80h playback", "Spatial audio"],
-    verdict: "The strongest ANC and longest battery claim under ₹2,500.",
+    verdict: "Now ₹2,899, above our ₹2,500 budget; still the longest battery claim in boAt's ANC range at this price.",
+    verifiedAt: VERIFIED,
+    availability: "in_stock",
+  },
+  {
+    id: "p-boat-nirvana-ivy",
+    slug: "boat-nirvana-ivy",
+    name: "boAt Nirvana Ivy",
+    brand: "boAt",
+    category: "Electronics",
+    subcategory: "Wireless Earbuds",
+    image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/ACCH3JCX7FXE69TG_0.jpg",
+    price: 2299,
+    originalPrice: 17990,
+    merchant: "boat",
+    merchantName: "boAt store",
+    sourceUrl: "https://www.boat-lifestyle.com/products/nirvana-ivy-wireless-earbuds",
+    affiliateUrl: ek(BOAT, "6FVUNYy", "https://www.boat-lifestyle.com/products/nirvana-ivy-wireless-earbuds"),
+    keyFeatures: ["Up to 50dB ANC", "Up to 50h playback", "360 spatial audio with head tracking", "Adaptive EQ by Mimi"],
+    verdict: "The strongest ANC claim in boAt's range under ₹2,500 on 15 December 2026.",
     verifiedAt: VERIFIED,
     availability: "in_stock",
   },
@@ -133,7 +152,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame2147234603.png?v=1793962138",
-    price: 1499,
+    price: 1299,
     originalPrice: 2490,
     merchant: "boat",
     merchantName: "boAt store",
@@ -153,7 +172,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame1597880962.png?v=1783059568",
-    price: 5999,
+    price: 5499,
     originalPrice: 9990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -173,8 +192,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Smartwatches",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame_14_21a9a84f-32e4-4c5f-8730-2b1f57de3e2c.png?v=1781613507",
-    price: 2699,
-    originalPrice: 7999,
+    price: 2799,
+    originalPrice: 8499,
     merchant: "boat",
     merchantName: "boAt store",
     sourceUrl: "https://www.boat-lifestyle.com/products/boat-ultima-vogue-2",
@@ -192,7 +211,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Smartwatches",
     image: "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
-    price: 5999,
+    price: 4999,
     originalPrice: 8999,
     merchant: "noise",
     merchantName: "Noise store",

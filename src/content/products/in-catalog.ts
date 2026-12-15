@@ -71,7 +71,7 @@ export const catalog: CatalogItem[] = [
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/NION-ANC-FI_Black01.png",
-    price: 1899,
+    price: 1999,
     originalPrice: 9990,
     merchant: "boat",
     merchantName: "boAt store",
