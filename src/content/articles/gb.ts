@@ -1390,13 +1390,14 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Darts", "Alexandra Palace", "Sports", "Christmas"],
     publishedAt: "2026-11-29T11:00:00+00:00",
+    updatedAt: "2026-12-15T10:00:00+00:00",
     heroImage: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "An excited crowd cheering at a concert",
     keyTakeaways: [
       "The tournament runs from 11 December 2026 to Sunday 3 January 2027.",
       "It moves to Alexandra Palace's Great Hall for the first time, raising capacity from about 3,200 to over 5,200.",
       "Afternoon sessions start at 12:30 and evening sessions at 19:00, with a Christmas break from 24 to 27 December.",
-      "Prize money was £5 million with £1 million for the winner in 2025/26; the PDC confirms each year's fund.",
+      "The 2026/27 prize fund is £5 million, with £1 million for the winner and £400,000 for the runner-up.",
     ],
     body: [
       { type: "p", text: "Short answer: Ally Pally is back from Friday 11 December, with the final on Sunday 3 January. It's live on Sky Sports, with no play from Christmas Eve to 27 December." },
@@ -1422,8 +1423,23 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "tickets", text: "Tickets" },
       { type: "p", text: "Tickets are sold through the official PDC and Alexandra Palace channels; the cheapest seats have been reported at around £90 and many sessions sell out. Avoid unofficial resale." },
+      { type: "h2", id: "prize-money", text: "Prize money" },
+      {
+        type: "table",
+        head: ["Finish", "Prize"],
+        rows: [
+          ["Winner", "£1,000,000"],
+          ["Runner-up", "£400,000"],
+          ["Semi-finalists", "£200,000"],
+          ["Quarter-finalists", "£100,000"],
+          ["First-round losers", "£15,000"],
+          ["Total fund", "£5,000,000"],
+        ],
+      },
+      { type: "p", text: "Prize money is not cumulative: players receive the amount for the round in which they go out. Luke Littler is the defending champion in a 128-player field." },
     ],
     faq: [
+      { question: "How much does the World Darts Championship winner get?", answer: "£1 million, from a total prize fund of £5 million for 2026/27." },
       { question: "When is the World Darts Championship 2026/27?", answer: "From 11 December 2026 to 3 January 2027." },
       { question: "Where is the World Darts Championship?", answer: "Alexandra Palace in London, now in the Great Hall." },
       { question: "Is there darts on Christmas Day?", answer: "No. There's a break from 24 to 27 December." },
@@ -1432,9 +1448,9 @@ const drafts: Draft[] = [
     sources: [
       { name: "Alexandra Palace — World Darts Championship 2026/2027", url: "https://www.alexandrapalace.com/whats-on/world-darts-championship-2026-2027/" },
       { name: "Sky Sports — 2026/27 dates confirmed, Sunday final in the Great Hall", url: "https://www.skysports.com/darts/news/12040/13570429/world-darts-championship-2026-27-dates-confirmed-for-alexandra-palace-with-sunday-final-in-great-hall-for-first-time" },
-      { name: "LiveScore — Full schedule and key dates", url: "https://www.livescore.com/en/news/darts/pdc-world-darts-championship-2026-27-full-schedule-and-key-dates/" },
+      { name: "PDC — 2026/27 Paddy Power World Darts Championship preview", url: "https://www.pdc.tv/news/2026/december/10/2026-27-paddy-power-world-darts-championship-preview/" },
     ],
-    methodology: "Compiled from Alexandra Palace, Sky Sports and LiveScore, checked 29 November 2026.",
+    methodology: "Compiled from Alexandra Palace and Sky Sports, checked 29 November 2026. Prize money from the PDC's 10 December 2026 preview, checked 15 December 2026.",
   },
   {
     id: "gb-glastonbury-2027-tickets",

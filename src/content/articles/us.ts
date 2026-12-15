@@ -695,7 +695,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["Medicare", "Part D", "Open Enrollment", "Seniors"],
     publishedAt: "2026-11-27T16:00:00-05:00",
-    updatedAt: "2026-12-08T03:00:00-05:00",
+    updatedAt: "2026-12-15T05:00:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A doctor in a white coat holding a stethoscope",
     keyTakeaways: [
@@ -703,6 +703,7 @@ const drafts: Draft[] = [
       "No $0-premium stand-alone Part D plans will be available in 2027 for people without the Extra Help subsidy, per KFF.",
       "KFF estimates 76% of stand-alone Part D enrollees without subsidies would pay more if they keep the same plan.",
       "Medicare Advantage members can make one plan change from January 1 to March 31, 2027.",
+      "The standard Part B premium rises to $209.40 a month in 2027 (from $202.90), and the Part B deductible to $292 (from $283).",
       "Check your first 2027 bills and drug costs in January, and get free help from your State Health Insurance Assistance Program (SHIP) if something looks wrong.",
     ],
     body: [
@@ -712,6 +713,17 @@ const drafts: Draft[] = [
         type: "p",
         text: "A temporary federal demonstration that held down stand-alone drug plan premiums has ended. KFF projects the average premium would rise to $51 a month in 2027 if current enrollees stay put, from $34 in 2026; CMS's own projection of the average across plans is far lower, at about $36. The gap reflects that many people switch to cheaper plans — which is exactly why comparing matters.",
       },
+      { type: "h2", id: "costs-2027", text: "Medicare Part A and B costs in 2027" },
+      {
+        type: "table",
+        head: ["Cost", "2026", "2027"],
+        rows: [
+          ["Part B standard monthly premium", "$202.90", "$209.40"],
+          ["Part B annual deductible", "$283", "$292"],
+          ["Part A inpatient hospital deductible", "$1,736", "$1,776"],
+        ],
+      },
+      { type: "p", text: "These figures come from CMS. Most people pay no Part A premium. Higher earners pay more for Part B through an income-related adjustment, and Part B premiums are usually deducted from Social Security payments." },
       { type: "h2", id: "steps", text: "What to check now" },
       {
         type: "ol",
@@ -727,14 +739,16 @@ const drafts: Draft[] = [
     faq: [
       { question: "Has Medicare open enrollment ended?", answer: "Yes. It ended on December 7, 2026. Coverage chosen during the period starts January 1, 2027." },
       { question: "Can I still change my Medicare plan?", answer: "If you're in Medicare Advantage, you can make one change between January 1 and March 31, 2027. Otherwise you need a special enrollment period or must wait for the next open enrollment in the fall." },
+      { question: "How much is the Medicare Part B premium in 2027?", answer: "The standard Part B premium is $209.40 a month in 2027, up from $202.90, and the annual Part B deductible is $292, according to CMS." },
       { question: "Will my Part D premium go up in 2027?", answer: "Many stand-alone Part D enrollees who kept the same plan face higher premiums, according to KFF. Check your plan's 2027 notice." },
     ],
     sources: [
       { name: "CMS — Medicare Advantage and Part D programs expected to remain stable in 2027", url: "https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027" },
+      { name: "CMS — 2027 Medicare Parts A & B premiums and deductibles", url: "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" },
       { name: "KFF — Medicare Part D premiums and cost sharing in 2027", url: "https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/" },
       { name: "KFF — Many Part D enrollees could pay much more if they don't switch", url: "https://www.kff.org/medicare/many-medicare-part-d-stand-alone-drug-plan-enrollees-will-see-modest-premium-increases-for-2027-but-others-could-pay-much-more-if-they-dont-switch-plans/" },
     ],
-    methodology: "Compiled from CMS and KFF, checked 27 November 2026; updated after open enrollment closed, 8 December 2026. Not financial or medical advice.",
+    methodology: "Compiled from CMS and KFF, checked 27 November 2026; updated after open enrollment closed, 8 December 2026. Part A and B figures read on the CMS fact sheet, 15 December 2026. Not financial or medical advice.",
   },
   {
     id: "us-tax-inflation-adjustments-2027",

@@ -1735,6 +1735,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["Pé-de-Meia", "Educação", "CadÚnico", "Benefícios"],
     publishedAt: "2026-12-02T09:30:00-03:00",
+    updatedAt: "2026-12-15T07:00:00-03:00",
     heroImage: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Uma muda verde crescendo de um monte de moedas",
     keyTakeaways: [
@@ -1757,7 +1758,19 @@ const drafts: Draft[] = [
         ],
       },
       { type: "h2", id: "calendario", text: "Calendário" },
-      { type: "p", text: "Os pagamentos seguem o mês de nascimento do aluno. A parcela da frequência de novembro de 2026 está prevista entre 25 de janeiro e 1º de fevereiro de 2027." },
+      { type: "p", text: "Os pagamentos seguem o mês de nascimento do aluno. A 9ª parcela de frequência (R$ 200, referente a outubro de 2026) cai entre 21 e 28 de dezembro:" },
+      {
+        type: "table",
+        head: ["Mês de nascimento", "Data do depósito"],
+        rows: [
+          ["Janeiro e fevereiro", "21/12/2026"],
+          ["Março e abril", "22/12/2026"],
+          ["Maio e junho", "23/12/2026"],
+          ["Julho a outubro", "24/12/2026"],
+          ["Novembro e dezembro", "28/12/2026"],
+        ],
+      },
+      { type: "p", text: "Por causa do Natal, os nascidos de julho a outubro recebem todos no dia 24. A 10ª parcela está prevista entre 25 de janeiro e 1º de fevereiro de 2027, e os incentivos de conclusão e do Enem entre 22 de fevereiro e 1º de março de 2027." },
       { type: "h2", id: "dicas", text: "Dicas" },
       {
         type: "ul",
@@ -1773,13 +1786,15 @@ const drafts: Draft[] = [
       { question: "Quanto o Pé-de-Meia paga?", answer: "Somando todos os incentivos, até cerca de R$ 9,2 mil por aluno." },
       { question: "Preciso me inscrever?", answer: "Não. Quem cumpre os requisitos é incluído automaticamente." },
       { question: "Quando posso sacar o incentivo de conclusão?", answer: "Só depois de receber o certificado de conclusão do ensino médio." },
+      { question: "Quando cai o Pé-de-Meia de dezembro?", answer: "Entre 21 e 28 de dezembro de 2026, conforme o mês de nascimento. Nascidos em novembro e dezembro recebem no dia 28." },
     ],
     sources: [
+      { name: "MEC — Calendário de pagamentos do Pé-de-Meia", url: "https://www.gov.br/mec/pt-br/pe-de-meia/calendario-pagamentos" },
       { name: "Agência Gov — Pé-de-Meia: pagamentos de 2026 começam", url: "https://agenciagov.ebc.com.br/noticias/202603/pe-de-meia-pagamentos-de-2026-comecam-na-segunda-feira-23" },
       { name: "Diário do Nordeste — Calendário de pagamento do Pé-de-Meia 2026", url: "https://diariodonordeste.verdesmares.com.br/papo-carreira/veja-o-calendario-de-pagamento-do-pe-de-meia-2026-1.3744234" },
       { name: "Folha de Pernambuco — Pé-de-Meia: pagamento da sétima parcela", url: "https://www.folhape.com.br/economia/pe-de-meia-pagamento-da-setima-parcela-comeca-nesta-segunda/519219/" },
     ],
-    methodology: "Reunido a partir da Agência Gov, Diário do Nordeste e Folha de Pernambuco, conferido em 2 de dezembro de 2026.",
+    methodology: "Reunido a partir da Agência Gov, Diário do Nordeste e Folha de Pernambuco, conferido em 2 de dezembro de 2026. Calendário de dezembro conferido no site do MEC e na Caixa em 15 de dezembro de 2026.",
   },
   {
     id: "br-nova-carteira-identidade-cin",
