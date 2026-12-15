@@ -2,6 +2,20 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-15 — 9 Dec plan applied, plus ChatGPT Skydive in all editions (commits 7053b34, 645beec)
+- NEW de `fuehrerschein-umtausch-frist-19-januar-2027`: 2002–2004 cards by 19 Jan 2027, full deadline table to 2033, documents, ~25 € fee, 10 € warning fine. Source: Bundesregierung FAQ (read in Chrome), ADAC, ZDFheute.
+- NEW ae `uae-new-traffic-rules-january-2027`: Cabinet Decision 174/2026 from 1 Jan 2027 (9-hour limit, two-year registration, child seats, e-scooter permits from 15, delivery riders); five-vehicle cap postponed 9 Nov 2026. Sources: WAM, Gulf News, The National.
+- NEW in `ecommerce-rules-january-2027-price-display-dark-patterns`: amended E-Commerce Rules from 1 Jan 2027 (30-day prior price, sponsored labels, dark-pattern self-audit, expiry dates, NCH convergence). Source: PIB release 2308759.
+- NEW in `bharatiya-vayuyan-niyam-2026-airfare-rules-january-2027`: fare disclosure, time-bound government directions, 220 rules, penalties. Sources: PIB backgrounder 2332687, DD News.
+- NEW ca `paycheque-changes-january-2027-cpp-ei-tax-brackets`: CPP 5.75% / $4,209.00, EI $1.64 / $70,800 / $1,161.12, 2027 brackets. Source: three CRA pages (read in Chrome).
+- ca `federal-income-tax-brackets-2026-14-percent`: 2027 brackets table and FAQ ($60,044 / $120,088 / $186,157 / $265,203; BPA $16,879). Source: CRA indexation page.
+- gb `world-darts-championship-2026-27-dates-ally-pally`: 2026/27 prize fund £5m, £1m winner, round-by-round table. Source: PDC preview, 10 Dec.
+- br `pe-de-meia-quem-tem-direito-valores-calendario`: December calendar 21–28/12 by birth month, next windows. Sources: MEC calendar page, Caixa.
+- us `medicare-open-enrollment-2027-part-d-premiums`: Part B $209.40, deductible $292, Part A deductible $1,776. Source: CMS fact sheet (read in Chrome).
+- NEW ChatGPT Skydive explainer in all 10 editions, each with a local angle and language (us overview; gb/de/fr: Pro excluded in UK/EEA/CH at launch, Business Premium only; in/ca/au/ae/sa/br: access, setup, limits, privacy). Sources: OpenAI "Meet Skydive", OpenAI Help Center, MacRumors/9to5Mac/VentureBeat.
+- Also included in 645beec (edits made by a parallel session, QA-passed in the same build): br salário mínimo R$ 1.743, NEW in `sim-binding…` article, NEW us Fed rate hike article, and small ca/de/gb/in updates.
+- Not done from the 9 Dec plan: sa 2027 budget (optional), in dark-patterns cross-link (optional), au Boxing Day Test and us FDA dyes (still unverified).
+
 ## 2026-12-08 — products, Cuelinks AI tools and daily check (plan: content-ops/plans/2026-12-07.md plus the 8 Dec Medicare item)
 - ae `abu-dhabi-grand-prix-2026-dates-tickets-concerts`: result added (Verstappen 1st, Piastri +1.672s, Antonelli +2.315s; Antonelli 2026 champion on 442 pts); past tense; title updated, slug kept. Sources: formula1.com race result and drivers' standings.
 - br `fgts-saque-aniversario-antecipacao-novas-regras`: the cut from five to three anticipations a year is postponed to 31 March (vote 8–2, one abstention); five a year still allowed until then. Source: InfoMoney.
