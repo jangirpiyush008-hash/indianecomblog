@@ -2,6 +2,21 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-15 — 15 Dec plan applied (article edits shipped inside 645beec; product data a840a6d; plan: content-ops/plans/2026-12-15.md)
+- in `best-anc-earbuds-under-2500-india`: line-up swap. Nirvana Zenith Pro rose to ₹2,899 (over budget) → replaced by NEW product boAt Nirvana Ivy ₹2,299 (50dB ANC; EarnKaro shareid 6FVUNYy, id=2680365). Plus Spark ANC rose to ₹1,899 → budget pick now Airdopes 423 ANC ₹1,599. Prime 700 ANC ₹1,899 (was ₹2,099). Source: boat-lifestyle.com product .js reads.
+- in product prices (boat-lifestyle.com, gonoise.com): Prime 702 ANC ₹2,099, Eutopia 2 ANC ₹5,499, Rockerz 430 Gen 2 ₹1,299 (out of stock), Nirvana Ion ANC ₹1,999, Ultima Vogue 2 ₹2,799 (MRP ₹8,499), ColorFit Ultra 4 ₹4,999.
+- in `amoled-smartwatch-under-6000-boat-vs-noise`: prices above; gap now ₹2,200.
+- NEW in `sim-binding-whatsapp-new-accounts-january-2027`: SIM binding for new messaging-app accounts from 1 Jan 2027; existing accounts checked in phases. Sources: PTI via Millennium Post, MediaNama, Storyboard18 (DoT release itself not retrieved).
+- NEW us `fed-rate-hike-december-2026-what-it-means`: FOMC raised to 4–4.25% on 9 Dec (12-0); next meeting 26–27 Jan 2027. Sources: Federal Reserve statement and calendar, Central Banking.
+- de `handball-wm-2027-spielplan-spielorte-tickets`: Gislason's 20-man squad (14 Dec), cut to 18 by 13 Jan. Source: dpa via Westdeutsche Zeitung.
+- ca `world-juniors-2027-edmonton-red-deer-schedule`: 22-player roster, Calgary camp 13–20 Dec, pre-tournament games v Finland (18 Dec) and Sweden (20, 22 Dec). Sources: TSN, NHL.com.
+- br `salario-minimo-2027-valor-previsto-quando-comeca`: R$ 1.743 after November INPC 4,89%; decree still pending. Sources: Exame, SpaceMoney.
+- gb `water-repellent-winter-trainers-allbirds-uk`: all three picks were down to one size → NEW products Women's Wool Cruiser Waterproof £125, Men's Wool Runner NZ Mid Waterproof £140, Women's Wool Dasher Mizzle £135. Source: allbirds.co.uk.
+- ca `waterproof-winter-sneakers-allbirds-canada`: sold-out Men's Wool Cruiser → NEW Women's Wool Cruiser Waterproof $95 (was $190); Wool Runner NZ Waterproof switched to Medium Grey (Weathered Brown down to one size). Source: allbirds.ca.
+- Verified live on trendnations.com (200, new content, Ivy link shareid 6FVUNYy, all India buy links id=2680365). QA on a840a6d: check-duplicates, check-images, tsc, build, qa-editions 100/100, heading audit, SEO audit 0 duplicate titles/descriptions, India buy links all id=2680365.
+- Social: 6 X posts and 5 Facebook posts published (links in content-ops/social/2026-12-15.md). The 12 Dec Fed draft is marked superseded.
+- Note: this run overlapped with the 9 Dec session in the same working tree; its commit 645beec included these article edits before the product data was pushed (a840a6d followed within minutes).
+
 ## 2026-12-15 — 9 Dec plan applied, plus ChatGPT Skydive in all editions (commits 7053b34, 645beec)
 - NEW de `fuehrerschein-umtausch-frist-19-januar-2027`: 2002–2004 cards by 19 Jan 2027, full deadline table to 2033, documents, ~25 € fee, 10 € warning fine. Source: Bundesregierung FAQ (read in Chrome), ADAC, ZDFheute.
 - NEW ae `uae-new-traffic-rules-january-2027`: Cabinet Decision 174/2026 from 1 Jan 2027 (9-hour limit, two-year registration, child seats, e-scooter permits from 15, delivery riders); five-vehicle cap postponed 9 Nov 2026. Sources: WAM, Gulf News, The National.
