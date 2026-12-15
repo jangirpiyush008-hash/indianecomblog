@@ -2094,6 +2094,69 @@ const drafts: Draft[] = [
     methodology: "Prices read from Apple's Saudi Arabia online store on 3 December 2026. Features are Apple's own descriptions; we have not tested these products.",
     productSlugs: ["sa-apple-airpods-5", "sa-apple-airpods-pro-3", "sa-apple-airpods-max-2", "sa-apple-airtag", "sa-apple-airtag-4-pack", "sa-apple-watch-se-3"],
   },
+  {
+    id: "sa-chatgpt-skydive",
+    slug: "chatgpt-skydive-saudi-arabia",
+    title: "ChatGPT Skydive in Saudi Arabia: talk to your Mac and let AI do the clicking",
+    seoTitle: "ChatGPT Skydive Saudi Arabia: Access, Setup and Limits",
+    subtitle: "OpenAI's real-time computer agent launched on 14 December. Saudi users with ChatGPT Pro or a Business Premium seat can use it on a Mac.",
+    excerpt:
+      "Skydive lets ChatGPT operate your Mac as you speak or type. Available in Saudi Arabia on Pro and Business Premium. Setup steps, limits and privacy.",
+    category: "ai-tools",
+    tags: ["ChatGPT", "OpenAI", "Skydive", "AI Tools", "Mac"],
+    publishedAt: "2026-12-15T09:30:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Colourful lines of code on a dark screen",
+    keyTakeaways: [
+      "OpenAI launched Skydive on 14 December 2026 in the ChatGPT desktop app for Mac.",
+      "Saudi users can use it with ChatGPT Pro 100, Pro 200, Pro 500 or a Premium seat in ChatGPT Business.",
+      "Open it with a keyboard shortcut (Control + Space by default), then speak or type; it acts on your screen in real time.",
+      "OpenAI says Skydive app video and audio are never stored or used for training.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: Skydive works in Saudi Arabia on a Mac if you have a ChatGPT Pro plan or a Business Premium seat. It watches your screen and clicks, types and switches apps for you, and you can stop it at any time." },
+      { type: "h2", id: "setup", text: "Set it up in five steps" },
+      {
+        type: "ol",
+        items: [
+          "Update the ChatGPT app on your Mac: app menu > Check for Updates. Then quit and reopen it.",
+          "Select Skydive next to your profile at the bottom of the sidebar.",
+          "Allow Screen Recording so it can see your apps.",
+          "Turn on Skydive under Accessibility in System Settings so it can click and type.",
+          "Allow the microphone if you want to speak, and choose a keyboard shortcut.",
+        ],
+      },
+      { type: "h2", id: "use", text: "Using it day to day" },
+      {
+        type: "table",
+        head: ["You want to…", "What to do"],
+        rows: [
+          ["Switch between voice and typing", "Press Command + D"],
+          ["Change the task mid-way", "Just say or type the new instruction"],
+          ["Take back control", "Move your mouse or type"],
+          ["Stop the task", "Select Stop, or press Esc twice within 1 second"],
+          ["Slow it down", "Skydive settings > Action speed > Deliberate"],
+        ],
+      },
+      { type: "h2", id: "plans", text: "Which plans include it" },
+      { type: "p", text: "Skydive is included with Pro 100, Pro 200 and Pro 500, and with Business Premium seats. It isn't part of ChatGPT Plus or a Business Standard seat. Usage comes out of the allowance shared with ChatGPT Work and Codex: about 5 hours a week on Pro 100 and Business Premium, 10 on Pro 200 and 25 on Pro 500 at Default speed, if you spent it all on Skydive." },
+      { type: "h2", id: "privacy", text: "Privacy" },
+      { type: "p", text: "OpenAI says it doesn't keep screen video, images or audio from the Skydive app and doesn't train on that data. It may keep a transcript, a text summary of the screen and an action log if its safety checks flag a concern. Because it can see everything on screen, close Absher, Nafath and banking apps before you start." },
+    ],
+    faq: [
+      { question: "Is ChatGPT Skydive available in Saudi Arabia?", answer: "Yes, for ChatGPT Pro and Business Premium users on a Mac, since 14 December 2026." },
+      { question: "Does Skydive understand Arabic?", answer: "OpenAI's launch materials don't list supported languages for Skydive, so test it with your own requests before relying on it." },
+      { question: "Is Skydive part of ChatGPT Plus?", answer: "No. Only Pro plans and Business Premium seats include it." },
+      { question: "Does it work on Windows?", answer: "Not yet; it's Mac-only at launch." },
+      { question: "How do I stop Skydive?", answer: "Select Stop or press Esc twice within one second. Moving your mouse also gives you control." },
+    ],
+    sources: [
+      { name: "OpenAI — Meet Skydive", url: "https://openai.com/index/meet-skydive/" },
+      { name: "OpenAI Help Center — Using Skydive on your Mac", url: "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac" },
+      { name: "MacRumors — OpenAI launches Skydive for real-time Mac control in ChatGPT", url: "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/" },
+    ],
+    methodology: "From OpenAI's announcement and Help Center, read 15 December 2026. Saudi prices and language support aren't stated by OpenAI, so they aren't included.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

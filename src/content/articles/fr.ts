@@ -2240,6 +2240,69 @@ const drafts: Draft[] = [
     ],
     methodology: "Rédigé à partir de MoneyVox, de La finance pour tous (IEFP) et de l'Institut national de la consommation, vérifiés le 3 décembre 2026. Les règles détaillées figurent dans l'ordonnance de transposition et le Code de la consommation.",
   },
+  {
+    id: "fr-chatgpt-skydive",
+    slug: "chatgpt-skydive-france-disponibilite",
+    title: "ChatGPT Skydive : l'agent vocal qui pilote le Mac, pas encore pour les abonnés Pro en France",
+    seoTitle: "ChatGPT Skydive en France : disponibilité et données",
+    subtitle: "OpenAI a lancé Skydive le 14 décembre. Dans l'Espace économique européen, seules les places Premium de ChatGPT Business y ont accès pour l'instant.",
+    excerpt:
+      "Skydive permet à ChatGPT de piloter votre Mac à la voix. Lancé le 14/12/2026, il exclut pour l'instant les abonnés Pro de l'EEE. Qui y a accès.",
+    category: "ai-tools",
+    tags: ["ChatGPT", "OpenAI", "Skydive", "Agents IA", "Données personnelles"],
+    publishedAt: "2026-12-15T07:45:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Un petit robot humanoïde assis sur un banc en train de lire",
+    keyTakeaways: [
+      "OpenAI a lancé Skydive le 14 décembre 2026 : dans l'application ChatGPT pour Mac, l'IA voit l'écran et clique, tape et navigue pendant que vous parlez ou écrivez.",
+      "Les forfaits Pro (Pro 100, 200 et 500) incluent Skydive partout sauf dans l'Espace économique européen, au Royaume-Uni et en Suisse.",
+      "En France, Skydive n'est accessible pour l'instant qu'avec une place Premium dans ChatGPT Business, pas avec Plus ni une place Standard.",
+      "OpenAI dit travailler à l'ouvrir « bientôt » aux abonnés Pro de ces pays, sans date.",
+    ],
+    body: [
+      { type: "p", text: "En bref : si vous êtes abonné ChatGPT Pro en France, vous ne pouvez pas encore utiliser Skydive, car OpenAI a exclu l'Espace économique européen du lancement pour les forfaits Pro. Seuls les utilisateurs disposant d'une place Premium dans ChatGPT Business, généralement fournie par leur employeur, y ont accès dès maintenant, sur Mac." },
+      { type: "h2", id: "acces", text: "Qui peut utiliser Skydive en France" },
+      {
+        type: "table",
+        head: ["Forfait", "En France"],
+        rows: [
+          ["Gratuit / Plus", "Non inclus"],
+          ["Pro 100, Pro 200, Pro 500", "Pas encore : exclu au lancement"],
+          ["Business, place Standard", "Non inclus (place Premium sur demande)"],
+          ["Business, place Premium", "Inclus"],
+        ],
+      },
+      { type: "p", text: "OpenAI n'explique pas pourquoi l'EEE est exclu pour les abonnés Pro. L'entreprise indique seulement qu'elle travaille à proposer Skydive « bientôt » aux utilisateurs Pro de ces régions, ainsi que sur Windows." },
+      { type: "h2", id: "fonctionnement", text: "Comment fonctionne Skydive" },
+      { type: "p", text: "Skydive reçoit un flux vidéo en direct de votre bureau et agit en temps réel avec son propre curseur. Vous pouvez lui demander d'exécuter une tâche ou de vous montrer comment faire : il peut entourer un bouton, dessiner ou afficher des notes par-dessus l'écran. Selon OpenAI, il est plus de dix fois plus rapide que l'ancienne fonction d'utilisation de l'ordinateur de ChatGPT : environ 2 minutes par tâche au lieu de 11 sur le test OSWorld 2.1." },
+      { type: "h2", id: "donnees", text: "Données personnelles : ce que dit OpenAI" },
+      {
+        type: "ul",
+        items: [
+          "Aucune image, vidéo de l'écran ou enregistrement audio de l'application Skydive n'est conservé, et ces données ne servent pas à l'entraînement.",
+          "Si les contrôles de sécurité signalent un problème, OpenAI peut conserver une transcription, un résumé textuel de l'écran et un journal des actions.",
+          "Skydive marque une pause et demande votre accord avant d'envoyer un message ou de supprimer définitivement des fichiers.",
+          "Bouger la souris vous rend la main ; appuyer deux fois sur Échap en moins d'une seconde arrête la tâche.",
+        ],
+      },
+      { type: "callout", title: "Au bureau", text: "Skydive voit tout ce qui est affiché. Avec une place Business Premium, vérifiez la politique de votre entreprise avant de l'utiliser avec des données clients ou des documents confidentiels." },
+      { type: "h2", id: "limites", text: "Combien de temps par semaine" },
+      { type: "p", text: "Skydive puise dans la même enveloppe d'utilisation que ChatGPT Work et Codex, y compris pendant qu'il écoute. Pour une place Business Premium, OpenAI estime environ 5 heures par semaine si toute l'enveloppe est consacrée à Skydive." },
+    ],
+    faq: [
+      { question: "ChatGPT Skydive est-il disponible en France ?", answer: "Seulement avec une place Premium dans ChatGPT Business. Les abonnés Pro de l'EEE, du Royaume-Uni et de Suisse sont exclus au lancement du 14 décembre 2026." },
+      { question: "Quand Skydive arrivera-t-il pour les abonnés Pro en Europe ?", answer: "OpenAI parle de « bientôt », sans donner de date." },
+      { question: "Skydive est-il inclus dans ChatGPT Plus ?", answer: "Non, ni dans Plus ni dans une place Business Standard." },
+      { question: "Skydive fonctionne-t-il sur Windows ?", answer: "Non, uniquement dans l'application ChatGPT pour macOS au lancement." },
+      { question: "OpenAI enregistre-t-il mon écran ?", answer: "Selon OpenAI, non : la vidéo et l'audio de l'application Skydive ne sont pas conservés. Des traces écrites peuvent l'être en cas d'alerte de sécurité." },
+    ],
+    sources: [
+      { name: "OpenAI — Meet Skydive", url: "https://openai.com/index/meet-skydive/" },
+      { name: "OpenAI Help Center — Using Skydive on your Mac", url: "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac" },
+      { name: "MacRumors — OpenAI launches Skydive for real-time Mac control in ChatGPT", url: "https://www.macrumors.com/2026/12/14/openai-skydive-real-time-mac-control/" },
+    ],
+    methodology: "Disponibilité, fonctionnement et données personnelles d'après l'annonce et le centre d'aide d'OpenAI, consultés le 15 décembre 2026. Article mis à jour dès l'ouverture aux abonnés Pro de l'EEE.",
+  },
 ];
 
 export const articles = buildArticles("fr", drafts);

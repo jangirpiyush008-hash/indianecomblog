@@ -2026,6 +2026,79 @@ const drafts: Draft[] = [
     ],
     methodology: "Compiled from myID, myGov and the ATO, checked 2 December 2026.",
   },
+  {
+    id: "au-chatgpt-skydive",
+    slug: "chatgpt-skydive-australia-privacy-limits",
+    title: "ChatGPT Skydive in Australia: letting AI drive your Mac, and the privacy trade-offs",
+    seoTitle: "ChatGPT Skydive Australia: Access, Limits and Privacy",
+    subtitle: "OpenAI's new voice agent is live for Australian Pro and Business Premium users on Mac. What it sees, what it keeps and how long you get each week.",
+    excerpt:
+      "Skydive lets ChatGPT click and type on your Mac as you speak. Live in Australia since 14 Dec for Pro and Business Premium. Privacy, limits and setup.",
+    category: "ai-tools",
+    tags: ["ChatGPT", "OpenAI", "Skydive", "Privacy", "AI Agents"],
+    publishedAt: "2026-12-15T17:30:00+11:00",
+    heroImage: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A small humanoid robot sitting on a bench reading",
+    keyTakeaways: [
+      "OpenAI released Skydive on 14 December 2026 in the ChatGPT desktop app for macOS.",
+      "Australian users on Pro 100, Pro 200, Pro 500 or a Business Premium seat can use it; Plus and Business Standard don't include it.",
+      "To work, Skydive needs to see your whole screen and control your mouse and keyboard.",
+      "OpenAI says no screen video or audio from the Skydive app is kept or used for training, but text records may be kept if safety checks flag a concern.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: Skydive is available in Australia now, on a Mac, with a ChatGPT Pro plan or a Business Premium seat. It's a genuinely new way to use a computer — you talk, it clicks — but it only works because it can see everything on your screen, so it pays to understand what you're agreeing to." },
+      { type: "h2", id: "what-it-sees", text: "What Skydive can see and do" },
+      {
+        type: "table",
+        head: ["Permission on your Mac", "Why Skydive needs it", "Required?"],
+        rows: [
+          ["Screen Recording", "To see your screen and find buttons in your apps", "Yes"],
+          ["Accessibility", "To click and type for you", "Yes"],
+          ["Microphone", "To hear spoken requests", "No — you can type"],
+        ],
+      },
+      { type: "p", text: "You can switch any of these off later in System Settings > Privacy & Security. OpenAI says Skydive can only see what's on your screen at that moment and only hears audio when it's on and listening." },
+      { type: "h2", id: "what-it-keeps", text: "What OpenAI says it keeps" },
+      {
+        type: "ul",
+        items: [
+          "No screen images, video or microphone audio from the Skydive app are stored, for any reason.",
+          "No training on data from the Skydive app.",
+          "If safety checks flag a concern, OpenAI may keep a transcript, a text summary of what was on screen and a record of Skydive's actions.",
+          "If Skydive opens a chat in ChatGPT or Codex, that chat follows your normal ChatGPT data settings.",
+        ],
+      },
+      { type: "callout", title: "Before you start a session", text: "Close your banking app, myGov, Medicare records and any password manager. Skydive pauses before sending messages or permanently deleting files, but it can still read anything left open." },
+      { type: "h2", id: "limits", text: "How much use you get" },
+      {
+        type: "table",
+        head: ["Plan", "Approx. hours/week (if all usage goes to Skydive)"],
+        rows: [
+          ["Pro 100", "5"],
+          ["Pro 200", "10"],
+          ["Pro 500, Default", "25"],
+          ["Pro 500, Fastest", "2.7"],
+          ["Business Premium", "5"],
+        ],
+      },
+      { type: "p", text: "The allowance is shared with ChatGPT Work and Codex, and listening counts even when you're silent. Skydive checks usage about once a minute and pauses to ask the first time you pass 50% of your 5-hour or weekly limit." },
+      { type: "h2", id: "speed", text: "How fast it is" },
+      { type: "p", text: "OpenAI says Skydive is over 10× faster than ChatGPT's older computer use. On the OSWorld 2.1 benchmark it took around 2 minutes per task, versus 11 minutes before. Slow websites still slow it down." },
+    ],
+    faq: [
+      { question: "Can I use ChatGPT Skydive in Australia?", answer: "Yes, on a Mac with ChatGPT Pro (100, 200 or 500) or a Business Premium seat." },
+      { question: "Does Skydive store recordings of my screen?", answer: "OpenAI says it doesn't keep screen images, video or audio from the Skydive app, but may keep text records if a safety check is triggered." },
+      { question: "Is Skydive on Windows?", answer: "Not yet. It's only in the ChatGPT desktop app for Mac." },
+      { question: "How do I turn off Skydive's access?", answer: "In System Settings > Privacy & Security on your Mac, choose Screen Recording, Accessibility or Microphone and switch Skydive off." },
+      { question: "Is Skydive part of ChatGPT Plus?", answer: "No. It's included with Pro plans and Business Premium seats only." },
+    ],
+    sources: [
+      { name: "OpenAI — Meet Skydive", url: "https://openai.com/index/meet-skydive/" },
+      { name: "OpenAI Help Center — Using Skydive on your Mac", url: "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac" },
+      { name: "9to5Mac — OpenAI launches Skydive, a new way to control your Mac by voice", url: "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/" },
+    ],
+    methodology: "Permissions, data handling and limits from OpenAI's Help Center and announcement, read 15 December 2026. Australian prices aren't listed because OpenAI's pages don't state them.",
+  },
 ];
 
 export const articles = buildArticles("au", drafts);

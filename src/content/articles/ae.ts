@@ -2226,6 +2226,76 @@ const drafts: Draft[] = [
     ],
     methodology: "Rules from WAM's summary of Cabinet Decision No. 174 of 2026; postponement from Gulf News and The National reporting of the Ministry of Interior announcement. Checked 15 December 2026.",
   },
+  {
+    id: "ae-chatgpt-skydive",
+    slug: "chatgpt-skydive-uae-business-premium",
+    title: "ChatGPT Skydive in the UAE: OpenAI's voice-controlled Mac agent for Pro and business users",
+    seoTitle: "ChatGPT Skydive UAE: Who Gets It and How It Works at Work",
+    subtitle: "Launched on 14 December, Skydive lets ChatGPT operate your Mac as you talk. UAE users on Pro or a Business Premium seat can use it now.",
+    excerpt:
+      "ChatGPT Skydive, launched 14 Dec 2026, operates your Mac by voice. In the UAE it's on Pro and Business Premium. What teams should know on data and limits.",
+    category: "ai-tools",
+    tags: ["ChatGPT", "OpenAI", "Skydive", "AI at Work", "Mac"],
+    publishedAt: "2026-12-15T10:30:00+04:00",
+    heroImage: "https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Blue 3D letters spelling AI on a patterned surface",
+    keyTakeaways: [
+      "Skydive is a new mode in the ChatGPT Mac app, launched 14 December 2026, that clicks, types and navigates apps when you speak or type.",
+      "In the UAE it's included with ChatGPT Pro 100, Pro 200 and Pro 500 and with Premium seats in ChatGPT Business.",
+      "A Business Premium seat gives roughly 5 hours a week of Skydive if the whole allowance is spent on it.",
+      "It isn't part of ChatGPT Plus or a Business Standard seat, and it doesn't run on Windows yet.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: Skydive is available in the UAE on a Mac, for ChatGPT Pro subscribers and for employees with a Premium seat in ChatGPT Business. You tell it what to do — by voice or text — and it works through your apps in real time while you watch." },
+      { type: "h2", id: "at-work", text: "What it can do in a working day" },
+      {
+        type: "ul",
+        items: [
+          "Make edits in documents and slides: for example, turn a table into a bar chart and move the legend.",
+          "Show colleagues how to use software by circling buttons and adding notes on screen.",
+          "Follow your preferences, set through custom instructions such as which email app to use.",
+          "Hand back control instantly: moving your mouse or typing pauses it.",
+        ],
+      },
+      { type: "h2", id: "plans", text: "Plans that include Skydive" },
+      {
+        type: "table",
+        head: ["Plan", "Skydive", "Hours/week if fully used"],
+        rows: [
+          ["Plus", "No", "—"],
+          ["Pro 100 / 200 / 500", "Yes", "5 / 10 / 25 (Default)"],
+          ["Business Standard seat", "No — can request Premium", "—"],
+          ["Business Premium seat", "Yes", "5"],
+        ],
+      },
+      { type: "p", text: "Usage is shared with ChatGPT Work and Codex. In ChatGPT Business, workspace credits can be used beyond the allowance if your admin allows it." },
+      { type: "h2", id: "data", text: "Data and safety: what IT teams should know" },
+      {
+        type: "ul",
+        items: [
+          "OpenAI says it doesn't retain any video or audio from the Skydive app and doesn't train on Skydive app data.",
+          "It may keep a transcript, a text summary of the screen and an action log if its safety checks flag a concern.",
+          "Skydive asks for review and pauses before actions such as sending a message or permanently deleting files.",
+          "It sees anything on screen, so keep client files, banking portals and UAE Pass sessions closed while it runs.",
+        ],
+      },
+      { type: "h2", id: "speed", text: "How fast is it?" },
+      { type: "p", text: "OpenAI says it is over 10× faster than ChatGPT's existing computer use. In its OSWorld 2.1 tests, Skydive took around 2 minutes per task compared with 11 minutes before, with similar accuracy." },
+    ],
+    faq: [
+      { question: "Is ChatGPT Skydive available in the UAE?", answer: "Yes, since 14 December 2026, for Pro and Business Premium users using the ChatGPT Mac app." },
+      { question: "Does Skydive come with ChatGPT Plus in the UAE?", answer: "No. Only Pro plans and Business Premium seats include it." },
+      { question: "Can I use Skydive on a Windows PC?", answer: "No. It's Mac-only at launch; OpenAI says Windows is coming soon." },
+      { question: "Is my screen recorded by OpenAI?", answer: "OpenAI says it doesn't store screen video or audio from the Skydive app, though it may keep text records if safety checks flag something." },
+      { question: "How do I stop it?", answer: "Select Stop, press Esc twice within one second, or move your mouse." },
+    ],
+    sources: [
+      { name: "OpenAI — Meet Skydive", url: "https://openai.com/index/meet-skydive/" },
+      { name: "OpenAI Help Center — Using Skydive on your Mac", url: "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac" },
+      { name: "VentureBeat — OpenAI unveils Skydive", url: "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime" },
+    ],
+    methodology: "From OpenAI's announcement and Help Center, read 15 December 2026. UAE prices aren't listed because OpenAI's pages don't state them.",
+  },
 ];
 
 export const articles = buildArticles("ae", drafts);
