@@ -84,6 +84,11 @@ export function ProductCard({
           {product.name}
         </h3>
         <Rating product={product} />
+        {product.verdict ? (
+          <p className="text-xs text-ink-60 mb-3 leading-relaxed">
+            <span className="font-semibold text-ink">{commerce(product).ourTake}:</span> {product.verdict}
+          </p>
+        ) : null}
         {product.keyFeatures?.length ? (
           <ul className="text-xs text-ink-60 space-y-1 mb-4">
             {product.keyFeatures.slice(0, 3).map((f) => (

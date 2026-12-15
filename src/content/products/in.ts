@@ -1,6 +1,7 @@
 import type { Product } from "@/types/content";
 import { catalog, CATALOG_VERIFIED } from "./in-catalog";
 import { catalog2, CATALOG2_VERIFIED } from "./in-catalog-2";
+import { catalog3, CATALOG3_VERIFIED } from "./in-catalog-3";
 
 /**
  * Real products, priced from the brand's own store.
@@ -291,6 +292,7 @@ const all = [
   ...raw,
   ...catalog.map((p) => ({ ...p, verifiedAt: CATALOG_VERIFIED })),
   ...catalog2.map((p) => ({ ...p, verifiedAt: CATALOG2_VERIFIED })),
+  ...catalog3.map((p) => ({ ...p, verifiedAt: CATALOG3_VERIFIED })),
 ];
 
 const seen = new Set<string>();

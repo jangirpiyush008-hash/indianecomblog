@@ -102,7 +102,7 @@ export function productSchema(product: Product) {
     "@type": "Product",
     name: product.name,
     image: product.image,
-    description: product.keyFeatures?.join(", ") || product.name,
+    description: [product.verdict, product.keyFeatures?.join(", ")].filter(Boolean).join(" ") || product.name,
     brand: { "@type": "Brand", name: product.brand },
     offers: product.price == null ? undefined : {
       "@type": "Offer",
