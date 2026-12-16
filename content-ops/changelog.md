@@ -2,6 +2,21 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-16 — 16 Dec plan applied (commit 674bca1; plan: content-ops/plans/2026-12-16.md)
+- sa `afc-asian-cup-2027-saudi-arabia-dates-venues-groups` (P0): rewritten. The AFC postponed the tournament on 3 Nov 2026 to 23 Dec 2027–21 Jan 2028, still in Saudi Arabia, with the dates pending FIFA approval. Group A is unchanged; the old match dates and kickoff times were removed. Sources: AFC "Important update", ESPN, Flashscore.
+- sa `dakar-rally-2027-moved-portugal-morocco`: start base changed to the Algarve International Circuit, Portimão (prologue 9 Jan). Source: Visit Portugal (curl and Chrome both timed out on 16 Dec; Portugal Resident returned 403. Both are bot-blocked, and the content was confirmed in search results).
+- sa `riyadh-season-2026-guide`: Six Kings Slam confirmed for 27–30 Dec, streaming on Netflix; "reported" removed; added a "check official channels" line. Source: Netflix Tudum.
+- in `best-smartphones-flipkart-by-budget-december-2026`: line-up change after the sale ended. NEW Ai+ Nova 2 5G 4/128 at ₹14,999 (EarnKaro shareid CuTEeNw, id=2680365) replaces moto g37 Power (now ₹19,999). Galaxy S25 dropped (now ₹81,499, was ₹59,499). Pixel 10 at ₹69,999 (was ₹74,999). Now 3 phones. Galaxy S24 8/256 (₹55,999) was picked as the flagship slot, but its EarnKaro link couldn't be made (Chrome disconnected), so it is not added.
+- in `best-running-shoes-under-4500-myntra`: NEW Nike Flex Experience Run 12 at ₹3,246 (EarnKaro shareid IaNtBg0, id=2680365) replaces Nike Winflo 11 (now ₹5,651, over the brief). Skechers ₹3,018 (was ₹1,781), Puma ₹3,479 (was ₹2,699). Source: Myntra pdpData.
+- in `work-from-home-desk-setup-india-monitor-keyboard-webcam`: Dell monitor ₹10,851, Dell combo ₹1,499, Lenovo webcam ₹2,198; total ₹14,847; title "about ₹15,000". SmartBuy combo still out of stock. Source: Flipkart JSON-LD.
+- NEW in `ott-releases-this-week-december-20-2026` (14–20 Dec): Call Me Bae S2, Chor Nikal Ke Bhaga 2, Chiranjeevi's Megaverse, Melcow Pondicherry. The 4 Dec page was removed and 301s to it (the Nov 25 redirect was repointed to avoid a chain). Sources: THR India, The Week, MediaNews4U.
+- us `stanley-gifts-under-50-tumbler-thermos-bottle`: NEW Everyday Tumbler 20 oz ($26.25/$35) and Classic Legendary 1.5 qt ($45) replace IceFlow 40 oz (1 colour left) and Classic 1.1 qt (2 left). All Day Slim now $30. Source: stanley1913.com product .js.
+- fr `idees-cadeaux-cabaia-sac-a-dos-bonnet-trousse`: Trousse Maui removed by Cabaïa (404). Replaced by Trousse Medium Hoi An at €17.40 (was €29). Source: cabaia.fr.
+- br `presentes-natal-insider-camiseta-bermuda`: Henley R$ 329 (was R$ 269), Bermuda Sail-in R$ 485 (was R$ 369). Source: insiderstore.com.br.
+- Catalogue price refresh: S25, Pixel 10, moto g37 Power, Skechers, Puma, Nike Winflo 11, Dell monitor, Dell combo, Lenovo webcam.
+- Deferred: in IPL auction results rewrite (the auction was still running at commit time); gb BoE decision article (17 Dec); de fuel-tax article (no primary source yet).
+- 9 no-change reviews recorded (in WPL, us Golden Globes, au Australian Open, us Super Bowl, au BBL, sa Saudi Cup, de SNOCKS, ae/sa AirPods).
+
 ## 2026-12-15 — 15 Dec plan applied (article edits shipped inside 645beec; product data a840a6d; plan: content-ops/plans/2026-12-15.md)
 - in `best-anc-earbuds-under-2500-india`: line-up swap. Nirvana Zenith Pro rose to ₹2,899 (over budget) → replaced by NEW product boAt Nirvana Ivy ₹2,299 (50dB ANC; EarnKaro shareid 6FVUNYy, id=2680365). Plus Spark ANC rose to ₹1,899 → budget pick now Airdopes 423 ANC ₹1,599. Prime 700 ANC ₹1,899 (was ₹2,099). Source: boat-lifestyle.com product .js reads.
 - in product prices (boat-lifestyle.com, gonoise.com): Prime 702 ANC ₹2,099, Eutopia 2 ANC ₹5,499, Rockerz 430 Gen 2 ₹1,299 (out of stock), Nirvana Ion ANC ₹1,999, Ultima Vogue 2 ₹2,799 (MRP ₹8,499), ColorFit Ultra 4 ₹4,999.
