@@ -2,6 +2,18 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-17 — 17 Dec plan applied (commit 3ec17aa; plan: content-ops/plans/2026-12-17.md)
+- us `waterproof-winter-sneakers-allbirds-picks`: line-up change. Women's Wool Runner NZ Waterproof Natural Black ($90, sizes 5–5.5 only) and Women's Wool Runner Mizzles ($111.50, size 5 only; no Mizzle in stock) replaced by NEW Women's Wool Runner NZ Waterproof Dark Navy ($150, 9/13 sizes) and Women's Wool Cruiser Waterproof Natural Black ($112, was $140, 6/13). Men's Wool Cruiser kept at $84 (3/14 sizes). New title "2 waterproof picks and a wool sneaker for dry days"; slug unchanged. Source: allbirds.com product .js read in Chrome.
+- in `best-sunscreens-under-600-india-oily-dry-skin`: Dr. Sheth's Ceramide & Vitamin C SPF 50+ ₹459 on Nykaa (was ₹424; MRP ₹499). Minimalist ₹474 and Foxtale ₹575 unchanged. EarnKaro link unchanged (id=2680365). Source: Nykaa product page JSON-LD.
+- ae `uae-public-holidays-2027-long-weekends`: 1 January 2027 officially confirmed (FAHR and MoHRE, 13 Dec) for public and private sectors; work resumes Monday 4 January. Sources: The National, Khaleej Times, Gulf News.
+- ae `dubai-shopping-festival-2026-2027-dates`: added etisalat Beach Canteen (10–27 Dec), first Hatta Glow Run (19 Dec) and DSF Auto Season (19 Dec–17 Jan). Source: Khaleej Times DSF guide.
+- NEW de `stromsteuer-spritpreisdeckel-2027`: Stromsteuer 2.05 → 0.1 ct/kWh from 1 Jan 2027 (until 31 Dec 2027; Bundestag 27 Nov); 14-ct Energiesteuer cut ends 31 Dec 2026; Kraftstoffhöchstpreisgesetz passed by cabinet 2 Dec, three-month cap, start date and cap levels not yet published. Sources: Bundesregierung (7 Dec, 18 Sep), PwC.
+- NEW sa `saudi-budget-2027-spending-revenue-deficit`: SAR 1.392tn spending (−3.1%), SAR 1.202tn revenue, deficit ≈ SAR 191bn (3.6% of GDP), capex SAR 178bn, debt SAR 1.923tn (35.9%). Sources: MoF budget statement, Gulf News, MEED.
+- Not done: gb BoE decision article (announcement at 12:00 GMT, after this run); us 1 January new-laws article (deferred: needs official state sources). IPL results were already shipped by another session (7be01fd).
+- Uncommitted India catalogue edits from a parallel refresh session (in-catalog.ts, in-catalog-2.ts, in-catalog-3.ts) were left out of this commit; only the Dr. Sheth's price line was staged.
+- 5 no-change reviews recorded (us NBA Christmas, au BBL|16, de Handball-WM, ca World Juniors, gb World Darts).
+- Social: Allbirds, Stromsteuer (German) and Saudi budget posts published on X (@trendnations_) and Facebook (TrendNations page); URLs in content-ops/social/2026-12-17.md.
+
 ## 2026-12-17 — IPL auction results (commit 7be01fd)
 - in `ipl-2027-auction-date-goa-purse-slots`: rewritten as a results page. Pathirana to MI for ₹28 crore (an IPL auction record, beating Pant's ₹27 crore); top 10 buys with teams; ₹223.25 crore spent on 68 players (21 overseas, 43 uncapped); purse left and squad size for all 10 teams. The pre-auction "₹297.95 crore / 66 slots" figures were removed because they don't reconcile with the official totals. Sources: iplt20.com auction page, Outlook India, Deccan Herald.
 - Social: IPL post published on X and Facebook (URLs in content-ops/social/2026-12-16.md).
