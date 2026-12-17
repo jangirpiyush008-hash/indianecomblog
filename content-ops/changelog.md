@@ -2,6 +2,10 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-17 — IPL auction results (commit 7be01fd)
+- in `ipl-2027-auction-date-goa-purse-slots`: rewritten as a results page. Pathirana to MI for ₹28 crore (an IPL auction record, beating Pant's ₹27 crore); top 10 buys with teams; ₹223.25 crore spent on 68 players (21 overseas, 43 uncapped); purse left and squad size for all 10 teams. The pre-auction "₹297.95 crore / 66 slots" figures were removed because they don't reconcile with the official totals. Sources: iplt20.com auction page, Outlook India, Deccan Herald.
+- Social: IPL post published on X and Facebook (URLs in content-ops/social/2026-12-16.md).
+
 ## 2026-12-16 — 16 Dec plan applied (commit 674bca1; plan: content-ops/plans/2026-12-16.md)
 - sa `afc-asian-cup-2027-saudi-arabia-dates-venues-groups` (P0): rewritten. The AFC postponed the tournament on 3 Nov 2026 to 23 Dec 2027–21 Jan 2028, still in Saudi Arabia, with the dates pending FIFA approval. Group A is unchanged; the old match dates and kickoff times were removed. Sources: AFC "Important update", ESPN, Flashscore.
 - sa `dakar-rally-2027-moved-portugal-morocco`: start base changed to the Algarve International Circuit, Portimão (prologue 9 Jan). Source: Visit Portugal (curl and Chrome both timed out on 16 Dec; Portugal Resident returned 403. Both are bot-blocked, and the content was confirmed in search results).
@@ -14,7 +18,7 @@ One dated entry per change run: which articles changed, what changed, and the so
 - fr `idees-cadeaux-cabaia-sac-a-dos-bonnet-trousse`: Trousse Maui removed by Cabaïa (404). Replaced by Trousse Medium Hoi An at €17.40 (was €29). Source: cabaia.fr.
 - br `presentes-natal-insider-camiseta-bermuda`: Henley R$ 329 (was R$ 269), Bermuda Sail-in R$ 485 (was R$ 369). Source: insiderstore.com.br.
 - Catalogue price refresh: S25, Pixel 10, moto g37 Power, Skechers, Puma, Nike Winflo 11, Dell monitor, Dell combo, Lenovo webcam.
-- Deferred: in IPL auction results rewrite (the auction was still running at commit time); gb BoE decision article (17 Dec); de fuel-tax article (no primary source yet).
+- Deferred: in IPL auction results rewrite (done 17 Dec, see above); gb BoE decision article (17 Dec); de fuel-tax article (no primary source yet).
 - 9 no-change reviews recorded (in WPL, us Golden Globes, au Australian Open, us Super Bowl, au BBL, sa Saudi Cup, de SNOCKS, ae/sa AirPods).
 
 ## 2026-12-15 — 15 Dec plan applied (article edits shipped inside 645beec; product data a840a6d; plan: content-ops/plans/2026-12-15.md)
