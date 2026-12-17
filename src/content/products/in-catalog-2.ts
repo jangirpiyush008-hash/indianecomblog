@@ -1096,7 +1096,7 @@ export const catalog2: CatalogItem[] = [
     category: "Beauty & Skincare",
     subcategory: "Sunscreens",
     image: "https://images-static.nykaa.com/media/catalog/product/3/5/35d5448DRSHE00000048_1a.jpg",
-    price: 424,
+    price: 459,
     originalPrice: 499,
     rating: 4.4,
     reviewCount: 135433,

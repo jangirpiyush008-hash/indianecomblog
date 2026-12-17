@@ -222,10 +222,11 @@ const drafts: Draft[] = [
     category: "lifestyle",
     tags: ["Public Holidays", "2027", "Eid", "Dubai"],
     publishedAt: "2026-11-27T09:00:00+04:00",
+    updatedAt: "2026-12-17T12:30:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "An open notebook with a pen and glasses",
     keyTakeaways: [
-      "New Year's Day is Friday 1 January — a three-day weekend.",
+      "New Year's Day, Friday 1 January, is officially confirmed as a paid holiday for the public and private sectors — a three-day weekend, with work resuming on Monday 4 January.",
       "Eid Al Fitr is expected to start around Tuesday 9 March; Arafah Day and Eid Al Adha around 15–18 May.",
       "Eid Al Etihad (National Day) is Thursday 2 and Friday 3 December.",
       "Islamic holiday dates are confirmed only after moon sighting; holidays on a weekend aren't moved to a weekday.",
@@ -237,7 +238,7 @@ const drafts: Draft[] = [
         caption: "Islamic dates are estimates reported by UAE media and depend on moon sighting",
         head: ["Holiday", "Expected date"],
         rows: [
-          ["New Year's Day", "Friday 1 January (fixed)"],
+          ["New Year's Day", "Friday 1 January (fixed; officially confirmed 13 December 2026)"],
           ["Eid Al Fitr", "From around Tuesday 9 March"],
           ["Arafah Day and Eid Al Adha", "Around Saturday 15 to Tuesday 18 May"],
           ["Hijri New Year", "Around Sunday 6 June"],
@@ -245,6 +246,8 @@ const drafts: Draft[] = [
           ["Eid Al Etihad", "Thursday 2 and Friday 3 December (fixed)"],
         ],
       },
+      { type: "h2", id: "new-year", text: "New Year 2027: confirmed" },
+      { type: "p", text: "On 13 December 2026 the Federal Authority for Government Human Resources and the Ministry of Human Resources and Emiratisation confirmed Friday 1 January 2027 as a paid public holiday for federal government and private sector employees. Official working hours resume on Monday 4 January, so anyone with a Saturday–Sunday weekend gets three days off in a row." },
       { type: "h2", id: "rules", text: "How UAE holidays work" },
       {
         type: "ul",
@@ -259,15 +262,17 @@ const drafts: Draft[] = [
       { type: "p", text: "Eid Al Adha is expected to start on a Saturday, giving a four-day break. Eid Al Etihad on Thursday and Friday joins the weekend for a four-day break from Thursday 2 to Sunday 5 December. Book flights early — fares rise sharply around Eid." },
     ],
     faq: [
+      { question: "Is 1 January 2027 a holiday in the UAE?", answer: "Yes. The UAE government confirmed Friday 1 January 2027 as a paid holiday for the public and private sectors; work resumes on Monday 4 January." },
       { question: "When is Eid Al Fitr 2027 in the UAE?", answer: "It's expected around 9 March 2027, but the date depends on the moon sighting." },
       { question: "Are UAE public holidays the same for private sector employees?", answer: "Yes. Under the 2024 Cabinet resolution, public and private sectors share the same holidays." },
     ],
     sources: [
       { name: "UAE Government portal — Public holidays", url: "https://u.ae/en/information-and-services/public-holidays-and-religious-affairs/public-holidays" },
       { name: "Gulf News — UAE public holidays 2027", url: "https://gulfnews.com/living-in-uae/ask-us/uae-public-holidays-2027-1.500638729" },
+      { name: "The National — New Year's Day holiday confirmed for UAE public and private sector", url: "https://www.thenationalnews.com/news/uae/2026/12/13/new-years-day-holiday-confirmed-for-uae-public-and-private-sector/" },
       { name: "Khaleej Times — UAE holidays 2027: long weekends expected", url: "https://www.khaleejtimes.com/uae/uae-holidays-2027-possible-6-day-break-multiple-long-weekends-expected" },
     ],
-    methodology: "Compiled from the UAE government portal and UAE media forecasts, checked 27 November 2026. Islamic dates are estimates until officially announced.",
+    methodology: "Compiled from the UAE government portal and UAE media forecasts, checked 27 November 2026; New Year holiday confirmation added from The National, Khaleej Times and Gulf News reports of the official announcement, checked 17 December 2026. Islamic dates are estimates until officially announced.",
   },
   {
     id: "ae-dubai-shopping-festival-2026-27",
@@ -280,7 +285,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Dubai Shopping Festival", "DSF", "Dubai", "Events"],
     publishedAt: "2026-11-27T10:00:00+04:00",
-    updatedAt: "2026-12-06T10:00:00+04:00",
+    updatedAt: "2026-12-17T12:30:00+04:00",
     heroImage: "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A shopper carrying several shopping bags",
     keyTakeaways: [
@@ -323,6 +328,16 @@ const drafts: Draft[] = [
           ["19–20 December", "Collectors Hub"],
         ],
       },
+      { type: "h2", id: "this-week", text: "On now and starting this week" },
+      {
+        type: "table",
+        head: ["Dates", "What's on"],
+        rows: [
+          ["10–27 December", "etisalat Beach Canteen at Nessnass Beach, Jumeirah: free entry, more than 50 food and drink concepts"],
+          ["19 December", "First Hatta Glow Run: a 3km community run with 500 places; advance registration required"],
+          ["19 December–17 January", "DSF Auto Season: supercar displays across the city"],
+        ],
+      },
       { type: "callout", title: "Shop smart", text: "Compare a sale price with what the item normally costs. Big percentage-off signs don't always mean the lowest price of the year." },
     ],
     faq: [
@@ -335,10 +350,11 @@ const drafts: Draft[] = [
       { name: "Khaleej Times — How spending Dh500 at DSF can win an apartment, gold, car", url: "https://www.khaleejtimes.com/dubai-shopping-festival-win-apartment-car-gold" },
       { name: "Gulf Business — DSF returns with Steve Aoki, drone shows and 45 days of deals", url: "https://gulfbusiness.com/en/2026/retail/dubai-shopping-festival-returns-with-steve-aoki-drone-shows-and-45-days-of-deals/" },
       { name: "The National — DSF to light up the skyline with 45 nights of light shows", url: "https://www.thenationalnews.com/lifestyle/things-to-do/2026/12/02/dubai-shopping-festival-2026-to-light-up-citys-skyline-with-45-nights-of-light-shows/" },
+      { name: "Khaleej Times — Dubai Shopping Festival 2026: dates, events and guide", url: "https://www.khaleejtimes.com/uae/dubai-shopping-festival-2026-dates-events-guide" },
       { name: "WAM — Dubai Shopping Festival to launch 32nd edition on 4 December", url: "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th" },
       { name: "Emirates 24|7 — DSF is back for its 32nd edition", url: "https://www.emirates247.com/uae/dubai-shopping-festival-is-back-for-its-32nd-edition-and-this-is-whats-new-for-2026-27/6760" },
     ],
-    methodology: "Compiled from WAM and Emirates 24|7, checked 2 December 2026.",
+    methodology: "Compiled from WAM, Emirates 24|7 and Khaleej Times, checked 2 December 2026; events for 10–27 December and later added from Khaleej Times on 17 December 2026.",
   },
   {
     id: "ae-consumer-rights-returns",

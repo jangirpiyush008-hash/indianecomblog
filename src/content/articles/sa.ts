@@ -2173,6 +2173,71 @@ const drafts: Draft[] = [
     ],
     methodology: "From OpenAI's announcement and Help Center, read 15 December 2026. Saudi prices and language support aren't stated by OpenAI, so they aren't included.",
   },
+  {
+    id: "sa-budget-2027",
+    slug: "saudi-budget-2027-spending-revenue-deficit",
+    title: "Saudi budget 2027 explained: SAR 1.392 trillion spending, SAR 1.202 trillion revenue and a 3.6% deficit",
+    seoTitle: "Saudi Budget 2027: Spending, Revenue and Deficit",
+    subtitle: "The Cabinet approved a smaller budget than this year's actual spending, with a deficit funded by borrowing. Here are the key numbers.",
+    excerpt:
+      "Saudi Arabia's 2027 budget: SAR 1.392 trillion spending (−3.1%), SAR 1.202 trillion revenue, a SAR 191 billion deficit (3.6% of GDP) and debt at 35.9% of GDP.",
+    category: "money",
+    tags: ["Saudi Budget", "2027", "Economy", "Ministry of Finance", "Vision 2030"],
+    publishedAt: "2026-12-17T11:00:00+03:00",
+    heroImage: "https://images.unsplash.com/photo-1565008447742-97f6f38c985c?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Construction cranes beside new glass high-rise towers",
+    keyTakeaways: [
+      "The Cabinet approved the 2027 budget on 24 November 2026: spending SAR 1.392 trillion and revenue SAR 1.202 trillion.",
+      "The projected deficit is about SAR 191 billion, or 3.6% of GDP, down from an estimated SAR 245 billion (4.9%) in 2026.",
+      "Spending is 3.1% lower than this year's; capital spending is budgeted at SAR 178 billion.",
+      "Public debt is projected to reach SAR 1.923 trillion (35.9% of GDP) by the end of 2027, with the deficit funded by borrowing.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: Saudi Arabia plans to spend SAR 1.392 trillion in 2027 and expects SAR 1.202 trillion in revenue, leaving a deficit of about SAR 191 billion, or 3.6% of GDP. That is a smaller gap than this year's, when regional conflict pushed spending well above plan. The government will cover the deficit by borrowing through bonds, sukuk and loans." },
+      { type: "h2", id: "numbers", text: "The key numbers" },
+      {
+        type: "table",
+        caption: "Ministry of Finance budget statement, approved 24 November 2026",
+        head: ["", "2026 (estimate)", "2027 (budget)"],
+        rows: [
+          ["Total spending", "SAR 1.436 trillion", "SAR 1.392 trillion"],
+          ["Total revenue", "—", "SAR 1.202 trillion"],
+          ["Deficit", "SAR 245 billion (4.9% of GDP)", "About SAR 191 billion (3.6% of GDP)"],
+          ["Capital spending", "SAR 182 billion", "SAR 178 billion"],
+          ["Public debt (year end)", "34.5% of GDP", "SAR 1.923 trillion (35.9% of GDP)"],
+        ],
+      },
+      { type: "h2", id: "spending", text: "Where the money goes" },
+      {
+        type: "ul",
+        items: [
+          "Education: SAR 195 billion, 5% less than in 2026.",
+          "Health and social development: SAR 256 billion, down 16% from an estimated SAR 304 billion this year.",
+          "Infrastructure and transportation: SAR 38 billion, down 7%.",
+          "General items, which include allocations for mega projects, rise 6% to SAR 272 billion.",
+          "Projects named in the budget statement include the Red Sea project, Qiddiya, water and sewage schemes and Riyadh's main and ring road programme.",
+        ],
+      },
+      { type: "h2", id: "context", text: "Why 2026 ran over" },
+      { type: "p", text: "The 2026 budget had planned a deficit of SAR 165 billion. Spending is now estimated at SAR 1.436 trillion, and the deficit at SAR 245 billion, after the regional conflict and accelerated military spending. The 2027 budget brings spending back down, mainly by cutting operating expenditure, while keeping capital spending close to this year's level." },
+      { type: "h2", id: "outlook", text: "Growth outlook and risks" },
+      { type: "p", text: "The Ministry of Finance expects the economy to contract by 2.1% in 2026 and grow by 10.9% in 2027, helped by a recovery in oil production and non-oil activity. Its own scenarios show how much depends on the region: a prolonged escalation would cut revenue by about SAR 68 billion and widen the deficit to 5% of GDP, while an easing of tensions would add about SAR 59 billion and narrow it to 2.4%." },
+      { type: "callout", title: "What this means for residents", text: "MEED reports that cuts to utility subsidies help offset higher debt costs in the 2027 budget. Any change to household tariffs or fees is announced separately by the relevant authority, so check official channels before assuming a price change." },
+    ],
+    faq: [
+      { question: "What is Saudi Arabia's budget for 2027?", answer: "Spending of SAR 1.392 trillion (about $371 billion) and revenue of SAR 1.202 trillion, approved by the Cabinet on 24 November 2026." },
+      { question: "How big is the 2027 deficit?", answer: "About SAR 191 billion (Gulf News reports SAR 190.56 billion), equal to 3.6% of GDP." },
+      { question: "How will the deficit be financed?", answer: "By borrowing in local and international markets through bonds, sukuk and loans, in line with the government's medium-term debt strategy." },
+      { question: "Is 2027 spending higher or lower than 2026?", answer: "Lower. The 2027 budget is 3.1% below the estimated SAR 1.436 trillion spent in 2026." },
+      { question: "What is Saudi Arabia's public debt in 2027?", answer: "The Ministry of Finance projects SAR 1.923 trillion by the end of 2027, or 35.9% of GDP." },
+    ],
+    sources: [
+      { name: "Ministry of Finance — Budget Statement FY2027 (PDF)", url: "https://www.mof.gov.sa/documents/d/group-328541/bud-2027-eng-final" },
+      { name: "Gulf News — Saudi Arabia approves $371 billion budget for 2027", url: "https://gulfnews.com/world/gulf/saudi/saudi-arabia-approves-371-billion-budget-for-2027-projects-508-billion-deficit-1.500759709" },
+      { name: "MEED — Saudi budget trims spending as debt costs climb", url: "https://www.meed.com/saudi-budget-trims-spending-as-debt-costs-climb" },
+    ],
+    methodology: "Figures from the Ministry of Finance budget statement for FY2027 as reported by Gulf News (24 November 2026) and MEED (25 November 2026), checked 17 December 2026. Riyal figures are used; dollar conversions vary between outlets.",
+  },
 ];
 
 export const articles = buildArticles("sa", drafts);

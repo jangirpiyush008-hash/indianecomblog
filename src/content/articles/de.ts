@@ -2258,6 +2258,79 @@ const drafts: Draft[] = [
     ],
     methodology: "Verfügbarkeit, Funktionen und Datenschutzangaben aus der Ankündigung und dem Help Center von OpenAI, geprüft am 15. Dezember 2026. Wir aktualisieren den Artikel, sobald Pro-Nutzer im EWR Zugang erhalten.",
   },
+  {
+    id: "de-stromsteuer-spritpreisdeckel-2027",
+    slug: "stromsteuer-spritpreisdeckel-2027",
+    title: "Stromsteuer sinkt, Spritpreisdeckel kommt: Was sich am 1. Januar 2027 bei Strom und Sprit ändert",
+    seoTitle: "Stromsteuer 2027 und Spritpreisdeckel: Was sich ändert",
+    subtitle: "Die Stromsteuer fällt für alle Haushalte auf 0,1 Cent pro Kilowattstunde. Gleichzeitig endet der Tankrabatt, und ein befristeter Spritpreisdeckel soll kommen.",
+    excerpt:
+      "Ab 1. Januar 2027 sinkt die Stromsteuer von 2,05 auf 0,1 Cent je kWh. Der Tankrabatt endet, ein Spritpreisdeckel für drei Monate soll kommen. Was das bedeutet.",
+    category: "money",
+    tags: ["Stromsteuer", "Spritpreise", "Energie", "2027", "Verbraucher"],
+    publishedAt: "2026-12-17T10:00:00+01:00",
+    heroImage: "https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Strommasten und Hochspannungsleitungen vor einem Sonnenuntergang",
+    keyTakeaways: [
+      "Die Stromsteuer sinkt ab 1. Januar 2027 für private Haushalte und bisher nicht begünstigte Betriebe von 2,05 auf 0,1 Cent je Kilowattstunde, zunächst bis 31. Dezember 2027.",
+      "Laut Bundesregierung sind bei einem Strompreis von 37 Cent je kWh Einsparungen von bis zu 6,2 Prozent möglich.",
+      "Die Senkung der Energiesteuer auf Benzin und Diesel um 14 Cent je Liter (17 Cent mit Umsatzsteuer) gilt nur bis Ende 2026.",
+      "Für einen befristeten Spritpreisdeckel hat das Kabinett am 2. Dezember das Kraftstoffhöchstpreisgesetz beschlossen; die Verordnung soll drei Monate gelten.",
+    ],
+    body: [
+      { type: "p", text: "Kurz gesagt: Strom wird ab 1. Januar 2027 etwas günstiger, weil die Stromsteuer für alle Haushalte auf den europäischen Mindestsatz von 0,1 Cent je Kilowattstunde fällt. Beim Tanken läuft dagegen der Rabatt von 14 Cent pro Liter Ende 2026 aus. Ein befristeter Spritpreisdeckel soll übermäßige Preisaufschläge verhindern, das Gesetz dafür hat das Kabinett am 2. Dezember beschlossen." },
+      { type: "h2", id: "stromsteuer", text: "Stromsteuer: von 2,05 auf 0,1 Cent" },
+      { type: "p", text: "Bisher zahlen private Haushalte 2,05 Cent Stromsteuer je Kilowattstunde. Ab 1. Januar 2027 sind es 0,1 Cent, der niedrigste Satz, den das EU-Recht erlaubt. Das gilt auch für Betriebe, die bislang nicht von einer Senkung profitiert haben. Der Bundestag hat am 27. November einer entsprechenden Änderung des Haushaltsbegleitgesetzes zugestimmt." },
+      {
+        type: "table",
+        caption: "Stromsteuer für private Haushalte, laut Bundesregierung",
+        head: ["", "Bis 31. Dezember 2026", "Ab 1. Januar 2027"],
+        rows: [
+          ["Stromsteuer je kWh (netto)", "2,05 Cent", "0,1 Cent"],
+          ["Befristung", "–", "Zunächst bis 31. Dezember 2027"],
+        ],
+      },
+      { type: "p", text: "Die Bundesregierung rechnet bei einem Bruttostrompreis von 37 Cent je Kilowattstunde mit Einsparungen von bis zu 6,2 Prozent. Rechnerisch sinkt die Steuer um 1,95 Cent je kWh, mit 19 Prozent Umsatzsteuer sind das gut 2,3 Cent. Bei einem Verbrauch von 2.500 kWh im Jahr wären das rund 58 Euro, wenn Ihr Versorger die Senkung voll weitergibt." },
+      { type: "callout", title: "Abschlag prüfen", text: "Ob die Senkung bei Ihnen ankommt, hängt vom Versorger ab. Prüfen Sie die erste Rechnung oder Abschlagsmitteilung 2027 und fragen Sie nach, wenn sich der Arbeitspreis nicht ändert." },
+      { type: "p", text: "Finanziert wird die Senkung mit nicht benötigten Mitteln aus der EEG-Förderung. Sie soll zunächst bis 31. Dezember 2027 gelten; die Regierung will sie fortsetzen, die Finanzierung muss aber im Haushalt 2028 gesichert werden." },
+      { type: "h2", id: "tankrabatt", text: "Tankrabatt endet zum Jahreswechsel" },
+      { type: "p", text: "Seit Herbst 2026 ist die Energiesteuer auf Benzin und Diesel um 14 Cent pro Liter gesenkt, inklusive Umsatzsteuer um 17 Cent. Bund und Länder hatten diese Entlastung im September ausdrücklich bis Ende 2026 beschlossen. Eine Verlängerung für 2027 hat die Bundesregierung bisher nicht angekündigt (Stand 17. Dezember 2026)." },
+      { type: "h2", id: "spritpreisdeckel", text: "Spritpreisdeckel: drei Monate, mit Formel" },
+      {
+        type: "ul",
+        items: [
+          "Das Kabinett hat am 2. Dezember das Kraftstoffhöchstpreisgesetz und die Kraftstoffhöchstpreisverordnung beschlossen.",
+          "Die zulässigen Höchstpreise werden laut Bundesregierung mit einer transparenten Formel berechnet, die sich an internationalen Marktpreisen orientiert.",
+          "Die Verordnung soll drei Monate gelten und ist nicht als dauerhafte Maßnahme gedacht.",
+          "Regionale Ausnahmen sind möglich; die Versorgungssicherheit darf nicht gefährdet werden.",
+          "Ziel ist, missbräuchliche Preisaufschläge zu verhindern, die wegen der Lage am Persischen Golf entstanden sind.",
+        ],
+      },
+      { type: "p", text: "Wie hoch der Deckel konkret ausfällt und ab welchem Tag er an den Tankstellen gilt, hat die Bundesregierung noch nicht veröffentlicht. Im September hatten Bund und Länder den 1. Januar 2027 als spätesten Starttermin genannt. Wir ergänzen den Artikel, sobald die Höchstpreise feststehen." },
+      { type: "h2", id: "tipps", text: "Was Sie jetzt tun können" },
+      {
+        type: "ul",
+        items: [
+          "Vor Silvester volltanken: Bis 31. Dezember gilt die gesenkte Energiesteuer noch.",
+          "Spritpreise vergleichen: Die Markttransparenzstelle für Kraftstoffe meldet Preise in Echtzeit, Apps zeigen sie an.",
+          "Stromabschlag im Januar prüfen und bei einem Anbieterwechsel auf den Arbeitspreis achten.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "Wie hoch ist die Stromsteuer ab 2027?", answer: "0,1 Cent je Kilowattstunde für private Haushalte und bisher nicht begünstigte Betriebe, statt 2,05 Cent. Das gilt zunächst vom 1. Januar bis 31. Dezember 2027." },
+      { question: "Wie viel spare ich durch die Stromsteuersenkung?", answer: "Laut Bundesregierung bis zu 6,2 Prozent bei einem Strompreis von 37 Cent je kWh. Rechnerisch sind es gut 2,3 Cent je kWh inklusive Umsatzsteuer, bei 2.500 kWh im Jahr rund 58 Euro, wenn der Versorger die Senkung weitergibt." },
+      { question: "Wird Tanken 2027 teurer?", answer: "Die Senkung der Energiesteuer um 14 Cent je Liter (17 Cent mit Umsatzsteuer) gilt nur bis Ende 2026. Ohne Verlängerung fällt sie zum 1. Januar weg; ein Spritpreisdeckel soll übermäßige Aufschläge begrenzen." },
+      { question: "Was ist der Spritpreisdeckel?", answer: "Eine befristete Obergrenze für Benzin- und Dieselpreise. Die Höchstpreise werden mit einer Formel auf Basis internationaler Marktpreise berechnet; die Verordnung soll drei Monate gelten." },
+      { question: "Ab wann gilt der Spritpreisdeckel?", answer: "Das Kabinett hat das Gesetz am 2. Dezember 2026 beschlossen. Bund und Länder hatten den 1. Januar 2027 als spätesten Termin genannt; den genauen Starttag und die Höchstpreise hat die Regierung noch nicht veröffentlicht." },
+    ],
+    sources: [
+      { name: "Bundesregierung — Stromsteuer sinkt, Spritpreisdeckel kommt (7. Dezember 2026)", url: "https://www.bundesregierung.de/breg-de/aktuelles/stromsteuer-spritpreisdeckel-bundesregierung-2461514" },
+      { name: "Bundesregierung — Bund und Länder beschließen Spritpreis-Entlastungspaket (18. September 2026)", url: "https://www.bundesregierung.de/breg-de/aktuelles/bund-und-laender-beschliessen-spritpreis-entlastungspaket-2453198" },
+      { name: "PwC Steuern & Recht — Bundesregierung beschließt Senkung der Stromsteuer und Spritpreisdeckel", url: "https://blogs.pwc.de/de/steuern-und-recht/article/257905/bundesregierung-beschliesst-senkung-der-stromsteuer-und-einfuehrung-eines-spritpreisdeckels/" },
+    ],
+    methodology: "Steuersätze, Fristen und Beschlüsse aus den Mitteilungen der Bundesregierung vom 18. September und 7. Dezember 2026, geprüft am 17. Dezember 2026. Die Beispielrechnung (2.500 kWh) ist unsere eigene und setzt voraus, dass der Versorger die Senkung vollständig weitergibt.",
+  },
 ];
 
 export const articles = buildArticles("de", drafts);
