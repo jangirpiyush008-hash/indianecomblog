@@ -609,40 +609,40 @@ const drafts: Draft[] = [
     seoTitle: "Best ANC Earbuds Under ₹2,500 in India — December 2026 Prices",
     subtitle: "Three boAt earbuds with active noise cancellation, from ₹1,599 to ₹2,299, compared on what the brand promises and what they cost today.",
     excerpt:
-      "December picks from boAt's store: Airdopes 423 ANC (₹1,599), Prime 700 ANC (₹1,899) and Nirvana Ivy (₹2,299), compared on ANC and battery.",
+      "December picks from boAt's store: Airdopes Prime 700 ANC (₹1,599), Prime 702 ANC (₹1,999) and Nirvana Ivy (₹2,299), compared on ANC and battery.",
     category: "shopping",
     tags: ["Earbuds", "ANC", "boAt", "Buying Guide", "Under 2500"],
     publishedAt: "2026-11-25T11:00:00+05:30",
-    updatedAt: "2026-12-15T12:30:00+05:30",
+    updatedAt: "2026-12-21T19:15:00+05:30",
     heroImage: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/ACCH3JCX7FXE69TG_0.jpg",
     heroImageAlt: "boAt Nirvana Ivy wireless earbuds",
     featured: true,
     trending: true,
     keyTakeaways: [
-      "Cheapest ANC pick: boAt Airdopes 423 ANC at ₹1,599 (up to 35dB ANC, up to 50 hours, Bluetooth 6.0).",
-      "Best value: boAt Airdopes Prime 700 ANC at ₹1,899 (up to 48dB hybrid ANC, 6 mics, multipoint).",
+      "Best value: boAt Airdopes Prime 700 ANC, down to ₹1,599 (up to 48dB hybrid ANC, 6 mics, multipoint).",
+      "Newer option: boAt Airdopes Prime 702 ANC at ₹1,999 (up to 48dB hybrid ANC, Bluetooth 6.0, IPX5).",
       "Strongest claims under ₹2,500: boAt Nirvana Ivy at ₹2,299 (up to 50dB ANC, spatial audio with head tracking).",
-      "All prices are from boAt's own store on 15 December 2026. They change often, so check before you buy.",
+      "All prices are from boAt's own store on 21 December 2026. They change often, so check before you buy.",
     ],
     body: [
       { type: "h2", id: "quick-answer", text: "The quick answer" },
       {
         type: "p",
-        text: "For the least money, the Airdopes 423 ANC is the pick at ₹1,599. For most commuters, the Airdopes Prime 700 ANC at ₹1,899 is the sweet spot: boAt rates its hybrid ANC up to 48dB and it can stay connected to two devices. If you can spend ₹2,299, the Nirvana Ivy has the strongest ANC claim (50dB) of any boAt earbud under ₹2,500, plus spatial audio with head tracking.",
+        text: "For most people, the Airdopes Prime 700 ANC is the pick: it has dropped to ₹1,599, boAt rates its hybrid ANC up to 48dB, and it can stay connected to two devices. The Airdopes Prime 702 ANC at ₹1,999 has the same ANC rating and adds Bluetooth 6.0 and an IPX5 rating. If you can spend ₹2,299, the Nirvana Ivy has the strongest ANC claim (50dB) of any boAt earbud under ₹2,500, plus spatial audio with head tracking.",
       },
-      { type: "products", slugs: ["boat-airdopes-423-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-ivy"] },
+      { type: "products", slugs: ["boat-airdopes-prime-700-anc", "boat-airdopes-prime-702-anc", "boat-nirvana-ivy"] },
       { type: "h2", id: "comparison", text: "Side-by-side comparison" },
       {
         type: "table",
-        caption: "Manufacturer-stated specs and boAt store prices, 15 December 2026",
-        head: ["", "Airdopes 423 ANC", "Airdopes Prime 700 ANC", "Nirvana Ivy"],
+        caption: "Manufacturer-stated specs and boAt store prices, 21 December 2026",
+        head: ["", "Airdopes Prime 700 ANC", "Airdopes Prime 702 ANC", "Nirvana Ivy"],
         rows: [
-          ["Price", "₹1,599", "₹1,899", "₹2,299"],
-          ["MRP", "₹4,599", "₹7,990", "₹17,990"],
-          ["ANC (claimed)", "Up to 35dB", "Up to 48dB hybrid", "Up to 50dB"],
+          ["Price", "₹1,599", "₹1,999", "₹2,299"],
+          ["MRP", "₹7,990", "₹5,990", "₹17,990"],
+          ["ANC (claimed)", "Up to 48dB hybrid", "Up to 48dB hybrid", "Up to 50dB"],
           ["Battery (claimed, with case)", "Up to 50h", "Up to 50h", "Up to 50h"],
-          ["Mics", "4", "6", "—"],
-          ["Extras", "Bluetooth 6.0", "Multipoint", "360 spatial audio with head tracking, Adaptive EQ by Mimi"],
+          ["Mics", "6", "—", "—"],
+          ["Extras", "Multipoint", "Bluetooth 6.0, IPX5", "360 spatial audio with head tracking, Adaptive EQ by Mimi"],
         ],
       },
       {
@@ -652,7 +652,7 @@ const drafts: Draft[] = [
       { type: "h2", id: "what-changed", text: "What changed this week" },
       {
         type: "p",
-        text: "We re-checked boAt's whole ANC earbud range on 15 December. The Nirvana Zenith Pro, our previous top pick, went up to ₹2,899, above this guide's ₹2,500 budget, so we replaced it with the Nirvana Ivy (₹2,299, 50dB ANC). On boAt's store only the Gunmetal White colour of the Ivy was in stock without engraving. The Airdopes Plus Spark ANC rose to ₹1,899, the same price as the 48dB Prime 700 ANC, so we swapped in the Airdopes 423 ANC as the budget pick at ₹1,599.",
+        text: "We re-checked boAt's whole ANC earbud range on 21 December. The Airdopes Prime 700 ANC fell from ₹1,899 to ₹1,599, the same price as the Airdopes 423 ANC, which has a weaker 35dB rating. So we dropped the 423 and added the Airdopes Prime 702 ANC at ₹1,999. The Nirvana Ivy stays at ₹2,299, though only its Gunmetal White colour was in stock without engraving. The Nirvana Zenith Pro is back within budget at ₹2,499, and the Rockerz 430 Gen 2 headphones have sold out.",
       },
       { type: "h2", id: "what-anc-numbers-mean", text: "What the ANC numbers mean" },
       {
@@ -672,29 +672,29 @@ const drafts: Draft[] = [
       {
         type: "ul",
         items: [
-          "Students and first-time ANC buyers: Airdopes 423 ANC (₹1,599).",
-          "Daily metro or bus commuters, and anyone switching between phone and laptop: Airdopes Prime 700 ANC (₹1,899).",
+          "Most buyers, and anyone switching between phone and laptop: Airdopes Prime 700 ANC (₹1,599).",
+          "If you want Bluetooth 6.0 and an IPX5 rating: Airdopes Prime 702 ANC (₹1,999).",
           "Frequent flyers and anyone who wants the strongest ANC under ₹2,500: Nirvana Ivy (₹2,299).",
-          "If you want over-ear headphones with long battery instead: boAt Rockerz 430 Gen 2 (₹1,299, out of stock on boAt's store on 15 December). Note that it has no ANC.",
+          "If you want over-ear headphones with long battery instead: boAt Rockerz 421 Gen 2 (₹1,199, up to 60 hours). It isn't sold as an ANC model. Black and blue were in stock on 21 December.",
         ],
       },
-      { type: "products", slugs: ["boat-rockerz-430-gen-2"] },
+      { type: "products", slugs: ["boat-rockerz-421-gen-2"] },
       { type: "h2", id: "more-anc", text: "Two more boAt ANC earbuds under ₹2,500" },
-      { type: "p", text: "When we rechecked boAt's store on 15 December 2026, two more ANC models were under ₹2,500: the Airdopes Prime 701 ANC at ₹2,199 and the Nirvana Ion ANC at ₹1,999. boAt lists the Airdopes Prime 701 ANC with 46dB hybrid ANC and up to 50 hours of playback, and the Nirvana Ion ANC with up to 120 hours of playback. These are boAt's own figures, which we have not tested." },
-      { type: "products", slugs: ["boat-airdopes-prime-701-anc", "boat-nirvana-ion-anc"] },
+      { type: "p", text: "When we rechecked boAt's store on 21 December 2026, two more ANC models stood out under ₹2,500: the Nirvana Zenith Pro at ₹2,499 and the Nirvana Ion ANC at ₹1,999. boAt lists the Nirvana Zenith Pro with 50dB hybrid adaptive ANC and up to 80 hours of playback, and the Nirvana Ion ANC with up to 120 hours of playback. These are boAt's own figures, which we have not tested." },
+      { type: "products", slugs: ["boat-nirvana-zenith-pro", "boat-nirvana-ion-anc"] },
     ],
     faq: [
       {
-        question: "Which is the cheapest ANC earbud from boAt right now?",
-        answer: "Of the models we compared on 15 December 2026, the boAt Airdopes 423 ANC was the cheapest at ₹1,599 on boAt's own store, with up to 35dB ANC.",
+        question: "Which boAt ANC earbuds are the best value right now?",
+        answer: "The Airdopes Prime 700 ANC, at ₹1,599 on boAt's own store on 21 December 2026, with up to 48dB hybrid ANC. boAt sells cheaper ANC models, but with lower ANC ratings.",
       },
       {
         question: "Which boAt earbuds have the best ANC under ₹2,500?",
-        answer: "The Nirvana Ivy, at ₹2,299 on 15 December 2026, with up to 50dB ANC claimed by boAt.",
+        answer: "boAt claims up to 50dB for both the Nirvana Ivy (₹2,299) and the Nirvana Zenith Pro (₹2,499), at prices on 21 December 2026.",
       },
       {
         question: "What happened to the Nirvana Zenith Pro?",
-        answer: "It was ₹2,899 on boAt's store on 15 December 2026, above this guide's ₹2,500 budget, so we replaced it with the Nirvana Ivy.",
+        answer: "It rose to ₹2,899 in mid-December, above this guide's budget, but was back at ₹2,499 on boAt's store on 21 December 2026.",
       },
       {
         question: "Is 48dB ANC better than 35dB ANC?",
@@ -702,18 +702,18 @@ const drafts: Draft[] = [
       },
       {
         question: "Do these prices include discounts?",
-        answer: "Yes. The prices shown are the selling prices on boAt's store on 15 December 2026, well below the listed MRP. Prices change frequently.",
+        answer: "Yes. The prices shown are the selling prices on boAt's store on 21 December 2026, well below the listed MRP. Prices change frequently.",
       },
     ],
     sources: [
-      { name: "boAt — Airdopes 423 ANC product page", url: "https://www.boat-lifestyle.com/products/boat-airdopes-423-anc" },
+      { name: "boAt — Airdopes Prime 702 ANC product page", url: "https://www.boat-lifestyle.com/products/boat-airdopes-prime-702-anc" },
       { name: "boAt — Airdopes Prime 700 ANC product page", url: "https://www.boat-lifestyle.com/products/airdopes-prime-700-anc-wireless-earbuds" },
       { name: "boAt — Nirvana Ivy product page", url: "https://www.boat-lifestyle.com/products/nirvana-ivy-wireless-earbuds" },
-      { name: "boAt — Rockerz 430 Gen 2 product page", url: "https://www.boat-lifestyle.com/products/boat-rockerz-430-gen-2" },
+      { name: "boAt — Rockerz 421 Gen 2 product page", url: "https://www.boat-lifestyle.com/products/boat-rockerz-421-gen-2" },
     ],
     methodology:
-      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store, rechecked on 15 December 2026, after checking boAt's full ANC earbud range. We have not measured ANC or battery life ourselves.",
-    productSlugs: ["boat-airdopes-423-anc", "boat-airdopes-prime-700-anc", "boat-nirvana-ivy", "boat-airdopes-prime-701-anc", "boat-nirvana-ion-anc"],
+      "This is a specification and price comparison, not a hands-on review. Specs are taken from boAt's product pages and prices from boAt's online store, rechecked on 21 December 2026, after checking boAt's full ANC earbud range. We have not measured ANC or battery life ourselves.",
+    productSlugs: ["boat-airdopes-prime-700-anc", "boat-airdopes-prime-702-anc", "boat-nirvana-ivy", "boat-nirvana-zenith-pro", "boat-nirvana-ion-anc"],
   },
   {
     id: "a-amoled-smartwatch-under-6000",
@@ -726,7 +726,7 @@ const drafts: Draft[] = [
     category: "technology",
     tags: ["Smartwatch", "AMOLED", "boAt", "Noise", "Comparison"],
     publishedAt: "2026-11-25T10:00:00+05:30",
-    updatedAt: "2026-12-15T12:30:00+05:30",
+    updatedAt: "2026-12-21T19:15:00+05:30",
     heroImage:
       "https://cdn.shopify.com/s/files/1/0997/6284/files/Ultra_4_Black_1.png?v=1791182389",
     heroImageAlt: "Noise ColorFit Ultra 4 smartwatch in black",
@@ -734,7 +734,7 @@ const drafts: Draft[] = [
     keyTakeaways: [
       'Both watches list a 1.96" AMOLED display.',
       "boAt Ultima Vogue 2: ₹2,799 — metal build, Bluetooth calling, Type-C charging.",
-      "Noise ColorFit Ultra 4: ₹4,999 — 600-nit AMOLED with always-on display, up to 7 days battery, functional crown and AI features.",
+      "Noise ColorFit Ultra 4: from ₹4,999, or ₹5,499 in Elite Titanium and Elite Black — 600-nit AMOLED with always-on display, up to 7 days battery, functional crown and AI features.",
       "Pick the boAt for value; pick the Noise if outdoor brightness and the extra software features matter to you.",
     ],
     body: [
@@ -747,11 +747,11 @@ const drafts: Draft[] = [
       { type: "h2", id: "comparison", text: "Spec comparison" },
       {
         type: "table",
-        caption: "Manufacturer-stated specs; prices from each brand's own store on 15 December 2026",
+        caption: "Manufacturer-stated specs; prices from each brand's own store on 21 December 2026",
         head: ["", "boAt Ultima Vogue 2", "Noise ColorFit Ultra 4"],
         rows: [
-          ["Price", "₹2,799", "₹4,999"],
-          ["MRP", "₹8,499", "₹8,999"],
+          ["Price", "₹2,799", "₹4,999 (Sage Green, Royal Blue, Jet Black, Starlight Gold) or ₹5,499 (Elite Titanium, Elite Black)"],
+          ["MRP", "₹7,999", "₹7,999, or ₹8,999 for the Elite colours"],
           ["Display", '1.96" AMOLED', '1.96" AMOLED, 600 nits peak'],
           ["Always-on display", "Not stated", "Yes"],
           ["Build", "Metal", "Not stated"],
@@ -786,7 +786,7 @@ const drafts: Draft[] = [
     faq: [
       {
         question: "Which is cheaper, boAt Ultima Vogue 2 or Noise ColorFit Ultra 4?",
-        answer: "On 15 December 2026 the boAt Ultima Vogue 2 was ₹2,799 on boAt's store and the Noise ColorFit Ultra 4 was ₹4,999 on Noise's store.",
+        answer: "On 21 December 2026 the boAt Ultima Vogue 2 was ₹2,799 on boAt's store and the Noise ColorFit Ultra 4 started at ₹4,999 on Noise's store. Noise also advertised an extra ₹1,000 off at checkout.",
       },
       {
         question: "Do both have AMOLED displays?",
@@ -798,7 +798,7 @@ const drafts: Draft[] = [
       { name: "Noise — ColorFit Ultra 4 product page", url: "https://www.gonoise.com/products/noise-colorfit-ultra-4-smartwatch" },
     ],
     methodology:
-      "Specification comparison based on each manufacturer's product page, with prices read from the brands' own online stores, rechecked on 15 December 2026. We have not tested these watches hands-on.",
+      "Specification comparison based on each manufacturer's product page, with prices read from the brands' own online stores, rechecked on 21 December 2026. We have not tested these watches hands-on.",
     productSlugs: ["boat-ultima-vogue-2", "noise-colorfit-ultra-4"],
   },
 
@@ -1231,43 +1231,51 @@ const drafts: Draft[] = [
 
   // ─────────────────────────────────────────────────────────── ENTERTAINMENT
   {
-    id: "a-ott-releases-dec-20-2026",
-    slug: "ott-releases-this-week-december-20-2026",
-    title: "New on OTT this week (14–20 December 2026): Call Me Bae 2, Chor Nikal Ke Bhaga 2 and more",
-    seoTitle: "OTT Releases This Week in India (14–20 Dec 2026)",
-    subtitle: "Ananya Panday's Call Me Bae returns on Prime Video, Yami Gautam's heist sequel lands on Netflix, and Chiranjeevi starts his first talk show.",
+    id: "a-ott-releases-dec-27-2026",
+    slug: "ott-releases-this-week-december-27-2026",
+    title: "New on OTT this week (21–27 December 2026): Emily in Paris 6, Harry Potter and more",
+    seoTitle: "OTT Releases This Week in India (21–27 Dec 2026)",
+    subtitle: "Christmas week brings Imran Khan's return and the last season of Emily in Paris on Netflix, and HBO's Harry Potter series on JioHotstar.",
     excerpt:
-      "Call Me Bae Season 2 on Prime Video, Chor Nikal Ke Bhaga 2 and Chiranjeevi's Megaverse on Netflix, and Melcow Pondicherry on JioHotstar: the week at a glance.",
+      "Emily in Paris 6 and Adhure Hum Adhure Tum on Netflix, HBO's Harry Potter series on JioHotstar and the Maxton Hall finale: Christmas week on OTT, with dates.",
     category: "entertainment",
     tags: ["OTT", "Netflix", "Prime Video", "JioHotstar", "Web Series"],
-    publishedAt: "2026-12-16T14:30:00+05:30",
+    publishedAt: "2026-12-21T19:15:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A smart TV home screen with streaming apps, on a wooden shelf",
     trending: true,
     keyTakeaways: [
-      "Prime Video: Call Me Bae Season 2, with Ananya Panday, from 17 December (Hindi, eight episodes).",
-      "Netflix: Chor Nikal Ke Bhaga 2, the heist sequel with Yami Gautam and Sunny Kaushal, from 17 December.",
-      "Netflix: Chiranjeevi's Megaverse, Netflix's first Telugu talk show, from 18 December, with new episodes on Fridays.",
-      "JioHotstar: Malayalam comedy Melcow Pondicherry from 18 December, also in Tamil, Hindi, Telugu and Kannada.",
+      "Netflix: Adhure Hum Adhure Tum, with Imran Khan and Bhumi Pednekar, and the final season of Emily in Paris, both on 24 December.",
+      "JioHotstar: HBO's Harry Potter and the Philosopher's Stone starts on 25 December with two episodes, then weekly.",
+      "Netflix: Brad Pitt returns in The Further Mis-Adventures of Cliff Booth on 23 December.",
+      "Prime Video: Maxton Hall Season 3 ends with episodes 5 and 6 on 23 December.",
     ],
     body: [
-      { type: "p", text: "Short answer: the two big Hindi releases both arrive on Wednesday 17 December: Call Me Bae Season 2 on Prime Video and Chor Nikal Ke Bhaga 2 on Netflix. On Friday 18 December, Chiranjeevi's Megaverse starts on Netflix and Melcow Pondicherry lands on JioHotstar." },
+      { type: "p", text: "Short answer: the busiest days are 24 and 25 December. Adhure Hum Adhure Tum and Emily in Paris Season 6 arrive on Netflix on Thursday 24 December, and HBO's new Harry Potter series starts on JioHotstar on Christmas Day. Before that, Cliff Booth (Netflix) and the last Maxton Hall episodes (Prime Video) land on 23 December." },
       { type: "h2", id: "this-week", text: "This week's releases" },
       {
         type: "table",
-        caption: "Dates as announced by the platforms and reported by entertainment press; release times can shift",
+        caption: "Dates as reported by India TV and Esquire India on 21 December; release times can shift",
         head: ["Title", "Platform", "Date", "Type"],
         rows: [
-          ["Call Me Bae Season 2", "Prime Video", "17 Dec", "Series (Hindi)"],
-          ["Chor Nikal Ke Bhaga 2", "Netflix", "17 Dec", "Film (Hindi)"],
-          ["Chiranjeevi's Megaverse", "Netflix", "18 Dec", "Talk show (Telugu), weekly"],
-          ["Melcow Pondicherry", "JioHotstar", "18 Dec", "Film (Malayalam, plus four dubs)"],
+          ["Pyaar Ka Pressure Cooker", "JioHotstar", "21 Dec", "Reality show, hosted by Shilpa Shetty"],
+          ["Police Police Season 2", "JioHotstar", "22 Dec", "Series (Tamil)"],
+          ["The Further Mis-Adventures of Cliff Booth", "Netflix", "23 Dec", "Film (English)"],
+          ["Maxton Hall Season 3, episodes 5–6", "Prime Video", "23 Dec", "Series (German), finale"],
+          ["Adhure Hum Adhure Tum", "Netflix", "24 Dec", "Film (Hindi)"],
+          ["Emily in Paris Season 6", "Netflix", "24 Dec", "Series (English), final season"],
+          ["Hail Mary", "Netflix", "24 Dec", "Film (Malayalam)"],
+          ["Once More", "SonyLIV", "24 Dec", "Film (Tamil, plus dubs)"],
+          ["Harry Potter and the Philosopher's Stone", "JioHotstar", "25 Dec", "Series (English), two episodes then weekly"],
+          ["Tantara Part 3", "Netflix", "25 Dec", "Series (Korean), final part"],
+          ["Vishakha", "JioHotstar", "25 Dec", "Series (Telugu)"],
+          ["Aakasamlo Oka Tara", "Netflix", "25 Dec", "Film (Telugu, plus dubs)"],
         ],
       },
       { type: "h2", id: "pick-of-the-week", text: "If you watch one thing" },
-      { type: "p", text: "For a light binge, Call Me Bae Season 2 picks up Ananya Panday's Bae in Mumbai, with eight new episodes directed by Collin D'Cunha. If you prefer a thriller, Chor Nikal Ke Bhaga 2 brings back Yami Gautam and Sunny Kaushal for a second heist." },
+      { type: "p", text: "For a family watch over Christmas, the Harry Potter series is the big one: a new cast, led by Dominic McLaughlin as Harry, retells the first book over eight episodes. For a Hindi film, Adhure Hum Adhure Tum has Imran Khan back in a lead role as a former cricketer trying to win back his estranged wife." },
       { type: "h2", id: "south", text: "South Indian picks" },
-      { type: "p", text: "Chiranjeevi's Megaverse is Netflix's first Telugu talk show, with ten episodes released weekly on Fridays. Melcow Pondicherry, the Malayalam comedy with Arjun Ashokan and Balu Varghese, reached cinemas on 13 November and now streams on JioHotstar." },
+      { type: "p", text: "Kunchacko Boban stars in the Malayalam film Hail Mary on Netflix from 24 December. On Christmas Day, Dulquer Salmaan's Telugu drama Aakasamlo Oka Tara reaches Netflix, also in Tamil, Malayalam, Kannada and Hindi, and Kajal Aggarwal makes her Telugu series debut in Vishakha on JioHotstar, an adaptation of Aarya." },
       {
         type: "callout",
         title: "Before you press play",
@@ -1275,17 +1283,18 @@ const drafts: Draft[] = [
       },
     ],
     faq: [
-      { question: "When is Call Me Bae Season 2 releasing?", answer: "Call Me Bae Season 2 streams on Prime Video from 17 December 2026." },
-      { question: "Where can I watch Chor Nikal Ke Bhaga 2?", answer: "On Netflix, from 17 December 2026." },
-      { question: "When does Chiranjeevi's Megaverse start?", answer: "On Netflix on 18 December 2026, with a new episode every Friday." },
-      { question: "Is Melcow Pondicherry on OTT?", answer: "Yes. It streams on JioHotstar from 18 December 2026, in Malayalam, Tamil, Hindi, Telugu and Kannada." },
+      { question: "When does the Harry Potter series start in India?", answer: "On JioHotstar on 25 December 2026, with the first two episodes. The rest follow weekly." },
+      { question: "When is Emily in Paris Season 6 on Netflix?", answer: "On 24 December 2026. It is the final season." },
+      { question: "Where can I watch Adhure Hum Adhure Tum?", answer: "On Netflix, from 24 December 2026." },
+      { question: "Is Maxton Hall Season 3 finished?", answer: "It ends this week: episodes 5 and 6, the last of the season, arrive on Prime Video on 23 December 2026." },
+      { question: "Which Malayalam film is on OTT this week?", answer: "Hail Mary, with Kunchacko Boban, on Netflix from 24 December 2026." },
     ],
     sources: [
-      { name: "The Hollywood Reporter India — Call Me Bae Season 2 release date", url: "https://www.hollywoodreporterindia.com/features/insight/call-me-bae-season-2-prime-video-announces-december-release-date-for-ananya-panday-show" },
-      { name: "The Week — Chor Nikal Ke Bhaga 2 Netflix premiere date", url: "https://www.theweek.in/news/entertainment/2026/12/03/chor-nikal-ke-bhaga-2-netflix-release.html" },
-      { name: "MediaNews4U — Melcow Pondicherry to premiere on JioHotstar on December 18", url: "https://www.medianews4u.com/malayalam-comedy-melcow-pondicherry-to-premiere-on-jiohotstar-on-december-18/" },
+      { name: "India TV — OTT releases this week", url: "https://www.indiatvnews.com/entertainment/ott/ott-releases-this-week-maxton-hall-season-3-part-3-emily-in-paris-6-harry-potter-series-tantara-part-3-and-others-2026-12-21-1062474" },
+      { name: "Esquire India — New OTT releases this week (December 21-27, 2026)", url: "https://www.esquireindia.co.in/entertainment/what-to-stream/new-ott-releases-this-week-december-21-27-2026-harry-potter-emily-in-paris-6-adhure-hum-adhure-tum" },
+      { name: "123telugu — Christmas week OTT releases", url: "https://www.123telugu.com/mnews/christmas-week-ott-releases-dec-21-27-aakasamlo-oka-tara-vrushakarma-vishakha-and-more-hk.html" },
     ],
-    methodology: "Compiled from platform announcements as reported by The Hollywood Reporter India, The Week, MediaNews4U and Media Infoline, checked 16 December 2026.",
+    methodology: "Compiled from release lists published by India TV, Esquire India and 123telugu, checked 21 December 2026.",
   },
 
 
@@ -2877,7 +2886,7 @@ const drafts: Draft[] = [
     category: "shopping",
     tags: ["BIS", "ISI Mark", "Electronics", "Product Safety"],
     publishedAt: "2026-12-02T10:00:00+05:30",
-    updatedAt: "2026-12-03T18:00:00+05:30",
+    updatedAt: "2026-12-21T19:15:00+05:30",
     heroImage: "https://images.unsplash.com/photo-1566576721346-d4a3b4eaeb55?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A cardboard parcel being handed over",
     keyTakeaways: [
@@ -2918,7 +2927,7 @@ const drafts: Draft[] = [
         ],
       },
       { type: "h2", id: "brand-stores", text: "Buying a charger or power bank" },
-      { type: "p", text: "Buying from the brand's own store lowers the risk of fakes. For example, boAt's 35W GaN charger was ₹799 and its 10,000mAh Energyshroom PB300 Neo power bank ₹1,099 on boAt's store on 3 December 2026. Check the R-number on whatever you buy, these included." },
+      { type: "p", text: "Buying from the brand's own store lowers the risk of fakes. For example, boAt's 35W GaN charger was ₹549 (white only) and its 10,000mAh Energyshroom PB300 Neo power bank ₹1,099 on boAt's store on 21 December 2026. Check the R-number on whatever you buy, these included." },
       { type: "products", slugs: ["boat-35w-gan-charger", "boat-energyshroom-pb300-neo"] },
     ],
     faq: [
@@ -2932,7 +2941,7 @@ const drafts: Draft[] = [
       { name: "BIS — BIS apps", url: "https://www.bis.gov.in/bis-apps/" },
       { name: "App Store — BIS Care app", url: "https://apps.apple.com/in/app/bis-care-app/id6443724891" },
     ],
-    methodology: "Compiled from the Bureau of Indian Standards and the BIS Care app listing, checked 2 December 2026.",
+    methodology: "Compiled from the Bureau of Indian Standards and the BIS Care app listing, checked 2 December 2026. Product prices rechecked on 21 December 2026.",
   },
   {
     id: "in-charged-above-mrp-complaint",

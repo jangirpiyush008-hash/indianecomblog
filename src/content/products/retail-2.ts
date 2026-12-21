@@ -87,6 +87,19 @@ export const gbRetail2 = retail("gb", "GBP", "Allbirds UK", [
     availability: "in_stock",
   },
   {
+    id: "p-gb-allbirds-mens-wool-dasher-mizzle-deep-navy",
+    slug: "gb-allbirds-mens-wool-dasher-mizzle-deep-navy",
+    name: "Allbirds Men's Wool Dasher Mizzle – Deep Navy",
+    brand: "Allbirds",
+    category: "Running shoes",
+    image: "https://cdn.shopify.com/s/files/1/0074/1307/1990/files/A11089_24Q2_Wool-Dasher-2-Mizzle-Deep-Navy-Hazy-Indigo_PDP_LEFT__3.png",
+    price: 135,
+    sourceUrl: "https://www.allbirds.co.uk/products/mens-wool-dasher-mizzles-deep-navy-hazy-indigo",
+    keyFeatures: ["Running shoe for cold, wet runs", "Extra grip", "Made with natural materials"],
+    verdict: "The men's version of our wet-run pick, in most sizes.",
+    availability: "in_stock",
+  },
+  {
     id: "p-gb-allbirds-mens-dasher-nz-anthracite",
     slug: "gb-allbirds-mens-dasher-nz-anthracite",
     name: "Allbirds Men's Dasher NZ – Anthracite",
@@ -97,7 +110,7 @@ export const gbRetail2 = retail("gb", "GBP", "Allbirds UK", [
     sourceUrl: "https://www.allbirds.co.uk/products/mens-dasher-nz-anthracite",
     keyFeatures: ["Everyday running shoe", "New version of the Dasher", "Dark sole that hides dirt"],
     verdict: "For short runs and long days on your feet.",
-    availability: "in_stock",
+    availability: "limited",
   },
   {
     id: "p-gb-allbirds-anytime-crew-sock-natural-black",
@@ -116,6 +129,34 @@ export const gbRetail2 = retail("gb", "GBP", "Allbirds UK", [
 
 export const caRetail2 = retail("ca", "CAD", "Allbirds Canada", [
   {
+    id: "p-ca-allbirds-womens-wool-runner-nz-waterproof-medium-grey",
+    slug: "ca-allbirds-womens-wool-runner-nz-waterproof-medium-grey",
+    name: "Allbirds Women's Wool Runner NZ Waterproof – Medium Grey",
+    brand: "Allbirds",
+    category: "Waterproof sneakers",
+    image: "https://cdn.shopify.com/s/files/1/0806/5967/7504/files/A12015_25Q3_Wool-Runner-NZ-Waterproof-Medium-Grey-Natural-White-Sole_PDP_LEFT_0e803a41-b39a-41e7-8e82-231868918d5c.jpg",
+    price: 95,
+    originalPrice: 190,
+    sourceUrl: "https://www.allbirds.ca/products/womens-wool-runner-nz-waterproof-medium-grey",
+    keyFeatures: ["Fully waterproof", "Built to keep water out and warmth in", "Wool Runner NZ shape"],
+    verdict: "Fully waterproof and in stock in nearly every size.",
+    availability: "in_stock",
+  },
+  {
+    id: "p-ca-allbirds-mens-wool-runner-up-mizzle-medium-grey",
+    slug: "ca-allbirds-mens-wool-runner-up-mizzle-medium-grey",
+    name: "Allbirds Men's Wool Runner-up Mizzle – Medium Grey",
+    brand: "Allbirds",
+    category: "Water-repellent sneakers",
+    image: "https://cdn.shopify.com/s/files/1/0806/5967/7504/files/AB008UM_SHOE_LEFT_GLOBAL_MENS_WOOL_RUNNER-UP_MIZZLE_MEDIUM_LIGHT_GREY-4000x4000.jpg",
+    price: 100,
+    originalPrice: 200,
+    sourceUrl: "https://www.allbirds.ca/products/mens-wool-runner-up-mizzles-medium-grey",
+    keyFeatures: ["Wet-weather high top", "ZQ Merino wool", "Bio-based water-repellent shield"],
+    verdict: "A high top for damp days at half price.",
+    availability: "in_stock",
+  },
+  {
     id: "p-ca-allbirds-mens-anytime-full-zip-hoodie",
     slug: "ca-allbirds-mens-anytime-full-zip-hoodie-bark-grey",
     name: "Allbirds Men's Anytime Full Zip Hoodie – Bark Grey",
@@ -127,7 +168,7 @@ export const caRetail2 = retail("ca", "CAD", "Allbirds Canada", [
     sourceUrl: "https://www.allbirds.ca/products/mens-anytime-full-zip-hoodie-bark-grey",
     keyFeatures: ["Full-zip hoodie", "Relaxed everyday fit", "Half price when checked"],
     verdict: "A warm layer at half price.",
-    availability: "in_stock",
+    availability: "limited",
   },
   {
     id: "p-ca-allbirds-anytime-no-show-sock-3-pack",
@@ -155,7 +196,7 @@ export const caRetail2 = retail("ca", "CAD", "Allbirds Canada", [
     sourceUrl: "https://www.allbirds.ca/products/mens-canvas-pipers-natural-black-blizzard",
     keyFeatures: ["Canvas court sneaker", "Blizzard (white) sole", "Half price when checked"],
     verdict: "A simple everyday sneaker for indoors or dry days.",
-    availability: "in_stock",
+    availability: "limited",
   },
 ]);
 
@@ -172,7 +213,7 @@ export const auRetail2 = retail("au", "AUD", "Allbirds Australia", [
     sourceUrl: "https://www.allbirds.com.au/products/mens-tree-runner-jet-black-black-sole",
     keyFeatures: ["Eucalyptus tree fibre upper", "Breathable for warm weather", "All-black colourway"],
     verdict: "A breathable summer sneaker that hides dirt.",
-    availability: "in_stock",
+    availability: "out_of_stock",
   },
   {
     id: "p-au-allbirds-womens-tree-runner-jet-black",

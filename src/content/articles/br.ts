@@ -1143,6 +1143,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["Réveillon", "Rio de Janeiro", "Copacabana", "Shows"],
     publishedAt: "2026-11-28T11:00:00-03:00",
+    updatedAt: "2026-12-21T10:45:00-03:00",
     heroImage: "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Confete caindo sobre o público em um show",
     keyTakeaways: [
@@ -1150,6 +1151,7 @@ const drafts: Draft[] = [
       "Entre os nomes confirmados estão Djavan (pela primeira vez no Réveillon de Copacabana), Simone Mendes, Xande de Pilares, Pedro Sampaio e Grupo Revelação.",
       "A queima de fogos em Copacabana dura 12 minutos, com 19 balsas ao longo da orla.",
       "A programação do Palco Rio no dia 31 começa a partir das 18h.",
+      "No metrô, das 19h do dia 31 às 5h do dia 1º só vale o Passaporte Réveillon: R$ 15,80, ida e volta.",
     ],
     body: [
       { type: "p", text: "Resposta rápida: se for a Copacabana, chegue cedo, vá de metrô e combine um ponto de encontro. Os shows começam no fim da tarde e os fogos são à meia-noite." },
@@ -1158,8 +1160,9 @@ const drafts: Draft[] = [
         type: "table",
         head: ["Onde", "Destaques"],
         rows: [
-          ["Palco Rio (Copacabana, em frente ao Copacabana Palace)", "Djavan, Simone Mendes, DJ JP"],
-          ["Outros palcos de Copacabana", "Xande de Pilares, Pedro Sampaio, Grupo Revelação"],
+          ["Palco Rio (Copacabana, em frente ao Copacabana Palace), a partir das 18h", "DJ JP, Djavan, Simone Mendes, Xande de Pilares com o Revelação, convidado surpresa, Pedro Sampaio e Unidos do Viradouro"],
+          ["Palco Amstel Brasilidades (Copacabana)", "Monobloco com a Orquestra Petrobras Sinfônica, Gilsons, BK, Yan e Beija-Flor de Nilópolis"],
+          ["Palco Leme (Copacabana)", "Música gospel, com atrações a confirmar"],
           ["Pela cidade", "Mais de 70 atrações em 13 palcos"],
         ],
       },
@@ -1169,14 +1172,27 @@ const drafts: Draft[] = [
         items: [
           "12 minutos de fogos à meia-noite, a partir de 19 balsas.",
           "Show de drones inspirado em Harry Potter e a Pedra Filosofal, ligado à série da HBO.",
-          "Antes do dia 31, há eventos de samba e shows ao longo da temporada de Réveillon.",
+          "Em 26 de dezembro, Zeca Pagodinho, Alcione e Jorge Aragão fazem show gratuito no Palco Rio.",
+        ],
+      },
+      { type: "h2", id: "metro", text: "Metrô: como funciona o Passaporte Réveillon" },
+      {
+        type: "ul",
+        items: [
+          "Preço: R$ 15,80, com ida e volta. O limite é de 10 passaportes por compra.",
+          "Onde comprar: no app ou no site do MetrôRio, até as 18h de 31 de dezembro, com cartão de crédito ou Pix. A venda na estação Carioca terminou no dia 20.",
+          "A ida é vendida por faixa de horário, com quantidade limitada, e só vale na faixa escolhida.",
+          "Das 19h do dia 31 às 5h do dia 1º, o passaporte é o único meio de embarque aceito. Cartão do MetrôRio, RioCard, Jaé e pagamento por aproximação não valem.",
+          "A ida é com QR code; ao embarcar, você recebe a pulseira da volta.",
+          "A volta sai de Cardeal Arcoverde, Siqueira Campos, Cantagalo, General Osório ou Jardim Oceânico, da meia-noite às 5h.",
+          "Se for a Copacabana antes das 19h, retire a pulseira da volta em uma dessas estações entre 13h e 22h do dia 31.",
         ],
       },
       { type: "h2", id: "dicas", text: "Dicas de transporte e segurança" },
       {
         type: "ul",
         items: [
-          "O metrô funciona em esquema especial; compre o cartão com antecedência.",
+          "Compre o Passaporte Réveillon do metrô com antecedência. O MetrôRio recomenda a estação Siqueira Campos na ida e na volta.",
           "Vias de Copacabana são fechadas para carros à tarde.",
           "Leve pouco: documento, cartão e celular em bolsa fechada à frente do corpo.",
           "Combine um ponto de encontro — o sinal de celular costuma falhar.",
@@ -1185,16 +1201,19 @@ const drafts: Draft[] = [
     ],
     faq: [
       { question: "Quem vai tocar no Réveillon de Copacabana 2027?", answer: "Entre os confirmados estão Djavan, Simone Mendes, Xande de Pilares, Pedro Sampaio e Grupo Revelação." },
+      { question: "Quanto custa o metrô no Réveillon de Copacabana?", answer: "O Passaporte Réveillon 2027 custa R$ 15,80, com ida e volta, e é obrigatório das 19h de 31 de dezembro às 5h de 1º de janeiro." },
       { question: "Quanto tempo dura a queima de fogos em Copacabana?", answer: "12 minutos, com 19 balsas ao longo da orla." },
       { question: "Quantos palcos terá o Réveillon do Rio?", answer: "13 palcos pela cidade, três deles em Copacabana." },
       { question: "A que horas começam os shows no dia 31?", answer: "No Palco Rio, a programação começa a partir das 18h." },
     ],
     sources: [
+      { name: "MetrôRio — Réveillon 2027", url: "https://www.metrorio.com.br/reveillon" },
+      { name: "Riotur — Rio Réveillon 2027: programação completa", url: "https://www.riotur.rio/noticias/rio-reveillon-2027-programacao" },
       { name: "SBT News — Réveillon no Rio terá Djavan, Simone Mendes e Pedro Sampaio", url: "https://sbtnews.sbt.com.br/noticia/brasil/reveillon-no-rio-tera-djavan-simone-mendes-e-pedro-sampaio" },
       { name: "Diário do Rio — Prefeitura anuncia Djavan no Réveillon de Copacabana", url: "https://diariodorio.com/agenda/2026/10/27/prefeitura-do-rio-anuncia-djavan-pela-primeira-vez-no-reveillon-de-copacabana.html" },
       { name: "CNN Brasil — Como será o Réveillon no Rio de Janeiro", url: "https://www.cnnbrasil.com.br/nacional/sudeste/rj/como-sera-o-reveillon-no-rio-de-janeiro-virada-tera-de-samba-a-gospel/" },
     ],
-    methodology: "Reunido a partir de SBT News, Diário do Rio e CNN Brasil, conferido em 28 de novembro de 2026. Consulte a Riotur para a grade final.",
+    methodology: "Reunido a partir de SBT News, Diário do Rio e CNN Brasil, conferido em 28 de novembro de 2026. Atrações por palco (Riotur) e regras do metrô (MetrôRio) conferidas em 21 de dezembro de 2026.",
   },
   {
     id: "br-lollapalooza-2027",
