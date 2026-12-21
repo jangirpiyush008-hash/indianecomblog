@@ -2426,6 +2426,76 @@ const drafts: Draft[] = [
     ],
     methodology: "Availability, features and privacy terms from OpenAI's announcement and Help Center, read 15 December 2026. We will update this page when Pro access reaches the UK.",
   },
+  {
+    id: "gb-boe-rate-decision-december-2026",
+    slug: "bank-of-england-interest-rate-decision-december-2026",
+    title: "Bank of England holds interest rates at 4%: what the December 2026 decision means for you",
+    seoTitle: "Bank of England Holds Rates at 4%: December 2026 Decision",
+    subtitle: "The vote was 5–4, with four members wanting a rise to 4.25%. The next decision is on 4 February 2027.",
+    excerpt:
+      "The Bank of England held Bank Rate at 4% in December 2026 by a 5–4 vote. What it means for mortgages and savings, and why February matters.",
+    category: "money",
+    tags: ["Bank of England", "Interest Rates", "Mortgages", "Savings"],
+    publishedAt: "2026-12-21T14:00:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Tall glass office buildings seen from the street",
+    keyTakeaways: [
+      "Bank Rate stays at 4%. The decision was published on 17 December 2026.",
+      "The Monetary Policy Committee split 5–4: four members voted to raise the rate to 4.25%.",
+      "The Bank says another increase as soon as February is possible.",
+      "The next decision is due on 4 February 2027.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: the Bank of England kept Bank Rate at 4% in December, so a mortgage that directly tracks it doesn't change because of this decision. But the vote was close, and the Bank has said rates could go up again as soon as its next decision on 4 February 2027." },
+      { type: "h2", id: "vote", text: "How the committee voted" },
+      { type: "p", text: "The nine-member Monetary Policy Committee (MPC) finished its meeting on 16 December and published the result the next day." },
+      {
+        type: "table",
+        head: ["Vote", "Members"],
+        rows: [
+          ["Hold at 4% (5)", "Andrew Bailey, Sarah Breeden, Swati Dhingra, Dave Ramsden, Alan Taylor"],
+          ["Raise to 4.25% (4)", "Megan Greene, Clare Lombardelli, Catherine L Mann, Huw Pill"],
+        ],
+      },
+      { type: "h2", id: "why", text: "Why it held" },
+      {
+        type: "ul",
+        items: [
+          "Rates had only just gone up. The Bank raised Bank Rate in November and judged that the evidence since then didn't justify a second rise in a row.",
+          "Inflation is still well above the 2% target: CPI was 3.6% in November and services inflation was 3.7%, both unchanged from October.",
+          "Energy prices have fallen since the November meeting, though they remain higher than before the conflict that pushed them up.",
+          "The Bank now expects inflation to rise to around 4% by mid-2027, a lower peak than it forecast in November.",
+        ],
+      },
+      { type: "h2", id: "mortgages", text: "What it means for your mortgage" },
+      {
+        type: "ul",
+        items: [
+          "Tracker mortgage: if yours follows Bank Rate, there is no change from this decision. A rise in February would feed through under the terms of your deal.",
+          "Standard variable rate: your lender sets this rate and can change it at other times, so check any letters or messages from them.",
+          "Fixed rate: your payments stay the same until the deal ends. New fixed deals are priced on where markets expect rates to go, so they can move without a change in Bank Rate.",
+          "Remortgaging soon: the Bank says quoted mortgage rates on its benchmark deals have risen by 1.2 to 1.3 percentage points since February, so compare offers before your current deal ends.",
+        ],
+      },
+      { type: "h2", id: "savings", text: "What it means for savings" },
+      { type: "p", text: "Easy-access rates are variable, and banks can change them whether or not Bank Rate moves. With inflation at 3.6%, an account paying less than that is losing value in real terms. Check what your account pays now, not the rate you opened it with." },
+      { type: "h2", id: "next", text: "What to watch before February" },
+      { type: "p", text: "The MPC says it will look closely at pay, how companies set prices and how much spare capacity there is in the economy. February also brings a new Monetary Policy Report with updated forecasts. Household energy costs are set to rise too: Ofgem's price cap for January to March goes up by about 26% to £2,166." },
+    ],
+    faq: [
+      { question: "What is the Bank of England interest rate now?", answer: "4%. The Bank kept it unchanged in the decision published on 17 December 2026." },
+      { question: "When is the next Bank of England interest rate decision?", answer: "4 February 2027." },
+      { question: "Will interest rates go up in February 2027?", answer: "It isn't decided. The Bank says a further increase as soon as February is possible, depending on the evidence about inflation." },
+      { question: "Will my mortgage payment change?", answer: "Not because of this decision if you're on a fixed rate or a mortgage that tracks Bank Rate. Lenders can change standard variable rates at any time." },
+      { question: "How did the MPC vote in December 2026?", answer: "5–4 to hold at 4%. Megan Greene, Clare Lombardelli, Catherine L Mann and Huw Pill voted for 4.25%." },
+    ],
+    sources: [
+      { name: "Bank of England — Monetary Policy Summary and Minutes, December 2026", url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026" },
+      { name: "Bank of England — Interest rates and Bank Rate", url: "https://www.bankofengland.co.uk/monetary-policy/the-interest-rate-bank-rate" },
+      { name: "Stock Analysis — Bank of England holds rates", url: "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/" },
+    ],
+    methodology: "Decision, vote, inflation figures and guidance taken from the Bank of England's December 2026 summary and minutes, checked 21 December 2026. General information, not financial advice.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

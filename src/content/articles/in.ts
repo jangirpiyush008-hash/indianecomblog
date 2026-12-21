@@ -3249,6 +3249,80 @@ const drafts: Draft[] = [
     ],
     methodology: "Availability, setup steps, limits and privacy terms from OpenAI's announcement and Help Center, read 15 December 2026. Indian plan prices are not listed because OpenAI's pages don't state them.",
   },
+  {
+    id: "in-used-vehicle-transfer-rules-2027",
+    slug: "used-vehicle-sale-transfer-rules-january-2027",
+    title: "Selling a used car or bike to a dealer: the new rules from 1 January 2027",
+    seoTitle: "Used Vehicle Sale and Transfer Rules From 1 January 2027",
+    subtitle: "Owners get 10 days to take a vehicle back, dealer-to-dealer moves go on VAHAN, and ownership shifts to the dealer after six months.",
+    excerpt:
+      "From 1 January 2027, owners who hand a used car or bike to an authorised dealer get 10 days to take it back. Pending challans will block the transfer.",
+    category: "money",
+    tags: ["Used Cars", "VAHAN", "RC Transfer", "MoRTH", "Form 29C"],
+    publishedAt: "2026-12-21T19:30:00+05:30",
+    heroImage: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A person signing documents at a desk",
+    keyTakeaways: [
+      "The Central Motor Vehicles (Eighteenth Amendment) Rules, 2026 take effect on 1 January 2027.",
+      "You get 10 days from submitting Form 29C to take your vehicle back from an authorised dealer.",
+      "If the vehicle is still unsold after six months, ownership moves automatically to the dealer holding it.",
+      "Vehicles with pending challans, a live loan, or no valid registration, insurance or PUC can't be handed over.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: from 1 January 2027, if you hand your car or bike to an authorised dealer to sell, you have 10 days to change your mind. If the dealer hasn't sold it within six months, ownership moves to the dealer automatically. Clear your challans and loan first, because either will block the handover." },
+      { type: "h2", id: "what-changed", text: "What the new rules say" },
+      { type: "p", text: "The Ministry of Road Transport and Highways announced the rules on 16 December 2026. They cover used vehicles sold through authorised dealers, and the paperwork runs through the VAHAN portal." },
+      {
+        type: "table",
+        head: ["Step", "Rule from 1 January 2027"],
+        rows: [
+          ["You hand over the vehicle", "Intimation through Form 29C, with no fee for the owner"],
+          ["First 10 days", "You can take it back. The dealer can't sell it or pass it to another dealer"],
+          ["Dealer passes it to another dealer", "Must be reported online in the new Form 29CA; ₹200 fee"],
+          ["Number of dealer-to-dealer moves", "Two at most, including a return to an earlier dealer"],
+          ["Sale to the new owner", "Ownership transferred through Form 30"],
+          ["Six months without a transfer", "Ownership moves automatically to the dealer holding the vehicle"],
+        ],
+      },
+      { type: "h2", id: "six-months", text: "Why the six-month rule matters" },
+      { type: "p", text: "Until ownership is transferred, a vehicle left with a dealer stays registered in your name. Under the new rules it can't stay that way indefinitely. The six months run from the day Form 29C is submitted, and moving the vehicle between dealers doesn't restart the clock. The registering authority will also tell you electronically whenever one dealer passes it to another." },
+      { type: "h2", id: "blocked", text: "Vehicles you can't hand over" },
+      {
+        type: "ul",
+        items: [
+          "No valid registration, insurance or Pollution Under Control (PUC) certificate.",
+          "Pending challans, tax demands or unpaid user fees.",
+          "Still under a hire-purchase, lease or hypothecation (loan) agreement.",
+          "Involved in a criminal case, an accident case or a case about prohibited goods.",
+        ],
+      },
+      { type: "p", text: "The final transfer to a buyer can also be stopped by invalid registration, insurance or PUC papers, pending challans or unpaid user fees." },
+      { type: "h2", id: "checklist", text: "Before you hand over the keys" },
+      {
+        type: "ol",
+        items: [
+          "Ask the dealer for its authorisation certificate. State Transport Authorities will issue these electronically.",
+          "Pay pending challans and check that your insurance and PUC are valid.",
+          "If you had a vehicle loan, close it and get the hypothecation removed from the RC.",
+          "Make sure Form 29C is submitted, and note the date. Your 10 days and the six months both start there.",
+          "Keep copies of everything until the RC shows the new owner.",
+        ],
+      },
+    ],
+    faq: [
+      { question: "When do the new used-vehicle rules start?", answer: "On 1 January 2027, under the Central Motor Vehicles (Eighteenth Amendment) Rules, 2026." },
+      { question: "Can I take my car back after giving it to a dealer?", answer: "Yes, within 10 days of submitting Form 29C. The dealer can't sell it or move it to another dealer in that time." },
+      { question: "What happens if the dealer doesn't sell my vehicle?", answer: "If ownership hasn't been transferred within six months of Form 29C, it moves automatically to the authorised dealer holding the vehicle." },
+      { question: "Can I sell a vehicle with pending challans to a dealer?", answer: "No. Vehicles with pending challans, tax demands or unpaid user fees can't be transferred to an authorised dealer under the new rules." },
+      { question: "Is there a fee for the owner?", answer: "No fee is prescribed for telling the authority that you've handed a vehicle to a dealer or taken it back. A dealer-to-dealer transfer costs ₹200." },
+    ],
+    sources: [
+      { name: "PIB — Sale and transfer of used vehicles through authorised dealers (16 December 2026)", url: "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2350384&reg=3&lang=1" },
+      { name: "Deccan Herald — Unpaid challans, invalid papers to block used vehicle transfers", url: "https://www.deccanherald.com/india/unpaid-challans-invalid-papers-to-block-used-vehicle-transfers-from-jan-2027-under-new-rules-4256802" },
+      { name: "ETV Bharat — Govt notifies new rules for used-vehicle transfer and sale", url: "https://www.etvbharat.com/en/technology/govt-notifies-new-rules-for-used-vehicle-transfer-sale-to-improve-transparency-accountability-enn26121606715" },
+    ],
+    methodology: "Rules, forms, time limits and fees taken from the ministry's press release on PIB, checked 21 December 2026. We have not read the gazette notification itself.",
+  },
 ];
 
 export const articles = buildArticles("in", drafts);
