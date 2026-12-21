@@ -2,6 +2,19 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-21 — 21 Dec plan applied (commit 48193df; plan: content-ops/plans/2026-12-21.md)
+- NEW sa `saudi-electricity-water-tariff-january-2027`: homes 21/33 halalas per kWh, fixed charge SR70–100, four water and wastewater tiers, meter fees, worked bills. Sources: Saudi Gazette, Ajel, Al-Weeam, Renewable Vision.
+- NEW au `centrelink-payments-january-2027-youth-allowance-austudy-rates`: 3.9% rise on 1 January. Sources: Services Australia, Minister for Social Services, SBS News.
+- au `boxing-day-test-2026-australia-new-zealand-mcg`: series score, injuries, squads. Source: cricket.com.au.
+- fr `smic-hausse-decembre-2026-montant-net-brut`: no rise on 1 January outside Mayotte (€10.03). Sources: decree 2026-1196, MoneyVox.
+- in `ott-releases-this-week-december-27-2026`: replaces the 14–20 December page; older OTT URLs redirect here. Sources: India TV, Esquire India, 123telugu.
+- br `reveillon-rio-2027-copacabana-atracoes-fogos`: metro pass rules (R$ 15,80) and line-up by stage; corrected three acts to Palco Rio. Sources: MetrôRio, Riotur.
+- in `best-anc-earbuds-under-2500-india`: Prime 700 ANC ₹1,599, Prime 702 ANC ₹1,999 and Nirvana Ivy ₹2,299; Zenith Pro back at ₹2,499; Rockerz 430 Gen 2 (sold out) replaced with Rockerz 421 Gen 2 ₹1,199.
+- in `amoled-smartwatch-under-6000-boat-vs-noise`: MRPs corrected, Noise prices by colour. in `check-bis-crs-r-number-isi-mark-electronics`: 35W GaN charger ₹549.
+- au, ca and gb Allbirds guides: sold-out and nearly sold-out shoes removed; ca adds women's Wool Runner NZ Waterproof and men's Wool Runner-up Mizzle; gb adds men's Wool Dasher Mizzle Deep Navy. Prices from each store, 21 December.
+- Bank of England, used-vehicle, US state-law, NHL and Oscars items in this plan were already published by the 19 December run (8111b00), so they were not repeated.
+- Social: 6 posts each on X and Facebook; URLs in content-ops/social/2026-12-21.md.
+
 ## 2026-12-21 — 19 Dec plan applied (commit 8111b00; plan: content-ops/plans/2026-12-19.md)
 - NEW gb `bank-of-england-interest-rate-decision-december-2026`: Bank Rate held at 4%, 5–4 (Greene, Lombardelli, Mann and Pill for 4.25%); next decision 4 Feb 2027. Source: BoE December 2026 summary and minutes.
 - NEW in `used-vehicle-sale-transfer-rules-january-2027`: 10-day take-back window, Form 29CA for dealer-to-dealer moves (max two, ₹200), automatic ownership transfer after six months, blocked by pending challans or loans. Sources: PIB release 2350384, Deccan Herald, ETV Bharat.
