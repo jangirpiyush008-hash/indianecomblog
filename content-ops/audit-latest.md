@@ -1,6 +1,6 @@
-# Content audit — 2026-12-17
+# Content audit — 2026-12-21
 
-Articles: **392** · due for a check today: **307**
+Articles: **394** · due for a check today: **307**
 
 ## Monitoring schedule (articles per class)
 
@@ -13,326 +13,322 @@ Articles: **392** · due for a check today: **307**
 | AI tools and technology | 7 days | 10 | 9 | 9 | 9 | 11 | 11 | 7 | 10 | 9 | 11 | 96 |
 | Travel advisories, visas and travel prices | 7 days | 6 | 5 | 5 | 5 | 6 | 5 | 3 | 4 | 5 | 3 | 47 |
 | Government policies and regulations | 7 days | 7 | 4 | 5 | 7 | 3 | 4 | 7 | 4 | 7 | 2 | 50 |
-| Banking, tax and financial rates | 7 days | 5 | 5 | 6 | 6 | 5 | 7 | 8 | 6 | 5 | 6 | 59 |
+| Banking, tax and financial rates | 7 days | 5 | 5 | 6 | 6 | 6 | 7 | 8 | 6 | 6 | 6 | 61 |
 | Health guidelines | 7 days | 2 | 2 | 1 | 1 | 0 | 1 | 3 | 2 | 3 | 1 | 16 |
 | Lifestyle and seasonal content | 30 days | 2 | 5 | 5 | 4 | 8 | 6 | 3 | 2 | 2 | 6 | 43 |
 
 ## Due now
 
-- `in` **sports-events** — Cricket World Cup 2027: dates, venues, format and India's path (`cricket-world-cup-2027-dates-venues-format`), last checked 2026-12-08, 8 days overdue
-- `au` **sports-events** — Rugby World Cup 2027 in Australia: dates, host cities and tickets (`rugby-world-cup-2027-dates-host-cities-tickets`), last checked 2026-12-10, 6 days overdue
-- `ca` **sports-events** — Canada Winter Games 2027: Quebec City hosts from February 27 to March 14 (`canada-winter-games-2027-quebec-city`), last checked 2026-12-10, 6 days overdue
-- `fr` **sports-events** — Tour de France 2027 : Grand Départ d'Édimbourg, dates et grandes lignes du parcours (`tour-de-france-2027-parcours-grand-depart-edimbourg`), last checked 2026-12-10, 6 days overdue
-- `fr` **sports-events** — Tournoi des Six Nations 2027 : le calendrier du XV de France (`tournoi-six-nations-2027-calendrier-xv-de-france`), last checked 2026-12-10, 6 days overdue
-- `gb` **sports-events** — Six Nations 2027 fixtures: dates, kick-off times and the big games (`six-nations-2027-fixtures-dates-kick-off-times`), last checked 2026-12-10, 6 days overdue
-- `in` **sports-events** — Border-Gavaskar Trophy 2027: India vs Australia five-Test schedule and venues (`border-gavaskar-trophy-2027-india-vs-australia-schedule`), last checked 2026-12-10, 6 days overdue
-- `ae` **sports-events** — Abu Dhabi Grand Prix 2026 result: Verstappen wins as Antonelli takes the title (`abu-dhabi-grand-prix-2026-dates-tickets-concerts`), last checked 2026-12-12, 3 days overdue
-- `us` **sports-events** — NBA Christmas Day 2026: all five games, tip-off times and how to watch (`nba-christmas-day-2026-schedule-how-to-watch`), last checked 2026-12-12, 3 days overdue
-- `ae` **shopping-deals** — Dubai Shopping Festival 2026–27: dates and what to expect from the 32nd edition (`dubai-shopping-festival-2026-2027-dates`), last checked 2026-12-14, 2 days overdue
-- `ca` **sports-events** — NHL outdoor games 2026–27: Winter Classic, Stadium Series and how to watch in Canada (`nhl-outdoor-games-2026-27-winter-classic-stadium-series`), last checked 2026-12-13, 2 days overdue
-- `au` **sports-events** — Boxing Day Test 2026: Australia v New Zealand at the MCG (`boxing-day-test-2026-australia-new-zealand-mcg`), last checked 2026-12-15, 1 days overdue
-- `ca` **sports-events** — World Juniors 2027 in Edmonton and Red Deer: schedule and Canada's games (`world-juniors-2027-edmonton-red-deer-schedule`), last checked 2026-12-15, 1 days overdue
-- `de` **sports-events** — Handball-WM 2027 in Deutschland: Spielplan, Spielorte und Tickets (`handball-wm-2027-spielplan-spielorte-tickets`), last checked 2026-12-15, 1 days overdue
-- `de` **sports-events** — Vierschanzentournee 2026/27: Termine, Neuerungen und Übertragung (`vierschanzentournee-2026-27-termine-tv`), last checked 2026-12-15, 1 days overdue
-- `au` **sports-events** — Australian Open 2027: dates, tickets and tips for Melbourne Park (`australian-open-2027-dates-tickets-guide`), last checked 2026-12-16, due today
-- `au` **sports-events** — BBL|16: Big Bash 2026–27 dates, Chennai opener and Australia Day final (`bbl-2026-27-big-bash-schedule-dates`), last checked 2026-12-16, due today
-- `gb` **sports-events** — World Darts Championship 2026/27: dates, the new Great Hall venue and how to watch (`world-darts-championship-2026-27-dates-ally-pally`), last checked 2026-12-15, due today
-- `in` **sports-events** — WPL 2027: Women's Premier League dates, auction and what's new (`wpl-2027-dates-auction-venues`), last checked 2026-12-16, due today
-- `sa` **sports-events** — Saudi Cup 2027: date, prize money and how to attend (`saudi-cup-2027-date-prize-money-tickets`), last checked 2026-12-16, due today
-- `us` **sports-events** — Super Bowl LXI: date, venue and how to watch on ESPN, ABC and Disney+ (`super-bowl-2027-date-how-to-watch`), last checked 2026-12-16, due today
-- `ae` **policy** — UAE consumer rights: returns, refunds and how to complain (`uae-consumer-rights-returns-refunds`), last checked 2026-11-27, 13 days overdue
-- `ae` **ai-tech** — U-Ask: how to use the UAE government's AI assistant for public services (`u-ask-uae-government-ai-assistant`), last checked 2026-11-27, 13 days overdue
-- `ae` **ai-tech** — AI is now a school subject in the UAE: what children learn, from kindergarten to Grade 12 (`uae-ai-curriculum-schools-explained`), last checked 2026-11-27, 13 days overdue
-- `ae` **ai-tech** — Deepfake calls and fake officials: how to protect yourself from AI scams in the UAE (`deepfake-scams-uae-dubai-police-advice`), last checked 2026-11-27, 13 days overdue
-- `au` **ai-tech** — The 'Hi Mum' scam now has a voice: how to handle AI voice-clone calls (`ai-voice-cloning-hi-mum-scams`), last checked 2026-11-27, 13 days overdue
-- `au` **finance-rates** — Payday Super is here: your employer now pays super with your wages (`payday-super-what-employees-should-check`), last checked 2026-11-27, 13 days overdue
-- `au` **finance-rates** — Your tax cut from 1 July 2026: the 16% rate is now 15%, then 14% in 2027 (`tax-cut-15-percent-july-2026`), last checked 2026-11-27, 13 days overdue
-- `au` **ai-tech** — AI companion chatbots now need age checks in Australia: what changed in March 2026 (`ai-companion-chatbots-age-checks-australia`), last checked 2026-11-27, 13 days overdue
-- `au` **ai-tech** — NSWEduChat: the AI tool now in NSW public schools, explained for parents (`nsweduchat-ai-tool-nsw-schools`), last checked 2026-11-27, 13 days overdue
-- `au` **ai-tech** — Australia's National AI Plan and new AI Safety Institute, explained (`national-ai-plan-ai-safety-institute-explained`), last checked 2026-11-27, 13 days overdue
-- `au` **ai-tech** — eSafety's crackdown on 'nudify' apps: how to report deepfake abuse (`esafety-nudify-apps-deepfake-abuse-report`), last checked 2026-11-27, 13 days overdue
-- `au` **health** — Can you trust your sunscreen's SPF? What the CHOICE tests and TGA found (`sunscreen-spf-choice-test-tga-what-to-buy`), last checked 2026-11-27, 13 days overdue
-- `br` **ai-tech** — Celular roubado? Como usar o Celular Seguro para bloquear tudo de uma vez (`celular-seguro-bloquear-celular-roubado`), last checked 2026-11-26, 13 days overdue
-- `ca` **ai-tech** — Spam texts and telemarketing calls in Canada: 7726 and the National Do Not Call List (`stop-spam-texts-calls-canada`), last checked 2026-11-26, 13 days overdue
-- `de` **ai-tech** — Schockanruf mit KI-Stimme: So erkennen Sie den neuen Enkeltrick (`ki-stimmen-betrug-schockanruf-enkeltrick`), last checked 2026-11-27, 13 days overdue
-- `gb` **ai-tech** — Scam text or call? How to report it in the UK with 7726 (`report-scam-texts-calls-7726`), last checked 2026-11-26, 13 days overdue
-- `in` **ai-tech** — Bhashini: the government's free AI app for translating Indian languages (`bhashini-app-indian-language-translation`), last checked 2026-11-27, 13 days overdue
-- `sa` **ai-tech** — HUMAIN Chat: Saudi Arabia's Arabic-first AI assistant, explained (`humain-chat-arabic-ai-app`), last checked 2026-11-27, 13 days overdue
-- `us` **ai-tech** — How to cut down robocalls: the Do Not Call Registry and what it can't do (`stop-robocalls-do-not-call-registry`), last checked 2026-11-26, 13 days overdue
-- `ae` **finance-rates** — UAE end-of-service gratuity: how it's calculated, with an example (`uae-gratuity-calculation-end-of-service`), last checked 2026-11-27, 12 days overdue
-- `ae` **ai-tech** — TAMM's AI assistant: how to get Abu Dhabi government services done by chat (`tamm-ai-assistant-abu-dhabi-government-services`), last checked 2026-11-27, 12 days overdue
-- `ae` **ai-tech** — Is ChatGPT Plus free for UAE residents? What's actually true (`is-chatgpt-plus-free-in-uae-fact-check`), last checked 2026-11-27, 12 days overdue
-- `ae` **policy** — UAE single-use plastic ban 2026: which items are now banned (`uae-single-use-plastic-ban-2026-what-changes`), last checked 2026-11-27, 12 days overdue
-- `ae` **health** — Premarital genetic testing in the UAE: what Emirati couples need to know (`uae-premarital-genetic-testing-emiratis-explained`), last checked 2026-11-27, 12 days overdue
-- `ae` **health** — Mandatory health insurance in the UAE: what employers and workers need to know (`uae-mandatory-health-insurance-private-sector-domestic-workers`), last checked 2026-11-28, 12 days overdue
-- `au` **health** — Bulk billing for everyone: what changed and how to find a bulk-billing GP (`bulk-billing-all-australians-find-bulk-billing-gp`), last checked 2026-11-28, 12 days overdue
-- `br` **entertainment-releases** — Feriados 2027: calendário completo e os feriadões para planejar (`feriados-2027-feriadoes`), last checked 2026-11-27, 12 days overdue
-- `br` **finance-rates** — Isenção do IR até R$ 5 mil: como funciona e quem ganha até R$ 7.350 também paga menos (`isencao-imposto-de-renda-ate-5-mil`), last checked 2026-11-27, 12 days overdue
-- `br` **policy** — Pix Automático: como funciona o substituto do débito automático (`pix-automatico-como-funciona`), last checked 2026-11-27, 12 days overdue
-- `br` **ai-tech** — Conta gov.br prata e ouro: como subir de nível e por que vale a pena (`conta-gov-br-nivel-prata-ouro`), last checked 2026-11-27, 12 days overdue
-- `br` **ai-tech** — Golpe do falso parente com voz clonada por IA: como reconhecer e se proteger (`golpe-falso-parente-voz-clonada-ia`), last checked 2026-11-27, 12 days overdue
-- `br` **ai-tech** — Meta AI no WhatsApp: o que ela faz, dá para desativar e como limitar (`meta-ai-whatsapp-o-que-e-como-limitar`), last checked 2026-11-27, 12 days overdue
-- `br` **ai-tech** — Modo IA do Google em português: como usar (e como evitar) (`modo-ia-google-portugues-como-usar`), last checked 2026-11-27, 12 days overdue
-- `br` **ai-tech** — ECA Digital: o que a nova lei muda para crianças, pais e apps (`eca-digital-lei-15211-o-que-muda-para-pais`), last checked 2026-11-27, 12 days overdue
-- `br` **health** — Farmácia Popular: todos os remédios do programa são grátis — veja como retirar (`farmacia-popular-remedios-gratis-como-retirar`), last checked 2026-11-27, 12 days overdue
-- `ca` **ai-tech** — AI voice cloning is supercharging the grandparent scam. Here's how to protect your family (`ai-voice-cloning-grandparent-scams`), last checked 2026-11-27, 12 days overdue
-- `ca` **finance-rates** — Canadian Dental Care Plan: who qualifies and what you'll pay (`canadian-dental-care-plan-eligibility`), last checked 2026-11-27, 12 days overdue
-- `ca` **finance-rates** — Canada Child Benefit 2026–27: up to $8,157 per child under 6 (`canada-child-benefit-2026-27-amounts`), last checked 2026-11-27, 12 days overdue
-- `ca` **ai-tech** — The CRA's AI chatbot: what it can answer, and what not to type into it (`cra-ai-chatbot-how-to-use`), last checked 2026-11-27, 12 days overdue
-- `ca` **ai-tech** — Deepfake ads of politicians and celebrities are selling fake investments in Canada (`deepfake-investment-scam-ads-canada`), last checked 2026-11-27, 12 days overdue
-- `ca` **ai-tech** — Canada's 'AI for All' strategy: what it means for you (`canada-ai-for-all-national-ai-strategy-explained`), last checked 2026-11-27, 12 days overdue
-- `ca` **ai-tech** — How to spot AI-generated images, video and voice: Canada's checklist (`how-to-spot-ai-generated-images-video-canada`), last checked 2026-11-27, 12 days overdue
-- `ca` **policy** — Winter tire rules in Canada: Quebec, B.C. and the rest of the country (`winter-tire-rules-canada-quebec-bc`), last checked 2026-11-27, 12 days overdue
-- `ca` **health** — Carbon monoxide in winter: alarms, symptoms and what to do (`carbon-monoxide-safety-alarms-symptoms-winter-canada`), last checked 2026-11-27, 12 days overdue
-- `de` **ai-tech** — Elektronische Patientenakte: So nutzen Sie die ePA – oder widersprechen ihr (`elektronische-patientenakte-epa-nutzen-widersprechen`), last checked 2026-11-27, 12 days overdue
-- `de` **ai-tech** — KI-Verordnung: Seit August 2026 müssen Deepfakes gekennzeichnet werden (`ki-verordnung-kennzeichnungspflicht-deepfakes`), last checked 2026-11-27, 12 days overdue
-- `de` **ai-tech** — Meta nutzt Ihre Beiträge für KI: So widersprechen Sie bei Facebook und Instagram (`meta-ki-training-widersprechen`), last checked 2026-11-27, 12 days overdue
-- `de` **ai-tech** — telli: der KI-Chatbot für Schulen – was Eltern und Lehrkräfte wissen sollten (`telli-ki-chatbot-schulen-erklaert`), last checked 2026-11-27, 12 days overdue
-- `de` **ai-tech** — Deepfake-Werbung mit Promis: So erkennen und melden Sie die Fälschungen (`deepfake-werbung-promis-erkennen-melden`), last checked 2026-11-27, 12 days overdue
-- `de` **policy** — Winterreifenpflicht: Warum nur noch das Alpine-Symbol zählt (`winterreifenpflicht-alpine-symbol-bussgeld`), last checked 2026-11-27, 12 days overdue
-- `fr` **ai-tech** — France Identité : votre carte d'identité et votre permis sur smartphone, mode d'emploi (`france-identite-carte-identite-permis-smartphone`), last checked 2026-11-27, 12 days overdue
-- `fr` **ai-tech** — Le Chat de Mistral AI : l'assistant IA français, gratuit ou Pro ? (`le-chat-mistral-gratuit-ou-pro`), last checked 2026-11-27, 12 days overdue
-- `fr` **ai-tech** — AI Act : depuis août 2026, les deepfakes doivent être signalés (`ai-act-deepfakes-etiquetage-obligatoire`), last checked 2026-11-27, 12 days overdue
-- `fr` **ai-tech** — Meta entraîne son IA avec vos publications : comment vous y opposer (`meta-ia-s-opposer-entrainement-donnees`), last checked 2026-11-27, 12 days overdue
-- `fr` **ai-tech** — MIA Seconde : l'IA de l'Éducation nationale pour réviser maths et français (`mia-seconde-ia-lycee-maths-francais`), last checked 2026-11-27, 12 days overdue
-- `fr` **ai-tech** — Objectif IA : la formation gratuite pour comprendre l'intelligence artificielle (`objectif-ia-formation-gratuite-intelligence-artificielle`), last checked 2026-11-27, 12 days overdue
-- `fr` **health** — Mon soutien psy : 12 séances chez le psychologue remboursées, sans ordonnance (`mon-soutien-psy-12-seances-remboursees`), last checked 2026-11-27, 12 days overdue
-- `gb` **policy** — Bank holidays 2027: the full list for England, Wales, Scotland and Northern Ireland (`bank-holidays-2027-long-weekends`), last checked 2026-11-27, 12 days overdue
-- `gb` **ai-tech** — 'Mum, I'm in trouble': how AI voice-clone scams work and how to beat them (`ai-voice-cloning-scam-calls`), last checked 2026-11-27, 12 days overdue
-- `gb` **ai-tech** — Are AI chatbots covered by the Online Safety Act? What Ofcom says (`ofcom-ai-chatbots-online-safety-act`), last checked 2026-11-27, 12 days overdue
-- `gb` **ai-tech** — Decided by a computer? Your rights over automated decisions in the UK (`automated-decisions-rights-uk`), last checked 2026-11-27, 12 days overdue
-- `gb` **ai-tech** — GOV.UK Chat: how to use the government's AI assistant in the GOV.UK app (`gov-uk-chat-ai-assistant-gov-uk-app`), last checked 2026-11-27, 12 days overdue
-- `gb` **product-prices** — Free AI training for every UK adult: how the AI Skills Hub works (`free-ai-training-uk-ai-skills-hub`), last checked 2026-11-27, 12 days overdue
-- `gb` **health** — The UK's junk food ad ban: what's banned on TV and online since January (`junk-food-advertising-ban-uk-9pm-watershed`), last checked 2026-11-27, 12 days overdue
-- `in` **finance-rates** — The new Income-tax Act, 2025 is in force: what 'Tax Year' means for you (`new-income-tax-act-2025-tax-year-explained`), last checked 2026-11-27, 12 days overdue
-- `in` **ai-tech** — The new Aadhaar app: share your Aadhaar without photocopies, lock biometrics and more (`new-aadhaar-app-features-maadhaar`), last checked 2026-11-27, 12 days overdue
-- `in` **finance-rates** — Ayushman Vay Vandana card: ₹5 lakh free health cover for everyone aged 70+ (`ayushman-vay-vandana-card-70-plus`), last checked 2026-11-27, 12 days overdue
-- `in` **product-prices** — SOAR: the free government AI courses for school students and teachers (`soar-free-ai-courses-skill-india-students-teachers`), last checked 2026-11-27, 12 days overdue
-- `in` **health** — ABHA health account: what it is, how to create one, and is it worth it? (`abha-health-account-how-to-create-benefits`), last checked 2026-11-28, 12 days overdue
-- `sa` **policy** — Shopping online in Saudi Arabia: your 7-day return right and other protections (`saudi-online-shopping-return-rights`), last checked 2026-11-27, 12 days overdue
-- `sa` **travel-rules** — Riyadh Metro fares: the 2-hour ticket, passes and annual tickets explained (`riyadh-metro-fares-passes-guide`), last checked 2026-11-27, 12 days overdue
-- `sa` **travel-rules** — Umrah for residents: how to book your permit on Nusuk (`umrah-permit-nusuk-residents-guide`), last checked 2026-11-27, 12 days overdue
-- `sa` **policy** — Your job contract on Qiwa: how to check, approve or reject it (`qiwa-employment-contract-check-approve`), last checked 2026-11-27, 12 days overdue
-- `sa` **finance-rates** — Saudi Premium Residency: the categories and who they're for (`saudi-premium-residency-categories`), last checked 2026-11-27, 12 days overdue
-- `sa` **ai-tech** — SDAIA's deepfake guidelines: how Saudi Arabia says to spot and handle fake media (`sdaia-deepfake-guidelines-saudi`), last checked 2026-11-27, 12 days overdue
-- `sa` **ai-tech** — SAMAI: the free AI training for Saudi citizens, explained (`samai-one-million-saudis-ai-free-training`), last checked 2026-11-27, 12 days overdue
-- `sa` **ai-tech** — ALLaM: Saudi Arabia's Arabic AI model and where you can use it (`allam-saudi-arabic-ai-model-explained`), last checked 2026-11-27, 12 days overdue
-- `sa` **ai-tech** — Google AI Mode in Arabic: how to use it in Saudi Arabia (`google-ai-mode-arabic-how-to-use`), last checked 2026-11-27, 12 days overdue
-- `sa` **health** — Sehhaty app guide: appointments, sick leave, vaccines and prescriptions (`sehhaty-app-guide-appointments-sick-leave`), last checked 2026-11-27, 12 days overdue
-- `sa` **health** — Flu and RSV vaccines in Saudi Arabia: who should get them and how to book (`flu-rsv-vaccine-saudi-who-should-get-it-sehhaty`), last checked 2026-11-27, 12 days overdue
-- `sa` **health** — New menu labels in Saudi restaurants: caffeine, salt and calorie-burn times explained (`sfda-menu-rules-caffeine-salt-calorie-labels`), last checked 2026-11-28, 12 days overdue
-- `us` **ai-tech** — A loved one calls in a panic asking for money. It might be an AI voice clone (`ai-voice-cloning-family-emergency-scams`), last checked 2026-11-27, 12 days overdue
-- `us` **ai-tech** — Stop SIM-swap fraud: turn on your carrier's free account lock (`sim-swap-protection-verizon-att-tmobile`), last checked 2026-11-27, 12 days overdue
-- `us` **ai-tech** — The FTC is probing AI 'companion' chatbots and kids: what parents should know (`ftc-ai-companion-chatbots-kids-inquiry`), last checked 2026-11-27, 12 days overdue
-- `us` **ai-tech** — How to stop ChatGPT, Gemini and LinkedIn training AI on your data (`opt-out-ai-training-chatgpt-gemini-linkedin`), last checked 2026-11-27, 12 days overdue
-- `us` **ai-tech** — How to set up ChatGPT parental controls for your teen (`chatgpt-parental-controls-how-to-set-up`), last checked 2026-11-27, 12 days overdue
-- `us` **ai-tech** — Google AI Mode: what it is, how to use it, and how to skip it (`google-ai-mode-search-how-it-works`), last checked 2026-11-27, 12 days overdue
-- `us` **health** — Artificial food dyes are being phased out: what changes and when (`fda-synthetic-food-dyes-phase-out-red-3`), last checked 2026-11-27, 12 days overdue
-- `ca` **policy** — Canada's Grocery Code of Conduct: what it does — and doesn't do — for shoppers (`grocery-code-of-conduct-canada-what-it-means-for-shoppers`), last checked 2026-11-28, 11 days overdue
-- `fr` **policy** — Interdiction de fumer à la plage, dans les parcs et aux arrêts de bus : ce qui a changé (`interdiction-fumer-plages-parcs-abribus-amende`), last checked 2026-11-28, 11 days overdue
-- `gb` **health** — Free NHS flu jab 2026/27: who's eligible and how to book (`free-nhs-flu-vaccine-2026-who-is-eligible-how-to-book`), last checked 2026-11-28, 11 days overdue
-- `gb` **health** — NHS App guide: prescriptions, GP appointments, test results and more (`nhs-app-guide-prescriptions-appointments-test-results`), last checked 2026-11-28, 11 days overdue
-- `ae` **finance-rates** — Dubai rent increase rules: how much your landlord can raise the rent (`dubai-rent-increase-rules-rera-index`), last checked 2026-12-02, 8 days overdue
-- `ae` **finance-rates** — Aani: send money instantly in the UAE using just a mobile number (`aani-instant-payments-mobile-number-transfers`), last checked 2026-12-02, 8 days overdue
-- `ae` **ai-tech** — UAE Pass: how to register, verify your account and what you can do with it (`uae-pass-register-verify-guide`), last checked 2026-12-02, 8 days overdue
-- `ae` **policy** — Buying gold in Dubai: making charges, VAT and what to ask before you pay (`buying-gold-dubai-making-charges-vat-tips`), last checked 2026-12-02, 8 days overdue
-- `ae` **policy** — DubaiNow app: pay DEWA bills, traffic fines and more in one place (`dubainow-app-pay-bills-fines-guide`), last checked 2026-12-02, 8 days overdue
-- `ae` **ai-tech** — Can you make WhatsApp calls in the UAE? Internet calling apps explained (`internet-calling-apps-uae-whatsapp-calls-botim`), last checked 2026-12-02, 8 days overdue
-- `ae` **ai-tech** — How to renew your Emirates ID online with the UAEICP app (`renew-emirates-id-online-icp-app-steps`), last checked 2026-12-02, 8 days overdue
-- `ae` **policy** — Ordering from overseas sites? UAE customs duty on online shopping explained (`customs-duty-online-shopping-uae-aed-1000`), last checked 2026-12-02, 8 days overdue
-- `ae` **policy** — Buy now, pay later in the UAE: the Central Bank rules and smart use (`buy-now-pay-later-uae-rules-tabby-tamara`), last checked 2026-12-02, 8 days overdue
-- `au` **travel-rules** — Bali's tourist levy: how Australians pay the IDR 150,000 fee (`bali-tourist-levy-how-to-pay-love-bali`), last checked 2026-12-02, 8 days overdue
-- `au` **travel-rules** — Australia Travel Declaration: the digital arrival card replacing the paper form (`australia-travel-declaration-digital-arrival-card`), last checked 2026-12-02, 8 days overdue
-- `au` **travel-rules** — Japan tax-free shopping has changed: you now pay tax, then get it back (`japan-tax-free-shopping-refund-system-2026`), last checked 2026-12-02, 8 days overdue
-- `au` **travel-rules** — Tourist Refund Scheme: how to get GST back when you leave Australia (`tourist-refund-scheme-gst-back-when-leaving-australia`), last checked 2026-12-02, 8 days overdue
-- `au` **finance-rates** — The 5% Deposit Scheme: buy your first home without paying LMI (`5-percent-deposit-scheme-first-home-buyers`), last checked 2026-12-02, 8 days overdue
-- `au` **ai-tech** — Why some texts now say 'Unverified': Australia's SMS Sender ID Register (`sms-sender-id-register-unverified-texts`), last checked 2026-12-02, 8 days overdue
-- `au` **policy** — Buy now, pay later is now regulated credit: what changed for Afterpay and Zip users (`buy-now-pay-later-rules-australia-credit-licence`), last checked 2026-12-02, 8 days overdue
-- `au` **policy** — Supermarket price gouging is now illegal: what shoppers should know (`supermarket-excessive-pricing-ban-what-shoppers-should-know`), last checked 2026-12-02, 8 days overdue
-- `au` **policy** — NBN free fibre upgrades: how to get 500 Mbps if you're on FTTN or FTTC (`nbn-free-fibre-upgrade-500mbps-who-is-eligible`), last checked 2026-12-02, 8 days overdue
-- `au` **ai-tech** — myID: how to set up your Digital ID and get Strong identity strength (`myid-digital-id-set-up-standard-strong`), last checked 2026-12-02, 8 days overdue
-- `in` **policy** — Dark patterns in online shopping: the tricks CCPA has banned and how to complain (`dark-patterns-online-shopping-india-ccpa`), last checked 2026-12-02, 8 days overdue
-- `in` **product-prices** — India's e-passport: what the chip does and how to get one (`e-passport-india-chip-how-to-get`), last checked 2026-12-02, 8 days overdue
-- `in` **ai-tech** — Lost money to an online scam? Call 1930 in the golden hour — here's exactly what to do (`report-cyber-fraud-1930-cybercrime-portal`), last checked 2026-12-02, 8 days overdue
-- `in` **policy** — Problem with an online order? How to complain on 1915 and file a consumer case (`consumer-complaint-online-shopping-1915-e-jagriti`), last checked 2026-12-02, 8 days overdue
-- `in` **ai-tech** — DigiLocker: which documents are legally valid and how to use them (`digilocker-documents-valid-how-to-use`), last checked 2026-12-02, 8 days overdue
-- `in` **policy** — Charged more than MRP? Here's how to complain (`charged-above-mrp-how-to-complain-legal-metrology`), last checked 2026-12-02, 8 days overdue
-- `sa` **travel-rules** — Haramain high-speed train: how to book Makkah–Madinah tickets (`haramain-high-speed-train-tickets-guide`), last checked 2026-12-02, 8 days overdue
-- `sa` **travel-rules** — Riyadh Air: routes, how to book and what to expect from Saudi's new airline (`riyadh-air-routes-tickets-what-to-know`), last checked 2026-12-02, 8 days overdue
-- `sa` **finance-rates** — Sah savings sukuk: the government-backed savings product for Saudi citizens (`sah-savings-sukuk-return-how-to-buy`), last checked 2026-12-02, 8 days overdue
-- `sa` **finance-rates** — End-of-service benefit in Saudi Arabia: how it's calculated, and what resigning costs you (`end-of-service-benefit-calculation-saudi`), last checked 2026-12-02, 8 days overdue
-- `sa` **finance-rates** — Sakani housing support: who's eligible and how to apply (`sakani-housing-support-eligibility-apply`), last checked 2026-12-02, 8 days overdue
-- `sa` **policy** — Nafath app: how to activate it and approve login requests (`nafath-app-activate-approve-requests`), last checked 2026-12-02, 8 days overdue
-- `sa` **policy** — Buy now, pay later in Saudi Arabia: SAMA's rules and what Tabby and Tamara users should know (`buy-now-pay-later-rules-saudi-tabby-tamara`), last checked 2026-12-02, 8 days overdue
-- `sa` **ai-tech** — Tawakkalna app: your digital ID and more than 1,000 government services (`tawakkalna-app-digital-id-services-guide`), last checked 2026-12-02, 8 days overdue
-- `sa` **ai-tech** — Check which phone numbers are registered under your ID — and report spam (`check-numbers-registered-under-my-id-cst-spam-report`), last checked 2026-12-02, 8 days overdue
-- `sa` **policy** — Customs on online orders from abroad: the SAR 1,000 rule and VAT (`customs-online-orders-saudi-sar-1000-vat`), last checked 2026-12-02, 8 days overdue
-- `sa` **policy** — Product warranty rights in Saudi Arabia: what you're entitled to (`product-warranty-rights-saudi-two-years`), last checked 2026-12-02, 8 days overdue
-- `ae` **finance-rates** — How to check your AECB credit score in Dubai and the UAE (and what it costs) (`aecb-credit-score-uae-how-to-check`), last checked 2026-12-02, 7 days overdue
-- `ae` **ai-tech** — Are there SIM cards in your name you don't know about? Check with TDRA's Hesabati (`check-sim-cards-registered-emirates-id-hesabati`), last checked 2026-12-03, 7 days overdue
-- `ae` **policy** — UAE tourist VAT refund: how visitors get tax back on shopping (`uae-tourist-vat-refund-how-it-works`), last checked 2026-12-02, 7 days overdue
-- `au` **finance-rates** — How to get your credit report free in Australia (every three months) (`free-credit-report-australia`), last checked 2026-12-02, 7 days overdue
-- `au` **travel-rules** — How to renew your Australian passport online (and what it costs in 2026) (`renew-australian-passport-online`), last checked 2026-12-03, 7 days overdue
-- `au` **ai-tech** — Stop telemarketers and report scams: Australia's Do Not Call Register and Scamwatch (`do-not-call-register-scam-calls`), last checked 2026-12-03, 7 days overdue
-- `br` **finance-rates** — Registrato do Banco Central: como consultar de graça seus empréstimos e dívidas (`como-consultar-registrato-banco-central`), last checked 2026-12-02, 7 days overdue
-- `br` **travel-rules** — ETIAS: a autorização de 20 euros que brasileiros vão precisar para a Europa (`etias-brasileiros-europa-quando-comeca-valor`), last checked 2026-12-02, 7 days overdue
-- `br` **travel-rules** — Voo atrasado ou cancelado: seus direitos pela ANAC (`voo-atrasado-cancelado-direitos-passageiro-anac`), last checked 2026-12-02, 7 days overdue
-- `br` **travel-rules** — Pedágio free flow: como pagar e evitar a multa de R$ 195,23 (`pedagio-free-flow-como-pagar-evitar-multa`), last checked 2026-12-02, 7 days overdue
-- `br` **travel-rules** — Seguro viagem para a Europa: por que é obrigatório e o que precisa cobrir (`seguro-viagem-europa-obrigatorio-30-mil-euros`), last checked 2026-12-02, 7 days overdue
-- `br` **ai-tech** — Nova Carteira de Identidade (CIN): como tirar de graça e até quando o RG vale (`nova-carteira-identidade-cin-como-tirar`), last checked 2026-12-02, 7 days overdue
-- `br` **policy** — Fim da 'taxa das blusinhas': quanto você paga agora em compras internacionais (`fim-taxa-das-blusinhas-compras-internacionais-ate-50-dolares`), last checked 2026-12-02, 7 days overdue
-- `br` **policy** — Caiu num golpe do Pix? Como usar o botão de contestação e o MED para pedir o dinheiro de volta (`pix-golpe-devolucao-med-botao-contestacao`), last checked 2026-12-02, 7 days overdue
-- `br` **policy** — Produto com defeito: prazos da garantia legal e o que a loja tem que fazer (`garantia-legal-produto-defeito-prazos-cdc`), last checked 2026-12-02, 7 days overdue
-- `br` **policy** — Como reclamar no consumidor.gov.br (e quando ir ao Procon) (`consumidor-gov-br-como-reclamar-procon`), last checked 2026-12-02, 7 days overdue
-- `ca` **travel-rules** — Staying in the U.S. 30+ days? How Canadians register with the U.S. government (`canadians-us-registration-30-days-snowbirds`), last checked 2026-12-02, 7 days overdue
-- `ca` **travel-rules** — NEXUS in 2026: the US$120 fee, interview deadlines and how to renew (`nexus-card-fee-interview-changes-2026`), last checked 2026-12-02, 7 days overdue
-- `ca` **policy** — Do gift cards expire in Canada? The rules by province (`gift-card-expiry-rules-canada-provinces`), last checked 2026-12-02, 7 days overdue
-- `ca` **travel-rules** — Renewing your Canadian passport online: fees and what to know (`renew-canadian-passport-online-fee`), last checked 2026-12-02, 7 days overdue
-- `ca` **travel-rules** — Carry-on liquids in Canada: the 100 mL rule and the new CT scanner lanes (`carry-on-liquids-rules-canada-catsa-ct`), last checked 2026-12-02, 7 days overdue
-- `ca` **ai-tech** — Canada's 3G shutdown: dates by carrier and how to check your phone (`3g-shutdown-canada-dates-check-your-phone`), last checked 2026-12-02, 7 days overdue
-- `ca` **policy** — Shopping in the U.S.? Canada's duty-free limits when you come home (`duty-free-limits-returning-to-canada-200-800`), last checked 2026-12-02, 7 days overdue
-- `ca` **policy** — Quebec's new 'good working order' warranty: what it means for appliances and electronics (`quebec-good-working-order-warranty-appliances`), last checked 2026-12-02, 7 days overdue
-- `ca` **policy** — Your cellphone rights under the CRTC Wireless Code (`wireless-code-rights-unlocked-phones-trial-bill-caps`), last checked 2026-12-02, 7 days overdue
-- `ca` **policy** — Right to repair in Canada: what the Copyright Act change allows (`right-to-repair-canada-copyright-act-digital-locks`), last checked 2026-12-02, 7 days overdue
-- `ca` **ai-tech** — Passkeys: the easier, safer way to sign in — and how to set them up (`passkeys-set-up-google-apple-microsoft-canada`), last checked 2026-12-02, 7 days overdue
-- `de` **finance-rates** — SCHUFA-Auskunft kostenlos: So beantragen Sie die Datenkopie nach Art. 15 DSGVO (`schufa-auskunft-kostenlos-datenkopie`), last checked 2026-12-02, 7 days overdue
-- `de` **travel-rules** — ETA für Großbritannien: Was Deutsche für die Einreise brauchen (`eta-grossbritannien-deutsche-kosten-antrag`), last checked 2026-12-02, 7 days overdue
-- `de` **travel-rules** — Fluggastrechte: Was bei Verspätung jetzt gilt – und was die Reform ab 2027 ändert (`fluggastrechte-entschaedigung-reform-2027`), last checked 2026-12-02, 7 days overdue
-- `de` **travel-rules** — Vignette Österreich 2027: nur noch digital und 108,90 Euro (`vignette-oesterreich-2027-preis-digital`), last checked 2026-12-02, 7 days overdue
-- `de` **finance-rates** — Aktivrente: Bis zu 2.000 Euro im Monat steuerfrei – wer profitiert (`aktivrente-2000-euro-steuerfrei-voraussetzungen`), last checked 2026-12-02, 7 days overdue
-- `de` **ai-tech** — Windows 10: Kostenlose Sicherheitsupdates jetzt bis Oktober 2027 (`windows-10-sicherheitsupdates-verlaengert-2027`), last checked 2026-12-02, 7 days overdue
-- `de` **ai-tech** — Passkeys einrichten: So loggen Sie sich ohne Passwort ein (`passkeys-einrichten-google-apple-microsoft`), last checked 2026-12-02, 7 days overdue
-- `de` **ai-tech** — Online-Ausweis: PIN vergessen? So bestellen Sie den PIN-Rücksetzbrief (`online-ausweis-pin-vergessen-ruecksetzbrief-bestellen`), last checked 2026-12-02, 7 days overdue
-- `de` **policy** — Gewährleistung oder Garantie? Ihre Rechte bei defekter Ware (`gewaehrleistung-garantie-unterschied-rechte`), last checked 2026-12-02, 7 days overdue
-- `de` **policy** — Temu, Shein und Co.: Was der neue 3-Euro-Zoll für Ihre Bestellungen bedeutet (`zoll-kleinsendungen-temu-shein-3-euro-pauschale`), last checked 2026-12-02, 7 days overdue
-- `fr` **travel-rules** — ETA Royaume-Uni : l'autorisation obligatoire pour les Français, prix et démarches (`eta-royaume-uni-francais-prix-demande`), last checked 2026-12-02, 7 days overdue
-- `fr` **travel-rules** — Vignette suisse 2027 : prix, e-vignette et validité pour les skieurs français (`vignette-suisse-2027-prix-e-vignette`), last checked 2026-12-02, 7 days overdue
-- `fr` **travel-rules** — Passeport : prix, timbre fiscal et délais pour l'obtenir à temps (`passeport-prix-timbre-fiscal-delais-2026`), last checked 2026-12-02, 7 days overdue
-- `fr` **travel-rules** — Vol retardé ou annulé : votre indemnisation aujourd'hui et ce que change la réforme (`vol-retarde-annule-indemnisation-reforme`), last checked 2026-12-02, 7 days overdue
-- `fr` **ai-tech** — Fin de l'ADSL : le calendrier de la fermeture du cuivre et ce que vous devez faire (`fin-adsl-fermeture-reseau-cuivre-que-faire`), last checked 2026-12-02, 7 days overdue
-- `fr` **policy** — Commandes sur Shein, Temu ou AliExpress : ce que vous payez désormais en droits de douane (`taxe-petits-colis-shein-temu-droits-douane-3-euros`), last checked 2026-12-02, 7 days overdue
-- `fr` **ai-tech** — Fin de la 2G et de la 3G : le calendrier par opérateur et les téléphones concernés (`fin-2g-3g-calendrier-operateurs-telephones-concernes`), last checked 2026-12-02, 7 days overdue
-- `fr` **ai-tech** — Compte piraté : que faire tout de suite, avec 17Cyber et Cybermalveillance.gouv.fr (`compte-pirate-que-faire-17cyber-cybermalveillance`), last checked 2026-12-02, 7 days overdue
-- `fr` **policy** — Indice de durabilité : comment le lire avant d'acheter une télé ou un lave-linge (`indice-de-durabilite-televiseur-lave-linge-comment-lire`), last checked 2026-12-02, 7 days overdue
-- `fr` **policy** — Bonus réparation : jusqu'à 60 € de remise pour faire réparer vos appareils (`bonus-reparation-montants-qualirepar-comment-faire`), last checked 2026-12-02, 7 days overdue
-- `gb` **finance-rates** — How to check your credit report free in the UK — from all three agencies (`check-credit-report-free-uk`), last checked 2026-12-03, 7 days overdue
-- `gb` **policy** — The TV licence now costs £180. Here's when you need one — and when you don't (`tv-licence-cost-do-you-need-one`), last checked 2026-12-02, 7 days overdue
-- `gb` **finance-rates** — State pension to rise 3.9% in April 2027: what the triple lock means for you (`state-pension-increase-april-2027`), last checked 2026-12-02, 7 days overdue
-- `gb` **product-prices** — ETIAS for UK travellers: the €20 EU travel permit and when you'll need it (`etias-uk-travellers-start-date-fee`), last checked 2026-12-02, 7 days overdue
-- `gb` **travel-rules** — UK passport fees 2026: how much a new or renewed passport costs (`uk-passport-fees-2026-how-much`), last checked 2026-12-02, 7 days overdue
-- `gb` **travel-rules** — Going skiing? What your free GHIC covers — and why you still need ski insurance (`ghic-card-ski-holiday-what-it-covers`), last checked 2026-12-02, 7 days overdue
-- `gb` **travel-rules** — Airport liquids rules: which UK airports let you take 2 litres (`uk-airport-liquids-rules-100ml-2-litres`), last checked 2026-12-02, 7 days overdue
-- `gb` **finance-rates** — Cash ISA limit drops to £12,000 from April 2027: what savers should do (`cash-isa-limit-12000-april-2027`), last checked 2026-12-02, 7 days overdue
-- `gb` **policy** — Online Safety Act age checks: why sites ask for your age and how they verify it (`online-safety-act-age-checks-what-to-know`), last checked 2026-12-02, 7 days overdue
-- `gb` **policy** — Section 75: how paying by credit card protects purchases from £100 to £30,000 (`section-75-credit-card-protection-how-to-claim`), last checked 2026-12-02, 7 days overdue
-- `gb` **policy** — Buying second-hand on Vinted, eBay or Marketplace: your rights explained (`buying-second-hand-rights-private-seller-vs-trader`), last checked 2026-12-02, 7 days overdue
-- `gb` **policy** — Mobile and broadband price rises: why your contract must now show them in pounds and pence (`mid-contract-price-rises-pounds-and-pence-ofcom-rules`), last checked 2026-12-02, 7 days overdue
-- `gb` **policy** — Smart device security law: no more default passwords, and how long updates last (`smart-device-security-law-default-passwords-ban`), last checked 2026-12-02, 7 days overdue
-- `in` **ai-tech** — How to check if a phone is genuine using its IMEI (and block it if it's stolen) (`check-phone-genuine-imei-sanchar-saathi`), last checked 2026-12-03, 7 days overdue
-- `in` **ai-tech** — Free ChatGPT Go, Gemini Pro and Perplexity Pro in India: what's still running (December 2026) (`free-chatgpt-gemini-perplexity-offers-india-status`), last checked 2026-12-02, 7 days overdue
-- `in` **finance-rates** — UPI Circle explained: let family pay from your account, with limits you control (`upi-circle-explained`), last checked 2026-12-02, 7 days overdue
-- `in` **finance-rates** — How to get your credit report free in India — from all four bureaus (`free-credit-report-india-cibil-experian-equifax-crif`), last checked 2026-12-02, 7 days overdue
-- `in` **travel-rules** — DigiYatra explained: how face-scan airport entry works, and what to check first (`digiyatra-explained-how-it-works`), last checked 2026-12-02, 7 days overdue
-- `in` **travel-rules** — FASTag Annual Pass: ₹3,075 for 200 toll trips — who it suits and how to activate it (`fastag-annual-pass-how-it-works`), last checked 2026-12-02, 7 days overdue
-- `in` **travel-rules** — Booking Tatkal tickets now needs Aadhaar: the rules and how to prepare (`tatkal-ticket-aadhaar-otp-rules`), last checked 2026-12-02, 7 days overdue
-- `in` **ai-tech** — Google AI Mode in Hindi and 7 more Indian languages: how to use it (`google-ai-mode-hindi-indian-languages-how-to-use`), last checked 2026-12-02, 7 days overdue
-- `in` **health** — Bad AQI days: what the levels mean, which mask works, and when a purifier helps (`aqi-air-pollution-n95-mask-purifier-guide`), last checked 2026-12-02, 7 days overdue
-- `sa` **finance-rates** — How to check your SIMAH credit report in Saudi Arabia with the MOLIM app (`simah-credit-report-molim-how-to-check`), last checked 2026-12-02, 7 days overdue
-- `sa` **travel-rules** — Saudi tourist eVisa: who can apply, how long it lasts, and what it covers (`saudi-tourist-evisa-guide`), last checked 2026-12-03, 7 days overdue
-- `sa` **ai-tech** — Absher explained: what residents and citizens can do online (`absher-services-guide`), last checked 2026-12-03, 7 days overdue
-- `sa` **policy** — How to check an online store is real in Saudi Arabia before you pay (`verify-online-store-saudi-business-center`), last checked 2026-12-02, 7 days overdue
-- `us` **finance-rates** — How to check your credit report free every week — and freeze your credit for $0 (`free-credit-report-and-credit-freeze`), last checked 2026-12-03, 7 days overdue
-- `us` **travel-rules** — No REAL ID? How TSA's $45 ConfirmID works (`tsa-confirmid-45-fee-no-real-id`), last checked 2026-12-02, 7 days overdue
-- `us` **travel-rules** — Flight cancelled or badly delayed? Your right to a cash refund (`flight-cancelled-delayed-refund-rights-dot`), last checked 2026-12-02, 7 days overdue
-- `us` **policy** — Gift cards: expiration dates, fees and the scams to avoid this holiday season (`gift-card-rules-expiration-fees-scams`), last checked 2026-12-02, 7 days overdue
-- `us` **product-prices** — How to renew your US passport online (and who can't) (`renew-us-passport-online-how-it-works`), last checked 2026-12-02, 7 days overdue
-- `us` **product-prices** — Global Entry: $120 for five years, and the fastest way to finish your interview (`global-entry-cost-how-to-apply-enrollment-on-arrival`), last checked 2026-12-02, 7 days overdue
-- `us` **finance-rates** — Social Security's 2027 raise is 3.6% — and Medicare takes less of it this time (`social-security-cola-2027-medicare-part-b`), last checked 2026-12-02, 7 days overdue
-- `us` **ai-tech** — Still on Windows 10? Free security updates now run to October 2027 (`windows-10-security-updates-extended-2027`), last checked 2026-12-02, 7 days overdue
-- `us` **policy** — How to dispute a credit card charge: your 60-day rights under federal law (`dispute-credit-card-charge-fair-credit-billing-act`), last checked 2026-12-02, 7 days overdue
-- `us` **ai-tech** — Passkeys: how to set them up on Google, Apple and Microsoft accounts (`passkeys-how-to-set-up-google-apple-microsoft`), last checked 2026-12-02, 7 days overdue
-- `us` **ai-tech** — The U.S. Cyber Trust Mark: the security label coming to smart home devices (`cyber-trust-mark-smart-device-label-what-to-know`), last checked 2026-12-02, 7 days overdue
-- `ae` **travel-rules** — Dubai Nol card guide: which card to get for the Metro, bus and tram (`dubai-nol-card-guide`), last checked 2026-12-03, 6 days overdue
-- `au` **policy** — Australia's under-16 social media rules, one year on: what parents need to know (`social-media-minimum-age-16-explained`), last checked 2026-12-04, 6 days overdue
-- `br` **travel-rules** — Como tirar passaporte em 2026: taxa, agendamento e prazo de entrega (`como-tirar-passaporte`), last checked 2026-12-04, 6 days overdue
-- `ca` **finance-rates** — How to get your credit report and score free in Canada (`free-credit-report-canada`), last checked 2026-12-03, 6 days overdue
-- `de` **ai-tech** — Kündigungsbutton: So kündigen Sie Verträge online mit zwei Klicks (`kuendigungsbutton-vertraege-online-kuendigen`), last checked 2026-12-03, 6 days overdue
-- `fr` **finance-rates** — Fiché à la Banque de France ? Comment consulter gratuitement le FICP (`savoir-si-on-est-fiche-banque-de-france-ficp`), last checked 2026-12-03, 6 days overdue
-- `fr` **ai-tech** — Démarchage téléphonique : la fin de Bloctel et la règle du consentement préalable (`demarchage-telephonique-fin-bloctel-consentement`), last checked 2026-12-04, 6 days overdue
-- `fr` **finance-rates** — Livret A à 1,7 % : combien rapporte votre épargne réglementée (`livret-a-taux-1-7-pourcent`), last checked 2026-12-03, 6 days overdue
-- `fr` **finance-rates** — Paiement en 3 ou 4 fois et mini-crédits : ce qui change depuis le 20 novembre 2026 (`paiement-fractionne-credit-consommation-ce-qui-change`), last checked 2026-12-03, 6 days overdue
-- `gb` **product-prices** — The EU's Entry/Exit System: what UK travellers face at the border now (`eu-entry-exit-system-uk-travellers`), last checked 2026-12-04, 6 days overdue
-- `gb` **finance-rates** — Fuel duty: the 5p cut is extended to July 2027 — what it means at the pump (`fuel-duty-cut-extended-july-2027`), last checked 2026-12-03, 6 days overdue
-- `in` **product-prices** — Best sunscreens under ₹600 in India: Minimalist, Dr. Sheth's and Foxtale compared (`best-sunscreens-under-600-india-oily-dry-skin`), last checked 2026-12-04, 6 days overdue
-- `in` **product-prices** — SPF, PA++++ and 'broad spectrum': how to read a sunscreen label in India (`sunscreen-spf-pa-explained-india`), last checked 2026-12-03, 6 days overdue
-- `in` **ai-tech** — AI-generated content must now be labelled in India: what the new IT Rules mean for you (`ai-generated-content-labelling-rules-india`), last checked 2026-12-04, 6 days overdue
-- `in` **product-prices** — Thailand Digital Arrival Card (TDAC): what Indian travellers must file before flying (`thailand-digital-arrival-card-tdac-indians`), last checked 2026-12-03, 6 days overdue
-- `in` **product-prices** — Buying a charger or power bank? How to check its BIS registration in seconds (`check-bis-crs-r-number-isi-mark-electronics`), last checked 2026-12-03, 6 days overdue
-- `us` **travel-rules** — No REAL ID? What you need to fly in the US now — and the $45 TSA fee (`real-id-what-you-need-to-fly`), last checked 2026-12-04, 6 days overdue
-- `ae` **travel-rules** — Salik tolls in Dubai: peak, off-peak and free hours explained (`salik-toll-peak-off-peak-rates`), last checked 2026-12-06, 4 days overdue
-- `ae` **travel-rules** — Dubai parking fees: peak hours, premium zones and how much you'll pay (`dubai-parking-fees-peak-premium-zones`), last checked 2026-12-06, 4 days overdue
-- `ae` **travel-rules** — Etihad Rail passenger trains: routes, fares and how to book (`etihad-rail-passenger-trains-fares-routes`), last checked 2026-12-06, 4 days overdue
-- `ae` **entertainment-releases** — Dubai New Year's Eve 2027: Burj Khalifa fireworks, Cirque du Soleil and free viewing (`dubai-new-years-eve-2027-burj-khalifa-fireworks-guide`), last checked 2026-12-06, 4 days overdue
-- `au` **finance-rates** — HELP debt after the 20% cut: how repayments work now (`help-debt-20-percent-cut-repayments`), last checked 2026-12-06, 4 days overdue
-- `au` **entertainment-releases** — Sydney New Year's Eve 2026: fireworks times, free vantage points and transport (`sydney-new-years-eve-2026-fireworks-times-vantage-points`), last checked 2026-12-06, 4 days overdue
-- `br` **finance-rates** — 13º salário 2026: datas de pagamento e como calcular (`13-salario-2026-datas-calculo`), last checked 2026-12-06, 4 days overdue
-- `br` **entertainment-releases** — Réveillon do Rio 2027: atrações em Copacabana, palcos e queima de fogos (`reveillon-rio-2027-copacabana-atracoes-fogos`), last checked 2026-12-06, 4 days overdue
-- `br` **entertainment-releases** — Lollapalooza Brasil 2027: datas, line-up e ingressos (`lollapalooza-brasil-2027-datas-line-up-ingressos`), last checked 2026-12-06, 4 days overdue
-- `ca` **entertainment-releases** — Juno Awards 2027: Winnipeg, April 4, and Carly Rae Jepsen as host (`juno-awards-2027-winnipeg-date-host`), last checked 2026-12-06, 4 days overdue
-- `de` **finance-rates** — Grundfreibetrag und Kindergeld 2027: Was die geplante Einkommensteuerreform bringt (`grundfreibetrag-kindergeld-2027`), last checked 2026-12-06, 4 days overdue
-- `fr` **finance-rates** — Chèque énergie 2026 : vous avez jusqu'au 31 décembre pour le demander (`cheque-energie-2026-demande-montant`), last checked 2026-12-06, 4 days overdue
-- `fr` **finance-rates** — Prime de Noël 2026 : qui la touche, combien et quand (`prime-de-noel-2026-montant-date`), last checked 2026-12-06, 4 days overdue
-- `fr` **entertainment-releases** — Fête des Lumières 2026 à Lyon : dates, horaires et conseils (`fete-des-lumieres-lyon-2026-dates-horaires`), last checked 2026-12-06, 4 days overdue
-- `gb` **finance-rates** — Winter Fuel Payment 2026/27: who gets it, how much, and the £35,000 rule (`winter-fuel-payment-2026-27-who-gets-it`), last checked 2026-12-06, 4 days overdue
-- `gb` **entertainment-releases** — BRIT Awards 2027: date, venue and how to watch (`brit-awards-2027-date-venue-how-to-watch`), last checked 2026-12-06, 4 days overdue
-- `in` **finance-rates** — RBI raises repo rate to 6%: what it means for your home-loan EMI and FD rates (`rbi-repo-rate-hike-december-2026-emi-fd`), last checked 2026-12-06, 4 days overdue
-- `in` **product-prices** — Travel eSIM for Indians going abroad: how it works, Saily vs Airalo, and when roaming is better (`travel-esim-for-indians-abroad-saily-vs-airalo`), last checked 2026-12-06, 4 days overdue
-- `in` **finance-rates** — PPF, SCSS, Sukanya rates for October–December 2026: unchanged again (`ppf-scss-sukanya-interest-rates-oct-dec-2026`), last checked 2026-12-06, 4 days overdue
-- `sa` **entertainment-releases** — Soundstorm 2026 won't go ahead: what ticket holders need to know (`soundstorm-2026-cancelled-refunds-what-next`), last checked 2026-12-06, 4 days overdue
-- `us` **finance-rates** — 401(k) limit rises to $25,500 for 2027; IRA limit stays at $7,500 (`401k-ira-contribution-limits-2027`), last checked 2026-12-06, 4 days overdue
-- `us` **finance-rates** — 2027 tax numbers: standard deduction rises to $16,600, child tax credit to $2,300 (`2027-standard-deduction-tax-brackets`), last checked 2026-12-06, 4 days overdue
-- `ae` **travel-rules** — Dubai Metro Blue Line: route, stations and the September 2029 opening (`dubai-metro-blue-line-route-opening`), last checked 2026-12-07, 3 days overdue
-- `ae` **entertainment-releases** — Global Village Season 31: tickets, timings and tips for your visit (`global-village-season-31-tickets-timings-guide`), last checked 2026-12-07, 3 days overdue
-- `ae` **entertainment-releases** — Sheikh Zayed Festival 2026–27: Dh10 tickets, timings and what's on (`sheikh-zayed-festival-2026-27-tickets-timings`), last checked 2026-12-07, 3 days overdue
-- `ae` **finance-rates** — UAE job loss insurance (ILOE): avoid the AED 400 fine and know what you can claim (`iloe-job-loss-insurance-fine-how-to-subscribe`), last checked 2026-12-07, 3 days overdue
-- `br` **entertainment-releases** — Carnaval 2027 no Rio: datas dos desfiles, ordem das escolas e ingressos (`carnaval-2027-rio-datas-desfiles`), last checked 2026-12-07, 3 days overdue
-- `br` **entertainment-releases** — BBB 27: data de estreia, Seleção BBB e as novidades da temporada (`bbb-27-estreia-data-novidades`), last checked 2026-12-07, 3 days overdue
-- `br` **entertainment-releases** — Carnaval de São Paulo 2027: datas dos desfiles no Anhembi (`carnaval-sao-paulo-2027-desfiles-anhembi-datas`), last checked 2026-12-07, 3 days overdue
-- `ca` **travel-rules** — Flight delayed or cancelled in Canada? How much compensation you can claim (`flight-delay-compensation-canada-appr`), last checked 2026-12-06, 3 days overdue
-- `ca` **finance-rates** — RRSP, TFSA and CPP in 2027: the new limits Canadians should know (`rrsp-tfsa-cpp-limits-2027`), last checked 2026-12-06, 3 days overdue
-- `de` **travel-rules** — Deutschlandticket 2027: 66,80 € ab Januar – und bis wann Sie kündigen müssen (`deutschlandticket-preis-kuendigung`), last checked 2026-12-06, 3 days overdue
-- `de` **finance-rates** — Mindestlohn steigt 2027 auf 14,60 Euro – und die Minijob-Grenze auf 633 Euro (`mindestlohn-2027-minijob-grenze`), last checked 2026-12-07, 3 days overdue
-- `de` **entertainment-releases** — Weihnachtsmärkte 2026: Termine in Nürnberg, Dresden und Köln (`weihnachtsmaerkte-2026-termine-nuernberg-dresden-koeln`), last checked 2026-12-07, 3 days overdue
-- `de` **entertainment-releases** — Berlinale 2027: Termine, Tickets und die neuen Publikumstage (`berlinale-2027-termine-tickets-publikumstage`), last checked 2026-12-07, 3 days overdue
-- `fr` **finance-rates** — SMIC : +1,6 % au 1er décembre 2026, les nouveaux montants (`smic-hausse-decembre-2026-montant-net-brut`), last checked 2026-12-06, 3 days overdue
-- `fr` **finance-rates** — Impôt sur le revenu 2027 : les tranches revalorisées de 2,1 % (`bareme-impot-revenu-2027-tranches`), last checked 2026-12-07, 3 days overdue
-- `fr` **entertainment-releases** — César 2027 : date de la cérémonie, nominations et maître de cérémonie (`cesar-2027-date-ceremonie-nominations`), last checked 2026-12-07, 3 days overdue
-- `gb` **finance-rates** — New subscription rules from 1 January 2027: easier cancelling, renewal reminders and a new cooling-off period (`subscription-rules-january-2027-cancel-renewal-reminders`), last checked 2026-12-06, 3 days overdue
-- `gb` **product-prices** — EU roaming charges: how to avoid them with a travel eSIM, and when your network's pass is better (`eu-roaming-charges-travel-esim-uk`), last checked 2026-12-06, 3 days overdue
-- `gb` **ai-tech** — Landlines go digital by January 2027: what to check — especially if you use a care alarm (`landline-digital-switchover-january-2027`), last checked 2026-12-06, 3 days overdue
-- `gb` **entertainment-releases** — Glastonbury 2027: dates, ticket price, balance deadline and resale (`glastonbury-2027-tickets-balance-resale`), last checked 2026-12-07, 3 days overdue
-- `in` **product-prices** — Do you need a VPN in India? What the CERT-In rules mean and when a VPN helps (`vpn-in-india-rules-public-wifi-safety`), last checked 2026-12-06, 3 days overdue
-- `us` **product-prices** — Travel eSIM for international trips: how it works, Saily vs Airalo, and when your carrier's plan is better (`travel-esim-international-trip-saily-vs-airalo`), last checked 2026-12-06, 3 days overdue
-- `br` **ai-tech** — Marco legal da IA (PL 2338/2023): o que prevê e em que pé está (`marco-legal-ia-pl-2338-o-que-muda`), last checked 2026-12-08, 2 days overdue
-- `de` **finance-rates** — Kfz-Steuer für Elektroautos: Befreiung bis 2035 verlängert (`kfz-steuer-elektroauto-befreiung-2035`), last checked 2026-12-08, 2 days overdue
-- `fr` **travel-rules** — Carte Avantage SNCF : 49 € pour 30 % de réduction, est-ce rentable ? (`carte-avantage-sncf-prix-reduction`), last checked 2026-12-08, 2 days overdue
-- `gb` **finance-rates** — Income tax thresholds are frozen until 2031: what 'fiscal drag' means for your pay (`income-tax-thresholds-frozen-until-2031`), last checked 2026-12-08, 2 days overdue
-- `br` **finance-rates** — Saque-aniversário do FGTS: as novas regras da antecipação (`fgts-saque-aniversario-antecipacao-novas-regras`), last checked 2026-12-08, 1 days overdue
-- `gb` **product-prices** — Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared (`best-online-ai-courses-with-certificate`), last checked 2026-12-08, 1 days overdue
-- `gb` **finance-rates** — Energy price cap rises 26% in January 2027: what it means for your bill and the £100 payment (`energy-price-cap-january-2027-100-household-energy-payment`), last checked 2026-12-08, 1 days overdue
-- `in` **product-prices** — Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared (`best-online-ai-courses-with-certificate-india`), last checked 2026-12-08, 1 days overdue
-- `us` **product-prices** — Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared (`best-online-ai-courses-with-certificate`), last checked 2026-12-08, 1 days overdue
-- `us` **product-prices** — How to start a website or blog: domain, hosting, newsletter and the tools you actually need (`how-to-start-a-website-or-blog-hosting-email-tools`), last checked 2026-12-08, 1 days overdue
-- `us` **entertainment-releases** — Oscars 2027: date, nominations and how to watch the 99th Academy Awards (`oscars-2027-date-nominations-how-to-watch`), last checked 2026-12-08, 1 days overdue
-- `us` **entertainment-releases** — Times Square New Year's Eve: how to see the ball drop (or watch from home) (`times-square-new-years-eve-ball-drop-guide`), last checked 2026-12-08, 1 days overdue
-- `us` **product-prices** — Waterproof or water-repellent? 3 Allbirds winter sneakers, compared (`waterproof-winter-sneakers-allbirds-picks`), last checked 2026-12-08, 1 days overdue
+- `in` **sports-events** — Cricket World Cup 2027: dates, venues, format and India's path (`cricket-world-cup-2027-dates-venues-format`), last checked 2026-12-08, 12 days overdue
+- `au` **sports-events** — Rugby World Cup 2027 in Australia: dates, host cities and tickets (`rugby-world-cup-2027-dates-host-cities-tickets`), last checked 2026-12-10, 10 days overdue
+- `ca` **sports-events** — Canada Winter Games 2027: Quebec City hosts from February 27 to March 14 (`canada-winter-games-2027-quebec-city`), last checked 2026-12-10, 10 days overdue
+- `fr` **sports-events** — Tour de France 2027 : Grand Départ d'Édimbourg, dates et grandes lignes du parcours (`tour-de-france-2027-parcours-grand-depart-edimbourg`), last checked 2026-12-10, 10 days overdue
+- `fr` **sports-events** — Tournoi des Six Nations 2027 : le calendrier du XV de France (`tournoi-six-nations-2027-calendrier-xv-de-france`), last checked 2026-12-10, 10 days overdue
+- `gb` **sports-events** — Six Nations 2027 fixtures: dates, kick-off times and the big games (`six-nations-2027-fixtures-dates-kick-off-times`), last checked 2026-12-10, 10 days overdue
+- `in` **sports-events** — Border-Gavaskar Trophy 2027: India vs Australia five-Test schedule and venues (`border-gavaskar-trophy-2027-india-vs-australia-schedule`), last checked 2026-12-10, 10 days overdue
+- `ae` **sports-events** — Abu Dhabi Grand Prix 2026 result: Verstappen wins as Antonelli takes the title (`abu-dhabi-grand-prix-2026-dates-tickets-concerts`), last checked 2026-12-12, 7 days overdue
+- `ca` **sports-events** — NHL outdoor games 2026–27: Winter Classic, Stadium Series and how to watch in Canada (`nhl-outdoor-games-2026-27-winter-classic-stadium-series`), last checked 2026-12-13, 7 days overdue
+- `au` **sports-events** — Boxing Day Test 2026: Australia v New Zealand at the MCG (`boxing-day-test-2026-australia-new-zealand-mcg`), last checked 2026-12-15, 5 days overdue
+- `de` **sports-events** — Vierschanzentournee 2026/27: Termine, Neuerungen und Übertragung (`vierschanzentournee-2026-27-termine-tv`), last checked 2026-12-15, 5 days overdue
+- `au` **sports-events** — Australian Open 2027: dates, tickets and tips for Melbourne Park (`australian-open-2027-dates-tickets-guide`), last checked 2026-12-16, 4 days overdue
+- `au` **sports-events** — BBL|16: Big Bash 2026–27 dates, Chennai opener and Australia Day final (`bbl-2026-27-big-bash-schedule-dates`), last checked 2026-12-17, 3 days overdue
+- `gb` **sports-events** — World Darts Championship 2026/27: dates, the new Great Hall venue and how to watch (`world-darts-championship-2026-27-dates-ally-pally`), last checked 2026-12-17, 3 days overdue
+- `in` **sports-events** — IPL 2027 auction results: Pathirana's record ₹28 crore, the top 10 buys and purses left (`ipl-2027-auction-date-goa-purse-slots`), last checked 2026-12-17, 3 days overdue
+- `in` **sports-events** — WPL 2027: Women's Premier League dates, auction and what's new (`wpl-2027-dates-auction-venues`), last checked 2026-12-18, 2 days overdue
+- `sa` **sports-events** — Saudi Cup 2027: date, prize money and how to attend (`saudi-cup-2027-date-prize-money-tickets`), last checked 2026-12-18, 2 days overdue
+- `sa` **sports-events** — AFC Asian Cup 2027 postponed: new dates, venues and the Green Falcons' group (`afc-asian-cup-2027-saudi-arabia-dates-venues-groups`), last checked 2026-12-18, 2 days overdue
+- `sa` **sports-events** — Dakar Rally 2027 moves from Saudi Arabia to Portugal and Morocco (`dakar-rally-2027-moved-portugal-morocco`), last checked 2026-12-18, 2 days overdue
+- `ae` **shopping-deals** — Dubai Shopping Festival 2026–27: dates and what to expect from the 32nd edition (`dubai-shopping-festival-2026-2027-dates`), last checked 2026-12-19, 1 days overdue
+- `ca` **sports-events** — World Juniors 2027 in Edmonton and Red Deer: schedule and Canada's games (`world-juniors-2027-edmonton-red-deer-schedule`), last checked 2026-12-19, 1 days overdue
+- `de` **sports-events** — Handball-WM 2027 in Deutschland: Spielplan, Spielorte und Tickets (`handball-wm-2027-spielplan-spielorte-tickets`), last checked 2026-12-19, 1 days overdue
+- `us` **sports-events** — Super Bowl LXI: date, venue and how to watch on ESPN, ABC and Disney+ (`super-bowl-2027-date-how-to-watch`), last checked 2026-12-19, 1 days overdue
+- `us` **sports-events** — NBA Christmas Day 2026: all five games, tip-off times and how to watch (`nba-christmas-day-2026-schedule-how-to-watch`), last checked 2026-12-19, 1 days overdue
+- `br` **ai-tech** — Celular roubado? Como usar o Celular Seguro para bloquear tudo de uma vez (`celular-seguro-bloquear-celular-roubado`), last checked 2026-11-26, 18 days overdue
+- `ca` **ai-tech** — Spam texts and telemarketing calls in Canada: 7726 and the National Do Not Call List (`stop-spam-texts-calls-canada`), last checked 2026-11-26, 18 days overdue
+- `gb` **ai-tech** — Scam text or call? How to report it in the UK with 7726 (`report-scam-texts-calls-7726`), last checked 2026-11-26, 18 days overdue
+- `us` **ai-tech** — How to cut down robocalls: the Do Not Call Registry and what it can't do (`stop-robocalls-do-not-call-registry`), last checked 2026-11-26, 18 days overdue
+- `ae` **policy** — UAE consumer rights: returns, refunds and how to complain (`uae-consumer-rights-returns-refunds`), last checked 2026-11-27, 17 days overdue
+- `ae` **finance-rates** — UAE end-of-service gratuity: how it's calculated, with an example (`uae-gratuity-calculation-end-of-service`), last checked 2026-11-27, 17 days overdue
+- `ae` **ai-tech** — U-Ask: how to use the UAE government's AI assistant for public services (`u-ask-uae-government-ai-assistant`), last checked 2026-11-27, 17 days overdue
+- `ae` **ai-tech** — AI is now a school subject in the UAE: what children learn, from kindergarten to Grade 12 (`uae-ai-curriculum-schools-explained`), last checked 2026-11-27, 17 days overdue
+- `ae` **ai-tech** — Deepfake calls and fake officials: how to protect yourself from AI scams in the UAE (`deepfake-scams-uae-dubai-police-advice`), last checked 2026-11-27, 17 days overdue
+- `au` **ai-tech** — The 'Hi Mum' scam now has a voice: how to handle AI voice-clone calls (`ai-voice-cloning-hi-mum-scams`), last checked 2026-11-27, 17 days overdue
+- `au` **finance-rates** — Payday Super is here: your employer now pays super with your wages (`payday-super-what-employees-should-check`), last checked 2026-11-27, 17 days overdue
+- `au` **finance-rates** — Your tax cut from 1 July 2026: the 16% rate is now 15%, then 14% in 2027 (`tax-cut-15-percent-july-2026`), last checked 2026-11-27, 17 days overdue
+- `au` **ai-tech** — AI companion chatbots now need age checks in Australia: what changed in March 2026 (`ai-companion-chatbots-age-checks-australia`), last checked 2026-11-27, 17 days overdue
+- `au` **ai-tech** — NSWEduChat: the AI tool now in NSW public schools, explained for parents (`nsweduchat-ai-tool-nsw-schools`), last checked 2026-11-27, 17 days overdue
+- `au` **ai-tech** — Australia's National AI Plan and new AI Safety Institute, explained (`national-ai-plan-ai-safety-institute-explained`), last checked 2026-11-27, 17 days overdue
+- `au` **ai-tech** — eSafety's crackdown on 'nudify' apps: how to report deepfake abuse (`esafety-nudify-apps-deepfake-abuse-report`), last checked 2026-11-27, 17 days overdue
+- `au` **health** — Can you trust your sunscreen's SPF? What the CHOICE tests and TGA found (`sunscreen-spf-choice-test-tga-what-to-buy`), last checked 2026-11-27, 17 days overdue
+- `br` **entertainment-releases** — Feriados 2027: calendário completo e os feriadões para planejar (`feriados-2027-feriadoes`), last checked 2026-11-27, 17 days overdue
+- `br` **ai-tech** — Golpe do falso parente com voz clonada por IA: como reconhecer e se proteger (`golpe-falso-parente-voz-clonada-ia`), last checked 2026-11-27, 17 days overdue
+- `ca` **ai-tech** — AI voice cloning is supercharging the grandparent scam. Here's how to protect your family (`ai-voice-cloning-grandparent-scams`), last checked 2026-11-27, 17 days overdue
+- `de` **ai-tech** — Schockanruf mit KI-Stimme: So erkennen Sie den neuen Enkeltrick (`ki-stimmen-betrug-schockanruf-enkeltrick`), last checked 2026-11-27, 17 days overdue
+- `de` **ai-tech** — Elektronische Patientenakte: So nutzen Sie die ePA – oder widersprechen ihr (`elektronische-patientenakte-epa-nutzen-widersprechen`), last checked 2026-11-27, 17 days overdue
+- `de` **ai-tech** — KI-Verordnung: Seit August 2026 müssen Deepfakes gekennzeichnet werden (`ki-verordnung-kennzeichnungspflicht-deepfakes`), last checked 2026-11-27, 17 days overdue
+- `de` **ai-tech** — Meta nutzt Ihre Beiträge für KI: So widersprechen Sie bei Facebook und Instagram (`meta-ki-training-widersprechen`), last checked 2026-11-27, 17 days overdue
+- `fr` **ai-tech** — France Identité : votre carte d'identité et votre permis sur smartphone, mode d'emploi (`france-identite-carte-identite-permis-smartphone`), last checked 2026-11-27, 17 days overdue
+- `fr` **ai-tech** — Le Chat de Mistral AI : l'assistant IA français, gratuit ou Pro ? (`le-chat-mistral-gratuit-ou-pro`), last checked 2026-11-27, 17 days overdue
+- `fr` **ai-tech** — AI Act : depuis août 2026, les deepfakes doivent être signalés (`ai-act-deepfakes-etiquetage-obligatoire`), last checked 2026-11-27, 17 days overdue
+- `fr` **ai-tech** — Meta entraîne son IA avec vos publications : comment vous y opposer (`meta-ia-s-opposer-entrainement-donnees`), last checked 2026-11-27, 17 days overdue
+- `gb` **policy** — Bank holidays 2027: the full list for England, Wales, Scotland and Northern Ireland (`bank-holidays-2027-long-weekends`), last checked 2026-11-27, 17 days overdue
+- `gb` **ai-tech** — 'Mum, I'm in trouble': how AI voice-clone scams work and how to beat them (`ai-voice-cloning-scam-calls`), last checked 2026-11-27, 17 days overdue
+- `gb` **ai-tech** — Are AI chatbots covered by the Online Safety Act? What Ofcom says (`ofcom-ai-chatbots-online-safety-act`), last checked 2026-11-27, 17 days overdue
+- `gb` **ai-tech** — Decided by a computer? Your rights over automated decisions in the UK (`automated-decisions-rights-uk`), last checked 2026-11-27, 17 days overdue
+- `in` **finance-rates** — The new Income-tax Act, 2025 is in force: what 'Tax Year' means for you (`new-income-tax-act-2025-tax-year-explained`), last checked 2026-11-27, 17 days overdue
+- `in` **ai-tech** — The new Aadhaar app: share your Aadhaar without photocopies, lock biometrics and more (`new-aadhaar-app-features-maadhaar`), last checked 2026-11-27, 17 days overdue
+- `in` **finance-rates** — Ayushman Vay Vandana card: ₹5 lakh free health cover for everyone aged 70+ (`ayushman-vay-vandana-card-70-plus`), last checked 2026-11-27, 17 days overdue
+- `in` **ai-tech** — Bhashini: the government's free AI app for translating Indian languages (`bhashini-app-indian-language-translation`), last checked 2026-11-27, 17 days overdue
+- `in` **product-prices** — SOAR: the free government AI courses for school students and teachers (`soar-free-ai-courses-skill-india-students-teachers`), last checked 2026-11-27, 17 days overdue
+- `sa` **policy** — Shopping online in Saudi Arabia: your 7-day return right and other protections (`saudi-online-shopping-return-rights`), last checked 2026-11-27, 17 days overdue
+- `sa` **travel-rules** — Riyadh Metro fares: the 2-hour ticket, passes and annual tickets explained (`riyadh-metro-fares-passes-guide`), last checked 2026-11-27, 17 days overdue
+- `sa` **travel-rules** — Umrah for residents: how to book your permit on Nusuk (`umrah-permit-nusuk-residents-guide`), last checked 2026-11-27, 17 days overdue
+- `sa` **ai-tech** — HUMAIN Chat: Saudi Arabia's Arabic-first AI assistant, explained (`humain-chat-arabic-ai-app`), last checked 2026-11-27, 17 days overdue
+- `sa` **ai-tech** — SDAIA's deepfake guidelines: how Saudi Arabia says to spot and handle fake media (`sdaia-deepfake-guidelines-saudi`), last checked 2026-11-27, 17 days overdue
+- `us` **ai-tech** — A loved one calls in a panic asking for money. It might be an AI voice clone (`ai-voice-cloning-family-emergency-scams`), last checked 2026-11-27, 17 days overdue
+- `ae` **ai-tech** — TAMM's AI assistant: how to get Abu Dhabi government services done by chat (`tamm-ai-assistant-abu-dhabi-government-services`), last checked 2026-11-27, 16 days overdue
+- `ae` **ai-tech** — Is ChatGPT Plus free for UAE residents? What's actually true (`is-chatgpt-plus-free-in-uae-fact-check`), last checked 2026-11-27, 16 days overdue
+- `ae` **policy** — UAE single-use plastic ban 2026: which items are now banned (`uae-single-use-plastic-ban-2026-what-changes`), last checked 2026-11-27, 16 days overdue
+- `ae` **health** — Premarital genetic testing in the UAE: what Emirati couples need to know (`uae-premarital-genetic-testing-emiratis-explained`), last checked 2026-11-27, 16 days overdue
+- `ae` **health** — Mandatory health insurance in the UAE: what employers and workers need to know (`uae-mandatory-health-insurance-private-sector-domestic-workers`), last checked 2026-11-28, 16 days overdue
+- `au` **health** — Bulk billing for everyone: what changed and how to find a bulk-billing GP (`bulk-billing-all-australians-find-bulk-billing-gp`), last checked 2026-11-28, 16 days overdue
+- `br` **finance-rates** — Isenção do IR até R$ 5 mil: como funciona e quem ganha até R$ 7.350 também paga menos (`isencao-imposto-de-renda-ate-5-mil`), last checked 2026-11-27, 16 days overdue
+- `br` **policy** — Pix Automático: como funciona o substituto do débito automático (`pix-automatico-como-funciona`), last checked 2026-11-27, 16 days overdue
+- `br` **ai-tech** — Conta gov.br prata e ouro: como subir de nível e por que vale a pena (`conta-gov-br-nivel-prata-ouro`), last checked 2026-11-27, 16 days overdue
+- `br` **ai-tech** — Meta AI no WhatsApp: o que ela faz, dá para desativar e como limitar (`meta-ai-whatsapp-o-que-e-como-limitar`), last checked 2026-11-27, 16 days overdue
+- `br` **ai-tech** — Modo IA do Google em português: como usar (e como evitar) (`modo-ia-google-portugues-como-usar`), last checked 2026-11-27, 16 days overdue
+- `br` **ai-tech** — ECA Digital: o que a nova lei muda para crianças, pais e apps (`eca-digital-lei-15211-o-que-muda-para-pais`), last checked 2026-11-27, 16 days overdue
+- `br` **health** — Farmácia Popular: todos os remédios do programa são grátis — veja como retirar (`farmacia-popular-remedios-gratis-como-retirar`), last checked 2026-11-27, 16 days overdue
+- `ca` **finance-rates** — Canadian Dental Care Plan: who qualifies and what you'll pay (`canadian-dental-care-plan-eligibility`), last checked 2026-11-27, 16 days overdue
+- `ca` **finance-rates** — Canada Child Benefit 2026–27: up to $8,157 per child under 6 (`canada-child-benefit-2026-27-amounts`), last checked 2026-11-27, 16 days overdue
+- `ca` **ai-tech** — The CRA's AI chatbot: what it can answer, and what not to type into it (`cra-ai-chatbot-how-to-use`), last checked 2026-11-27, 16 days overdue
+- `ca` **ai-tech** — Deepfake ads of politicians and celebrities are selling fake investments in Canada (`deepfake-investment-scam-ads-canada`), last checked 2026-11-27, 16 days overdue
+- `ca` **ai-tech** — Canada's 'AI for All' strategy: what it means for you (`canada-ai-for-all-national-ai-strategy-explained`), last checked 2026-11-27, 16 days overdue
+- `ca` **ai-tech** — How to spot AI-generated images, video and voice: Canada's checklist (`how-to-spot-ai-generated-images-video-canada`), last checked 2026-11-27, 16 days overdue
+- `ca` **policy** — Winter tire rules in Canada: Quebec, B.C. and the rest of the country (`winter-tire-rules-canada-quebec-bc`), last checked 2026-11-27, 16 days overdue
+- `ca` **health** — Carbon monoxide in winter: alarms, symptoms and what to do (`carbon-monoxide-safety-alarms-symptoms-winter-canada`), last checked 2026-11-27, 16 days overdue
+- `de` **ai-tech** — telli: der KI-Chatbot für Schulen – was Eltern und Lehrkräfte wissen sollten (`telli-ki-chatbot-schulen-erklaert`), last checked 2026-11-27, 16 days overdue
+- `de` **ai-tech** — Deepfake-Werbung mit Promis: So erkennen und melden Sie die Fälschungen (`deepfake-werbung-promis-erkennen-melden`), last checked 2026-11-27, 16 days overdue
+- `de` **policy** — Winterreifenpflicht: Warum nur noch das Alpine-Symbol zählt (`winterreifenpflicht-alpine-symbol-bussgeld`), last checked 2026-11-27, 16 days overdue
+- `fr` **ai-tech** — MIA Seconde : l'IA de l'Éducation nationale pour réviser maths et français (`mia-seconde-ia-lycee-maths-francais`), last checked 2026-11-27, 16 days overdue
+- `fr` **ai-tech** — Objectif IA : la formation gratuite pour comprendre l'intelligence artificielle (`objectif-ia-formation-gratuite-intelligence-artificielle`), last checked 2026-11-27, 16 days overdue
+- `fr` **health** — Mon soutien psy : 12 séances chez le psychologue remboursées, sans ordonnance (`mon-soutien-psy-12-seances-remboursees`), last checked 2026-11-27, 16 days overdue
+- `fr` **policy** — Interdiction de fumer à la plage, dans les parcs et aux arrêts de bus : ce qui a changé (`interdiction-fumer-plages-parcs-abribus-amende`), last checked 2026-11-28, 16 days overdue
+- `gb` **ai-tech** — GOV.UK Chat: how to use the government's AI assistant in the GOV.UK app (`gov-uk-chat-ai-assistant-gov-uk-app`), last checked 2026-11-27, 16 days overdue
+- `gb` **product-prices** — Free AI training for every UK adult: how the AI Skills Hub works (`free-ai-training-uk-ai-skills-hub`), last checked 2026-11-27, 16 days overdue
+- `gb` **health** — The UK's junk food ad ban: what's banned on TV and online since January (`junk-food-advertising-ban-uk-9pm-watershed`), last checked 2026-11-27, 16 days overdue
+- `gb` **health** — Free NHS flu jab 2026/27: who's eligible and how to book (`free-nhs-flu-vaccine-2026-who-is-eligible-how-to-book`), last checked 2026-11-28, 16 days overdue
+- `gb` **health** — NHS App guide: prescriptions, GP appointments, test results and more (`nhs-app-guide-prescriptions-appointments-test-results`), last checked 2026-11-28, 16 days overdue
+- `in` **health** — ABHA health account: what it is, how to create one, and is it worth it? (`abha-health-account-how-to-create-benefits`), last checked 2026-11-28, 16 days overdue
+- `sa` **policy** — Your job contract on Qiwa: how to check, approve or reject it (`qiwa-employment-contract-check-approve`), last checked 2026-11-27, 16 days overdue
+- `sa` **finance-rates** — Saudi Premium Residency: the categories and who they're for (`saudi-premium-residency-categories`), last checked 2026-11-27, 16 days overdue
+- `sa` **ai-tech** — SAMAI: the free AI training for Saudi citizens, explained (`samai-one-million-saudis-ai-free-training`), last checked 2026-11-27, 16 days overdue
+- `sa` **ai-tech** — ALLaM: Saudi Arabia's Arabic AI model and where you can use it (`allam-saudi-arabic-ai-model-explained`), last checked 2026-11-27, 16 days overdue
+- `sa` **ai-tech** — Google AI Mode in Arabic: how to use it in Saudi Arabia (`google-ai-mode-arabic-how-to-use`), last checked 2026-11-27, 16 days overdue
+- `sa` **health** — Sehhaty app guide: appointments, sick leave, vaccines and prescriptions (`sehhaty-app-guide-appointments-sick-leave`), last checked 2026-11-27, 16 days overdue
+- `sa` **health** — Flu and RSV vaccines in Saudi Arabia: who should get them and how to book (`flu-rsv-vaccine-saudi-who-should-get-it-sehhaty`), last checked 2026-11-27, 16 days overdue
+- `sa` **health** — New menu labels in Saudi restaurants: caffeine, salt and calorie-burn times explained (`sfda-menu-rules-caffeine-salt-calorie-labels`), last checked 2026-11-28, 16 days overdue
+- `us` **ai-tech** — Stop SIM-swap fraud: turn on your carrier's free account lock (`sim-swap-protection-verizon-att-tmobile`), last checked 2026-11-27, 16 days overdue
+- `us` **ai-tech** — The FTC is probing AI 'companion' chatbots and kids: what parents should know (`ftc-ai-companion-chatbots-kids-inquiry`), last checked 2026-11-27, 16 days overdue
+- `us` **ai-tech** — How to stop ChatGPT, Gemini and LinkedIn training AI on your data (`opt-out-ai-training-chatgpt-gemini-linkedin`), last checked 2026-11-27, 16 days overdue
+- `us` **ai-tech** — How to set up ChatGPT parental controls for your teen (`chatgpt-parental-controls-how-to-set-up`), last checked 2026-11-27, 16 days overdue
+- `us` **ai-tech** — Google AI Mode: what it is, how to use it, and how to skip it (`google-ai-mode-search-how-it-works`), last checked 2026-11-27, 16 days overdue
+- `us` **health** — Artificial food dyes are being phased out: what changes and when (`fda-synthetic-food-dyes-phase-out-red-3`), last checked 2026-11-27, 16 days overdue
+- `ca` **policy** — Canada's Grocery Code of Conduct: what it does — and doesn't do — for shoppers (`grocery-code-of-conduct-canada-what-it-means-for-shoppers`), last checked 2026-11-28, 15 days overdue
+- `ae` **policy** — UAE tourist VAT refund: how visitors get tax back on shopping (`uae-tourist-vat-refund-how-it-works`), last checked 2026-12-02, 12 days overdue
+- `ae` **finance-rates** — Dubai rent increase rules: how much your landlord can raise the rent (`dubai-rent-increase-rules-rera-index`), last checked 2026-12-02, 12 days overdue
+- `ae` **finance-rates** — Aani: send money instantly in the UAE using just a mobile number (`aani-instant-payments-mobile-number-transfers`), last checked 2026-12-02, 12 days overdue
+- `ae` **ai-tech** — UAE Pass: how to register, verify your account and what you can do with it (`uae-pass-register-verify-guide`), last checked 2026-12-02, 12 days overdue
+- `ae` **policy** — Buying gold in Dubai: making charges, VAT and what to ask before you pay (`buying-gold-dubai-making-charges-vat-tips`), last checked 2026-12-02, 12 days overdue
+- `ae` **policy** — DubaiNow app: pay DEWA bills, traffic fines and more in one place (`dubainow-app-pay-bills-fines-guide`), last checked 2026-12-02, 12 days overdue
+- `ae` **ai-tech** — Can you make WhatsApp calls in the UAE? Internet calling apps explained (`internet-calling-apps-uae-whatsapp-calls-botim`), last checked 2026-12-02, 12 days overdue
+- `ae` **ai-tech** — How to renew your Emirates ID online with the UAEICP app (`renew-emirates-id-online-icp-app-steps`), last checked 2026-12-02, 12 days overdue
+- `ae` **policy** — Ordering from overseas sites? UAE customs duty on online shopping explained (`customs-duty-online-shopping-uae-aed-1000`), last checked 2026-12-02, 12 days overdue
+- `ae` **policy** — Buy now, pay later in the UAE: the Central Bank rules and smart use (`buy-now-pay-later-uae-rules-tabby-tamara`), last checked 2026-12-02, 12 days overdue
+- `au` **finance-rates** — How to get your credit report free in Australia (every three months) (`free-credit-report-australia`), last checked 2026-12-02, 12 days overdue
+- `au` **travel-rules** — Bali's tourist levy: how Australians pay the IDR 150,000 fee (`bali-tourist-levy-how-to-pay-love-bali`), last checked 2026-12-02, 12 days overdue
+- `au` **travel-rules** — Australia Travel Declaration: the digital arrival card replacing the paper form (`australia-travel-declaration-digital-arrival-card`), last checked 2026-12-02, 12 days overdue
+- `au` **travel-rules** — Japan tax-free shopping has changed: you now pay tax, then get it back (`japan-tax-free-shopping-refund-system-2026`), last checked 2026-12-02, 12 days overdue
+- `au` **travel-rules** — Tourist Refund Scheme: how to get GST back when you leave Australia (`tourist-refund-scheme-gst-back-when-leaving-australia`), last checked 2026-12-02, 12 days overdue
+- `au` **finance-rates** — The 5% Deposit Scheme: buy your first home without paying LMI (`5-percent-deposit-scheme-first-home-buyers`), last checked 2026-12-02, 12 days overdue
+- `au` **ai-tech** — Why some texts now say 'Unverified': Australia's SMS Sender ID Register (`sms-sender-id-register-unverified-texts`), last checked 2026-12-02, 12 days overdue
+- `au` **policy** — Buy now, pay later is now regulated credit: what changed for Afterpay and Zip users (`buy-now-pay-later-rules-australia-credit-licence`), last checked 2026-12-02, 12 days overdue
+- `au` **policy** — Supermarket price gouging is now illegal: what shoppers should know (`supermarket-excessive-pricing-ban-what-shoppers-should-know`), last checked 2026-12-02, 12 days overdue
+- `au` **policy** — NBN free fibre upgrades: how to get 500 Mbps if you're on FTTN or FTTC (`nbn-free-fibre-upgrade-500mbps-who-is-eligible`), last checked 2026-12-02, 12 days overdue
+- `au` **ai-tech** — myID: how to set up your Digital ID and get Strong identity strength (`myid-digital-id-set-up-standard-strong`), last checked 2026-12-02, 12 days overdue
+- `br` **finance-rates** — Registrato do Banco Central: como consultar de graça seus empréstimos e dívidas (`como-consultar-registrato-banco-central`), last checked 2026-12-02, 12 days overdue
+- `br` **travel-rules** — ETIAS: a autorização de 20 euros que brasileiros vão precisar para a Europa (`etias-brasileiros-europa-quando-comeca-valor`), last checked 2026-12-02, 12 days overdue
+- `br` **travel-rules** — Voo atrasado ou cancelado: seus direitos pela ANAC (`voo-atrasado-cancelado-direitos-passageiro-anac`), last checked 2026-12-02, 12 days overdue
+- `br` **travel-rules** — Pedágio free flow: como pagar e evitar a multa de R$ 195,23 (`pedagio-free-flow-como-pagar-evitar-multa`), last checked 2026-12-02, 12 days overdue
+- `br` **travel-rules** — Seguro viagem para a Europa: por que é obrigatório e o que precisa cobrir (`seguro-viagem-europa-obrigatorio-30-mil-euros`), last checked 2026-12-02, 12 days overdue
+- `br` **ai-tech** — Nova Carteira de Identidade (CIN): como tirar de graça e até quando o RG vale (`nova-carteira-identidade-cin-como-tirar`), last checked 2026-12-02, 12 days overdue
+- `br` **policy** — Fim da 'taxa das blusinhas': quanto você paga agora em compras internacionais (`fim-taxa-das-blusinhas-compras-internacionais-ate-50-dolares`), last checked 2026-12-02, 12 days overdue
+- `br` **policy** — Caiu num golpe do Pix? Como usar o botão de contestação e o MED para pedir o dinheiro de volta (`pix-golpe-devolucao-med-botao-contestacao`), last checked 2026-12-02, 12 days overdue
+- `br` **policy** — Produto com defeito: prazos da garantia legal e o que a loja tem que fazer (`garantia-legal-produto-defeito-prazos-cdc`), last checked 2026-12-02, 12 days overdue
+- `br` **policy** — Como reclamar no consumidor.gov.br (e quando ir ao Procon) (`consumidor-gov-br-como-reclamar-procon`), last checked 2026-12-02, 12 days overdue
+- `de` **finance-rates** — SCHUFA-Auskunft kostenlos: So beantragen Sie die Datenkopie nach Art. 15 DSGVO (`schufa-auskunft-kostenlos-datenkopie`), last checked 2026-12-02, 12 days overdue
+- `de` **travel-rules** — ETA für Großbritannien: Was Deutsche für die Einreise brauchen (`eta-grossbritannien-deutsche-kosten-antrag`), last checked 2026-12-02, 12 days overdue
+- `de` **travel-rules** — Fluggastrechte: Was bei Verspätung jetzt gilt – und was die Reform ab 2027 ändert (`fluggastrechte-entschaedigung-reform-2027`), last checked 2026-12-02, 12 days overdue
+- `de` **travel-rules** — Vignette Österreich 2027: nur noch digital und 108,90 Euro (`vignette-oesterreich-2027-preis-digital`), last checked 2026-12-02, 12 days overdue
+- `de` **finance-rates** — Aktivrente: Bis zu 2.000 Euro im Monat steuerfrei – wer profitiert (`aktivrente-2000-euro-steuerfrei-voraussetzungen`), last checked 2026-12-02, 12 days overdue
+- `de` **ai-tech** — Windows 10: Kostenlose Sicherheitsupdates jetzt bis Oktober 2027 (`windows-10-sicherheitsupdates-verlaengert-2027`), last checked 2026-12-02, 12 days overdue
+- `de` **ai-tech** — Passkeys einrichten: So loggen Sie sich ohne Passwort ein (`passkeys-einrichten-google-apple-microsoft`), last checked 2026-12-02, 12 days overdue
+- `de` **ai-tech** — Online-Ausweis: PIN vergessen? So bestellen Sie den PIN-Rücksetzbrief (`online-ausweis-pin-vergessen-ruecksetzbrief-bestellen`), last checked 2026-12-02, 12 days overdue
+- `de` **policy** — Gewährleistung oder Garantie? Ihre Rechte bei defekter Ware (`gewaehrleistung-garantie-unterschied-rechte`), last checked 2026-12-02, 12 days overdue
+- `de` **policy** — Temu, Shein und Co.: Was der neue 3-Euro-Zoll für Ihre Bestellungen bedeutet (`zoll-kleinsendungen-temu-shein-3-euro-pauschale`), last checked 2026-12-02, 12 days overdue
+- `fr` **travel-rules** — ETA Royaume-Uni : l'autorisation obligatoire pour les Français, prix et démarches (`eta-royaume-uni-francais-prix-demande`), last checked 2026-12-02, 12 days overdue
+- `fr` **travel-rules** — Vignette suisse 2027 : prix, e-vignette et validité pour les skieurs français (`vignette-suisse-2027-prix-e-vignette`), last checked 2026-12-02, 12 days overdue
+- `fr` **travel-rules** — Passeport : prix, timbre fiscal et délais pour l'obtenir à temps (`passeport-prix-timbre-fiscal-delais-2026`), last checked 2026-12-02, 12 days overdue
+- `fr` **travel-rules** — Vol retardé ou annulé : votre indemnisation aujourd'hui et ce que change la réforme (`vol-retarde-annule-indemnisation-reforme`), last checked 2026-12-02, 12 days overdue
+- `fr` **ai-tech** — Fin de l'ADSL : le calendrier de la fermeture du cuivre et ce que vous devez faire (`fin-adsl-fermeture-reseau-cuivre-que-faire`), last checked 2026-12-02, 12 days overdue
+- `fr` **policy** — Commandes sur Shein, Temu ou AliExpress : ce que vous payez désormais en droits de douane (`taxe-petits-colis-shein-temu-droits-douane-3-euros`), last checked 2026-12-02, 12 days overdue
+- `fr` **ai-tech** — Fin de la 2G et de la 3G : le calendrier par opérateur et les téléphones concernés (`fin-2g-3g-calendrier-operateurs-telephones-concernes`), last checked 2026-12-02, 12 days overdue
+- `fr` **ai-tech** — Compte piraté : que faire tout de suite, avec 17Cyber et Cybermalveillance.gouv.fr (`compte-pirate-que-faire-17cyber-cybermalveillance`), last checked 2026-12-02, 12 days overdue
+- `fr` **policy** — Indice de durabilité : comment le lire avant d'acheter une télé ou un lave-linge (`indice-de-durabilite-televiseur-lave-linge-comment-lire`), last checked 2026-12-02, 12 days overdue
+- `fr` **policy** — Bonus réparation : jusqu'à 60 € de remise pour faire réparer vos appareils (`bonus-reparation-montants-qualirepar-comment-faire`), last checked 2026-12-02, 12 days overdue
+- `gb` **policy** — The TV licence now costs £180. Here's when you need one — and when you don't (`tv-licence-cost-do-you-need-one`), last checked 2026-12-02, 12 days overdue
+- `gb` **product-prices** — ETIAS for UK travellers: the €20 EU travel permit and when you'll need it (`etias-uk-travellers-start-date-fee`), last checked 2026-12-02, 12 days overdue
+- `gb` **travel-rules** — UK passport fees 2026: how much a new or renewed passport costs (`uk-passport-fees-2026-how-much`), last checked 2026-12-02, 12 days overdue
+- `gb` **travel-rules** — Going skiing? What your free GHIC covers — and why you still need ski insurance (`ghic-card-ski-holiday-what-it-covers`), last checked 2026-12-02, 12 days overdue
+- `gb` **travel-rules** — Airport liquids rules: which UK airports let you take 2 litres (`uk-airport-liquids-rules-100ml-2-litres`), last checked 2026-12-02, 12 days overdue
+- `gb` **finance-rates** — Cash ISA limit drops to £12,000 from April 2027: what savers should do (`cash-isa-limit-12000-april-2027`), last checked 2026-12-02, 12 days overdue
+- `gb` **policy** — Online Safety Act age checks: why sites ask for your age and how they verify it (`online-safety-act-age-checks-what-to-know`), last checked 2026-12-02, 12 days overdue
+- `gb` **policy** — Section 75: how paying by credit card protects purchases from £100 to £30,000 (`section-75-credit-card-protection-how-to-claim`), last checked 2026-12-02, 12 days overdue
+- `gb` **policy** — Buying second-hand on Vinted, eBay or Marketplace: your rights explained (`buying-second-hand-rights-private-seller-vs-trader`), last checked 2026-12-02, 12 days overdue
+- `gb` **policy** — Mobile and broadband price rises: why your contract must now show them in pounds and pence (`mid-contract-price-rises-pounds-and-pence-ofcom-rules`), last checked 2026-12-02, 12 days overdue
+- `gb` **policy** — Smart device security law: no more default passwords, and how long updates last (`smart-device-security-law-default-passwords-ban`), last checked 2026-12-02, 12 days overdue
+- `in` **ai-tech** — Free ChatGPT Go, Gemini Pro and Perplexity Pro in India: what's still running (December 2026) (`free-chatgpt-gemini-perplexity-offers-india-status`), last checked 2026-12-02, 12 days overdue
+- `in` **finance-rates** — UPI Circle explained: let family pay from your account, with limits you control (`upi-circle-explained`), last checked 2026-12-02, 12 days overdue
+- `in` **finance-rates** — How to get your credit report free in India — from all four bureaus (`free-credit-report-india-cibil-experian-equifax-crif`), last checked 2026-12-02, 12 days overdue
+- `in` **travel-rules** — DigiYatra explained: how face-scan airport entry works, and what to check first (`digiyatra-explained-how-it-works`), last checked 2026-12-02, 12 days overdue
+- `in` **travel-rules** — FASTag Annual Pass: ₹3,075 for 200 toll trips — who it suits and how to activate it (`fastag-annual-pass-how-it-works`), last checked 2026-12-02, 12 days overdue
+- `in` **travel-rules** — Booking Tatkal tickets now needs Aadhaar: the rules and how to prepare (`tatkal-ticket-aadhaar-otp-rules`), last checked 2026-12-02, 12 days overdue
+- `in` **ai-tech** — Google AI Mode in Hindi and 7 more Indian languages: how to use it (`google-ai-mode-hindi-indian-languages-how-to-use`), last checked 2026-12-02, 12 days overdue
+- `in` **health** — Bad AQI days: what the levels mean, which mask works, and when a purifier helps (`aqi-air-pollution-n95-mask-purifier-guide`), last checked 2026-12-02, 12 days overdue
+- `in` **policy** — Dark patterns in online shopping: the tricks CCPA has banned and how to complain (`dark-patterns-online-shopping-india-ccpa`), last checked 2026-12-02, 12 days overdue
+- `in` **product-prices** — India's e-passport: what the chip does and how to get one (`e-passport-india-chip-how-to-get`), last checked 2026-12-02, 12 days overdue
+- `in` **ai-tech** — Lost money to an online scam? Call 1930 in the golden hour — here's exactly what to do (`report-cyber-fraud-1930-cybercrime-portal`), last checked 2026-12-02, 12 days overdue
+- `in` **policy** — Problem with an online order? How to complain on 1915 and file a consumer case (`consumer-complaint-online-shopping-1915-e-jagriti`), last checked 2026-12-02, 12 days overdue
+- `in` **ai-tech** — DigiLocker: which documents are legally valid and how to use them (`digilocker-documents-valid-how-to-use`), last checked 2026-12-02, 12 days overdue
+- `in` **policy** — Charged more than MRP? Here's how to complain (`charged-above-mrp-how-to-complain-legal-metrology`), last checked 2026-12-02, 12 days overdue
+- `sa` **finance-rates** — How to check your SIMAH credit report in Saudi Arabia with the MOLIM app (`simah-credit-report-molim-how-to-check`), last checked 2026-12-02, 12 days overdue
+- `sa` **policy** — How to check an online store is real in Saudi Arabia before you pay (`verify-online-store-saudi-business-center`), last checked 2026-12-02, 12 days overdue
+- `sa` **travel-rules** — Haramain high-speed train: how to book Makkah–Madinah tickets (`haramain-high-speed-train-tickets-guide`), last checked 2026-12-02, 12 days overdue
+- `sa` **travel-rules** — Riyadh Air: routes, how to book and what to expect from Saudi's new airline (`riyadh-air-routes-tickets-what-to-know`), last checked 2026-12-02, 12 days overdue
+- `sa` **finance-rates** — Sah savings sukuk: the government-backed savings product for Saudi citizens (`sah-savings-sukuk-return-how-to-buy`), last checked 2026-12-02, 12 days overdue
+- `sa` **finance-rates** — End-of-service benefit in Saudi Arabia: how it's calculated, and what resigning costs you (`end-of-service-benefit-calculation-saudi`), last checked 2026-12-02, 12 days overdue
+- `sa` **finance-rates** — Sakani housing support: who's eligible and how to apply (`sakani-housing-support-eligibility-apply`), last checked 2026-12-02, 12 days overdue
+- `sa` **policy** — Nafath app: how to activate it and approve login requests (`nafath-app-activate-approve-requests`), last checked 2026-12-02, 12 days overdue
+- `sa` **policy** — Buy now, pay later in Saudi Arabia: SAMA's rules and what Tabby and Tamara users should know (`buy-now-pay-later-rules-saudi-tabby-tamara`), last checked 2026-12-02, 12 days overdue
+- `sa` **ai-tech** — Tawakkalna app: your digital ID and more than 1,000 government services (`tawakkalna-app-digital-id-services-guide`), last checked 2026-12-02, 12 days overdue
+- `sa` **ai-tech** — Check which phone numbers are registered under your ID — and report spam (`check-numbers-registered-under-my-id-cst-spam-report`), last checked 2026-12-02, 12 days overdue
+- `sa` **policy** — Customs on online orders from abroad: the SAR 1,000 rule and VAT (`customs-online-orders-saudi-sar-1000-vat`), last checked 2026-12-02, 12 days overdue
+- `sa` **policy** — Product warranty rights in Saudi Arabia: what you're entitled to (`product-warranty-rights-saudi-two-years`), last checked 2026-12-02, 12 days overdue
+- `ae` **finance-rates** — How to check your AECB credit score in Dubai and the UAE (and what it costs) (`aecb-credit-score-uae-how-to-check`), last checked 2026-12-02, 11 days overdue
+- `ae` **travel-rules** — Dubai Nol card guide: which card to get for the Metro, bus and tram (`dubai-nol-card-guide`), last checked 2026-12-03, 11 days overdue
+- `ae` **ai-tech** — Are there SIM cards in your name you don't know about? Check with TDRA's Hesabati (`check-sim-cards-registered-emirates-id-hesabati`), last checked 2026-12-03, 11 days overdue
+- `au` **travel-rules** — How to renew your Australian passport online (and what it costs in 2026) (`renew-australian-passport-online`), last checked 2026-12-03, 11 days overdue
+- `au` **ai-tech** — Stop telemarketers and report scams: Australia's Do Not Call Register and Scamwatch (`do-not-call-register-scam-calls`), last checked 2026-12-03, 11 days overdue
+- `ca` **finance-rates** — How to get your credit report and score free in Canada (`free-credit-report-canada`), last checked 2026-12-03, 11 days overdue
+- `ca` **travel-rules** — Staying in the U.S. 30+ days? How Canadians register with the U.S. government (`canadians-us-registration-30-days-snowbirds`), last checked 2026-12-02, 11 days overdue
+- `ca` **travel-rules** — NEXUS in 2026: the US$120 fee, interview deadlines and how to renew (`nexus-card-fee-interview-changes-2026`), last checked 2026-12-02, 11 days overdue
+- `ca` **policy** — Do gift cards expire in Canada? The rules by province (`gift-card-expiry-rules-canada-provinces`), last checked 2026-12-02, 11 days overdue
+- `ca` **travel-rules** — Renewing your Canadian passport online: fees and what to know (`renew-canadian-passport-online-fee`), last checked 2026-12-02, 11 days overdue
+- `ca` **travel-rules** — Carry-on liquids in Canada: the 100 mL rule and the new CT scanner lanes (`carry-on-liquids-rules-canada-catsa-ct`), last checked 2026-12-02, 11 days overdue
+- `ca` **ai-tech** — Canada's 3G shutdown: dates by carrier and how to check your phone (`3g-shutdown-canada-dates-check-your-phone`), last checked 2026-12-02, 11 days overdue
+- `ca` **policy** — Shopping in the U.S.? Canada's duty-free limits when you come home (`duty-free-limits-returning-to-canada-200-800`), last checked 2026-12-02, 11 days overdue
+- `ca` **policy** — Quebec's new 'good working order' warranty: what it means for appliances and electronics (`quebec-good-working-order-warranty-appliances`), last checked 2026-12-02, 11 days overdue
+- `ca` **policy** — Your cellphone rights under the CRTC Wireless Code (`wireless-code-rights-unlocked-phones-trial-bill-caps`), last checked 2026-12-02, 11 days overdue
+- `ca` **policy** — Right to repair in Canada: what the Copyright Act change allows (`right-to-repair-canada-copyright-act-digital-locks`), last checked 2026-12-02, 11 days overdue
+- `ca` **ai-tech** — Passkeys: the easier, safer way to sign in — and how to set them up (`passkeys-set-up-google-apple-microsoft-canada`), last checked 2026-12-02, 11 days overdue
+- `de` **ai-tech** — Kündigungsbutton: So kündigen Sie Verträge online mit zwei Klicks (`kuendigungsbutton-vertraege-online-kuendigen`), last checked 2026-12-03, 11 days overdue
+- `fr` **finance-rates** — Fiché à la Banque de France ? Comment consulter gratuitement le FICP (`savoir-si-on-est-fiche-banque-de-france-ficp`), last checked 2026-12-03, 11 days overdue
+- `fr` **finance-rates** — Livret A à 1,7 % : combien rapporte votre épargne réglementée (`livret-a-taux-1-7-pourcent`), last checked 2026-12-03, 11 days overdue
+- `fr` **finance-rates** — Paiement en 3 ou 4 fois et mini-crédits : ce qui change depuis le 20 novembre 2026 (`paiement-fractionne-credit-consommation-ce-qui-change`), last checked 2026-12-03, 11 days overdue
+- `gb` **finance-rates** — How to check your credit report free in the UK — from all three agencies (`check-credit-report-free-uk`), last checked 2026-12-03, 11 days overdue
+- `gb` **finance-rates** — State pension to rise 3.9% in April 2027: what the triple lock means for you (`state-pension-increase-april-2027`), last checked 2026-12-02, 11 days overdue
+- `gb` **finance-rates** — Fuel duty: the 5p cut is extended to July 2027 — what it means at the pump (`fuel-duty-cut-extended-july-2027`), last checked 2026-12-03, 11 days overdue
+- `in` **ai-tech** — How to check if a phone is genuine using its IMEI (and block it if it's stolen) (`check-phone-genuine-imei-sanchar-saathi`), last checked 2026-12-03, 11 days overdue
+- `in` **product-prices** — SPF, PA++++ and 'broad spectrum': how to read a sunscreen label in India (`sunscreen-spf-pa-explained-india`), last checked 2026-12-03, 11 days overdue
+- `in` **product-prices** — Thailand Digital Arrival Card (TDAC): what Indian travellers must file before flying (`thailand-digital-arrival-card-tdac-indians`), last checked 2026-12-03, 11 days overdue
+- `in` **product-prices** — Buying a charger or power bank? How to check its BIS registration in seconds (`check-bis-crs-r-number-isi-mark-electronics`), last checked 2026-12-03, 11 days overdue
+- `sa` **travel-rules** — Saudi tourist eVisa: who can apply, how long it lasts, and what it covers (`saudi-tourist-evisa-guide`), last checked 2026-12-03, 11 days overdue
+- `sa` **ai-tech** — Absher explained: what residents and citizens can do online (`absher-services-guide`), last checked 2026-12-03, 11 days overdue
+- `us` **finance-rates** — How to check your credit report free every week — and freeze your credit for $0 (`free-credit-report-and-credit-freeze`), last checked 2026-12-03, 11 days overdue
+- `us` **travel-rules** — No REAL ID? How TSA's $45 ConfirmID works (`tsa-confirmid-45-fee-no-real-id`), last checked 2026-12-02, 11 days overdue
+- `us` **travel-rules** — Flight cancelled or badly delayed? Your right to a cash refund (`flight-cancelled-delayed-refund-rights-dot`), last checked 2026-12-02, 11 days overdue
+- `us` **policy** — Gift cards: expiration dates, fees and the scams to avoid this holiday season (`gift-card-rules-expiration-fees-scams`), last checked 2026-12-02, 11 days overdue
+- `us` **product-prices** — How to renew your US passport online (and who can't) (`renew-us-passport-online-how-it-works`), last checked 2026-12-02, 11 days overdue
+- `us` **product-prices** — Global Entry: $120 for five years, and the fastest way to finish your interview (`global-entry-cost-how-to-apply-enrollment-on-arrival`), last checked 2026-12-02, 11 days overdue
+- `us` **finance-rates** — Social Security's 2027 raise is 3.6% — and Medicare takes less of it this time (`social-security-cola-2027-medicare-part-b`), last checked 2026-12-02, 11 days overdue
+- `us` **ai-tech** — Still on Windows 10? Free security updates now run to October 2027 (`windows-10-security-updates-extended-2027`), last checked 2026-12-02, 11 days overdue
+- `us` **policy** — How to dispute a credit card charge: your 60-day rights under federal law (`dispute-credit-card-charge-fair-credit-billing-act`), last checked 2026-12-02, 11 days overdue
+- `us` **ai-tech** — Passkeys: how to set them up on Google, Apple and Microsoft accounts (`passkeys-how-to-set-up-google-apple-microsoft`), last checked 2026-12-02, 11 days overdue
+- `us` **ai-tech** — The U.S. Cyber Trust Mark: the security label coming to smart home devices (`cyber-trust-mark-smart-device-label-what-to-know`), last checked 2026-12-02, 11 days overdue
+- `au` **policy** — Australia's under-16 social media rules, one year on: what parents need to know (`social-media-minimum-age-16-explained`), last checked 2026-12-04, 10 days overdue
+- `br` **travel-rules** — Como tirar passaporte em 2026: taxa, agendamento e prazo de entrega (`como-tirar-passaporte`), last checked 2026-12-04, 10 days overdue
+- `fr` **ai-tech** — Démarchage téléphonique : la fin de Bloctel et la règle du consentement préalable (`demarchage-telephonique-fin-bloctel-consentement`), last checked 2026-12-04, 10 days overdue
+- `gb` **product-prices** — The EU's Entry/Exit System: what UK travellers face at the border now (`eu-entry-exit-system-uk-travellers`), last checked 2026-12-04, 10 days overdue
+- `in` **ai-tech** — AI-generated content must now be labelled in India: what the new IT Rules mean for you (`ai-generated-content-labelling-rules-india`), last checked 2026-12-04, 10 days overdue
+- `us` **travel-rules** — No REAL ID? What you need to fly in the US now — and the $45 TSA fee (`real-id-what-you-need-to-fly`), last checked 2026-12-04, 10 days overdue
+- `ae` **travel-rules** — Salik tolls in Dubai: peak, off-peak and free hours explained (`salik-toll-peak-off-peak-rates`), last checked 2026-12-06, 8 days overdue
+- `ae` **travel-rules** — Dubai parking fees: peak hours, premium zones and how much you'll pay (`dubai-parking-fees-peak-premium-zones`), last checked 2026-12-06, 8 days overdue
+- `ae` **travel-rules** — Etihad Rail passenger trains: routes, fares and how to book (`etihad-rail-passenger-trains-fares-routes`), last checked 2026-12-06, 8 days overdue
+- `au` **finance-rates** — HELP debt after the 20% cut: how repayments work now (`help-debt-20-percent-cut-repayments`), last checked 2026-12-06, 8 days overdue
+- `br` **finance-rates** — 13º salário 2026: datas de pagamento e como calcular (`13-salario-2026-datas-calculo`), last checked 2026-12-06, 8 days overdue
+- `br` **entertainment-releases** — Réveillon do Rio 2027: atrações em Copacabana, palcos e queima de fogos (`reveillon-rio-2027-copacabana-atracoes-fogos`), last checked 2026-12-06, 8 days overdue
+- `br` **entertainment-releases** — Lollapalooza Brasil 2027: datas, line-up e ingressos (`lollapalooza-brasil-2027-datas-line-up-ingressos`), last checked 2026-12-06, 8 days overdue
+- `ca` **entertainment-releases** — Juno Awards 2027: Winnipeg, April 4, and Carly Rae Jepsen as host (`juno-awards-2027-winnipeg-date-host`), last checked 2026-12-06, 8 days overdue
+- `de` **travel-rules** — Deutschlandticket 2027: 66,80 € ab Januar – und bis wann Sie kündigen müssen (`deutschlandticket-preis-kuendigung`), last checked 2026-12-06, 8 days overdue
+- `de` **finance-rates** — Grundfreibetrag und Kindergeld 2027: Was die geplante Einkommensteuerreform bringt (`grundfreibetrag-kindergeld-2027`), last checked 2026-12-06, 8 days overdue
+- `fr` **finance-rates** — SMIC : +1,6 % au 1er décembre 2026, les nouveaux montants (`smic-hausse-decembre-2026-montant-net-brut`), last checked 2026-12-06, 8 days overdue
+- `fr` **finance-rates** — Chèque énergie 2026 : vous avez jusqu'au 31 décembre pour le demander (`cheque-energie-2026-demande-montant`), last checked 2026-12-06, 8 days overdue
+- `fr` **finance-rates** — Prime de Noël 2026 : qui la touche, combien et quand (`prime-de-noel-2026-montant-date`), last checked 2026-12-06, 8 days overdue
+- `fr` **entertainment-releases** — Fête des Lumières 2026 à Lyon : dates, horaires et conseils (`fete-des-lumieres-lyon-2026-dates-horaires`), last checked 2026-12-06, 8 days overdue
+- `gb` **finance-rates** — New subscription rules from 1 January 2027: easier cancelling, renewal reminders and a new cooling-off period (`subscription-rules-january-2027-cancel-renewal-reminders`), last checked 2026-12-06, 8 days overdue
+- `gb` **product-prices** — EU roaming charges: how to avoid them with a travel eSIM, and when your network's pass is better (`eu-roaming-charges-travel-esim-uk`), last checked 2026-12-06, 8 days overdue
+- `gb` **ai-tech** — Landlines go digital by January 2027: what to check — especially if you use a care alarm (`landline-digital-switchover-january-2027`), last checked 2026-12-06, 8 days overdue
+- `gb` **finance-rates** — Winter Fuel Payment 2026/27: who gets it, how much, and the £35,000 rule (`winter-fuel-payment-2026-27-who-gets-it`), last checked 2026-12-06, 8 days overdue
+- `gb` **entertainment-releases** — BRIT Awards 2027: date, venue and how to watch (`brit-awards-2027-date-venue-how-to-watch`), last checked 2026-12-06, 8 days overdue
+- `in` **finance-rates** — RBI raises repo rate to 6%: what it means for your home-loan EMI and FD rates (`rbi-repo-rate-hike-december-2026-emi-fd`), last checked 2026-12-06, 8 days overdue
+- `in` **product-prices** — Travel eSIM for Indians going abroad: how it works, Saily vs Airalo, and when roaming is better (`travel-esim-for-indians-abroad-saily-vs-airalo`), last checked 2026-12-06, 8 days overdue
+- `in` **product-prices** — Do you need a VPN in India? What the CERT-In rules mean and when a VPN helps (`vpn-in-india-rules-public-wifi-safety`), last checked 2026-12-06, 8 days overdue
+- `in` **finance-rates** — PPF, SCSS, Sukanya rates for October–December 2026: unchanged again (`ppf-scss-sukanya-interest-rates-oct-dec-2026`), last checked 2026-12-06, 8 days overdue
+- `sa` **entertainment-releases** — Soundstorm 2026 won't go ahead: what ticket holders need to know (`soundstorm-2026-cancelled-refunds-what-next`), last checked 2026-12-06, 8 days overdue
+- `us` **product-prices** — Travel eSIM for international trips: how it works, Saily vs Airalo, and when your carrier's plan is better (`travel-esim-international-trip-saily-vs-airalo`), last checked 2026-12-06, 8 days overdue
+- `us` **finance-rates** — 401(k) limit rises to $25,500 for 2027; IRA limit stays at $7,500 (`401k-ira-contribution-limits-2027`), last checked 2026-12-06, 8 days overdue
+- `us` **finance-rates** — 2027 tax numbers: standard deduction rises to $16,600, child tax credit to $2,300 (`2027-standard-deduction-tax-brackets`), last checked 2026-12-06, 8 days overdue
+- `ae` **travel-rules** — Dubai Metro Blue Line: route, stations and the September 2029 opening (`dubai-metro-blue-line-route-opening`), last checked 2026-12-07, 7 days overdue
+- `ae` **entertainment-releases** — Global Village Season 31: tickets, timings and tips for your visit (`global-village-season-31-tickets-timings-guide`), last checked 2026-12-07, 7 days overdue
+- `ae` **entertainment-releases** — Sheikh Zayed Festival 2026–27: Dh10 tickets, timings and what's on (`sheikh-zayed-festival-2026-27-tickets-timings`), last checked 2026-12-07, 7 days overdue
+- `ae` **finance-rates** — UAE job loss insurance (ILOE): avoid the AED 400 fine and know what you can claim (`iloe-job-loss-insurance-fine-how-to-subscribe`), last checked 2026-12-07, 7 days overdue
+- `br` **entertainment-releases** — Carnaval 2027 no Rio: datas dos desfiles, ordem das escolas e ingressos (`carnaval-2027-rio-datas-desfiles`), last checked 2026-12-07, 7 days overdue
+- `br` **entertainment-releases** — BBB 27: data de estreia, Seleção BBB e as novidades da temporada (`bbb-27-estreia-data-novidades`), last checked 2026-12-07, 7 days overdue
+- `br` **entertainment-releases** — Carnaval de São Paulo 2027: datas dos desfiles no Anhembi (`carnaval-sao-paulo-2027-desfiles-anhembi-datas`), last checked 2026-12-07, 7 days overdue
+- `ca` **travel-rules** — Flight delayed or cancelled in Canada? How much compensation you can claim (`flight-delay-compensation-canada-appr`), last checked 2026-12-06, 7 days overdue
+- `ca` **finance-rates** — RRSP, TFSA and CPP in 2027: the new limits Canadians should know (`rrsp-tfsa-cpp-limits-2027`), last checked 2026-12-06, 7 days overdue
+- `de` **finance-rates** — Mindestlohn steigt 2027 auf 14,60 Euro – und die Minijob-Grenze auf 633 Euro (`mindestlohn-2027-minijob-grenze`), last checked 2026-12-07, 7 days overdue
+- `de` **entertainment-releases** — Weihnachtsmärkte 2026: Termine in Nürnberg, Dresden und Köln (`weihnachtsmaerkte-2026-termine-nuernberg-dresden-koeln`), last checked 2026-12-07, 7 days overdue
+- `de` **entertainment-releases** — Berlinale 2027: Termine, Tickets und die neuen Publikumstage (`berlinale-2027-termine-tickets-publikumstage`), last checked 2026-12-07, 7 days overdue
+- `fr` **finance-rates** — Impôt sur le revenu 2027 : les tranches revalorisées de 2,1 % (`bareme-impot-revenu-2027-tranches`), last checked 2026-12-07, 7 days overdue
+- `fr` **entertainment-releases** — César 2027 : date de la cérémonie, nominations et maître de cérémonie (`cesar-2027-date-ceremonie-nominations`), last checked 2026-12-07, 7 days overdue
+- `gb` **entertainment-releases** — Glastonbury 2027: dates, ticket price, balance deadline and resale (`glastonbury-2027-tickets-balance-resale`), last checked 2026-12-07, 7 days overdue
+- `br` **ai-tech** — Marco legal da IA (PL 2338/2023): o que prevê e em que pé está (`marco-legal-ia-pl-2338-o-que-muda`), last checked 2026-12-08, 6 days overdue
+- `br` **finance-rates** — Saque-aniversário do FGTS: as novas regras da antecipação (`fgts-saque-aniversario-antecipacao-novas-regras`), last checked 2026-12-08, 6 days overdue
+- `de` **finance-rates** — Kfz-Steuer für Elektroautos: Befreiung bis 2035 verlängert (`kfz-steuer-elektroauto-befreiung-2035`), last checked 2026-12-08, 6 days overdue
+- `fr` **travel-rules** — Carte Avantage SNCF : 49 € pour 30 % de réduction, est-ce rentable ? (`carte-avantage-sncf-prix-reduction`), last checked 2026-12-08, 6 days overdue
+- `gb` **product-prices** — Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared (`best-online-ai-courses-with-certificate`), last checked 2026-12-08, 6 days overdue
+- `gb` **finance-rates** — Income tax thresholds are frozen until 2031: what 'fiscal drag' means for your pay (`income-tax-thresholds-frozen-until-2031`), last checked 2026-12-08, 6 days overdue
+- `gb` **finance-rates** — Energy price cap rises 26% in January 2027: what it means for your bill and the £100 payment (`energy-price-cap-january-2027-100-household-energy-payment`), last checked 2026-12-08, 6 days overdue
+- `in` **product-prices** — Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared (`best-online-ai-courses-with-certificate-india`), last checked 2026-12-08, 6 days overdue
+- `us` **product-prices** — Best online AI courses with a certificate: Google, Andrew Ng and IBM, compared (`best-online-ai-courses-with-certificate`), last checked 2026-12-08, 6 days overdue
+- `us` **product-prices** — How to start a website or blog: domain, hosting, newsletter and the tools you actually need (`how-to-start-a-website-or-blog-hosting-email-tools`), last checked 2026-12-08, 6 days overdue
+- `us` **entertainment-releases** — Oscars 2027: date, nominations and how to watch the 99th Academy Awards (`oscars-2027-date-nominations-how-to-watch`), last checked 2026-12-08, 6 days overdue
+- `us` **entertainment-releases** — Times Square New Year's Eve: how to see the ball drop (or watch from home) (`times-square-new-years-eve-ball-drop-guide`), last checked 2026-12-08, 6 days overdue
+- `de` **travel-rules** — Fahrplanwechsel am 13. Dezember: Was sich bei der Bahn ändert (`fahrplanwechsel-bahn-dezember-2026-neuerungen`), last checked 2026-12-12, 1 days overdue
 
 ## Coming up (next 7 days)
 
-- 2026-12-17 · `sa` sports-events — AFC Asian Cup 2027 postponed: new dates, venues and the Green Falcons' group
-- 2026-12-17 · `sa` sports-events — Dakar Rally 2027 moves from Saudi Arabia to Portugal and Morocco
-- 2026-12-18 · `in` sports-events — IPL 2027 auction results: Pathirana's record ₹28 crore, the top 10 buys and purses left
-- 2026-12-19 · `de` travel-rules — Fahrplanwechsel am 13. Dezember: Was sich bei der Bahn ändert
 - 2026-12-22 · `ae` travel-rules — UAE traffic rules from 1 January 2027: driving hours, two-year registration and e-scooter permits
 - 2026-12-22 · `ae` ai-tech — ChatGPT Skydive in the UAE: OpenAI's voice-controlled Mac agent for Pro and business users
 - 2026-12-22 · `au` product-prices — Breathable summer sneakers: 3 Allbirds picks with Australian prices
@@ -371,3 +367,37 @@ Articles: **392** · due for a check today: **307**
 - 2026-12-23 · `sa` product-prices — Which AirPods to buy in Saudi Arabia (December 2026): AirPods 5 vs Pro 3 vs Max 2
 - 2026-12-23 · `us` entertainment-releases — Golden Globes 2027 nominations: the full film list, host and how to watch
 - 2026-12-23 · `us` product-prices — Stanley gifts under $50: a tumbler, a classic thermos and a slim bottle
+- 2026-12-24 · `de` finance-rates — Stromsteuer sinkt, Spritpreisdeckel kommt: Was sich am 1. Januar 2027 bei Strom und Sprit ändert
+- 2026-12-24 · `in` product-prices — Best sunscreens under ₹600 in India: Minimalist, Dr. Sheth's and Foxtale compared
+- 2026-12-24 · `sa` finance-rates — Saudi budget 2027 explained: SAR 1.392 trillion spending, SAR 1.202 trillion revenue and a 3.6% deficit
+- 2026-12-24 · `us` product-prices — Allbirds winter sneakers: 2 waterproof picks and a wool sneaker for dry days
+- 2026-12-25 · `ae` entertainment-releases — Dubai New Year's Eve 2027: Burj Khalifa fireworks, Cirque du Soleil and free viewing
+- 2026-12-25 · `au` entertainment-releases — Sydney New Year's Eve 2026: fireworks times, free vantage points and transport
+- 2026-12-27 · `au` seasonal — Public holidays 2027 in Australia: national dates, state differences and long weekends
+- 2026-12-27 · `au` seasonal — Black Friday refunds in Australia: what the consumer guarantees really cover
+- 2026-12-27 · `au` seasonal — Australia Post Christmas 2026: the last days to send cards and parcels
+- 2026-12-27 · `br` seasonal — Black Friday: direito de arrependimento, troca e defeito — o que diz o CDC
+- 2026-12-27 · `br` seasonal — CNH sem autoescola: o que mudou e como tirar a habilitação agora
+- 2026-12-27 · `ca` seasonal — Statutory holidays 2027 in Canada: federal list and long weekends
+- 2026-12-27 · `ca` seasonal — Black Friday in Canada: fake 'regular prices' and hidden fees are illegal — here's how to spot them
+- 2026-12-27 · `de` seasonal — Feiertage 2027: alle Termine nach Bundesland – und die besten Brückentage
+- 2026-12-27 · `de` seasonal — Rundfunkbeitrag 2027: Steigt er auf 18,64 Euro? Stand der Dinge und wer sich befreien lassen kann
+- 2026-12-27 · `de` seasonal — Grippeimpfung 2026/27: Wer sie bekommen sollte und welcher Impfstoff ab 60
+- 2026-12-27 · `fr` seasonal — Jours fériés 2027 : le calendrier complet et les ponts à ne pas manquer
+- 2026-12-27 · `fr` seasonal — Pass Culture : 50 € à 17 ans, 150 € à 18 ans — ce qui a changé et comment l'utiliser
+- 2026-12-27 · `fr` seasonal — Permis de conduire à 17 ans : comment ça marche, avec ou sans conduite accompagnée
+- 2026-12-27 · `gb` seasonal — Black Friday refunds: your 14-day and 30-day rights explained
+- 2026-12-27 · `gb` seasonal — Royal Mail Christmas 2026: last posting dates for cards and parcels
+- 2026-12-27 · `in` seasonal — How to check your gold jewellery's HUID hallmark on the BIS Care app
+- 2026-12-27 · `sa` seasonal — Saudi Arabia public holidays 2027: Founding Day, Eid and National Day dates
+- 2026-12-27 · `us` seasonal — Federal holidays 2027: every date, and the long weekends to plan around
+- 2026-12-27 · `us` seasonal — Black Friday and holiday shopping: your rights on returns, late deliveries and disputes
+- 2026-12-27 · `us` seasonal — Thanksgiving leftovers: how long they're safe, and how to reheat them
+- 2026-12-28 · `ae` seasonal — UAE National Day 2026: holiday dates and how to turn them into a long break
+- 2026-12-28 · `au` seasonal — 10c container refunds: how Victoria's container deposit scheme works
+- 2026-12-28 · `br` seasonal — Gás do Povo: quem tem direito ao botijão grátis e como retirar
+- 2026-12-28 · `br` seasonal — Tarifa Social: conta de luz grátis até 80 kWh — quem tem direito
+- 2026-12-28 · `de` seasonal — Silvester-Feuerwerk: Wann der Verkauf startet und wo Böllern verboten ist
+- 2026-12-28 · `de` seasonal — Organspende-Register: So halten Sie Ihre Entscheidung online fest
+- 2026-12-28 · `fr` seasonal — Tri des biodéchets : ce qui est obligatoire et comment faire chez soi
+- 2026-12-28 · `sa` seasonal — Ramadan 2027 in Saudi Arabia: expected start date and Eid al-Fitr

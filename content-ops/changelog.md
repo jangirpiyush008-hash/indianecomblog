@@ -2,6 +2,13 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-21 — 19 Dec plan applied (commit 8111b00; plan: content-ops/plans/2026-12-19.md)
+- NEW gb `bank-of-england-interest-rate-decision-december-2026`: Bank Rate held at 4%, 5–4 (Greene, Lombardelli, Mann and Pill for 4.25%); next decision 4 Feb 2027. Source: BoE December 2026 summary and minutes.
+- NEW in `used-vehicle-sale-transfer-rules-january-2027`: 10-day take-back window, Form 29CA for dealer-to-dealer moves (max two, ₹200), automatic ownership transfer after six months, blocked by pending challans or loans. Sources: PIB release 2350384, Deccan Herald, ETV Bharat.
+- NEW us `new-state-laws-january-1-2027`: minimum wage CA $17.40, MI $15.00, VA $13.75, MN $11.87; CA AB 1043 age signals; WA HB 2225 chatbot rules. Sources: CA DIR, Michigan LEO, Virginia DOLI, Minnesota DLI, CA and WA legislatures. Left out: Alabama App Store Accountability Act and Oregon SB 1546 (not confirmed on official sources).
+- ca `nhl-outdoor-games-2026-27-winter-classic-stadium-series`: Winter Classic start time added (6 p.m. ET / 4 p.m. MT, 31 Dec). TVAS not added (not confirmed on an NHL page). Source: NHL Winter Classic FAQ.
+- us `oscars-2027-date-nominations-how-to-watch`: 15 Dec shortlists added (12 categories; The Odyssey on seven). Sources: TheWrap, Screen Daily.
+
 ## 2026-12-17 — 17 Dec plan applied (commit 3ec17aa; plan: content-ops/plans/2026-12-17.md)
 - us `waterproof-winter-sneakers-allbirds-picks`: line-up change. Women's Wool Runner NZ Waterproof Natural Black ($90, sizes 5–5.5 only) and Women's Wool Runner Mizzles ($111.50, size 5 only; no Mizzle in stock) replaced by NEW Women's Wool Runner NZ Waterproof Dark Navy ($150, 9/13 sizes) and Women's Wool Cruiser Waterproof Natural Black ($112, was $140, 6/13). Men's Wool Cruiser kept at $84 (3/14 sizes). New title "2 waterproof picks and a wool sneaker for dry days"; slug unchanged. Source: allbirds.com product .js read in Chrome.
 - in `best-sunscreens-under-600-india-oily-dry-skin`: Dr. Sheth's Ceramide & Vitamin C SPF 50+ ₹459 on Nykaa (was ₹424; MRP ₹499). Minimalist ₹474 and Foxtale ₹575 unchanged. EarnKaro link unchanged (id=2680365). Source: Nykaa product page JSON-LD.
