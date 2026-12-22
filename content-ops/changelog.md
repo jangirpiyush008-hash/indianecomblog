@@ -22,6 +22,7 @@ One dated entry per change run: which articles changed, what changed, and the so
 - Products: fr Cabaïa Hoi An pouch (no longer sold) replaced with Trousse Small Plougastel €20; br Insider Hybrid Jogger R$ 535 and Spectrum socks R$ 45; us Allbirds men's Wool Cruiser swapped to Light Grey $73.50.
 - P3 items for Brazil's minimum wage, chèque énergie, World Juniors, Times Square and WPL had already been published in b61de57. World Juniors result of 22 December still to add.
 - 19 no-change reviews recorded.
+- Social: 15 posts each on X and Facebook; URLs in content-ops/social/2026-12-22.md. Site commit b5b9b1d.
 
 ## 2026-12-22 — 21 Dec plan, P3 items (plan: content-ops/plans/2026-12-21.md)
 - br `salario-minimo-2027-valor-previsto-quando-comeca`: Planning Ministry confirmed R$ 1.743 on 18 Dec; decree expected before Christmas, not yet published on 22 Dec. Sources: Metrópoles, O Tempo.
