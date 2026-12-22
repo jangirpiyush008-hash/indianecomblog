@@ -553,6 +553,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["Chèque énergie", "Aides", "Énergie", "Facture"],
     publishedAt: "2026-11-27T15:00:00+01:00",
+    updatedAt: "2026-12-22T09:30:00+01:00",
     heroImage: "https://images.unsplash.com/photo-1565514020179-026b92b84bb6?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Une liasse de billets roulée",
     keyTakeaways: [
@@ -560,6 +561,7 @@ const drafts: Draft[] = [
       "Environ 4,5 millions de foyers l'ont reçu automatiquement au printemps 2026.",
       "Les foyers éligibles non identifiés peuvent le demander sur chequeenergie.gouv.fr ou par courrier, jusqu'au 31 décembre 2026.",
       "Le e-chèque énergie, utilisable en ligne chez la plupart des fournisseurs, est désormais prioritaire.",
+      "Chèque énergie 2027 : envoi aux bénéficiaires identifiés à partir du 14 janvier 2027, trois mois plus tôt qu'en 2026. Les montants 2027 ne sont pas encore publiés.",
     ],
     body: [
       { type: "h2", id: "qui", text: "Qui peut en bénéficier" },
@@ -579,18 +581,22 @@ const drafts: Draft[] = [
       },
       { type: "h2", id: "utiliser", text: "L'utiliser" },
       { type: "p", text: "Le e-chèque peut être utilisé directement en ligne auprès de votre fournisseur d'énergie. Vous pouvez aussi demander une affectation automatique aux factures suivantes." },
+      { type: "h2", id: "2027", text: "Et le chèque énergie 2027 ?" },
+      { type: "p", text: "La campagne 2027 commence plus tôt : les bénéficiaires identifiés automatiquement recevront leur chèque à partir du 14 janvier 2027, au lieu d'avril en 2026. Les dates précises d'envoi et le barème 2027 seront publiés sur le site officiel du chèque énergie. La date limite du 31 décembre 2026 reste valable pour le chèque 2026." },
       { type: "callout", title: "Attention aux arnaques", text: "Le chèque énergie est gratuit et ne se demande que sur le site officiel. Personne ne doit vous demander vos coordonnées bancaires pour l'obtenir." },
     ],
     faq: [
       { question: "Quel est le montant du chèque énergie 2026 ?", answer: "Entre 48 € et 277 € selon les revenus et la composition du foyer, 153 € en moyenne." },
+      { question: "Quand sera envoyé le chèque énergie 2027 ?", answer: "À partir du 14 janvier 2027 pour les bénéficiaires identifiés automatiquement. Les montants 2027 ne sont pas encore publiés." },
       { question: "Jusqu'à quand peut-on demander le chèque énergie 2026 ?", answer: "Jusqu'au 31 décembre 2026, sur chequeenergie.gouv.fr ou par courrier." },
     ],
     sources: [
+      { name: "Energie-Info — Chèque énergie 2027 : les premiers envois dès le 14 janvier", url: "https://www.energie-info.fr/cheque-energie-2027-les-premiers-envois-des-le-14-janvier/" },
       { name: "economie.gouv.fr — Tout savoir sur le chèque énergie", url: "https://www.economie.gouv.fr/particuliers/tout-savoir-cheque-energie" },
       { name: "Service-Public.fr — Chèque énergie 2026", url: "https://www.service-public.gouv.fr/particuliers/actualites/A17885" },
       { name: "Energie-Info (médiateur national de l'énergie) — Chèque énergie 2026", url: "https://www.energie-info.fr/cheque-energie-2026/" },
     ],
-    methodology: "Synthèse d'economie.gouv.fr, Service-Public.fr et Energie-Info, vérifiée le 27 novembre 2026.",
+    methodology: "Synthèse d'economie.gouv.fr, Service-Public.fr et Energie-Info, vérifiée le 27 novembre 2026. Calendrier 2027 vérifié sur Energie-Info le 22 décembre 2026.",
   },
   {
     id: "fr-prime-de-noel-2026",

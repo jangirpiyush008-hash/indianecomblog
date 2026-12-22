@@ -2,6 +2,14 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-22 — 21 Dec plan, P3 items (plan: content-ops/plans/2026-12-21.md)
+- br `salario-minimo-2027-valor-previsto-quando-comeca`: Planning Ministry confirmed R$ 1.743 on 18 Dec; decree expected before Christmas, not yet published on 22 Dec. Sources: Metrópoles, O Tempo.
+- fr `cheque-energie-2026-demande-montant`: 2027 cheques sent from 14 Jan 2027; 2027 amounts not yet published. Source: Energie-Info.
+- ca `world-juniors-2027-edmonton-red-deer-schedule`: exhibition results (4–2 v Finland, 5–2 v Sweden, both Red Deer); 22 Dec rematch in Edmonton. Sources: TSN/Canadian Press, CP24.
+- us `times-square-new-years-eve-ball-drop-guide`: Lainey Wilson headlines Times Square on New Year's Rockin' Eve. Source: TV Insider.
+- in `wpl-2027-dates-auction-venues`: full fixture list added; correction: Mumbai matches moved from Brabourne to the Wankhede Stadium. Source: Olympics.com.
+- NHL start time and Oscars shortlists (also P3) were already done by the 19 Dec run. No social posts for these items.
+
 ## 2026-12-21 — 21 Dec plan applied (commit 48193df; plan: content-ops/plans/2026-12-21.md)
 - NEW sa `saudi-electricity-water-tariff-january-2027`: homes 21/33 halalas per kWh, fixed charge SR70–100, four water and wastewater tiers, meter fees, worked bills. Sources: Saudi Gazette, Ajel, Al-Weeam, Renewable Vision.
 - NEW au `centrelink-payments-january-2027-youth-allowance-austudy-rates`: 3.9% rise on 1 January. Sources: Services Australia, Minister for Social Services, SBS News.

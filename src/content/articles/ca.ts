@@ -1065,7 +1065,7 @@ const drafts: Draft[] = [
     category: "entertainment",
     tags: ["World Juniors", "Hockey", "Team Canada", "Edmonton"],
     publishedAt: "2026-11-28T11:00:00-05:00",
-    updatedAt: "2026-12-15T02:00:00-05:00",
+    updatedAt: "2026-12-22T03:30:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1515703407324-5f753afd8be8?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A hockey net on an outdoor ice rink",
     keyTakeaways: [
@@ -1078,14 +1078,14 @@ const drafts: Draft[] = [
     body: [
       { type: "p", text: "Short answer: the World Juniors are back in Alberta over the holidays. Canada starts on Boxing Day against Switzerland in Edmonton, and the gold-medal game is in Edmonton on January 5." },
       { type: "h2", id: "roster", text: "Canada's roster and pre-tournament games" },
-      { type: "p", text: "Hockey Canada skipped the selection camp this year and named its 22-player roster in one announcement. Defenceman Landon DuPont, a top prospect for the 2027 NHL Draft, and 16-year-old Maddox Schultz are among the headline names. The team trains in Calgary from December 13 to 20. Canada can still add up to three players before the tournament, though Hockey Canada says it has no indication that any NHL players will be released." },
+      { type: "p", text: "Hockey Canada skipped the selection camp this year and named its 22-player roster in one announcement. Defenceman Landon DuPont, a top prospect for the 2027 NHL Draft, and 16-year-old Maddox Schultz are among the headline names. The team trained in Calgary from December 13 and won its first two exhibition games. Canada can still add up to three players before the tournament, though Hockey Canada says it has no indication that any NHL players will be released." },
       {
         type: "table",
         head: ["Date", "Pre-tournament game"],
         rows: [
-          ["December 18", "Canada vs. Finland (Red Deer)"],
-          ["December 20", "Canada vs. Sweden"],
-          ["December 22", "Canada vs. Sweden"],
+          ["December 18", "Canada 4, Finland 2 (Red Deer)"],
+          ["December 20", "Canada 5, Sweden 2 (Red Deer)"],
+          ["December 22", "Canada vs. Sweden (Edmonton)"],
         ],
       },
       { type: "h2", id: "venues", text: "Venues" },
@@ -1121,16 +1121,19 @@ const drafts: Draft[] = [
       { question: "Where are the 2027 World Juniors?", answer: "In Edmonton (Rogers Place) and Red Deer (Centrium), Alberta." },
       { question: "Who does Canada play first?", answer: "Switzerland, on December 26 at Rogers Place." },
       { question: "Where is the gold-medal game?", answer: "In Edmonton on January 5, 2027." },
+      { question: "How did Canada do in its pre-tournament games?", answer: "Canada beat Finland 4–2 on December 18 and Sweden 5–2 on December 20, both in Red Deer. A rematch with Sweden is on December 22 in Edmonton." },
       { question: "Who is on Canada's 2027 World Juniors roster?", answer: "Hockey Canada named 22 players, including Landon DuPont and 16-year-old Maddox Schultz. Up to three more can be added before December 26." },
     ],
     sources: [
+      { name: "TSN / The Canadian Press — Canada sinks Sweden in world junior exhibition tune-up", url: "https://www.tsn.ca/world-juniors/article/canada-sinks-sweden-in-world-junior-exhibition-tune-up/" },
+      { name: "CP24 — Canadian team opens training camp ahead of world junior championship", url: "https://www.cp24.com/news/sports/2026/12/14/canadian-team-opens-training-camp-ahead-of-world-junior-mens-hockey-championship/" },
       { name: "TSN — Road to World Juniors begins as Team Canada reveals 2027 roster", url: "https://www.tsn.ca/hockey-canada/article/road-to-world-juniors-begins-team-canada-reveals-2027-roster/" },
       { name: "NHL.com — Canada's 2027 World Junior Championship roster", url: "https://www.nhl.com/news/canada-2027-world-junior-championship-roster" },
       { name: "NHL.com — 2027 World Junior Championship schedule announced", url: "https://www.nhl.com/news/2027-world-junior-championship-schedule-announced" },
       { name: "IIHF — Edmonton and Red Deer to host 2027 World Juniors", url: "https://www.iihf.com/en/news/70834/edmonton_and_red_deer_to_host_2027_iihf_world_juni" },
       { name: "TSN — Canada to open 2027 World Juniors against Switzerland", url: "https://www.tsn.ca/world-juniors/article/canada-to-open-2027-world-juniors-against-switzerland-in-edmonton/" },
     ],
-    methodology: "Compiled from the IIHF, NHL.com and TSN, checked 28 November 2026. Roster and pre-tournament games from TSN and NHL.com, checked 15 December 2026.",
+    methodology: "Compiled from the IIHF, NHL.com and TSN, checked 28 November 2026. Roster and pre-tournament games from TSN and NHL.com, checked 15 December 2026. Exhibition results from TSN and The Canadian Press, checked 22 December 2026.",
   },
   {
     id: "ca-juno-awards-2027",
