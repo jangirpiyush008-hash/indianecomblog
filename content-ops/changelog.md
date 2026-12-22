@@ -2,6 +2,27 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-22 — 22 Dec plan applied (plan: content-ops/plans/2026-12-22.md)
+- NEW de `zuzahlung-medikamente-zahnersatz-2027`: medicine co-payment €7.50–15, hospital €15 a day, dental subsidy down 10 points; old rates if approved before 1 January. Sources: Verbraucherzentrale NRW, dentolo, BMG.
+- NEW br `reforma-tributaria-2027-adiada-marco-cbs-ibs`: CBS, new IBS rates and Imposto Seletivo delayed to 1 March 2027; in force, but the full STF still has to rule. CBS rate left out (sources disagree). Sources: Agência Brasil, Migalhas, Exame.
+- NEW us `aca-open-enrollment-2027-january-15-deadline`: 22 December for 1 January coverage, 15 January close. HealthCare.gov and CMS blocked direct reading; dates from cleveland.com quoting CMS.
+- NEW in `rbi-digital-fraud-compensation-january-2027`: 85% of net loss up to ₹25,000 on losses up to ₹50,000, five-day reporting, once in a lifetime. Source: RBI directions of 24 June 2026 (read on rbi.org.in), MediaNama. Callout added to `report-cyber-fraud-1930-cybercrime-portal`.
+- NEW ae `uae-social-media-minimum-age-15-children`: platforms have until 30 June 2027. Sources: u.ae, Latham & Watkins.
+- NEW ca `fuel-excise-tax-canada-february-2027`: half rates from 1 February, full rates from 1 April. Source: Finance Canada, EY.
+- NEW au `pbs-co-payment-25-freeze-2027`: $25 cap to the end of 2029. Royal Assent date not confirmed. Sources: PBS, Ballina Times, Newscop.
+- de `stromsteuer-spritpreisdeckel-2027`: first price cap on 6 January. Sources: Bundesregierung, Bundesrat, retail-news.de.
+- de `grundfreibetrag-kindergeld-2027`: reform not passed in 2026; Kindergeld stays at €259 for now. Sources: t-online, buerger-geld.org.
+- fr `bareme-impot-revenu-2027-tranches`: adopted bands (+2.2%), pending the Conseil constitutionnel. Sources: NosParlementaires, Tout sur mes finances.
+- gb `etias-uk-travellers-start-date-fee`, br `etias-brasileiros-europa-quando-comeca-valor`: "late 2026" removed; postponed, no new date. Source: Which?.
+- gb `subscription-rules-january-2027-…`: regulations and guidance final. Source: Wiggin.
+- au `boxing-day-test-…`: Murphy and Konstas called up. Source: ABC News. au `australian-open-2027-…`: main draw from 17 January, ground pass prices. Source: Ticketmaster.
+- ae `etihad-rail-…`: Madinat Zayed and Liwa fares and times; three more stations in early January. Sources: Gulf News, The National, CBNME.
+- in: IPL reported dates (27 March–30 May), Border-Gavaskar full dates, World Cup ticket phase 1, SIM-binding app list and WhatsApp notice.
+- fr: prime de Noël paid from 15 December with amounts by family; Six Nations dates and times. de Rundfunkbeitrag: ruling expected Q1 2027. br `marco-legal-ia-…`: vote moved to February 2027.
+- Products: fr Cabaïa Hoi An pouch (no longer sold) replaced with Trousse Small Plougastel €20; br Insider Hybrid Jogger R$ 535 and Spectrum socks R$ 45; us Allbirds men's Wool Cruiser swapped to Light Grey $73.50.
+- P3 items for Brazil's minimum wage, chèque énergie, World Juniors, Times Square and WPL had already been published in b61de57. World Juniors result of 22 December still to add.
+- 19 no-change reviews recorded.
+
 ## 2026-12-22 — 21 Dec plan, P3 items (plan: content-ops/plans/2026-12-21.md)
 - br `salario-minimo-2027-valor-previsto-quando-comeca`: Planning Ministry confirmed R$ 1.743 on 18 Dec; decree expected before Christmas, not yet published on 22 Dec. Sources: Metrópoles, O Tempo.
 - fr `cheque-energie-2026-demande-montant`: 2027 cheques sent from 14 Jan 2027; 2027 amounts not yet published. Source: Energie-Info.

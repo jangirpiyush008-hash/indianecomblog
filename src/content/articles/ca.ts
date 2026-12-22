@@ -2198,6 +2198,77 @@ const drafts: Draft[] = [
     ],
     methodology: "From OpenAI's announcement and Help Center, read December 15, 2026. Canadian prices aren't listed because OpenAI's pages don't state them.",
   },
+  {
+    id: "ca-fuel-excise-tax-return-2027",
+    slug: "fuel-excise-tax-canada-february-2027",
+    title: "Canada's gas tax holiday ends January 31: what you'll pay from February and April 2027",
+    seoTitle: "Gas Tax Holiday Ends January 31, 2027: What You'll Pay",
+    subtitle: "Half of the federal fuel excise tax returns on February 1, and the full 10 cents a litre on April 1.",
+    excerpt:
+      "The federal fuel excise tax returns in two steps in 2027: 5 cents a litre on gasoline from February 1 and the full 10 cents from April 1. Rates and examples.",
+    category: "money",
+    tags: ["Gas Prices", "Fuel Tax", "Cost of Living", "Driving"],
+    publishedAt: "2026-12-22T03:45:00-05:00",
+    heroImage: "https://images.unsplash.com/photo-1527018601619-a508a2be00cd?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Gas pumps under a lit canopy at night",
+    keyTakeaways: [
+      "The federal fuel excise tax stays suspended until January 31, 2027.",
+      "From February 1 to March 31, it returns at half the usual rate: 5 cents a litre on gasoline and 2 cents on diesel.",
+      "From April 1, the full rates are back: 10 cents a litre on gasoline and 4 cents on diesel.",
+      "On a 50-litre fill of gasoline, that's about $2.50 more from February and $5 more from April, before sales tax.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: you won't pay federal excise tax on fuel until the end of January. It then comes back in two steps, on February 1 and April 1, 2027. If everything else stayed the same, gasoline would cost about 5 cents a litre more in February and 10 cents more by April than it would without the tax." },
+      { type: "h2", id: "rates", text: "The rates, step by step" },
+      {
+        type: "table",
+        caption: "Federal fuel excise tax per litre",
+        head: ["Period", "Gasoline", "Diesel"],
+        rows: [
+          ["Until January 31, 2027", "0 cents", "0 cents"],
+          ["February 1 to March 31, 2027", "5 cents", "2 cents"],
+          ["From April 1, 2027", "10 cents", "4 cents"],
+        ],
+      },
+      { type: "h2", id: "fill-up", text: "What it adds to a fill-up" },
+      {
+        type: "table",
+        caption: "Our calculation, gasoline, before sales tax",
+        head: ["Tank", "From February 1", "From April 1"],
+        rows: [
+          ["40 litres", "$2.00", "$4.00"],
+          ["50 litres", "$2.50", "$5.00"],
+          ["75 litres", "$3.75", "$7.50"],
+        ],
+      },
+      { type: "p", text: "In most of the country GST or HST is charged on top of the excise tax, so the real difference is slightly larger. Pump prices also move with oil prices, refining costs and local competition, so the change you see on February 1 may not be exactly 5 cents." },
+      { type: "h2", id: "background", text: "Why the tax was paused" },
+      { type: "p", text: "Ottawa suspended the tax on April 20, 2026, as fuel prices climbed because of supply disruptions in the Middle East. The Department of Finance says gasoline prices fell by 11 cents a litre on the first day. Bill C-38, the Canadian Fuel Affordability Act, extended the pause to January 31 and set the two-step return. It received Royal Assent on October 29, 2026." },
+      { type: "h2", id: "what-to-do", text: "What you can do" },
+      {
+        type: "ul",
+        items: [
+          "If you're due for a fill-up at the end of January, do it by January 31. The saving on one tank is small, so it isn't worth a special trip.",
+          "Never store gasoline at home beyond a small approved container.",
+          "Compare stations with a price app: the gap between stations can be bigger than the tax change.",
+          "If you drive for work, adjust your budget or mileage costs for February and April.",
+        ],
+      },
+      { type: "callout", title: "Only the federal excise tax", text: "This change covers the federal excise tax. Provincial fuel taxes are separate and set by each province." },
+    ],
+    faq: [
+      { question: "When does the federal gas tax holiday end?", answer: "On January 31, 2027." },
+      { question: "How much will the gas tax be from February 1, 2027?", answer: "5 cents a litre on gasoline and 2 cents on diesel, half of the usual rates." },
+      { question: "When does the full federal fuel tax return?", answer: "On April 1, 2027: 10 cents a litre on gasoline and 4 cents on diesel." },
+      { question: "Could the pause be extended again?", answer: "We found no announcement of another extension when we checked on December 22, 2026. The return dates are set in Bill C-38." },
+    ],
+    sources: [
+      { name: "Department of Finance Canada — Legislation passes to extend the federal fuel excise tax relief", url: "https://www.canada.ca/en/department-finance/news/2026/10/legislation-passes-to-extend-the-federal-fuel-excise-tax-relief-for-canadians.html" },
+      { name: "Department of Finance Canada — Government extends the federal fuel excise tax relief", url: "https://www.canada.ca/en/department-finance/news/2026/09/the-government-of-canada-extends-the-federal-fuel-excise-tax-relief-on-gasoline-diesel-and-aviation-fuels-for-canadians.html" },
+      { name: "EY — Canada extends suspension of federal excise tax on fuel", url: "https://www.ey.com/en_gl/technical/tax-alerts/canada-extends-suspension-of-federal-excise-tax-on-fuel" },
+    ],
+    methodology: "End date, half-rate period and Royal Assent read on the Department of Finance page on December 22, 2026; per-litre rates checked against EY's tax alert in search results. Fill-up figures are our own arithmetic.",
+  },
 ];
 
 export const articles = buildArticles("ca", drafts);
