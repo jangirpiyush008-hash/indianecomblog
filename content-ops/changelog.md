@@ -2,6 +2,14 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-23 — product refresh, India and other editions
+- in: 75 products added, 30 removed, 142 re-priced against the last published version. This includes the unfinished 17 Dec refresh, which had never been committed. By category: Electronics +3/−4, 20 re-priced (49 now); Beauty & Skincare +6/−1, 6 re-priced (40 now); Personal Care +9/−3, 10 re-priced (36 now); Fashion +8/−3, 22 re-priced (37 now); Home & Kitchen +10/−3, 9 re-priced (37 now); Travel & Lifestyle +7/−4, 21 re-priced (36 now); Baby & Kids +7/−2, 19 re-priced (35 now); Health & Fitness +8/−3, 10 re-priced (32 now); Sports & Outdoor +8/−3, 15 re-priced (36 now); Office & Productivity +9/−4, 10 re-priced (35 now).
+- in: every EarnKaro product was checked today: Myntra, Flipkart and Decathlon by curl; Nykaa and 14 brand stores in Chrome. All links carry id 2680365. The 39 products added today each had their EarnKaro link expanded and matched to the product page. "Our take" text added to rated products that had none. Three Safari/Aristocrat luggage items moved from Health & Fitness to Travel & Lifestyle. Electronics is still above the 30–40 target.
+- in articles (user asked on 23 Dec to update product links in articles): prices, tables, FAQs and product cards updated in nine articles: smartphones (Galaxy S25 back at ₹57,999), sunscreens, running shoes, desk setup (sold-out SmartBuy combo replaced by Portronics Key7), ANC earbuds (Zenith Pro now ₹3,199, replaced by Nirvana 751 ANC), AMOLED watches, SPF/PA explainer, AQI guide (new section with two air purifiers) and BIS check.
+- Other editions: +72 products (us 14, gb 10, ca 6, au 6, ae 9, sa 9, de 6, fr 6, br 6) from Shokz, Little Tikes, Liz Earle, KOSPET, KICKS CREW and OLIVE YOUNG Global, each link seen passing through an affiliate network. No price changes on existing products.
+- Removed: 2 sold-out Liz Earle sets (gb) and all 8 Oroton products (au). Cuelinks now redirects Oroton links straight to the store with no affiliate network, so they earn nothing.
+- Not done: no new Cuelinks stores added. The Campaign Explorer's Approved filter did not clearly limit the list, so approval could not be confirmed.
+
 ## 2026-12-23 — 23 Dec plan applied (commit 2239538; plan: content-ops/plans/2026-12-23.md)
 - NEW gb `2-pound-bus-fare-cap-england-january-2027`: £2 single fares in England outside London, 1 January to 31 December 2027. Sources: GOV.UK, Public Sector Executive.
 - NEW au `queensland-smoke-alarm-law-january-2027`: interconnected photoelectric alarms in all homes by 1 January. Fines and insurance left out (no official source). Source: Queensland Fire Department page and FAQ.
