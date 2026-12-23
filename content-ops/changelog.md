@@ -2,6 +2,28 @@
 
 One dated entry per change run: which articles changed, what changed, and the sources.
 
+## 2026-12-23 — 23 Dec plan applied (commit 2239538; plan: content-ops/plans/2026-12-23.md)
+- NEW gb `2-pound-bus-fare-cap-england-january-2027`: £2 single fares in England outside London, 1 January to 31 December 2027. Sources: GOV.UK, Public Sector Executive.
+- NEW au `queensland-smoke-alarm-law-january-2027`: interconnected photoelectric alarms in all homes by 1 January. Fines and insurance left out (no official source). Source: Queensland Fire Department page and FAQ.
+- NEW ae `dubai-speed-buffer-removed-march-2027`: posted limit enforced from 1 March; new limits on 20 roads. Sources: Arabian Business (RTA and Dubai Police list), Gulf News.
+- NEW in `bank-sms-alerts-500-rupees-january-2027`: SMS mandatory only above ₹500; HDFC from 1 January, ICICI from 7 January. Sources: Business Standard, MediaNama.
+- NEW br `novo-teto-mei-2027-110-mil`: R$ 110 mil in 2027, R$ 140 mil from 2028, debt relief. Conditional on the annual budget law; not confirmed by Receita Federal when checked. Source: LC 238/2026 on planalto.gov.br.
+- NEW de `porto-2027-briefporto-paketpreise`: Standardbrief €1.15; approval is provisional. Sources: DHL Group, Dr. Web.
+- NEW fr `prix-timbre-2027-tarifs-la-poste`: lettre verte €1.67. Sources: Groupe Caisse des Dépôts, Selectra.
+- NEW ca `groceries-essentials-benefit-supplement-2027`: up to $339 or $679; no payment date yet. Source: Department of Finance Canada.
+- NEW ca `ontario-driving-rules-january-2027-hov-move-over-407`. Sources: Ontario Newsroom, 407 ETR, Manitoulin Expositor.
+- NEW sa `citizen-account-extended-2027-additional-support`. Source: Saudi Gazette, Sabq.
+- ae `dubai-new-years-eve-2027-…`: 44-hour Metro, tram, parking, closures, family beaches. Source: Arabian Business. ae `global-village-season-31-…`: New Year's Eve countdowns. Source: Time Out Dubai.
+- de `vierschanzentournee-2026-27-termine-tv`: full start times for men and women, ZDF/ARD split. Source: Berkutschi.
+- ca `world-juniors-2027-…`: Canada 3, Sweden 2. Source: CBC.
+- au `renew-australian-passport-online`: about $439 from 1 January 2027 (media estimate; official fee due 1 January), title updated, slug kept. Source: Executive Traveller. au `bbl-2026-27-…`: holiday fixtures. Source: Cricket Times.
+- us `flight-cancelled-delayed-refund-rights-dot`: Christmas storm waivers callout (remove after the holidays). Source: Aerospace Global News. us `medicare-open-enrollment-2027-…`: Part D cap $2,400. Source: Humana.
+- sa `riyadh-season-2026-guide`: Six Kings Slam line-up and Riyadh times. Source: Tennis Majors.
+- fr `livret-a-taux-1-7-pourcent`: February forecasts now 2.5–2.7%. Source: Simulons.fr.
+- Product: in VIP Alfa Excel cabin trolley ₹1,599 (was ₹1,395), read on vipbags.com; EarnKaro link unchanged.
+- 8 no-change reviews recorded.
+- Social: 16 posts each on X and Facebook; URLs in content-ops/social/2026-12-23.md.
+
 ## 2026-12-22 — 22 Dec plan applied (plan: content-ops/plans/2026-12-22.md)
 - NEW de `zuzahlung-medikamente-zahnersatz-2027`: medicine co-payment €7.50–15, hospital €15 a day, dental subsidy down 10 points; old rates if approved before 1 January. Sources: Verbraucherzentrale NRW, dentolo, BMG.
 - NEW br `reforma-tributaria-2027-adiada-marco-cbs-ibs`: CBS, new IBS rates and Imposto Seletivo delayed to 1 March 2027; in force, but the full STF still has to rule. CBS rate left out (sources disagree). Sources: Agência Brasil, Migalhas, Exame.
