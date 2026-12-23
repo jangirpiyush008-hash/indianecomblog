@@ -2,6 +2,7 @@ import type { Product } from "@/types/content";
 import { catalog, CATALOG_VERIFIED } from "./in-catalog";
 import { catalog2, CATALOG2_VERIFIED } from "./in-catalog-2";
 import { catalog3, CATALOG3_VERIFIED } from "./in-catalog-3";
+import { catalog4, CATALOG4_VERIFIED } from "./in-catalog-4";
 
 /**
  * Real products, priced from the brand's own store.
@@ -17,9 +18,8 @@ import { catalog3, CATALOG3_VERIFIED } from "./in-catalog-3";
  * `assertFullEarnKaroUrl` below rejects them at build time.
  */
 
-const VERIFIED = "2026-12-15T12:30:00+05:30";
 /** Prices and stock re-read from the brand stores on this date. */
-const VERIFIED_DEC21 = "2026-12-21T19:00:00+05:30";
+const VERIFIED_DEC23 = "2026-12-23T14:30:00+05:30";
 
 const ek = (store: number, shareId: string, url: string) =>
   `https://trackingv3.linkredirect.in/visitretailer/${store}?id=2680365&shareid=${shareId}&dl=${encodeURIComponent(url)}`;
@@ -47,7 +47,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     affiliateUrl: ek(BOAT, "q8N3yzu", "https://www.boat-lifestyle.com/products/boat-airdopes-423-anc"),
     keyFeatures: ["35dB ANC", "Up to 50h playback", "12mm drivers", "4 mics", "Bluetooth 6.0"],
     verdict: "The cheapest way into 35dB ANC with Bluetooth 6.0 on boAt's own store.",
-    verifiedAt: VERIFIED_DEC21,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -67,7 +67,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     affiliateUrl: ek(BOAT, "52Btczm", "https://www.boat-lifestyle.com/products/boat-airdopes-prime-702-anc"),
     keyFeatures: ["Up to 48dB hybrid ANC", "Up to 50h playback", "Bluetooth 6.0", "IPX5"],
     verdict: "48dB hybrid ANC with Bluetooth 6.0 and an IPX5 rating, just under ₹2,000.",
-    verifiedAt: VERIFIED_DEC21,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -85,8 +85,8 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     sourceUrl: "https://www.boat-lifestyle.com/products/boat-airdopes-plus-spark-anc",
     affiliateUrl: ek(BOAT, "tg3k3mG", "https://www.boat-lifestyle.com/products/boat-airdopes-plus-spark-anc"),
     keyFeatures: ["Up to 35dB ANC", "Up to 55h playback", "13mm drivers", "Quad mics", "Bluetooth 6.0"],
-    verdict: "Lowest price here, with the longest claimed battery life of the earbuds.",
-    verifiedAt: VERIFIED,
+    verdict: "Long claimed battery life with ANC, ₹1,899 on boAt's store on 23 December 2026.",
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -105,7 +105,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     affiliateUrl: ek(BOAT, "4Mfoc4R", "https://www.boat-lifestyle.com/products/airdopes-prime-700-anc-wireless-earbuds"),
     keyFeatures: ["Up to 48dB hybrid ANC", "Up to 50h playback", "6 mics", "Multipoint connectivity"],
     verdict: "48dB hybrid ANC and multipoint for ₹1,599.",
-    verifiedAt: VERIFIED_DEC21,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -116,15 +116,15 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     category: "Electronics",
     subcategory: "Wireless Earbuds",
     image: "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Artboard_3_4b082e15-f8ef-4669-b20f-672c114e1513.png",
-    price: 2499,
+    price: 3199,
     originalPrice: 14990,
     merchant: "boat",
     merchantName: "boAt store",
     sourceUrl: "https://www.boat-lifestyle.com/products/nirvana-zenith-pro-wireless-earphones",
     affiliateUrl: ek(BOAT, "LnrfN2v", "https://www.boat-lifestyle.com/products/nirvana-zenith-pro-wireless-earphones"),
     keyFeatures: ["Up to 50dB hybrid adaptive ANC", "Up to 80h playback", "Spatial audio"],
-    verdict: "Back at ₹2,499, with 50dB ANC and an 80-hour battery claim.",
-    verifiedAt: VERIFIED_DEC21,
+    verdict: "50dB hybrid adaptive ANC and an 80-hour battery claim, ₹3,199 on boAt's store on 23 December 2026.",
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -142,29 +142,9 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     sourceUrl: "https://www.boat-lifestyle.com/products/nirvana-ivy-wireless-earbuds",
     affiliateUrl: ek(BOAT, "6FVUNYy", "https://www.boat-lifestyle.com/products/nirvana-ivy-wireless-earbuds"),
     keyFeatures: ["Up to 50dB ANC", "Up to 50h playback", "360 spatial audio with head tracking", "Adaptive EQ by Mimi"],
-    verdict: "The strongest ANC claim in boAt's range under ₹2,500 on 15 December 2026.",
-    verifiedAt: VERIFIED_DEC21,
+    verdict: "The strongest ANC claim in boAt's range under ₹2,500 on 23 December 2026.",
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
-  },
-  {
-    id: "p-boat-rockerz-430-gen-2",
-    slug: "boat-rockerz-430-gen-2",
-    name: "boAt Rockerz 430 Gen 2",
-    brand: "boAt",
-    category: "Electronics",
-    subcategory: "Headphones",
-    image:
-      "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame2147234603.png?v=1793962138",
-    price: 1199,
-    originalPrice: 2490,
-    merchant: "boat",
-    merchantName: "boAt store",
-    sourceUrl: "https://www.boat-lifestyle.com/products/boat-rockerz-430-gen-2",
-    affiliateUrl: ek(BOAT, "NH7c3xK", "https://www.boat-lifestyle.com/products/boat-rockerz-430-gen-2"),
-    keyFeatures: ["Up to 60h playback", "50mm drivers", "40ms low-latency mode", "Bluetooth 5.4"],
-    verdict: "Over-ear option for long battery life. No ANC.",
-    verifiedAt: VERIFIED_DEC21,
-    availability: "out_of_stock",
   },
   {
     id: "p-boat-nirvana-eutopia-2-anc",
@@ -175,7 +155,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     subcategory: "Headphones",
     image:
       "https://cdn.shopify.com/s/files/1/0057/8938/4802/files/Frame1597880962.png?v=1783059568",
-    price: 5499,
+    price: 5999,
     originalPrice: 9990,
     merchant: "boat",
     merchantName: "boAt store",
@@ -183,7 +163,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     affiliateUrl: ek(BOAT, "e9c9r99", "https://www.boat-lifestyle.com/products/nirvana-eutopia-2-anc"),
     keyFeatures: ["45dB adaptive hybrid ANC", "Up to 80h playback", "Dual drivers", "Bluetooth 5.4"],
     verdict: "boAt's step-up over-ear ANC headphones.",
-    verifiedAt: VERIFIED,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -203,7 +183,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     affiliateUrl: ek(BOAT, "kdgcFCY", "https://www.boat-lifestyle.com/products/boat-ultima-vogue-2"),
     keyFeatures: ['1.96" AMOLED display', "Metal build", "Bluetooth calling", "Type-C charging"],
     verdict: "AMOLED, metal and Type-C charging under ₹3,000.",
-    verifiedAt: VERIFIED_DEC21,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -222,7 +202,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     affiliateUrl: ek(NOISE, "ePj9sVi", "https://www.gonoise.com/products/noise-colorfit-ultra-4-smartwatch"),
     keyFeatures: ['1.96" AMOLED, 600 nits', "Always-on display", "Heart rate, SpO₂, stress, sleep", "Up to 7 days battery"],
     verdict: "Noise's step-up watch with a brighter AMOLED and functional crown.",
-    verifiedAt: VERIFIED_DEC21,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -240,7 +220,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     merchantName: "Noise store",
     sourceUrl: "https://www.gonoise.com/products/noise-kore-smartwatch",
     affiliateUrl: ek(NOISE, "yh742g6", "https://www.gonoise.com/products/noise-kore-smartwatch"),
-    verifiedAt: VERIFIED,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -257,7 +237,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
     merchantName: "Noise store",
     sourceUrl: "https://www.gonoise.com/products/noise-colorfit-pulse-air-smartwatch",
     affiliateUrl: ek(NOISE, "MdWDcuT", "https://www.gonoise.com/products/noise-colorfit-pulse-air-smartwatch"),
-    verifiedAt: VERIFIED,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
   {
@@ -278,7 +258,7 @@ const raw: Omit<Product, "discount" | "affiliateNetwork" | "country" | "currency
       "p5hwueB",
       "https://www.gonoise.com/products/noise-buds-mini-x-truly-wireless-bluetooth-earbuds"
     ),
-    verifiedAt: VERIFIED,
+    verifiedAt: VERIFIED_DEC23,
     availability: "in_stock",
   },
 ];
@@ -295,6 +275,7 @@ const all = [
   ...catalog.map((p) => ({ ...p, verifiedAt: CATALOG_VERIFIED })),
   ...catalog2.map((p) => ({ ...p, verifiedAt: CATALOG2_VERIFIED })),
   ...catalog3.map((p) => ({ ...p, verifiedAt: CATALOG3_VERIFIED })),
+  ...catalog4.map((p) => ({ ...p, verifiedAt: CATALOG4_VERIFIED })),
 ];
 
 const seen = new Set<string>();
