@@ -2499,6 +2499,76 @@ const drafts: Draft[] = [
     ],
     methodology: "Decision, vote, inflation figures and guidance taken from the Bank of England's December 2026 summary and minutes, checked 21 December 2026. General information, not financial advice.",
   },
+  {
+    id: "gb-bus-fare-cap-2027",
+    slug: "2-pound-bus-fare-cap-england-january-2027",
+    title: "£2 bus fare cap: what changes in England on 1 January 2027",
+    seoTitle: "£2 Bus Fare Cap: What Changes on 1 January 2027",
+    subtitle: "Single tickets on participating buses outside London drop from a £3 maximum to £2 for the whole of 2027.",
+    excerpt:
+      "Single bus fares in England outside London are capped at £2 from 1 January to the end of 2027, down from £3. What's covered and where it doesn't apply.",
+    category: "travel",
+    tags: ["Bus Fares", "Public Transport", "Cost of Living", "England"],
+    publishedAt: "2026-12-23T07:50:00+00:00",
+    heroImage: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "A coach parked in the mountains at dusk",
+    keyTakeaways: [
+      "Single bus fares on participating services in England outside London are capped at £2 from 1 January 2027.",
+      "The cap runs to 31 December 2027. Until New Year, the maximum stays at £3.",
+      "It covers single tickets. London, Scotland, Wales and Northern Ireland are outside the scheme.",
+      "Bus companies choose whether to take part, so check your operator before you travel.",
+    ],
+    body: [
+      { type: "p", text: "Short answer: from Friday 1 January 2027, a single bus journey in England outside London will cost no more than £2 on participating services. That's down from the current £3 cap, and the government says it will last until the end of 2027. If your fare is already below £2, nothing changes." },
+      { type: "h2", id: "at-a-glance", text: "The cap at a glance" },
+      {
+        type: "table",
+        head: ["", "Until 31 December 2026", "1 January to 31 December 2027"],
+        rows: [
+          ["Maximum single fare", "£3", "£2"],
+          ["Where", "England, outside London", "England, outside London"],
+          ["Which buses", "Participating services", "Participating services"],
+        ],
+      },
+      { type: "h2", id: "save", text: "Who saves, and how much" },
+      { type: "p", text: "You save up to £1 on each single trip that costs £3 today. Someone who buys two £3 singles a day, five days a week, would pay £20 a week instead of £30. Passengers on longer rural and coastal routes gain most: the government says that without a cap some single fares could go above £10." },
+      { type: "h2", id: "covered", text: "What isn't covered" },
+      {
+        type: "ul",
+        items: [
+          "London buses, because Transport for London sets its own fares.",
+          "Scotland, Wales and Northern Ireland, which decide their own bus fares. The UK government is giving them funding, but not a £2 cap.",
+          "Services whose operator hasn't joined the scheme.",
+          "The cap applies to single fares. Compare it with a day, weekly or monthly ticket: if you travel often, a pass may still be cheaper.",
+        ],
+      },
+      { type: "h2", id: "check", text: "How to check your route" },
+      {
+        type: "ol",
+        items: [
+          "Look for the fare cap on your bus company's website or app.",
+          "Check the government's list of participating operators and routes on GOV.UK. When we looked, reports said the list for the £2 cap had not been published yet.",
+          "From 1 January, ask for a single to your stop. You don't need a voucher or an account.",
+        ],
+      },
+      { type: "callout", title: "Changing buses?", text: "A single ticket normally covers one bus. If your journey needs two, you could pay £2 twice, so compare that with a day ticket." },
+      { type: "h2", id: "why", text: "Why it's changing" },
+      { type: "p", text: "The government announced the lower cap on 22 July 2026, with £400 million of extra funding. The £3 cap had been due to end in March 2027. The last £2 cap led to an estimated 30 million more bus journeys in 10 months, according to the government." },
+    ],
+    faq: [
+      { question: "When does the £2 bus fare cap start?", answer: "On Friday 1 January 2027." },
+      { question: "How long will the £2 cap last?", answer: "Until 31 December 2027." },
+      { question: "Does the £2 cap apply in London?", answer: "No. Transport for London sets its own bus fares." },
+      { question: "Does it cover return tickets?", answer: "The cap is on single fares. Two £2 singles would cost £4, so compare that with your operator's return or day ticket." },
+      { question: "Do all bus companies take part?", answer: "No. It applies to participating services, so check with your operator." },
+    ],
+    sources: [
+      { name: "GOV.UK — Cheaper travel for millions with a third off fares", url: "https://www.gov.uk/government/news/cheaper-travel-for-millions-with-a-third-off-fares" },
+      { name: "Public Sector Executive — Millions to benefit as government cuts bus fares to £2 across England", url: "https://www.publicsectorexecutive.com/articles/millions-benefit-government-cuts-bus-fares-ps2-across-england" },
+      { name: "Backhouse Jones — Government confirms return of £2 bus fare cap", url: "https://backhousejones.co.uk/government-confirms-return-of-2-bus-fare-cap-from-january-2027/" },
+    ],
+    methodology: "Dates, area and funding from the GOV.UK announcement of 22 July 2026; scheme details from Public Sector Executive and Backhouse Jones. Checked 23 December 2026. Weekly saving is our own calculation.",
+  },
 ];
 
 export const articles = buildArticles("gb", drafts);

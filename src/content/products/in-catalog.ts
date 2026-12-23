@@ -1135,7 +1135,7 @@ export const catalog: CatalogItem[] = [
     category: "Travel & Lifestyle",
     subcategory: "Luggage",
     image: "https://cdn.shopify.com/s/files/1/0664/5370/0679/files/0_f3e9ab56-4320-4e8e-a951-3453a105c0c7.webp",
-    price: 1395,
+    price: 1599,
     originalPrice: 7100,
     merchant: "other",
     merchantName: "VIP store",

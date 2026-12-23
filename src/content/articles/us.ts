@@ -695,7 +695,7 @@ const drafts: Draft[] = [
     category: "money",
     tags: ["Medicare", "Part D", "Open Enrollment", "Seniors"],
     publishedAt: "2026-11-27T16:00:00-05:00",
-    updatedAt: "2026-12-15T05:00:00-05:00",
+    updatedAt: "2026-12-23T02:50:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "A doctor in a white coat holding a stethoscope",
     keyTakeaways: [
@@ -704,6 +704,7 @@ const drafts: Draft[] = [
       "KFF estimates 76% of stand-alone Part D enrollees without subsidies would pay more if they keep the same plan.",
       "Medicare Advantage members can make one plan change from January 1 to March 31, 2027.",
       "The standard Part B premium rises to $209.40 a month in 2027 (from $202.90), and the Part B deductible to $292 (from $283).",
+      "The Part D cap on out-of-pocket drug costs rises to $2,400 in 2027, from $2,100.",
       "Check your first 2027 bills and drug costs in January, and get free help from your State Health Insurance Assistance Program (SHIP) if something looks wrong.",
     ],
     body: [
@@ -724,6 +725,8 @@ const drafts: Draft[] = [
         ],
       },
       { type: "p", text: "These figures come from CMS. Most people pay no Part A premium. Higher earners pay more for Part B through an income-related adjustment, and Part B premiums are usually deducted from Social Security payments." },
+      { type: "h2", id: "part-d-cap", text: "The Part D spending cap rises to $2,400" },
+      { type: "p", text: "Once your out-of-pocket spending on covered Part D drugs reaches $2,400 in 2027, you pay nothing more for covered drugs for the rest of the plan year. The cap was $2,100 in 2026. Premiums and drugs your plan doesn't cover don't count toward it." },
       { type: "h2", id: "steps", text: "What to check now" },
       {
         type: "ol",
@@ -740,15 +743,17 @@ const drafts: Draft[] = [
       { question: "Has Medicare open enrollment ended?", answer: "Yes. It ended on December 7, 2026. Coverage chosen during the period starts January 1, 2027." },
       { question: "Can I still change my Medicare plan?", answer: "If you're in Medicare Advantage, you can make one change between January 1 and March 31, 2027. Otherwise you need a special enrollment period or must wait for the next open enrollment in the fall." },
       { question: "How much is the Medicare Part B premium in 2027?", answer: "The standard Part B premium is $209.40 a month in 2027, up from $202.90, and the annual Part B deductible is $292, according to CMS." },
+      { question: "What is the Medicare Part D out-of-pocket cap for 2027?", answer: "$2,400 for covered drugs, up from $2,100 in 2026." },
       { question: "Will my Part D premium go up in 2027?", answer: "Many stand-alone Part D enrollees who kept the same plan face higher premiums, according to KFF. Check your plan's 2027 notice." },
     ],
     sources: [
+      { name: "Humana — What's new for Medicare Part D in 2027", url: "https://www.humana.com/medicare/medicare-resources/medicare-part-d-changes" },
       { name: "CMS — Medicare Advantage and Part D programs expected to remain stable in 2027", url: "https://www.cms.gov/newsroom/press-releases/medicare-advantage-medicare-prescription-drug-programs-expected-remain-stable-2027" },
       { name: "CMS — 2027 Medicare Parts A & B premiums and deductibles", url: "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" },
       { name: "KFF — Medicare Part D premiums and cost sharing in 2027", url: "https://www.kff.org/medicare/medicare-part-d-premiums-and-cost-sharing-in-2027/" },
       { name: "KFF — Many Part D enrollees could pay much more if they don't switch", url: "https://www.kff.org/medicare/many-medicare-part-d-stand-alone-drug-plan-enrollees-will-see-modest-premium-increases-for-2027-but-others-could-pay-much-more-if-they-dont-switch-plans/" },
     ],
-    methodology: "Compiled from CMS and KFF, checked 27 November 2026; updated after open enrollment closed, 8 December 2026. Part A and B figures read on the CMS fact sheet, 15 December 2026. Not financial or medical advice.",
+    methodology: "Compiled from CMS and KFF, checked 27 November 2026; updated after open enrollment closed, 8 December 2026. Part A and B figures read on the CMS fact sheet, 15 December 2026. Part D cap from Humana, checked 23 December 2026. Not financial or medical advice.",
   },
   {
     id: "us-tax-inflation-adjustments-2027",
@@ -1650,6 +1655,7 @@ const drafts: Draft[] = [
     category: "travel",
     tags: ["Air Travel", "Refunds", "Consumer Rights", "Holidays"],
     publishedAt: "2026-12-02T09:30:00-05:00",
+    updatedAt: "2026-12-23T02:50:00-05:00",
     heroImage: "https://images.unsplash.com/photo-1500835556837-99ac94a94552?auto=format&fit=crop&w=1600&h=1000&q=80",
     heroImageAlt: "Clouds seen from above at sunrise",
     keyTakeaways: [
@@ -1660,6 +1666,7 @@ const drafts: Draft[] = [
     ],
     body: [
       { type: "p", text: "Short answer: if your flight is cancelled or hit by a major delay and you decide not to fly, don't accept a voucher unless you want one. Ask for a refund to your card. If the airline refuses, file a complaint with the Department of Transportation." },
+      { type: "callout", title: "Christmas storm: waivers in place (December 22)", text: "Delta, American and Southwest have issued travel waivers as a storm threatens flights in the central and eastern US. Delta's cover travel on December 23–24, with rebooking in the same cabin by December 27 and no fare difference. A waiver helps you move your trip. If the airline cancels and you decide not to travel, you can ask for a refund instead, even when weather is the cause. Check your airline's travel alerts for the airports covered." },
       { type: "h2", id: "when", text: "When you're owed a refund" },
       {
         type: "table",
@@ -1687,15 +1694,17 @@ const drafts: Draft[] = [
     faq: [
       { question: "Do airlines have to refund cancelled flights?", answer: "Yes, if you don't accept the rebooking or other alternative they offer." },
       { question: "How long does a delay have to be for a refund?", answer: "More than 3 hours for domestic flights and more than 6 hours for international flights, if you choose not to travel." },
+      { question: "Do I get a refund if weather cancels my flight?", answer: "Yes, if you don't accept the rebooking or another alternative. The refund right applies whatever caused the cancellation. Hotels and meals are a separate matter that depends on each airline's policy." },
       { question: "Can an airline give me a voucher instead?", answer: "Only if you agree. Otherwise the refund should go back to your original payment method." },
       { question: "Where do I complain if an airline won't refund me?", answer: "To the U.S. Department of Transportation's Aviation Consumer Protection office." },
     ],
     sources: [
+      { name: "Aerospace Global News — US winter storm threatens Christmas flights", url: "https://aerospaceglobalnews.com/news/us-christmas-winter-storm-flights-airports-airlines-2026/" },
       { name: "DOT — What airline passengers need to know about the automatic refund rule", url: "https://www.transportation.gov/briefing-room/what-airline-passengers-need-know-about-dots-automatic-refund-rule" },
       { name: "Federal Register — Refunds and other consumer protections", url: "https://www.federalregister.gov/documents/2024/04/26/2024-07177/refunds-and-other-consumer-protections" },
       { name: "CBS News — Airline refunds for delayed flights", url: "https://www.cbsnews.com/news/airline-refunds-for-delayed-flights-dot-rule" },
     ],
-    methodology: "Compiled from the DOT's rule and guidance and CBS News, checked 2 December 2026. Confirm current rules on transportation.gov.",
+    methodology: "Compiled from the DOT's rule and guidance and CBS News, checked 2 December 2026. Storm waivers from Aerospace Global News, checked 23 December 2026. Confirm current rules on transportation.gov.",
   },
   {
     id: "us-gift-card-rules",

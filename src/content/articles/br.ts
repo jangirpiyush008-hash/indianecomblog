@@ -2382,6 +2382,72 @@ const drafts: Draft[] = [
     ],
     methodology: "Compilado a partir da Agência Brasil, do Migalhas e da Exame, conferido em 22 de dezembro de 2026. Não lemos a íntegra da decisão. Atualizaremos quando o plenário julgar o caso. Não é aconselhamento tributário.",
   },
+  {
+    id: "br-teto-mei-2027",
+    slug: "novo-teto-mei-2027-110-mil",
+    title: "Novo teto do MEI: R$ 110 mil em 2027 e R$ 140 mil em 2028, com perdão de dívidas",
+    seoTitle: "Novo Teto do MEI 2027: R$ 110 Mil e Perdão de Dívidas",
+    subtitle: "A Lei Complementar 238/2026 também permite até dois empregados. Entenda o que vale a partir de 1º de janeiro e as condições.",
+    excerpt:
+      "O limite do MEI sobe de R$ 81 mil para R$ 110 mil em 2027 e R$ 140 mil em 2028. Veja o cálculo proporcional, a regra dos empregados e o perdão de dívidas.",
+    category: "money",
+    tags: ["MEI", "Simples Nacional", "Empreendedorismo", "Impostos"],
+    publishedAt: "2026-12-23T04:50:00-03:00",
+    heroImage: "https://images.unsplash.com/photo-1472851294608-062f824d29cc?auto=format&fit=crop&w=1600&h=1000&q=80",
+    heroImageAlt: "Placa de aberto pendurada na vitrine de uma loja",
+    keyTakeaways: [
+      "O teto anual do MEI passa de R$ 81 mil para R$ 110 mil em 2027 e para R$ 140 mil a partir de 2028.",
+      "Quem abrir o MEI em 2027 terá limite de R$ 9.166,67 por mês de atividade.",
+      "A lei permite até dois empregados a partir de 1º de janeiro de 2027.",
+      "Há perdão de dívidas do MEI com a União até 13 de outubro de 2026, mediante pedido e com condições.",
+    ],
+    body: [
+      { type: "p", text: "Resposta rápida: a Lei Complementar nº 238, de 21 de outubro de 2026, aumenta o teto de faturamento do MEI para R$ 110 mil em 2027 e R$ 140 mil a partir de 2028. O limite de 2026 continua em R$ 81 mil. A própria lei condiciona o aumento à previsão da perda de receita no Orçamento de cada ano." },
+      { type: "h2", id: "limites", text: "Os novos limites" },
+      {
+        type: "table",
+        head: ["Ano", "Limite anual", "Para quem abre no meio do ano"],
+        rows: [
+          ["2026", "R$ 81.000", "R$ 6.750 por mês de atividade"],
+          ["2027", "R$ 110.000", "R$ 9.166,67 por mês de atividade"],
+          ["A partir de 2028", "R$ 140.000", "R$ 11.666,67 por mês de atividade"],
+        ],
+      },
+      { type: "p", text: "Exemplo: quem abrir o MEI em abril de 2027 terá nove meses de atividade no ano. O limite será de 9 × R$ 9.166,67, ou cerca de R$ 82.500. Fração de mês conta como mês inteiro." },
+      { type: "h2", id: "condicao", text: "A condição do Orçamento" },
+      { type: "p", text: "O artigo 3º diz que a ampliação depende de a renúncia de receita ser considerada na lei orçamentária de 2027 a 2029. O Congresso aprovou o Orçamento de 2027 em dezembro, e o texto seguiu para sanção. Até 23 de dezembro, não encontramos um comunicado da Receita Federal confirmando que essa condição foi cumprida. Acompanhe o Portal do Empreendedor antes de planejar o faturamento de janeiro." },
+      { type: "h2", id: "empregados", text: "Até dois empregados" },
+      { type: "p", text: "Hoje o MEI pode ter um empregado. Com a nova lei, poderá ter até dois, que recebam um salário mínimo ou o piso da categoria. Em caso de afastamento legal, é permitido contratar substitutos pelo tempo do afastamento. Essa parte da lei produz efeitos a partir de 1º de janeiro de 2027." },
+      { type: "h2", id: "dividas", text: "Perdão de dívidas: quem pode pedir" },
+      {
+        type: "ul",
+        items: [
+          "Vale para dívidas da contribuição ao INSS paga no DAS, com juros e multas, até 13 de outubro de 2026.",
+          "Inclui débitos em cobrança, em parcelamento ou inscritos na Dívida Ativa da União.",
+          "É preciso fazer um pedido e, se houver ação judicial sobre a dívida, desistir dela.",
+          "É preciso manter em dia as contribuições que vencem nos seis meses seguintes à entrada em vigor da lei. Quem atrasar pode perder o perdão.",
+          "Não há devolução do que já foi pago.",
+        ],
+      },
+      { type: "p", text: "A Procuradoria-Geral da Fazenda Nacional (PGFN) deve publicar as regras do pedido." },
+      { type: "callout", title: "Cuidado com golpes", text: "O pedido de perdão será feito nos canais oficiais do governo. Desconfie de quem cobra taxa antecipada para 'limpar o nome' do seu MEI." },
+      { type: "h2", id: "passou", text: "Faturou mais de R$ 81 mil em 2026?" },
+      { type: "p", text: "O teto maior não vale para 2026. Há interpretações diferentes sobre quem passou do limite neste ano e quer voltar ao regime em janeiro. Procure um contador ou o Sebrae e siga a orientação da Receita Federal." },
+    ],
+    faq: [
+      { question: "Qual é o teto do MEI em 2027?", answer: "R$ 110 mil por ano, segundo a Lei Complementar 238/2026, desde que a renúncia de receita esteja no Orçamento." },
+      { question: "O novo teto já vale em 2026?", answer: "Não. Em 2026 o limite continua em R$ 81 mil." },
+      { question: "Quantos empregados o MEI poderá ter em 2027?", answer: "Até dois, que recebam um salário mínimo ou o piso da categoria." },
+      { question: "Quem tem direito ao perdão de dívidas do MEI?", answer: "MEIs com dívidas federais do DAS até 13 de outubro de 2026 que façam o pedido e cumpram as condições da lei." },
+      { question: "Quando o teto chega a R$ 140 mil?", answer: "Em 1º de janeiro de 2028." },
+    ],
+    sources: [
+      { name: "Planalto — Lei Complementar nº 238, de 21 de outubro de 2026", url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp238.htm" },
+      { name: "Câmara dos Deputados — Congresso aprova os projetos da LDO e do Orçamento de 2027", url: "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027" },
+      { name: "Contábeis — MEI terá limite de faturamento de R$ 110 mil a partir de 2027", url: "https://www.contabeis.com.br/noticias/80257/mei-tera-limite-de-faturamento-de-r-110-mil-a-partir-de-2027/" },
+    ],
+    methodology: "Limites, empregados e perdão de dívidas conferidos no texto da Lei Complementar 238/2026 no site do Planalto em 23 de dezembro de 2026. O exemplo proporcional é cálculo nosso. Conteúdo informativo; não substitui a orientação de um contador.",
+  },
 ];
 
 export const articles = buildArticles("br", drafts);
